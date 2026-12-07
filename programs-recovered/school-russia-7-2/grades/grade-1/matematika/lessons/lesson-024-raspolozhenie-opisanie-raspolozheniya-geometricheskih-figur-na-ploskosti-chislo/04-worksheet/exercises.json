@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-0024",
+  "description": "Задания урока (task_attempt/task_review) — лист 42.1. Ведущая линия урока — число 6; расположение фигур вынесено в третье задание.",
+  "exercises": [
+    {
+      "exercise_id": "L0024-E001",
+      "lesson_id": "matematika-g1-l-0024",
+      "objective_id": "obj-1-pismo-tsifry-6",
+      "skill_id": "write-digit-6",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение траектории цифры с убывающей опорой",
+      "instruction": "Обведи цифру 6 по точкам, а потом пиши сам до конца строчки.",
+      "task_content": {
+        "rows": [
+          { "caption": "Обведи две первые, дальше пиши сам.", "cells": [ { "cell": "digit", "value": "6" }, { "cell": "digit", "value": "6" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+          { "caption": "И ещё строчка — уже только одна с точками.", "cells": [ { "cell": "digit", "value": "6" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "критерий": "животик замкнут у каждой цифры; хвостик идёт сверху вниз; цифра помещается в клетку" },
+      "expected_error": "Животик не замкнут — цифра похожа на крючок; письмо начинается снизу, цифра выходит перевёрнутой.",
+      "hint": "Перед каждой цифрой говори: хвостик, животик, закрыл.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0024-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Письмо цифры 6 — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 24 «Числа 6 и 7. Письмо цифры 6» (цель урока дословно: «в ходе практической работы и наблюдений познакомить с образованием чисел 6 и 7; научить писать цифру 6»). Траектория добавлена в DIGIT_PATHS шаблона 2026-10-10 по той же методике, что цифры 4 и 5: путь повторяет порядок письма в прописи, точка старта — начало первого штриха."
+    },
+    {
+      "exercise_id": "L0024-E002",
+      "lesson_id": "matematika-g1-l-0024",
+      "objective_id": "obj-2-schet-do-shesti",
+      "skill_id": "count-objects-write-digit",
+      "pedagogical_role": "check",
+      "exercise_type": "trace-rows",
+      "difficulty": "core",
+      "cognitive_operation": "пересчёт предметов ряда и запись результата цифрой; сравнение двух рядов по длине",
+      "instruction": "Сосчитай предметы в строчке и напиши цифру в пустой клетке.",
+      "task_content": {
+        "rows": [
+          { "caption": "Сколько яблок?", "cells": [ { "cell": "icon", "icon": "🍎" }, { "cell": "icon", "icon": "🍎" }, { "cell": "icon", "icon": "🍎" }, { "cell": "icon", "icon": "🍎" }, { "cell": "icon", "icon": "🍎" }, { "cell": "icon", "icon": "🍎" }, { "cell": "empty" } ] },
+          { "caption": "А сколько мячей?", "cells": [ { "cell": "icon", "icon": "⚽" }, { "cell": "icon", "icon": "⚽" }, { "cell": "icon", "icon": "⚽" }, { "cell": "icon", "icon": "⚽" }, { "cell": "icon", "icon": "⚽" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "ответ": [6, 5], "критерий": "цифра написана в клетке своего ряда; яблок на одно больше, чем мячей" },
+      "expected_error": "Считает глазами и пропускает картинку; пишет одинаковую цифру в обе клетки, решив, что ряды одинаковые.",
+      "hint": "Считай пальцем, касаясь каждой картинки, и вслух.",
+      "estimated_time_seconds": 90,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0024-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Образование числа 6 из 5 — там же, урок 24. Ряды отличаются ровно на один предмет: состав числа показан длиной ряда, а не записью 5+1, которая вводится позже."
+    },
+    {
+      "exercise_id": "L0024-E003",
+      "lesson_id": "matematika-g1-l-0024",
+      "objective_id": "obj-3-raspolozhenie-mezhdu",
+      "skill_id": "describe-position",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "определение объекта по его положению относительно двух других",
+      "instruction": "Обведи фигуру, которая стоит МЕЖДУ треугольником и ромбом.",
+      "task_content": { "items": ["🔺 треугольник", "🟥 квадрат", "🔶 ромб"] },
+      "answer_model": { "ответ": "квадрат", "критерий": "обведена средняя фигура ряда" },
+      "expected_error": "Обводит крайнюю фигуру — слово «между» подменяется словом «рядом».",
+      "hint": "Поставь палец на треугольник, второй на ромб. Нужная фигура окажется посередине.",
+      "estimated_time_seconds": 75,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0024-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Пространственные отношения (слева, справа, между) — тема №24 рабочей программы; фигуры взяты только знакомые, чтобы вся трудность задания была в ПОЛОЖЕНИИ, а не в узнавании фигуры. Количество карточек ограничено тремя по результатам рендера: при четырёх ряд переносится на вторую строку, и слово «между» теряет смысл."
+    }
+  ]
+}

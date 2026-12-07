@@ -1,0 +1,156 @@
+{
+  "lesson_id": "matematika-g1-l-0021",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 21,
+  "title": "Знаки больше, меньше, равно",
+  "slug": "zapis-rezultata-sravneniya-bolshe-menshe-stolko-zhe-ravno",
+
+  "duration": 48,
+  "target_duration_minutes": 48,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2880,
+    "calculated_duration_seconds": 2880,
+    "teacher_speech_seconds": 1870,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 445,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: познакомить со знаками >, <, = как способом записать результат сравнения; научить ставить знак между двумя числами в пределах 5 и читать полученную запись слева направо; научить по данному знаку подбирать недостающее число.",
+    "Развивающие: развитие умения переводить практический вывод в символическую запись и обратно.",
+    "Коррекционные (вариант 7.2): один образ-опора на оба знака неравенства («клювик открыт к бóльшему числу») вместо двух отдельных правил; телесная опора — знак пальцами; новый символ вводится на заведомо знакомом числовом материале (1–5).",
+    "Воспитательные: аккуратность записи и привычка проверять себя до того, как знак поставлен."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет направление знака до того, как считает задание выполненным."],
+    "metasubject": ["Переводит результат практического сравнения в короткую символическую запись и читает её."],
+    "subject": ["Ребёнок сравнивает два числа в пределах 5, записывает результат знаком >, < или =, читает запись словами и подбирает недостающее число по данному знаку."]
+  },
+  "prerequisite_knowledge": [
+    "Счёт предметов и запись числа цифрой в пределах 5 (реальные уроки 24–25).",
+    "Сравнение групп предметов составлением пар, слова «больше», «меньше», «поровну» (реальные уроки 16–19).",
+    "Письмо цифр 1–5 по пунктиру от точки старта (реальные уроки 25–35)."
+  ],
+  "new_concepts": [
+    "Результат сравнения можно записать коротко — одним знаком.",
+    "Знаки «больше» и «меньше» — один и тот же «клювик», повёрнутый в разные стороны; клювик всегда открыт к бóльшему числу.",
+    "Знак «равно» здесь означает «поровну», «столько же» — ни одна сторона не перевесила.",
+    "Запись сравнения читается слева направо: «три больше двух».",
+    "По знаку можно найти спрятавшееся число."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "count-objects-and-write-number",
+    "write-comparison-sign",
+    "read-comparison-record",
+    "find-number-matching-sign",
+    "trace-comparison-sign"
+  ],
+  "correctional_development_focus": [
+    "Единая опора на оба знака неравенства («клювик к бóльшему числу») вместо двух независимых правил, которые ребёнок с ЗПР путает.",
+    "Телесная опора: знак показывается пальцами и физкультминуткой — движение остаётся с ребёнком, когда слайд исчез.",
+    "Счёт отделён от записи знака: задание 1 даёт числа, знак появляется только в задании 2.",
+    "Знак «равно» вводится последним и отделяется по смыслу от «равно» в примере вида 2 + 3 = 5.",
+    "Числа только в пределах 5 — вся нагрузка урока приходится на новый символ, а не на новый числовой материал.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движение отличается от уроков 34 и 35."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 430,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок введения знаков сравнения, первое прохождение темы 21. Три задания урока + строка обводки знаков. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "один образ-опора на оба знака («клювик к бóльшему»)",
+      "знак пальцами как телесная опора",
+      "счёт отделён от записи знака",
+      "числа только в пределах 5",
+      "фиксированный порядок чтения записи слева направо"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровый урок. Полная реестровая тема — «Запись результата сравнения: больше, меньше, столько же (равно)» (позиция 21 рабочей программы); в lesson.json.title дан короткий вариант, из которого строится имя папки-поставки и docx. ПЕРВОЕ прохождение темы, реальный номер урока в проекте — 36, рабочий лист 36.1 (решение пользователя 2026-09-30: комплект сдвинут на 36–39, потому что реальный урок 35 уже выпущен). Пара — реальный урок 37. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 21 «Знаки >, <, =»; см. 01-sources/sources.md. Первый урок комплекта реальных уроков 36–39."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-30", "author": "production-manager (комплект «1 класс, математика, реальные уроки 36-39»)", "summary": "Урок произведён целиком: sources.md/methodology.md/script.data.json (11 сцен, 48:00)/exercises.json/content.json (лист 36.1 — 3 задания по 4 строки + строка обводки знаков)/answers.md. Первое прохождение темы 21, пара к реальному уроку 37. В шаблон рабочего листа добавлены траектории обводки знаков >, <, = (DIGIT_PATHS) и исправлен поиск траектории по сырому значению вместо escapeHtml-версии." }
+  ],
+  "created_at": "2026-08-19T09:16:51.361Z",
+  "updated_at": "2026-09-30T00:00:00.000Z"
+}

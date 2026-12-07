@@ -1,0 +1,113 @@
+{
+  "lesson_id": "matematika-g1-l-0027",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 27,
+  "title": "Число и цифра 9",
+  "slug": "chislo-kak-rezultat-izmereniya-chislo-i-tsifra-9",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2665,
+    "calculated_duration_seconds": 2665,
+    "teacher_speech_seconds": 1645,
+    "student_activity_seconds": 340,
+    "worksheet_seconds": 405,
+    "pause_seconds": 90,
+    "transition_seconds": 165,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "pourochnye-razrabotki-matematika-1-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести число 9 как «восемь и ещё один», научить писать цифру 9 по проговариваемому счёту; ввести мерку и показать, что число получается и при ИЗМЕРЕНИИ, а не только при счёте предметов.",
+    "Развивающие: развитие счётного пальцевого контроля на ряду из девяти объектов; перенос приёма счёта на новый объект — укладывание мерки.",
+    "Коррекционные (вариант 7.2): критерий письма цифры разложен на три отдельные приметы и проверяется по одной; отношение «на один больше» показано выравниванием рядов, а не словами.",
+    "Воспитательные: аккуратность при измерении — мерка укладывается вплотную и не меняется по ходу работы."
+  ],
+  "planned_results": {
+    "personal": ["Доводит измерение до конца, не меняя мерку."],
+    "metasubject": ["Понимает, что одно и то же число можно получить двумя путями — счётом и измерением."],
+    "subject": ["Ребёнок пишет цифру 9, получает девять из восьми и одного, измеряет длину укладыванием одинаковой мерки и сравнивает две длины по числу мерок."]
+  },
+  "prerequisite_knowledge": [
+    "Число 8, письмо цифры 8, несколько разбиений восьми (реальные уроки 46 и 47).",
+    "Число 6 и письмо цифры 6 (реальный урок 42) — нужно для сравнения формы с девяткой.",
+    "Сравнение «больше — меньше» по количеству (реальные уроки 36, 37).",
+    "Сравнение по длине «длиннее — короче» без измерения (реальные уроки 22, 23)."
+  ],
+  "new_concepts": [
+    "Девять — это восемь и ещё один.",
+    "Цифра 9: раз — кружок наверху, два — дуга вниз наискосок; углов нет.",
+    "Мерка — то, чем измеряют; она одна и та же на всю длину.",
+    "Если мерка одинаковая, длиннее та дорожка, в которую уложилось больше мерок."
+  ],
+  "vocabulary": ["девять", "мерка", "измерить", "уложилось", "длиннее"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка (config/lesson-structure.json → vocabulary_required_subjects). Сцены lesson_stage=vocabulary в уроке математики нет." },
+  "skills": ["write-digit-9", "count-to-nine", "measure-with-unit"],
+  "correctional_development_focus": [
+    "Форма цифры 9 вводится через УЖЕ ИЗВЕСТНУЮ шестёрку («перевёрнутая шестёрка»), а не как новый знак с нуля.",
+    "Критерий проверки письма разложен на три приметы и называется ведущей по одной — ребёнок с ЗПР не удерживает три признака сразу.",
+    "Отношение «на один больше» в задании 2 показано физически: ряды выровнены по левому краю, девятый шарик остаётся без пары.",
+    "Мерка в задании 3 в обеих дорожках обозначена ОДНИМ И ТЕМ ЖЕ знаком: сравнимость чисел не объясняется словами, а видна.",
+    "Запись арифметических действий не используется: целое и сравнение называются устно.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; её содержание — измерение шагами, то есть мерка проверяется телом."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 405, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первый урок комплекта реальных уроков 48-53. Один лист 48.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["новая цифра через знакомую шестёрку", "три приметы вместо одного общего критерия", "ряды выровнены для показа «на один больше»", "мерка обозначена одним знаком в обеих дорожках"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "pourochnye-razrabotki-matematika-1-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №27 «Число как результат измерения. Число и цифра 9». Поле title сокращено до «Число и цифра 9» для имени папки-поставки и docx; полная реестровая формулировка — здесь. Реальный номер урока в проекте — 48, рабочий лист 48.1 (запрос пользователя 2026-10-17). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 27; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, математика, реальные уроки 48-53»)", "summary": "Урок произведён целиком: script.data.json (12 сцен, 44:25), exercises.json, content.json (лист 48.1, 3 задания), answers.md, sources.md. Реальный номер 48. Новое содержание: цифра 9 (через перевёрнутую шестёрку) и МЕРКА — число как результат измерения. В шаблон листа добавлена траектория цифры 9 (DIGIT_PATHS), без неё клетка обводки печаталась пустой. Задания 2 и 3 переведены с клеточных рядов на инлайновые (fill-in-box): девять объектов плюс клетка ответа не помещаются в строку листа — поймано рендером PNG." }
+  ],
+  "created_at": "2026-08-19T09:16:51.664Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

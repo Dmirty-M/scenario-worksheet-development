@@ -1,0 +1,109 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0050",
+  "description": "Задания урока (task_attempt/task_review) — лист 69. Знакомство со звуком [с], письмо строчной буквы с на крупной и узкой строке, поиск звука в названиях картинок.",
+  "exercises": [
+    {
+      "exercise_id": "L0050-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0050",
+      "objective_id": "obj-1-pismo-strochnoy-s",
+      "skill_id": "write-lowercase-s-wide-row",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-new-letter",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение новой буквы одним непрерывным движением на крупной линейке",
+      "instruction": "Пропиши букву с.",
+      "task_content": {
+        "source": "Прописи. Часть 2, с. 30 файла, задание ① (2 строки, вставлено дважды)",
+        "ruling_mm": 8,
+        "rows": 4,
+        "support": "целый образец и образец с недостающим полукругом, дальше точки начала"
+      },
+      "answer_model": {
+        "критерий": [
+          "буква написана одним движением, без отрыва",
+          "полукруг не замкнут в кружок — правая сторона осталась открытой",
+          "буква начинается чуть ниже верхней линии, а не от самой линии"
+        ]
+      },
+      "expected_error": "Замыкает полукруг и получает кружок — букву о вместо буквы с.",
+      "hint": "Буква с открыта: в неё можно положить ягодку.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0050-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Речевая формула пособия («Пишу влево „Полукруг“ с середины верхней трети строки, пишу элемент „Крючок“ до нижней трети») переведена в детскую формулировку и сверена с глифом вырезки. Правка пользователя 2026-11-27. Две крупные строки задания ② убраны."
+    },
+    {
+      "exercise_id": "L0050-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0050",
+      "objective_id": "obj-2-s-v-uzkoy-stroke",
+      "skill_id": "write-lowercase-s-narrow-row",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-narrow",
+      "difficulty": "core",
+      "cognitive_operation": "удержание формы новой буквы при уменьшении строки вдвое",
+      "instruction": "Пропиши букву «с» в узкой строке.",
+      "task_content": {
+        "source": "Прописи. Часть 2, с. 30 файла, узкие строки задания ②, и с. 31 файла, узкая строка 1 «Листа тренировок»",
+        "ruling_mm": 4,
+        "rows": 4,
+        "support": "образец в начале строки и точки начала"
+      },
+      "answer_model": {
+        "критерий": [
+          "буква помещается между линиями узкой строки",
+          "полукруг остался открытым и не сплющился в чёрточку",
+          "все шесть строк дописаны до конца"
+        ]
+      },
+      "expected_error": "На узкой строке буква сплющивается, полукруг превращается в короткую дугу без крючка.",
+      "hint": "Буква стала меньше, но форма у неё та же.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0050-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Переход «крупная строка → узкая» заложен в самой странице пособия и вынесен в отдельное задание, чтобы линейки не стояли рядом внутри одного задания. Правка пользователя 2026-11-27. Строки 5 и 6 убраны."
+    },
+    {
+      "exercise_id": "L0050-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0050",
+      "objective_id": "obj-3-zvuk-s-v-slove",
+      "skill_id": "hear-sound-s",
+      "pedagogical_role": "check",
+      "exercise_type": "pictures-circle-sound",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение звука [с] в произнесённом названии картинки",
+      "instruction": "Обведи картинки, в названии которых есть звук [с].",
+      "task_content": {
+        "items": [
+          "🛴 самокат",
+          "🐿️ белка",
+          "❄️ снежинка",
+          "🐸 лягушка",
+          "🧂 соль",
+          "🐥 цыплёнок"
+        ],
+        "printed_as": "картинки без подписей"
+      },
+      "answer_model": {
+        "обвести": [
+          "самокат",
+          "снежинка",
+          "соль"
+        ],
+        "не обводить": [
+          "белка",
+          "лягушка",
+          "цыплёнок"
+        ]
+      },
+      "expected_error": "Обводит все картинки подряд, не проговаривая названия вслух.",
+      "hint": "Скажи название вслух и послушай, шипит ли в нём [с].",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0050-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Картинки подобраны так, чтобы разночтение названия не меняло ответ: у всех трёх «лишних» звука [с] нет ни при каком названии."
+    }
+  ]
+}

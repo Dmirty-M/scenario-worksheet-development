@@ -1,0 +1,35 @@
+{
+  "gate": "EXERCISE_DIVERSITY_PASS",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "exercise-diversity-controller",
+  "author_agent": "exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Не EXACT_DUPLICATE: `text_signature` всех трёх заданий различен (naidi-predmet-slева-ot-nazvannogo-obekta-chashka / dva-deystviya-sprava-sleva-ot-tsvetka / shema-komnaty-sprava-ot-krovati) — разные формулировки, разные опорные предметы, разный материал (сцена-картинка у E001/E002, условная схема у E003).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json — E001/E002/E003 duplication_signature.text_signature"
+    },
+    {
+      "summary": "Не SEMANTIC_DUPLICATE: `semantic_signature` различен по существу, не только по номерам/словам — E001 skill_id=direction-relative-to-object (направление от одного названного предмета, один шаг), E002 skill_id=two-step-instruction-with-direction (удержание порядка двух последовательных действий — генуинно новый когнитивный слой, зафиксирован в 02-methodology/methodology.md §1 строка 35 как единственное новое усложнение Задания 2 после правки mathematics-expert), E003 skill_id=reading-simple-scheme (перенос на условно-графическую схему — единственный новый формат материала урока, methodology.md §0 строка 18). objective_id тоже у всех трёх разный. Различие подтверждается независимо в 02-methodology/methodology.md §0 (таблица «что здесь реально ново» относительно l-0003).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json — E001/E002/E003 duplication_signature.semantic_signature; 02-methodology/methodology.md §0 и §1"
+    },
+    {
+      "summary": "MECHANICAL_DUPLICATE обнаружен и корректно квалифицирован — все три задания используют один и тот же `exercise_type` (circle-choose) и одну и ту же `cognitive_operation` (application), т.е. идентичную форму ответа (обвести предмет/значок кружком) и одинаковую когнитивную операцию верхнего уровня. Это ровно то, что должен был найти детерминированный precheck (см. существующий прогон в 08-qa/exercise-novelty-qa.md: «△ MECHANICAL_DUPLICATE: MG1L0007-E001 ↔ MG1L0007-E002 ↔ MG1L0007-E003 — объяснено justified_repetition»). Квалификация как PEDAGOGICALLY_JUSTIFIED_REPETITION, а не ACCIDENTAL_DUPLICATION: (1) причина зафиксирована явно через поле `justified_repetition` (repeats_exercise_id/reason/approved_by) в E002 и E003, не пропущена молча; (2) обоснование содержательно проверяемо и подтверждается независимым файлом 08-qa/methodology-qa.md §6 «Требуемая форма ответа ребёнка» (строка 53-54: «форма ответа — действие на листе, не развёрнутый устный ответ — минимизирует речевую нагрузку»), т.е. это не изобретённая на месте отговорка, а сквозной производственный параметр ОВЗ урока, заданный ovz-lesson-adapter ДО написания заданий; (3) approved_by указывает конкретную роль/файл (adaptation-7-2-methodologist, methodology-qa.md), maker-checker соблюдён — designer не сам себе разрешил повтор. Единая форма ответа при разных skill_id/objective_id — ожидаемая практика для варианта 7.2 (docs/methodology/OVZ_CONTENT_STANDARD.md, «REPETITION IS NOT AUTOMATICALLY AN ERROR»), а не генеративный дубль с заменёнными числами/словами.",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json — E002.justified_repetition, E003.justified_repetition; 08-qa/methodology-qa.md §6 (строки 53-56); 08-qa/exercise-novelty-qa.md (прогон check-duplicates.mjs)"
+    },
+    {
+      "summary": "Наблюдение без отдельного вердикта FAIL, фиксируется как минорная заметка: E002 повторно использует ту же композицию предметов (книга, мяч, кубик, цветок, чашка), что и E001, только с другим опорным предметом (цветок вместо чашки) — второй шаг E002 («слева от цветка» → кубик) структурно почти идентичен всему заданию E001 («слева от чашки» → цветок). Само по себе повторное использование одной сцены с новым опорным объектом и добавленным вторым шагом — намеренный методический приём (нагрузка удерживается на одном новом элементе — порядке действий, а не на новой картинке одновременно, methodology.md §1 строка 35, правка после mathematics-expert finding 2), а не генерация «тех же чисел другими словами». Отмечается как погранично близкая пара внутри общей проверки, но не как ACCIDENTAL_DUPLICATION — решение подтверждено содержательным обоснованием методолога, не оспаривается.",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json — E001.task_content.scene vs E002.task_content.scene; 04-worksheet/content.json E002.correctional_note"
+    },
+    {
+      "summary": "Ограничение метода проверки: у ревьюера в этой сессии не было доступа к инструменту выполнения shell-команд, поэтому `node scripts/check-duplicates.mjs <lesson-dir>` не запускался повторно напрямую в рамках этого прохода. Вместо этого использован (а) существующий задокументированный прогон того же скрипта в 08-qa/exercise-novelty-qa.md (внутриурочный и глобальный) и (б) независимый ручной построчный разбор всех трёх duplication_signature полей exercises.json. Результат согласуется с прежним прогоном скрипта (тот же единственный MECHANICAL_DUPLICATE найден и объяснён), расхождений не выявлено.",
+      "severity": "note",
+      "location": "процедура проверки — companion 08-qa/exercise-diversity-controller.report.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

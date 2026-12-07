@@ -1,0 +1,43 @@
+{
+  "lesson_id": "matematika-g1-l-9025",
+  "description": "Задания урока (task_attempt/task_review), реальный урок 25 (закрепление темы списка 15, пара к реальному 24 = matematika-g1-l-0015). Строка обводки цифр 1-2-3-4-5 — только в content.json (L9025-E004), НЕ разбирается устно.",
+  "exercises": [
+    {
+      "exercise_id": "L9025-E001", "lesson_id": "matematika-g1-l-9025", "exercise_type": "match", "difficulty": "intro",
+      "instruction": "Соедини линией каждый пример с числом, которое дополняет его до 5.",
+      "task_content": { "left": ["4 и ?", "3 и ?", "1 и ?"], "right": ["1", "2", "4"] },
+      "answer_model": { "4 и ?": "1", "3 и ?": "2", "1 и ?": "4" },
+      "worksheet_location": "L9025-E001", "status": "CONTENT_READY",
+      "estimated_time_seconds": 125,
+      "correctional_note": "Новый формат относительно реального урока 24 (там — fill-in-box с окошком). Здесь — соединение линией (та же математика, состав числа 5, но операция «найти пару» вместо «вписать число»)."
+    },
+    {
+      "exercise_id": "L9025-E002", "lesson_id": "matematika-g1-l-9025", "exercise_type": "order-sequence", "difficulty": "core",
+      "instruction": "Расставь числа по порядку от МЕНЬШЕГО к БОЛЬШЕМУ — подпиши номер под каждым.",
+      "task_content": { "items": ["4", "1", "3"] },
+      "answer_model": { "4": "3", "1": "1", "3": "2" },
+      "worksheet_location": "L9025-E002", "status": "CONTENT_READY",
+      "estimated_time_seconds": 125,
+      "correctional_note": "Новый формат относительно реального урока 24 (там — fill-in-box с пропуском в готовом ряду). Здесь — ребёнок сам определяет порядок среди ВРАЗНОБОЙ данных чисел, а не дополняет уже упорядоченный ряд.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9025-E001",
+        "reason": "Общая тема (число 5, порядок/состав) одна на все 3 задания, но здесь другой exercise_type (order-sequence) и другая операция — упорядочение вразнобой данных чисел.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L9025-E003", "lesson_id": "matematika-g1-l-9025", "exercise_type": "true-false", "difficulty": "challenge",
+      "instruction": "Прочитай утверждения про число 5. Обведи ДА, если верно, или НЕТ, если неверно.",
+      "task_content": { "items": ["5 — это 2 и 3.", "5 — это 4 и 2."] },
+      "answer_model": { "5 — это 2 и 3.": "ДА", "5 — это 4 и 2.": "НЕТ" },
+      "worksheet_location": "L9025-E003", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "Третья операция — верификация ДВУХ готовых утверждений (одно верное, одно ложное) про состав числа 5, а не вычисление/упорядочение. Второе утверждение намеренно ложное (4+2=6) — учит проверять, а не соглашаться автоматически.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9025-E001",
+        "reason": "Общая тема (состав числа 5) одна на все 3 задания, но здесь другой exercise_type (true-false) и операция — проверка истинности готовых утверждений, а не поиск/запись собственного ответа.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

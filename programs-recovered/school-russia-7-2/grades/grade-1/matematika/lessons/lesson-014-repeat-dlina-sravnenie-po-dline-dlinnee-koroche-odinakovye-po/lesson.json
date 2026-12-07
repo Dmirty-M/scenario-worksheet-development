@@ -1,0 +1,126 @@
+{
+  "lesson_id": "matematika-g1-l-9023",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 23,
+  "title": "Длина. Сравнение по длине: длиннее, короче, одинаковые по длине (закрепление)",
+  "slug": "repeat-dlina-sravnenie-po-dline-dlinnee-koroche-odinakovye-po",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2740,
+    "calculated_duration_seconds": 2740,
+    "teacher_speech_seconds": 1810,
+    "student_activity_seconds": 275,
+    "worksheet_seconds": 385,
+    "pause_seconds": 155,
+    "transition_seconds": 195,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить сравнение длины наложением/«на глаз», добавив сравнение сразу трёх предметов.",
+    "Ввести рассуждение «по цепочке» (если А короче Б, а Б короче В — то В самое длинное, без прямого сравнения А и В).",
+    "Закрепить словарь сравнения через новые форматы вопросов (максимум/оба крайних/верификация)."
+  ],
+  "planned_results": {
+    "personal": ["Уверенность при работе с уже знакомой темой в новых форматах заданий."],
+    "metasubject": ["Умение переносить освоенный способ сравнения на новую задачу (три предмета вместо двух)."],
+    "subject": ["Ребёнок находит самый длинный/самый короткий предмет среди трёх, проверяет истинность готового утверждения о длине."]
+  },
+  "prerequisite_knowledge": ["Сравнение длины наложением и «на глаз»; слова длиннее/короче/одинаковые (matematika-g1-l-0014, реальный урок 22)."],
+  "new_concepts": ["Рассуждение «по цепочке» при сравнении трёх предметов — устное расширение, без нагрузки на задания листа."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Сравнение длины трёх предметов.", "Определение крайних значений (максимум/минимум).", "Проверка истинности утверждения о длине."],
+  "correctional_development_focus": [
+    "Перенос навыка через новые форматы вопроса (максимум / оба крайних / верификация), а не повтор структуры реального урока 22 — снижает риск заучивания конкретного ответа вместо понятия.",
+    "Задание 3 намеренно содержит ЛОЖНОЕ утверждение — учит проверять, а не соглашаться автоматически с прочитанным текстом.",
+    "Логика «по цепочке» вводится ТОЛЬКО устно, не нагружает задания листа — «одно новое за раз» даже в закрепляющем уроке.",
+    "Отдельная строка обводки косых линий (наклон влево) для тренировки моторики письма — запрос пользователя 2026-09-07."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 385,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — закрепление через смену формата предъявления (не механический повтор), новое устное расширение (логика «по цепочке») не нагружает задания листа.",
+    "supports": ["устное напоминание правила перед каждым заданием", "три РАЗНЫХ формата вопроса на одну тему (максимум/оба крайних/верификация)", "выровненное начало отрезков во всех заданиях (как на реальном уроке 22)"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "НЕ реестровый урок (registries/curriculum/curriculum.json содержит только ОДНУ позицию для этой темы — matematika-g1-l-0014, список 14). Второе реальное прохождение той же темы (программа 1 класса варианта 7.2 осваивается за 2 года, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14) — тот же паттерн, что matematika-g1-l-9017/9019/9021. lesson_id/lesson_number присвоены вне диапазона реестра. Реальный номер урока в проекте — 23 (пара к реальному 22 = matematika-g1-l-0014). Используется --real-lesson-number 23 --ktp-number 14 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-07", "author": "create-lessons.mjs (scaffold вручную, НЕ реестровый урок)", "summary": "Папка урока создана вручную (scaffoldLesson) как НЕ-реестровый повтор темы matematika-g1-l-0014 — реальный урок №23 в проекте." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (быстрый пилотный режим, по образцу matematika-g1-l-0014/9021)", "summary": "Полное производство: methodology.md, timing-plan.json (11 блоков, 2740 сек = 45:40), script.data.json (11 сцен: сравнение трёх карандашей «по цепочке», поиск максимума среди трёх отрезков, запись обоих крайних значений, проверка ложного утверждения + строка обводки косых линий влево), exercises.json+content.json (3 задания в НОВЫХ форматах вопроса относительно реального урока 22: максимум-из-трёх / оба-крайних-значения / верификация-утверждения, все через example-figures+kind:segment с выровненным началом), answers.md. lesson.json заполнен (learning_objectives/timing/exercises/adaptation/provenance с двойной нумерацией список14/реальный23). Технические проверки (реальные прогоны): check-timing.mjs → PASS (45:40, дельта +00:40); check-lesson-structure.mjs → PASS; check-duplicates.mjs --global → 1 кластер MECHANICAL+SEMANTIC_DUPLICATE, полностью объяснён justified_repetition (три разных когнитивных операции). worksheet.html (автоматически «Лист 23», т.к. lesson_number этого не-реестрового урока = реальный номер), PDF и docx (--real-lesson-number 23 --ktp-number 14) визуально проверены — 1 страница A4, все 4 задания корректны, без обрезки. На основании технических прогонов честно проставлены PASSED: TIMING_PLAN_READY, EXERCISE_PLAN_READY, FINAL_TIMING_PASS, LESSON_STRUCTURE_PASS, EXERCISE_COUNT_LIMIT_PASS, VOCABULARY_BLOCK_PASS, WORKSHEET_TIMING_PASS, EXERCISE_DIVERSITY_PASS, EXERCISE_NOVELTY_PASS, SCRIPT_WORKSHEET_ALIGNMENT_PASS. Честно оставлены NOT_STARTED: формальные multi-agent QA-гейты (GATE 1/3-12, OVZ_CONTENT_REVIEW_PASS, EXERCISE_CONTENT_PASS, ANSWER_KEY_PASS, ACTIVITY_BALANCE_PASS). Известный минорный косметический дефект (не блокирует): в задании 3 слова «ДА»/«НЕТ» напечатаны с одинарным пробелом вместо визуально широкого разрыва (попытка вставить неразрывные пробелы не удалась инструментом редактирования в этой сессии) — оба слова всё равно чётко читаемы и различимы, кандидат на точечную правку позже. status: PLANNED → WORKSHEET_DRAFT." }
+  ],
+  "created_at": "2026-09-07T07:08:49.049Z",
+  "updated_at": "2026-09-07T00:00:00.000Z"
+}

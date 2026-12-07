@@ -1,0 +1,69 @@
+{
+  "lesson_id": "matematika-g3-l-0014",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Устные вычисления с использованием таблицы умножения и деления",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L014-E001",
+      "exercise_ref": "L014-E001",
+      "type": "write-answer-structured",
+      "instruction": "Задание 1. Реши примеры на умножение (используй таблицу, если нужно).",
+      "difficulty": "intro",
+      "structure": [
+        "6 × 8 = [[2]]",
+        "9 × 4 = [[2]]",
+        "7 × 3 = [[2]]",
+        "8 × 5 = [[2]]",
+        "9 × 7 = [[2]]"
+      ],
+      "answer_ref": "L014-E001",
+      "correctional_note": "Прямое воспроизведение табличных фактов на умножение, темп спокойный (не жёсткий лимит времени), опора на постер разрешена."
+    },
+    {
+      "exercise_id": "L014-E002",
+      "exercise_ref": "L014-E002",
+      "type": "write-answer-structured",
+      "instruction": "Задание 2. Реши примеры на деление (используй таблицу, если нужно).",
+      "difficulty": "core",
+      "structure": [
+        "32 ÷ 8 = [[1]]",
+        "45 ÷ 5 = [[1]]",
+        "63 ÷ 9 = [[1]]",
+        "36 ÷ 6 = [[1]]",
+        "56 ÷ 7 = [[1]]"
+      ],
+      "answer_ref": "L014-E002",
+      "correctional_note": "Та же операция, что задание 1, но пара действий деление.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L014-E001",
+        "reason": "Тот же exercise_type и когнитивная операция (прямое воспроизведение), но другая пара действий — деление вместо умножения.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L014-E003",
+      "exercise_ref": "L014-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Используй приём «соседний факт»: 8 × 8 = 64. Значит 8 × 9 = ?",
+      "difficulty": "core",
+      "single_row": true,
+      "items": ["71", "72", "73"],
+      "answer_ref": "L014-E003",
+      "correctional_note": "Проверяет перенос стратегии «соседний факт» (объяснена в explanation), а не прямое воспроизведение готового факта."
+    },
+    {
+      "exercise_id": "L014-E004",
+      "exercise_ref": "L014-E004",
+      "type": "write-answer-structured",
+      "instruction": "Задание 4. В магазине 9 полок, на каждой по 6 книг. Сколько книг всего?",
+      "difficulty": "challenge",
+      "structure": [
+        "9 × 6 = [[2]]"
+      ],
+      "answer_ref": "L014-E004",
+      "correctional_note": "Самостоятельное письмо (запрос пользователя 2026-08-20) — применение беглого счёта в текстовой задаче."
+    }
+  ],
+  "assets_used": []
+}

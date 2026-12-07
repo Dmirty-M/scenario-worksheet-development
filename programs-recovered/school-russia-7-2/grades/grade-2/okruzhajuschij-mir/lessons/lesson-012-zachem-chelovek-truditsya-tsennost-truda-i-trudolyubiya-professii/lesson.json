@@ -1,0 +1,156 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0012",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 12,
+  "title": "Зачем человек трудится. Все профессии важны",
+  "slug": "zachem-chelovek-truditsya-tsennost-truda-i-trudolyubiya-professii",
+
+  "duration": 47,
+  "target_duration_minutes": 47,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2015,
+    "student_activity_seconds": 525,
+    "worksheet_seconds": 175,
+    "pause_seconds": 40,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhajuschij-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: показать, что всё, кроме природы, создано трудом людей; ввести понятие профессии как дела, которому учатся; познакомить с профессиями ближайшего окружения; показать связь профессий на примере цепочки «откуда хлеб».",
+    "Развивающие: развитие умения восстанавливать последовательность и прослеживать последствия («убрали звено — что дальше»).",
+    "Коррекционные (вариант 7.2): у каждой профессии названо ровно одно главное дело; абстрактный тезис «все профессии важны» заменён наглядной цепочкой; пословицы разбираются по одной с переводом на детский язык.",
+    "Воспитательные: уважение к любому труду, представление о трудолюбии и ответственности, понимание собственного труда ребёнка."
+  ],
+  "planned_results": {
+    "personal": ["Уважительно относится к труду людей любых профессий; относит к труду собственную учёбу и помощь дома."],
+    "metasubject": ["Восстанавливает последовательность из трёх звеньев и объясняет последствие разрыва цепочки."],
+    "subject": ["Ребёнок объясняет, что рукотворный мир создан трудом; называет дело нескольких профессий; узнаёт профессию по описанию работы; восстанавливает порядок в цепочке профессий."]
+  },
+  "prerequisite_knowledge": [
+    "Различение природы и рукотворного мира (реальный урок 10, okruzhajuschij-mir-g2-l-0010) — прямая опора первой сцены.",
+    "Представление о магазине, школе, больнице как местах, где работают люди (1 класс)."
+  ],
+  "new_concepts": [
+    "Труд как работа ради результата.",
+    "Профессия — главное дело человека, которому учатся.",
+    "Мастерство и ответственность за своё дело.",
+    "Трудолюбие.",
+    "Цепочка профессий: результат появляется благодаря труду многих людей."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "explain-manmade-world-as-result-of-labour",
+    "match-profession-to-its-work",
+    "identify-profession-by-description",
+    "restore-chain-of-professions",
+    "explain-proverb-about-labour"
+  ],
+  "correctional_development_focus": [
+    "У каждой профессии названо ровно одно главное дело — перечни функций не используются.",
+    "Тезис «все профессии важны» показан действием: цепочка на экране рвётся, и видно последствие.",
+    "Пословицы разбираются по одной и сразу переводятся на детский язык.",
+    "Профессия учителя используется как пример пути к профессии, вопрос «кем ты станешь» не задаётся как обязательный.",
+    "Труд ребёнка назван прямо (учёба и помощь дома), чтобы тема не осталась «взрослой».",
+    "Физкультминутка «Покажи профессию» — движения руками сидя, тематическая и отличная от физкультминуток уроков 10 и 12.",
+    "Домашнее задание даёт выбор и не требует публично раскрывать сведения о семье (правило приватности стандарта v5)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 175,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, окружающий мир. Структура по эталонным урокам предмета: 19 сцен, 46:50, объяснение эпизодами, 3 цикла «задание — проверка», официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2).",
+    "supports": [
+      "одно главное дело на профессию",
+      "наглядная цепочка вместо абстрактного тезиса",
+      "загадки-описания как тренировка перед заданием 2",
+      "устная проверка памяти перед листом",
+      "домашнее задание с выбором"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhajuschij-mir-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись одна — okruzhajuschij-mir-g2-l-0012 (КТП 12) «Зачем человек трудится? Ценность труда и трудолюбия. Профессии. Все профессии важны»; урок не укрупнённый. Реальный номер урока в проекте — 13, рабочий лист печатается как «Лист 12» (запрос пользователя 2026-09-19). Методическая основа — учебник 2 класса, раздел «Все профессии важны» («всё, что не относится к природе, создано трудом людей»; пословицы о труде; описание-загадка о швее; цепочка профессий от агронома до пекаря) и доступный фрагмент поурочных разработок 2 класса (место темы в разделе, идея проекта «Профессии», переработанная под правила приватности); см. 01-sources/sources.md. Урок произведён по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 и завершает комплект реальных уроков 10-13."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-19", "author": "production-manager (комплект «2 класс, окружающий мир, реальные уроки 10-13»)", "summary": "Урок произведён целиком: sources.md, methodology.md, timing-plan.json, script.data.json (19 сцен, 46:50), exercises.json, content.json (лист 13 — 3 задания трёх уровней), answers.md. Источник — учебник 2 класса, раздел «Все профессии важны»; домашнее задание переработано под правило приватности стандарта v5." }
+  ],
+  "created_at": "2026-08-19T09:17:00.000Z",
+  "updated_at": "2026-09-19T00:00:00.000Z"
+}

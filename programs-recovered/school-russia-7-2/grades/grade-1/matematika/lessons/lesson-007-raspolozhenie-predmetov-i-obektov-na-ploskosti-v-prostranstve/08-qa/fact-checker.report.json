@@ -1,0 +1,55 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "fact-checker",
+  "author_agent": "script-writer / worksheet-author / exercise-content-designer (script.data.json, content.json, exercises.json)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Эмодзи 🗄️ («картотечный шкаф»/офисный файл-кабинет по стандартному юникод-названию) используется как единственная подпись предмета «шкаф» в схеме комнаты Задания 3 (content.json exercises[2].items[0], role=left_object) и уже буквально отрендерен в worksheet.html:485 (patternPicsCircle печатает символ label напрямую, без подстановки кастомной иллюстрации). Символ не изображает бытовой платяной шкаф, что подрывает явно проговорённую в сценарии (scene-09) педагогическую цель «значок на схеме = тот же самый предмет». visual-brief.md подтверждает, что финальный ассет ещё не создан (NEEDS_SOURCE) — сейчас корректный момент для правки.",
+      "severity": "major",
+      "location": "04-worksheet/content.json exercises[2].items[0] (MG1L0007-E003); 04-worksheet/exercises.json MG1L0007-E003.task_content; 04-worksheet/worksheet.html:485"
+    },
+    {
+      "summary": "Эмодзи 🍽️ («вилка и нож с тарелкой» — приём пищи/ресторан) используется как единственная подпись предмета «стол» (мебель, единственно верный ответ Задания 3, role=answer_object) и аналогично буквально отрендерен в worksheet.html:493. Символ изображает не мебель, а сервировку/еду; в юникоде нет отдельного эмодзи для стола-мебели. Та же угроза педагогической цели «значок = предмет», что и в предыдущей находке.",
+      "severity": "major",
+      "location": "04-worksheet/content.json exercises[2].items[2] (MG1L0007-E003); 04-worksheet/exercises.json MG1L0007-E003.task_content; 04-worksheet/worksheet.html:493"
+    },
+    {
+      "summary": "content.json exercises[2].items[1] (role=anchor_object, «кровать») не содержит поля highlight:red-ring, хотя script.data.json дважды прямым текстом описывает кровать как визуально подсвеченную опорную точку (scene-09.screen_visual и scene-10.screen_visual). Тот же класс рассинхронизации script↔content, который mathematics-expert уже нашёл и который был исправлен для анкора «цветок» в E002 (highlight добавлен), но для анкора «кровать» в E003 пропущен и остаётся неисправленным.",
+      "severity": "minor",
+      "location": "04-worksheet/content.json MG1L0007-E003.items (role=anchor_object); 03-script/script.data.json scene-09.screen_visual, scene-10.screen_visual"
+    },
+    {
+      "summary": "Верифицирована арифметика тайминга script.data.json: сумма duration_seconds всех 13 сцен = 2720 сек, точно совпадает с lesson.json.timing.calculated_duration_seconds (2720). Каждый интервал timecode_start/timecode_end арифметически точно соответствует duration_seconds сцены (проверено по всем 13 сценам). Сумма полей timing_breakdown каждой сцены точно равна duration_seconds этой же сцены во всех 13 сценах. Расхождений не найдено.",
+      "severity": "note",
+      "location": "03-script/script.data.json (все 13 сцен); lesson.json.timing"
+    },
+    {
+      "summary": "Проверена фактическая точность кросс-урочной ссылки: утверждение (scene-01.presenter_text, lesson.json.learning_objectives/prerequisite_knowledge), что термины «сверху/снизу/слева/справа» введены на matematika-g1-l-0003, подтверждено сверкой с matematika-g1-l-0003/lesson.json.new_concepts (содержит слева/справа/сверху/снизу/между) — утверждение верно.",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-01.presenter_text; lesson.json.learning_objectives, prerequisite_knowledge"
+    },
+    {
+      "summary": "Ранее задокументированные terminology-controller находки (content-qa.md, Finding A — остаточное «Вверху · Внизу» в scene-02.on_screen_text; Finding C — «Наверху/Внизу» в content.md строка 8) на момент этой проверки (2026-08-17, повторное прочтение) уже устранены: on_screen_text содержит «Сверху · Снизу · Слева · Справа», content.md строка 8 содержит «Сверху — книга и мяч. Снизу — ...». Независимое подтверждение исправления, не новая находка.",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-02.on_screen_text; 04-worksheet/content.md (строка 8)"
+    },
+    {
+      "summary": "Справочный источник sources/references/worksheets/matematika/grade-1/Рабочие листы · М1 1–7.PDF (rabochie-listy-m1-1-7, USER_APPROVED, общий образец формата, не привязан к конкретным lesson_id) использует другую нумерацию уроков, чем registries/curriculum/curriculum.json: его «Урок 7» — тема «Больше, меньше, столько же» (сравнение количеств), а не пространственные отношения; тема, содержательно близкая к matematika-g1-l-0007, в нём идёт под «Урок 6». sources.md этого урока корректно не ссылается на этот файл как на источник l-0007, фактической ошибки нет — фиксируется как риск ошибочного использования этого справочника «по номеру» в будущих ревизиях.",
+      "severity": "note",
+      "location": "sources/references/worksheets/matematika/grade-1/Рабочие листы · М1 1–7.PDF (Лист 6 vs Лист 7); registries/sources/sources-index.json → rabochie-listy-m1-1-7; 01-sources/sources.md"
+    },
+    {
+      "summary": "Проектно-уровневое несоответствие описания сквозных персонажей: docs/production/LESSON_STYLE_GUIDE.md §1.1 описывает «Пик (мальчик) и Тиша (девочка)» как людей, тогда как registries/assets/assets-index.json (USER_APPROVED, используется этим же уроком через worksheet.html → pik-hedgehog.png/tisha-turtle.webp) определяет их как «Пик (ёжик)» и «Тиша (черепаха)» — животных. В script.data.json/content.json этого урока пол/вид персонажей нигде явно не утверждается, прямой ошибки в материалах l-0007 не найдено — фиксируется как риск для будущих правок сценария, опирающихся на устаревшее описание LESSON_STYLE_GUIDE.md.",
+      "severity": "note",
+      "location": "docs/production/LESSON_STYLE_GUIDE.md §1.1; registries/assets/assets-index.json (pik-hedgehog, tisha-turtle); 04-worksheet/worksheet.html (ASSETS.hedgehog/ASSETS.turtle)"
+    },
+    {
+      "summary": "07-production/props.md этого урока не заполнен (TODO), хотя script.data.json scene-06.props явно перечисляет конкретный реквизит (кубик, мячик, книга). Перенос данных из source of truth (script.data.json) не выполнен. Продакшн-логистика, не предметная точность содержания — второстепенное наблюдение.",
+      "severity": "minor",
+      "location": "07-production/props.md; 03-script/script.data.json scene-06-zadanie-2-primer.props"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

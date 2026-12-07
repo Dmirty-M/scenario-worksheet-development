@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-9071",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 39,
+  "title": "Одна и та же сумма",
+  "slug": "repeat-slozhenie-v-predelah-10-primenenie-v-prakticheskih-situatsiyah",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2506,
+    "calculated_duration_seconds": 2506,
+    "teacher_speech_seconds": 1481,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: показать, что одно и то же число получается из разных пар слагаемых, и научить проверять запись по рисунку.",
+    "Развивающие: развитие умения удерживать результат и подбирать к нему разные пары чисел.",
+    "Коррекционные (вариант 7.2): результат называется заранее и написан на листе — ребёнок проверяет своё вычисление по готовому ориентиру, а не держит его в голове.",
+    "Воспитательные: один и тот же ответ можно получить разными путями — ошибиться в пути не страшно."
+  ],
+  "planned_results": {
+    "personal": [
+      "Спокойно относится к тому, что у задачи бывает несколько правильных путей."
+    ],
+    "metasubject": [
+      "Группирует записи по общему признаку — по результату."
+    ],
+    "subject": [
+      "Ребёнок относит запись к её сумме, проверяет соответствие записи рисунку и находит записи с одинаковой суммой."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Знаки плюс и равно, слова «слагаемое» и «сумма» (реальные уроки 68, 69).",
+    "Присчитывание 1 и 2, запись равенства по рисунку (реальный урок 70).",
+    "Состав чисел в пределах 10 (реальные уроки 56, 57, 61)."
+  ],
+  "new_concepts": [
+    "Одна и та же сумма получается из разных пар слагаемых.",
+    "Записи можно разложить по группам — по их сумме.",
+    "Запись подходит рисунку только если совпали ОБА числа."
+  ],
+  "vocabulary": [
+    "сумма",
+    "одинаковая сумма",
+    "подходит",
+    "не подходит"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "group-expressions-by-sum",
+    "check-expression-against-picture",
+    "find-pairs-with-equal-sum"
+  ],
+  "correctional_development_focus": [
+    "Нужная сумма названа заранее и напечатана над столбиком — проверять себя можно, не держа число в голове.",
+    "В каждом столбике задания 1 ровно по три записи, и это даёт ребёнку способ проверить себя.",
+    "В задании 2 неверная запись отличается от верной на единицу — её нельзя отсеять на глаз.",
+    "В задании 3 все четыре суммы разные, поэтому у каждой записи ровно одна пара.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе из двух занятий темы КТП 39. Один лист 71, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "нужная сумма напечатана над столбиком",
+      "количество записей в столбиках одинаковое — есть самопроверка",
+      "все суммы в пределах 10",
+      "знак − не используется"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Сложение в пределах 10. Применение в практических ситуациях» (КТП 39). ВТОРОЕ из двух занятий, НЕ реестровый урок: реестровая запись одна (`matematika-g1-l-0039`, реальный урок 70). Реальный номер урока в проекте — 71, рабочий лист 71. Угол второго занятия: ОДНА И ТА ЖЕ СУММА ИЗ РАЗНЫХ ПАР — группировка записей по сумме, проверка записи по рисунку, поиск записей с одинаковой суммой. Первое занятие брало присчитывание 1 и 2 и запись ситуации «было — добавили — стало». Перестановка слагаемых как правило здесь НЕ формулируется: это отдельная тема КТП 72-73, и пары в заданиях подобраны так, чтобы ни одна не была перевёрнутой копией другой."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-25",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 66-71»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 71, 3 задания), answers.md, sources.md. Одна и та же сумма из разных пар слагаемых: группировка записей по сумме, проверка записи по рисунку, поиск пар с одинаковой суммой."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 71: формулировки всех трёх заданий заменены на присланные пользователем (без номера после слова «Задание»), в задании 2 союз «и» между группами заменён крупным знаком + и добавлена линия для записи верного примера. Сцены 7-8 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-25T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

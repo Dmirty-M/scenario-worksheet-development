@@ -1,0 +1,139 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9058",
+  "template_id": "worksheet-template",
+  "title": "Выбираем: у или о",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 58.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 58 --sheet-number \"58.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9058-E001",
+      "exercise_ref": "L9058-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Обведи буквы у и о.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "shapes": [
+            "letter-u-lower-dot",
+            "letter-o-lower-dot"
+          ],
+          "repetitions": 6,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        },
+        {
+          "shapes": [
+            "letter-u-lower-dot",
+            "letter-o-lower-dot"
+          ],
+          "repetitions": 6,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        },
+        {
+          "shapes": [
+            "letter-u-upper-tall-dot",
+            "letter-o-upper-tall-dot"
+          ],
+          "repetitions": 5,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "cap_guide": true
+        },
+        {
+          "shapes": [
+            "letter-u-upper-tall-dot",
+            "letter-o-upper-tall-dot"
+          ],
+          "repetitions": 5,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "cap_guide": true
+        }
+      ],
+      "correctional_note": "Две буквы в одном ряду выбраны не случайно: [у] и [о] — два гласных, которые ребёнок чаще всего путает на слух, потому что у обоих губы округлены. На письме они различаются резко: у «у» есть петля под строкой, у «о» — замкнутый овал без выносных элементов. Урок начинается именно с этого различения рукой, и только потом переходит к различению на слух (задания 2 и 3). Третья строка — заглавные, с пунктиром высоты."
+    },
+    {
+      "exercise_id": "L9058-E002",
+      "exercise_ref": "L9058-E002",
+      "type": "shape-trace-row",
+      "instruction": "Задание 2. Пропиши самостоятельно буквы по образцу.",
+      "difficulty": "core",
+      "rows": [
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shapes": [
+            "letter-u-lower-dot",
+            "letter-o-lower-dot"
+          ]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shapes": [
+            "letter-u-lower-dot",
+            "letter-o-lower-dot"
+          ]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": [
+            "letter-u-upper-tall-dot",
+            "letter-o-upper-tall-dot"
+          ]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": [
+            "letter-u-upper-tall-dot",
+            "letter-o-upper-tall-dot"
+          ]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": [
+            "letter-u-upper-tall-dot",
+            "letter-o-upper-tall-dot"
+          ]
+        }
+      ],
+      "correctional_note": "Образец чередования стоит в начале каждой строки: ребёнок видит порядок, а не держит его в памяти. Пунктир высоты стоит только над строками заглавных. Самопроверка названа ведущей: в строке не должно быть двух одинаковых букв подряд."
+    },
+    {
+      "exercise_id": "L9058-E003",
+      "exercise_ref": "L9058-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Послушай внимательно слова. Запиши в каждую ячейку первую букву слова — у или о.",
+      "difficulty": "challenge",
+      "cells": [
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        }
+      ],
+      "correctional_note": "Теперь различение [у] и [о] идёт на слух, и выбор ограничен двумя буквами — это и делает задание посильным: ребёнок не перебирает весь алфавит, а решает «губы трубочкой или губы колечком». Слова подобраны с УДАРНЫМ первым гласным: в безударной позиции [о] слышится как [а], и правильный ответ расходился бы с тем, что ребёнок слышит (ограничение, принятое в корпусе с реального урока 43)."
+    }
+  ],
+  "assets_used": []
+}

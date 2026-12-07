@@ -1,0 +1,97 @@
+{
+  "lesson_id": "matematika-g1-l-0008",
+  "exercises": [
+  {
+    "exercise_id": "L0008-E001",
+    "lesson_id": "matematika-g1-l-0008",
+    "objective_id": "learning_objectives[2]",
+    "skill_id": "skills[3]",
+    "pedagogical_role": "introduce",
+    "exercise_type": "circle-choose",
+    "cognitive_operation": "classification",
+    "difficulty": "intro",
+    "support_level": "visual-support",
+    "visual_support": true,
+    "instruction": "В каждой строке — две картинки. Обведи ту, где предмет ОДИН.",
+    "task_content": {
+      "rows": [
+        { "row": 1, "left": { "item": "гриб", "count": 1 }, "right": { "item": "грибы", "count": 5 }, "correct_side": "left" },
+        { "row": 2, "left": { "item": "звёздочки", "count": 6 }, "right": { "item": "звёздочка", "count": 1 }, "correct_side": "right" },
+        { "row": 3, "left": { "item": "яблоко", "count": 1 }, "right": { "item": "яблоки", "count": 4 }, "correct_side": "left" }
+      ],
+      "note": "Правильная сторона намеренно чередуется (слева/справа/слева), чтобы ребёнок не выбирал по позиции на странице, а действительно различал количество."
+    },
+    "answer_model": { "row_1": "left (1 гриб)", "row_2": "right (1 звёздочка)", "row_3": "left (1 яблоко)" },
+    "estimated_time_seconds": 90,
+    "expected_error": "Ребёнок обводит картинку с «много» вместо «один» (не уверен в значении слова «один») или обводит обе картинки в строке.",
+    "hint": "Найди картинку, где предмет совсем один — рядом с ним нет других таких же предметов.",
+    "script_reference": "scene-06-zadanie-1-vypolnenie",
+    "worksheet_location": "L0008-E001",
+    "duplication_signature": {
+      "text_signature": "odin-mnogo-krug-vybor-3-stroki",
+      "structure_signature": "circle-choose+classification+choice-of-2",
+      "semantic_signature": "razlichenie-odin-mnogo-bez-tsifr"
+    },
+    "status": "CONTENT_READY"
+  },
+  {
+    "exercise_id": "L0008-E002",
+    "lesson_id": "matematika-g1-l-0008",
+    "objective_id": "learning_objectives[0]",
+    "skill_id": "skills[0]",
+    "pedagogical_role": "introduce",
+    "exercise_type": "circle-choose",
+    "cognitive_operation": "recognition",
+    "difficulty": "intro",
+    "support_level": "example-provided",
+    "visual_support": true,
+    "instruction": "В ряду стоят разные знаки. Обведи ТОЛЬКО цифру 1. Буквы не обводи.",
+    "task_content": {
+      "row": ["О", "1", "Т", "1", "Ш", "Л", "1"],
+      "correct_positions": [2, 4, 7],
+      "note": "Отвлекающие знаки — буквы русского алфавита (не цифры 2/3 — методическое ограничение урока, числа 2/3 ещё не изучены). Цифра 1 встречается 3 раза."
+    },
+    "answer_model": { "correct_positions": [2, 4, 7], "count": 3 },
+    "estimated_time_seconds": 90,
+    "expected_error": "Ребёнок обводит букву, визуально похожую на цифру 1 (например, «Т» или «Л» из-за вертикальной черты), или пропускает одно из трёх вхождений цифры 1.",
+    "hint": "Цифра 1 похожа на прямую палочку с небольшим крючком сверху.",
+    "script_reference": "scene-09-zadanie-2-vypolnenie",
+    "worksheet_location": "L0008-E002",
+    "duplication_signature": {
+      "text_signature": "naydi-obvedi-tsifru-1-sredi-bukv",
+      "structure_signature": "circle-choose+recognition+row-of-distractors",
+      "semantic_signature": "uznavanie-grafemy-tsifry-1"
+    },
+    "status": "CONTENT_READY"
+  },
+  {
+    "exercise_id": "L0008-E003",
+    "lesson_id": "matematika-g1-l-0008",
+    "objective_id": "learning_objectives[3]",
+    "skill_id": "skills[1]",
+    "pedagogical_role": "introduce",
+    "exercise_type": "draw",
+    "cognitive_operation": "application",
+    "difficulty": "core",
+    "support_level": "guided-steps",
+    "visual_support": true,
+    "instruction": "Обведи цифру 1 по точкам три раза, начиная с точки в центре клетки. Потом посмотри на цветок и обведи цифру 1 ещё раз рядом с ним.",
+    "task_content": {
+      "tracing": { "repetitions": 3, "start_point_marked": true, "direction_arrow": true, "guide": "точка в центре клетки → линия в правый верхний уголок → прямая линия вниз до середины нижней стороны клетки" },
+      "matching": { "picture": "один цветок", "answer_mode": "trace", "note": "Правка 2026-08-17 после FAIL mathematics-expert: было answer_box (самостоятельное письмо «с нуля») — запрещено lesson.json → adaptation.supports для Задания 3 на любом уровне дифференциации. Финальное закрепление рядом с цветком — тоже обводка (4-й повтор), не свободное письмо." }
+    },
+    "answer_model": { "traced_digit_repetitions": 3, "final_trace_next_to_flower": "1" },
+    "expected_error": "Зеркальное написание цифры при обводке (ведёт линию в обратную сторону от заданной точки старта) или пропуск точки старта.",
+    "hint": "Начни с точки в центре клетки — веди линию в правый верхний уголок, потом вниз.",
+    "estimated_time_seconds": 140,
+    "script_reference": "scene-11-zadanie-3-vypolnenie",
+    "worksheet_location": "L0008-E003",
+    "duplication_signature": {
+      "text_signature": "obvedi-tsifru-1-po-tochkam-i-zapishi",
+      "structure_signature": "draw+application+guided-tracing",
+      "semantic_signature": "pismo-grafemy-tsifry-1-plus-sootnesenie-s-predmetom"
+    },
+    "status": "CONTENT_READY"
+  }
+  ]
+}

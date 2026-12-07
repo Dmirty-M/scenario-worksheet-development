@@ -1,0 +1,13 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0010",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Парные по звонкости-глухости согласные в корне слова",
+  "student_instructions_header": "Прочитай слово. Выполни задание карандашом.",
+  "exercises": [
+    { "exercise_id": "L010-E001", "exercise_ref": "L010-E001", "type": "write-check-word", "instruction": "Задание 1. Найди проверочное слово для каждого слова и запиши его рядом.", "difficulty": "intro", "items": [ { "role": "word", "label": "рука_" }, { "role": "word", "label": "гри_" } ], "answer_ref": "L010-E001" },
+    { "exercise_id": "L010-E002", "exercise_ref": "L010-E002", "type": "fill-letter", "instruction": "Задание 2. Проверочное слово уже подобрано за тебя. Проверь его и вставь пропущенную букву.", "difficulty": "core", "items": [ { "role": "word", "label": "фла_" }, { "role": "given_check_word", "label": "флаги" } ], "answer_ref": "L010-E002" },
+    { "exercise_id": "L010-E003", "exercise_ref": "L010-E003", "type": "choose-correct-check-word", "instruction": "Задание 3. Из двух слов-кандидатов отметь кружком то, что подходит для проверки. Впиши нужную букву.", "difficulty": "challenge", "items": [ { "role": "word", "label": "берё_ка" }, { "role": "candidate", "label": "берёзки" }, { "role": "candidate", "label": "берёза" } ], "answer_ref": "L010-E003" },
+    { "exercise_id": "L010-E004", "exercise_ref": "L010-E004", "type": "write-check-word-and-letter", "instruction": "Задание 4. Теперь полностью самостоятельно: подбери проверочные слова и впиши нужные буквы.", "difficulty": "challenge", "items": [ { "role": "word", "label": "но_" }, { "role": "word", "label": "арбу_" } ], "answer_ref": "L010-E004" }
+  ],
+  "assets_used": []
+}

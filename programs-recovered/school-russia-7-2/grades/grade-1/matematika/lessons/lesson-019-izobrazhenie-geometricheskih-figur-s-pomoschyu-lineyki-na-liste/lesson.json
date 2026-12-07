@@ -1,0 +1,169 @@
+{
+  "lesson_id": "matematika-g1-l-0019",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 19,
+  "title": "Чертим по линейке на листе в клетку",
+  "slug": "izobrazhenie-geometricheskih-figur-s-pomoschyu-lineyki-na-liste",
+  "duration": 46,
+  "target_duration_minutes": 46,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2760,
+    "calculated_duration_seconds": 2760,
+    "teacher_speech_seconds": 1795,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 400,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить чертить по линейке на листе в клетку — строить квадрат заданного размера по клеткам и соединять заданные точки в заданном порядке; ввести три правила работы с линейкой.",
+    "Развивающие: развитие координации руки и глазомера при работе с чертёжным инструментом; внимание к порядку действий.",
+    "Коррекционные (вариант 7.2): линейка только как направляющая (без измерения в сантиметрах); клетка как опора длины и направления; правила пронумерованы и проговариваются вслух; точки для соединения заранее нанесены на лист.",
+    "Воспитательные: аккуратность и терпение при работе с инструментом."
+  ],
+  "planned_results": {
+    "personal": [
+      "Видит, что аккуратная линия — результат приёма, а не «умения красиво рисовать»."
+    ],
+    "metasubject": [
+      "Выполняет последовательность из четырёх шагов, удерживая порядок (вправо — вниз — влево — вверх)."
+    ],
+    "subject": [
+      "Ребёнок чертит по линейке квадрат со стороной 3 клетки, соединяет заданные точки в заданном порядке, считает получившиеся отрезки, называет три правила работы с линейкой."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Точка и отрезок, построение отрезка по двум точкам, счёт длины в клетках (реальные уроки 30-31).",
+    "Квадрат и треугольник как многоугольники (реальные уроки 20-21)."
+  ],
+  "new_concepts": [
+    "Три правила линейки: прижать, вести карандаш вдоль края, не двигать.",
+    "Фигура чертится по клеткам: клетка задаёт длину и направление.",
+    "Квадрат строится в порядке вправо — вниз — влево — вверх.",
+    "Порядок соединения точек меняет получившуюся фигуру."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "follow-ruler-rules",
+    "draw-square-by-cells",
+    "connect-points-in-order",
+    "count-segments-in-figure",
+    "use-ruler-for-drawing"
+  ],
+  "correctional_development_focus": [
+    "Линейка используется только как направляющая: измерение в сантиметрах не вводится, длина считается в клетках.",
+    "Правила работы с линейкой пронумерованы (три штуки) и повторяются ребёнком вслух перед работой.",
+    "Квадрат строится по одной стороне за раз с проговариванием направления и числа клеток.",
+    "Точки для соединения уже нанесены на лист — снимается этап разметки.",
+    "Техника черчения вынесена в отдельное задание (Да/Нет), поэтому ошибка в приёме видна сама по себе.",
+    "Физкультминутка повторяет маршрут квадрата шагами — тело закрепляет порядок сторон."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок черчения с линейкой на клетчатом поле. Три задания урока + строка обводки цифр. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "линейка как направляющая, без измерения",
+      "клетка как опора длины и направления",
+      "три пронумерованных правила",
+      "готовые точки для соединения",
+      "отдельная проверка техники черчения"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Первое прохождение темы 19 по списку рабочей программы («Изображение геометрических фигур с помощью линейки на листе в клетку»). Реальный номер урока в проекте — 32, рабочий лист 32.1, по запросу пользователя 2026-09-19. Второе прохождение — реальный урок 33 (matematika-g1-l-9033). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, уроки 18-19, и рабочая тетрадь 1 класса; см. 01-sources/sources.md. Заголовок для печати сокращён до «Чертим по линейке на листе в клетку»; реестровая формулировка темы сохранена в curriculum.json. Термин «ломаная» в уроке не вводится."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-09-19",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 30-35»)",
+      "summary": "Полное производство урока: sources.md/methodology.md (поурочные разработки, уроки 18-19 + рабочая тетрадь)/script.data.json (11 сцен, 46:00)/exercises.json/content.json (лист 32.1 — 3 задания + строка обводки)/answers.md."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-12-04",
+      "author": "production-manager (запрос пользователя 2026-12-04: вернуть задание 2 из старых листов)",
+      "summary": "Лист 32.1, задание 2 возвращено в редакцию старого листа: «Соедини точки по линейке по порядку: сначала А с Б, потом Б с В» — два отрезка и открытый уголок. Правка 2026-11-01 (третье соединение В—А, замыкающее треугольник, и снятие слов «сначала/потом») отменена по запросу пользователя. Сценарий (сцены 05a, 05b), exercises.json и answers.md всё это время описывали именно старую редакцию — после возврата лист и сценарий снова совпадают."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:56.858Z",
+  "updated_at": "2026-12-04T00:00:00.000Z"
+}

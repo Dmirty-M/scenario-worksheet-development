@@ -1,0 +1,144 @@
+{
+  "lesson_id": "matematika-g1-l-9081",
+  "description": "Задания листа 81 (реальный урок 81). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L9081-E001",
+      "lesson_id": "matematika-g1-l-9081",
+      "objective_id": "obj-1-risunok-v-shemu",
+      "skill_id": "translate-picture-into-scheme",
+      "pedagogical_role": "practice",
+      "exercise_type": "part-whole-bar",
+      "difficulty": "intro",
+      "cognitive_operation": "перевод одной модели задачи в другую",
+      "duplication_signature": "picture-to-part-whole-scheme",
+      "instruction": "Задание 1. Посмотри на рисунок. Заполни схему, запиши решение и ответ.",
+      "answer_model": {
+        "левая часть": "4",
+        "правая часть": "3",
+        "решение": "4 + 3 = 7 (л.)",
+        "ответ": "7 листиков"
+      },
+      "expected_error": "В левую часть схемы вписывается общее число листиков (семь): ребёнок считает оба ряда сразу.",
+      "hint": "Верхний ряд идёт в левую часть, нижний — в правую.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9081-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Рисунок как модель — из урока 43 поурочных разработок математики 1 класса. Перевод рисунка в СХЕМУ (а не в краткую запись, как на уроке 80) добавлен автором: он показывает, что обе модели берут из рисунка одни и те же два числа.",
+      "task_content": {
+        "picture_rows": [
+          {
+            "label": "Было",
+            "icon": "🍂",
+            "count": 4
+          },
+          {
+            "label": "Собрали",
+            "icon": "🍂",
+            "count": 3
+          }
+        ],
+        "parts": [
+          "⬜",
+          "⬜"
+        ],
+        "whole": "? л.",
+        "lines": [
+          "Решение: ⬜ + ⬜ = ⬜ (л.)",
+          "Ответ: ⬜ листиков."
+        ]
+      }
+    },
+    {
+      "exercise_id": "L9081-E002",
+      "lesson_id": "matematika-g1-l-9081",
+      "objective_id": "obj-2-model-bez-teksta",
+      "skill_id": "read-task-from-model",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "core",
+      "cognitive_operation": "чтение задачи по модели при отсутствии текста",
+      "duplication_signature": "brief-record-without-problem-text",
+      "instruction": "Задание 2. Прочитай краткую запись. Запиши решение и ответ.",
+      "answer_model": {
+        "решение": "6 + 2 = 8 (б.)",
+        "ответ": "8 баранок"
+      },
+      "expected_error": "Складываются все три строчки: знак вопроса принимается за ноль или за третье число.",
+      "hint": "Задай себе три вопроса: что знаю, что надо узнать, что надо сделать.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9081-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Задание составлено автором как главное на уроке: текста задачи нет вовсе. Проверяет, что модель работает сама, а не служит подписью к тексту. Глагол «купили» выбран намеренно — он означает прибавление наравне с «нашли» и «собрали», и опереться на один знакомый глагол нельзя.",
+      "task_content": {
+        "brief": {
+          "rows": [
+            {
+              "label": "Было",
+              "value": "6 б."
+            },
+            {
+              "label": "Купили",
+              "value": "2 б."
+            },
+            {
+              "label": "Стало",
+              "value": "? б."
+            }
+          ]
+        },
+        "lines": [
+          "Решение: ⬜ + ⬜ = ⬜ (б.)",
+          "Ответ: ⬜ баранок."
+        ]
+      }
+    },
+    {
+      "exercise_id": "L9081-E003",
+      "lesson_id": "matematika-g1-l-9081",
+      "objective_id": "obj-3-zadacha-v-model",
+      "skill_id": "build-brief-record-from-text",
+      "pedagogical_role": "assessment",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "challenge",
+      "cognitive_operation": "построение модели по тексту задачи",
+      "duplication_signature": "text-to-brief-record-grade1",
+      "instruction": "Задание 3. Прочитай задачу. Заполни краткую запись, запиши решение и ответ.",
+      "answer_model": {
+        "Было": "5",
+        "Прибежали": "4",
+        "решение": "5 + 4 = 9 (ёж.)",
+        "ответ": "9 ёжиков"
+      },
+      "expected_error": "В строчку «Было» записывается ответ (девять), а не первое число условия.",
+      "hint": "Строчки подписаны теми же словами, что звучат в задаче, — иди по порядку чтения.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9081-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Обратный ход к заданию 2: там по модели восстанавливали задачу, здесь по задаче строят модель. Пара заданий вместе и даёт вывод урока — между задачей и моделью ходят в обе стороны.",
+      "task_content": {
+        "problem": "На полянке было 5 ёжиков. К ним прибежали ещё 4 ёжика. Сколько ёжиков стало на полянке?",
+        "brief": {
+          "rows": [
+            {
+              "label": "Было",
+              "value": "⬜ ёж."
+            },
+            {
+              "label": "Прибежали",
+              "value": "⬜ ёж."
+            },
+            {
+              "label": "Стало",
+              "value": "? ёж."
+            }
+          ]
+        },
+        "lines": [
+          "Решение: ⬜ + ⬜ = ⬜ (ёж.)",
+          "Ответ: ⬜ ёжиков."
+        ]
+      }
+    }
+  ]
+}

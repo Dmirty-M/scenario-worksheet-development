@@ -1,0 +1,50 @@
+{
+  "lesson_id": "matematika-g3-l-0016",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Круглые числа и сумма на число — средний уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно, без образца.",
+  "exercises": [
+    {
+      "exercise_id": "L016-SR-E001",
+      "exercise_ref": "L016-SR-E001",
+      "type": "write-answer-structured",
+      "instruction": "Найди пропущенный множитель.",
+      "difficulty": "core",
+      "structure": [
+        "[[2]] × 2 = 40",
+        "5 × [[2]] = 50",
+        "[[2]] × 4 = 40"
+      ],
+      "answer_ref": "L016-SR-E001",
+      "correctional_note": "Средний уровень (§7.4) — обратное применение правила круглых чисел (найти множитель, а не результат), без готового образца."
+    },
+    {
+      "exercise_id": "L016-SR-E002",
+      "exercise_ref": "L016-SR-E002",
+      "type": "write-answer-structured",
+      "instruction": "Реши способом суммы — без готовой схемы.",
+      "difficulty": "core",
+      "structure": [
+        "42 × 2 = [[2]]",
+        "3 × 31 = [[2]]"
+      ],
+      "answer_ref": "L016-SR-E002",
+      "correctional_note": "Тот же приём (сумма на число), но без расписанных промежуточных шагов — самостоятельный перенос."
+    },
+    {
+      "exercise_id": "L016-SR-E003",
+      "exercise_ref": "L016-SR-E003",
+      "type": "write-answer-structured",
+      "instruction": "Реши задачу самостоятельно, без схемы.",
+      "difficulty": "core",
+      "problem": "В саду 78 яблок разложили поровну в 3 корзины. Сколько яблок в одной корзине?",
+      "structure": [
+        "Действие: [[2]]",
+        "Ответ: [[2]] яблок"
+      ],
+      "answer_ref": "L016-SR-E003",
+      "correctional_note": "Самостоятельная текстовая задача на деление суммы на число, без подсказанной схемы разложения (числа отличаются от задания 4 основного листа)."
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,49 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0009",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Проводим параллельные линии",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L009-E001",
+      "exercise_ref": "L009-E001",
+      "type": "oblique-line-practice",
+      "instruction": "Задание 1. Прямая линия. Обведи каждый штрих сверху вниз, ровно, не отрывая карандаш.",
+      "difficulty": "intro",
+      "style": "straight",
+      "row_count": 2,
+      "correctional_note": "Первый, самый простой вид линии — вертикальная, без наклона. Подготовка руки к письму на новой для урока косой разлиновке."
+    },
+    {
+      "exercise_id": "L009-E002",
+      "exercise_ref": "L009-E002",
+      "type": "oblique-line-practice",
+      "instruction": "Задание 2. Линия с наклоном вправо. Обведи каждый штрих вдоль косой направляющей, не отрывая карандаш.",
+      "difficulty": "core",
+      "style": "right",
+      "row_count": 2,
+      "correctional_note": "Наклон вдоль направляющей линии разлиновки — соответствует стандартному наклону письма."
+    },
+    {
+      "exercise_id": "L009-E003",
+      "exercise_ref": "L009-E003",
+      "type": "oblique-line-practice",
+      "instruction": "Задание 3. Линия с наклоном влево. Обведи каждый штрих, не отрывая карандаш.",
+      "difficulty": "core",
+      "style": "left",
+      "row_count": 2,
+      "correctional_note": "Зеркальный наклон — третий, самый сложный вид линии этого урока (не механический повтор задания 2)."
+    },
+    {
+      "exercise_id": "L009-E004",
+      "exercise_ref": "L009-E004",
+      "type": "trace-and-color-picture",
+      "instruction": "Задание 1. Обведи картинку по контуру и раскрась её.",
+      "difficulty": "intro",
+      "picture": "crocodile",
+      "correctional_note": "Крупная картинка для обводки и раскрашивания — развитие моторики."
+    }
+  ],
+  "assets_used": ["propis-crocodile"],
+  "production_note": "Печатается как «Лист 23.1» (E001-E003, косая разлиновка — НОВЫЙ тип листа) + «Лист 23.2» — ПРОПИСЬ (E004, только картинка, без отдельного задания на фигуры — уже покрыто листом 23.1). Реестровая позиция урока — №9, номер по КТП — 13, реальный номер в проекте — 23."
+}

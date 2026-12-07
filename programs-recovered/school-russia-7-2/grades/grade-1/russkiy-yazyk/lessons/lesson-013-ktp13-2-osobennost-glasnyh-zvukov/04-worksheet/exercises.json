@@ -1,0 +1,73 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9013",
+  "description": "Задания урока (task_attempt/task_review) — лист 32.1. Задания листа-прописи 32.2 (E004, E005) в этот файл НЕ входят (§3.1 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md).",
+  "exercises": [
+    {
+      "exercise_id": "L9013-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9013",
+      "objective_id": "obj-1-proverka-utverzhdeniya",
+      "skill_id": "verify-statement-about-first-sound",
+      "pedagogical_role": "practice",
+      "exercise_type": "true-false",
+      "difficulty": "intro",
+      "cognitive_operation": "проверка чужого утверждения о первом звуке слова",
+      "instruction": "Я скажу три утверждения. Отметь Да, если я права, и Нет, если ошиблась.",
+      "task_content": { "items": ["осы", "рыба", "ухо"] },
+      "answer_model": { "осы": "Да ([о] — гласный)", "рыба": "Нет ([р] не поётся, дрожит кончик языка)", "ухо": "Да ([у] — гласный)" },
+      "expected_error": "Отмечает «Да» у слова РЫБА, потому что звук [р] хорошо тянется.",
+      "hint": "Потяни первый звук и попробуй его спеть — тянуть и петь разное.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9013-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Формат «проверь утверждение» снижает тревогу: ошибается ведущая, а не ребёнок. Неверное утверждение стоит вторым — прослушать нужно все три."
+    },
+    {
+      "exercise_id": "L9013-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9013",
+      "objective_id": "obj-2-negladnyy-zvuk-i-pregrada",
+      "skill_id": "find-non-vowel-and-name-obstacle",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "распознавание НЕгласного звука в начале слова (обратная операция)",
+      "instruction": "Обведи картинки, название которых начинается со звука, который НЕ поётся.",
+      "task_content": { "items": ["☁️ облако", "🐘 слон", "🍊 апельсин", "🐟 рыба"] },
+      "answer_model": { "обвести": ["слон", "рыба"], "не обводить": ["облако", "апельсин"] },
+      "expected_error": "Не обводит слона и рыбу: звуки [с] и [р] хорошо тянутся и кажутся «поющимися».",
+      "hint": "Если звук не поётся — найди, что мешает воздуху: губы, зубы или язык.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9013-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9013-E001",
+        "reason": "Тот же признак (поётся / не поётся), но операция обратная и ответ другого типа: в задании 1 ребёнок судит о чужом утверждении, здесь сам ищет звук с преградой среди четырёх картинок. Материал полностью другой.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Оба «обводимых» звука ([с], [р]) — длительные: задание специально построено так, чтобы проверка «тянется ли звук» давала неверный ответ, а проверка «поётся ли» — верный."
+    },
+    {
+      "exercise_id": "L9013-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9013",
+      "objective_id": "obj-3-schet-glasnyh-v-dlinnom-slove",
+      "skill_id": "count-vowels-in-long-word",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "счёт гласных звуков в трёхсложном слове",
+      "instruction": "Послушай слово МАШИНА. Хлопни на каждом поющемся звуке. Обведи цифру — сколько гласных в слове.",
+      "task_content": { "items": ["2", "3", "4"], "single_row": true },
+      "answer_model": { "обвести": "3", "обоснование": "в слове МАШИНА три гласных звука — [а], [и], [а]; слово делится на три части: МА-ШИ-НА" },
+      "expected_error": "Считает все звуки подряд (получается 6) или сбивается, не разделив слово на части.",
+      "hint": "Скажи слово по частям: МА-ШИ-НА — и хлопни один раз на каждую часть.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9013-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9013-E002",
+        "reason": "Формат выбора совпадает («обведи»), но операция другая — счёт гласных во всём слове, а не распознавание одного звука; ответом служит цифра. Относительно урока 31 слово длиннее (три гласных вместо двух) и добавлена опора «раздели на части».",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Правило «в слове столько слогов, сколько в нём гласных звуков» — 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md."
+    }
+  ]
+}

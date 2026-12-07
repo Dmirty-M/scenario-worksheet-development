@@ -1,0 +1,148 @@
+{
+  "lesson_id": "matematika-g1-l-9049",
+  "description": "Задания урока (task_attempt/task_review) — лист 49.1. Состав числа 9 и место девятки в дорожке чисел.",
+  "exercises": [
+    {
+      "exercise_id": "L9049-E001",
+      "lesson_id": "matematika-g1-l-9049",
+      "objective_id": "obj-1-tsifra-9-po-pamyati",
+      "skill_id": "write-digit-9",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение траектории цифры без опоры",
+      "instruction": "Напиши цифру 9. Кружок — сверху.",
+      "task_content": {
+        "rows": [
+          {
+            "caption": "Одна с точками — дальше сам.",
+            "dotted": 1,
+            "cells_total": 8
+          },
+          {
+            "caption": "А эта строчка — по памяти.",
+            "dotted": 0,
+            "cells_total": 8
+          },
+          {
+            "caption": "И ещё одна — самая аккуратная.",
+            "dotted": 0,
+            "cells_total": 8
+          }
+        ]
+      },
+      "answer_model": {
+        "критерий": "у каждой цифры кружок в верхней половине клетки, дуга плавная; строки по памяти похожи на первую"
+      },
+      "expected_error": "Кружок написан внизу — получается шестёрка.",
+      "hint": "Начинай с кружка и держи его в верхней половинке клетки.",
+      "estimated_time_seconds": 175,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9049-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0027-E001",
+        "reason": "Та же цифра при меньшей опоре: вторая строка полностью по памяти, то есть проверка усвоения, а не разучивание. Критерий сокращён с трёх примет до одной главной.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 27."
+    },
+    {
+      "exercise_id": "L9049-E002",
+      "lesson_id": "matematika-g1-l-9049",
+      "objective_id": "obj-2-sostav-devyatki",
+      "skill_id": "complete-set-to-nine",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "trace-rows",
+      "difficulty": "core",
+      "cognitive_operation": "дополнение множества до девяти и получение пар частей",
+      "instruction": "Дорисуй кружки так, чтобы в каждой строчке стало девять.",
+      "task_content": {
+        "rows": [
+          {
+            "caption": "Здесь шесть. Дорисуй до девяти.",
+            "icon": "🔵",
+            "given": 6,
+            "empty": 3
+          },
+          {
+            "caption": "А здесь семь. Тоже до девяти.",
+            "icon": "🟣",
+            "given": 7,
+            "empty": 2
+          },
+          {
+            "caption": "А здесь пять. Дорисовывать придётся больше всего.",
+            "icon": "🟡",
+            "given": 5,
+            "empty": 4
+          }
+        ]
+      },
+      "answer_model": {
+        "ответ": {
+          "строка 1": "дорисовать 3",
+          "строка 2": "дорисовать 2",
+          "строка 3": "дорисовать 4"
+        },
+        "пары": [
+          "6 и 3",
+          "7 и 2",
+          "5 и 4"
+        ],
+        "устно": "четвёртая пара 8 и 1",
+        "критерий": "в каждой строке ровно девять кружков, по одному в клетке"
+      },
+      "expected_error": "Дорисовывает во все пустые клетки, не сосчитав имеющиеся, и получает больше девяти.",
+      "hint": "Считай дальше вслух: было шесть — семь, восемь, девять.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9049-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9047-E003",
+        "reason": "Приём дополнения знаком по реальным урокам 43 и 47, но там он работал на числа 6 и 8. Здесь он впервые ЗАМКНУТ на состав: пары, полученные дорисовкой (6 и 3, 7 и 2, 5 и 4), прямо сверяются с парами, выложенными палочками в объяснении.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Состав числа 9 — тот же источник, урок 27 («познакомить с составом чисел 8 и 9»). Запись равенства не используется."
+    },
+    {
+      "exercise_id": "L9049-E003",
+      "lesson_id": "matematika-g1-l-9049",
+      "objective_id": "obj-3-mesto-chisla-v-ryadu",
+      "skill_id": "restore-number-row",
+      "pedagogical_role": "introduce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "восстановление пропущенного числа по соседям в числовом ряду",
+      "instruction": "Впиши числа, которых не хватает в дорожке.",
+      "task_content": {
+        "caption": "Три окошка пустые.",
+        "row": [
+          "3",
+          "?",
+          "5",
+          "6",
+          "?",
+          "8",
+          "?"
+        ]
+      },
+      "answer_model": {
+        "ответ": {
+          "окошко 1": 4,
+          "окошко 2": 7,
+          "окошко 3": 9
+        },
+        "полная дорожка": "3, 4, 5, 6, 7, 8, 9"
+      },
+      "expected_error": "Вписывает числа наугад, не глядя на соседей; путает порядок.",
+      "hint": "Посмотри на соседа слева и прибавь один.",
+      "estimated_time_seconds": 110,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9049-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Устный счёт урока 28 того же источника: «покажите число, которое следует за числом 6, 3, 8; стоит между числами 6 и 8, 7 и 9; предшествует числу 5, 7, 9». В комплекте реальных уроков 40-49 это первое задание на порядок чисел."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "gate": "ANSWER_KEY_PASS",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "math-verifier",
+  "author_agent": "worksheet-author/exercise-content-designer (04-worksheet/content.json, 04-worksheet/exercises.json); orchestrator (05-answers/answers.md, self-checked, no independent answer-key-reviewer/math-verifier pass before this one — declared explicitly in answers.md) — не эта роль, maker-checker соблюден",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "Задание 1 (L0008-E001, различение «один»/«много»): пересчитаны независимо количества предметов по 04-worksheet/content.json.items ДО чтения 05-answers/answers.md — строка 1: гриб×1 vs гриб×5 → правильный объект тот, где count=1 (первый, левый); строка 2: звёздочка×6 vs звёздочка×1 → правильный объект тот, где count=1 (второй, правый); строка 3: яблоко×1 vs яблоко×4 → правильный объект тот, где count=1 (первый, левый). Итог независимого пересчёта: левый/правый/левый — совпадает дословно с exercises.json.answer_model (row_1: left, row_2: right, row_3: left) и с 05-answers/answers.md (строка 1 — слева, строка 2 — справа, строка 3 — слева). Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#l0008-e001-odin-ili-mnogo.items; 04-worksheet/exercises.json#L0008-E001.answer_model; 05-answers/answers.md#zadanie-1"
+    },
+    {
+      "summary": "Задание 2 (L0008-E002, узнавание цифры 1 среди букв): независимо пересчитаны позиции символа «1» в ряду content.json.items = [\"О\",\"1\",\"Т\",\"1\",\"Ш\",\"Л\",\"1\"] по 1-индексации без обращения к готовому answer_model — О=1(буква), 1=2(цифра), Т=3(буква), 1=4(цифра), Ш=5(буква), Л=6(буква), 1=7(цифра). Итог независимого пересчёта: позиции 2, 4, 7, всего 3 вхождения цифры 1 — совпадает дословно с exercises.json.answer_model.correct_positions=[2,4,7]/count=3 и с 05-answers/answers.md («3 раза, на позициях 2, 4 и 7»). Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#l0008-e002-naydi-tsifru-1.items; 04-worksheet/exercises.json#L0008-E002.answer_model; 05-answers/answers.md#zadanie-2"
+    },
+    {
+      "summary": "Задание 3 (L0008-E003, обводка цифры 1 ×4): независимо пересчитано число клеток каждого типа в content.json.cells = [digit,digit,digit,icon(🌼),digit] — 4 клетки типа digit (обводка) + 1 клетка типа icon (ориентир-цветок), т.е. ровно 3 обводки подряд + 1 финальная обводка рядом с иконкой цветка, ни одной клетки типа «пустая/самостоятельное письмо». Итог независимого пересчёта совпадает дословно с exercises.json.task_content.tracing.repetitions=3 + task_content.matching.answer_mode=\"trace\" (итого 4 обводки) и answer_model.traced_digit_repetitions=3/final_trace_next_to_flower=\"1\", а также с описанием в 05-answers/answers.md (3 клетки обводки + 4-я клетка обводки рядом с цветком, без самостоятельного письма). Расхождений нет. Также подтверждено отсутствие клеток типа empty/answer_box — соответствует lesson.json → adaptation.supports (запрет самостоятельного письма «с нуля» для Задания 3 на любом уровне дифференциации), ранее это же зафиксировано mathematics-expert как RESOLVED.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#l0008-e003-napishi-tsifru-1.cells; 04-worksheet/exercises.json#L0008-E003.task_content.tracing,matching,answer_model; 05-answers/answers.md#zadanie-3"
+    },
+    {
+      "summary": "Данный урок не содержит арифметических вычислений (сложение/вычитание/сравнение чисел через операции) — все три задания сводятся к (а) сравнению количеств «один против много» без счёта, (б) распознаванию графемы «1» среди букв-дистракторов, (в) обводке графемы «1» заданное число раз. Категория риска «арифметическая ошибка» не применима к этому уроку; независимая проверка выполнена по применимой категории — правильность подсчёта позиций/количеств/повторов, идентификации «где меньшая группа = один».",
+      "severity": "note",
+      "location": "04-worksheet/content.json; 04-worksheet/exercises.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

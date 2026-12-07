@@ -1,0 +1,155 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Проводим параллельные линии",
+  "slug": "ktp9-2-provodim-parallelnye-linii",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1830,
+    "student_activity_seconds": 350,
+    "worksheet_seconds": 320,
+    "pause_seconds": 200,
+    "transition_seconds": 200,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: закрепить понятие параллельных линий; научить удерживать ДВА условия параллельности одновременно — одинаковый наклон и равное расстояние между линиями.",
+    "Развивающие: развитие зрительного контроля за собственной работой (оценка строки целиком, а не отдельного штриха) и чувства ритма при письме.",
+    "Коррекционные (вариант 7.2): опора на счёт вслух как внешний регулятор темпа; предварительная отработка движения в воздухе до работы карандашом; смена вида работы после двух строчек штрихов для снятия утомления кисти.",
+    "Воспитательные: спокойное отношение к неровной линии как к этапу обучения, а не к ошибке."
+  ],
+  "planned_results": {
+    "personal": ["Не расстраивается из-за неровной линии: понимает, что рука учится."],
+    "metasubject": ["Оценивает собственную работу по двум заданным признакам; использует счёт для удержания темпа."],
+    "subject": ["Ребёнок проводит серию параллельных штрихов с одинаковым наклоном и равными промежутками; обводит контур рисунка; узнаёт прямые и наклонные линии в изображении."]
+  },
+  "prerequisite_knowledge": [
+    "Три вида линий — прямая, с наклоном вправо, с наклоном влево (реальный урок 23, russkiy-yazyk-g1-l-0009).",
+    "Правильный захват карандаша тремя пальцами и посадка за столом."
+  ],
+  "new_concepts": [
+    "Два условия параллельности: одинаковый наклон и равное расстояние.",
+    "Счёт вслух как способ держать ровный ритм линий.",
+    "Проверка работы взглядом на строку целиком («ровный заборчик»)."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка ПРИОСТАНОВЛЕНЫ: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19 — не вводить ни письменно, ни устно до отдельного указания). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "draw-parallel-lines",
+    "keep-equal-spacing",
+    "keep-uniform-slant",
+    "trace-picture-outline",
+    "self-check-line-row"
+  ],
+  "correctional_development_focus": [
+    "Движение сначала отрабатывается в воздухе пальцем и только потом карандашом — снижает нагрузку на кисть и страх перед листом.",
+    "Счёт вслух («раз, два, три») задаёт внешний ритм: ребёнку с ЗПР трудно самостоятельно удерживать равные интервалы.",
+    "Два условия параллельности названы отдельными короткими словами — НАКЛОН и РАССТОЯНИЕ — и повторяются в объяснении, в проверке и в итоге.",
+    "Проверка построена как два конкретных вопроса, а не как оценка «красиво/некрасиво».",
+    "Приём «посмотри на строчку издалека, прищурься» даёт доступный способ самоконтроля без взрослого.",
+    "Третье задание меняет вид работы (обводка контура и раскрашивание) — снимает утомление после двух строчек однотипных штрихов.",
+    "Неровная линия прямо названа нормой, а не ошибкой; предложено действие вместо переживания («в следующий раз веду ровнее»)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 320,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода. Самостоятельного письма нет — только обводка по образцу и раскрашивание. Одна официальная физкультминутка строго между заданием 1 и заданием 2, дополнительно — разминка кисти внутри проверок заданий 1 и 3.",
+    "supports": [
+      "отработка движения в воздухе до работы карандашом",
+      "счёт вслух как регулятор ритма",
+      "косая направляющая разлиновки как опора для наклона",
+      "два коротких проверочных вопроса вместо оценки качества",
+      "смена вида работы в задании 3"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "repeat_of_lesson_id": "russkiy-yazyk-g1-l-0009",
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ ПРОХОЖДЕНИЕ темы КТП №9 «Проводим параллельные линии» по прямому запросу пользователя (2026-09-12, «урок 24 в реальности, Повтор»). Первое прохождение — russkiy-yazyk-g1-l-0009, реальный урок 23. Реестровая запись КТП не дублировалась: этот урок ссылается на ту же позицию реестра через repeat_of_lesson_id, собственной записи в curriculum.json не создаётся (аналогично парам повторных уроков окружающего мира 1 класса). Реальный номер урока в проекте — 24, рабочий лист — 24.1 (один лист, задания по ходу урока). Методическая основа — локальные источники 1 класса, см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-12", "author": "оркестратор (прямой запрос пользователя — комплекты уроков 24-28 русского языка 1 класса на локальных источниках)", "summary": "Урок создан как второе прохождение темы КТП 9 (первое — russkiy-yazyk-g1-l-0009, реальный урок 23). Полное производство: script.data.json (12 сцен, 45:00, без сцены vocabulary — словарные слова в 1 классе приостановлены), рабочий лист 24.1 (3 задания: прямая линия, наклон вправо, обводка и раскрашивание домика), answers.md, sources.md, methodology.md. Материал НЕ дублирует урок 23: там вводились три ВИДА линии, здесь отрабатываются два УСЛОВИЯ параллельности — одинаковый наклон и равное расстояние, с опорой на счёт вслух. Источники — только локальные файлы 1 класса: раздел «Подготовка руки к письму» из тестов по обучению грамоте (формулировки «Продолжи штриховку», «Обведи рисунок»). Поурочные разработки по русскому языку 1 класса и Азбука тему графомоторики НЕ покрывают — проверено поиском, см. 01-sources/sources.md §3." }
+  ],
+  "created_at": "2026-09-12T00:00:00.000Z",
+  "updated_at": "2026-09-12T00:00:00.000Z"
+}

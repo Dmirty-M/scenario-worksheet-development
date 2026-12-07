@@ -1,0 +1,70 @@
+{
+  "lesson_id": "matematika-g1-l-0012",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Уменьшение числа на одну или несколько единиц",
+  "student_instructions_header": "Считай внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L012-E001",
+      "exercise_ref": "L012-E001",
+      "type": "circle-choose",
+      "instruction": "Задание 1. Было 3 ягодки. Съели 1 ягодку. Сколько ягодок осталось? Обведи верную группу.",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": [
+        { "icon": "🍓", "count": 1 },
+        { "icon": "🍓", "count": 2 },
+        { "icon": "🍓", "count": 3 }
+      ],
+      "answer_ref": "L012-E001",
+      "correctional_note": "Результат ≥ 1 — не уходит в отрицательные числа."
+    },
+    {
+      "exercise_id": "L012-E002",
+      "exercise_ref": "L012-E002",
+      "type": "circle-choose",
+      "instruction": "Задание 2. Было 3 шарика. Лопнули 2 шарика. Сколько шариков осталось? Обведи верную группу.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": [
+        { "icon": "🎈", "count": 1 },
+        { "icon": "🎈", "count": 2 },
+        { "icon": "🎈", "count": 3 }
+      ],
+      "answer_ref": "L012-E002",
+      "correctional_note": "Уменьшение НЕ на 1, а на 2 единицы — вторая, более сложная операция (тема «на одну ИЛИ НЕСКОЛЬКО единиц»)."
+    },
+    {
+      "exercise_id": "L012-E003",
+      "exercise_ref": "L012-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Было 2 рыбки. Одна уплыла. Сколько рыбок осталось? Обведи верную группу.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": [
+        { "icon": "🐟", "count": 1 },
+        { "icon": "🐟", "count": 2 },
+        { "icon": "🐟", "count": 3 }
+      ],
+      "answer_ref": "L012-E003",
+      "correctional_note": "Исходное число теперь 2 (не 3, как в заданиях 1-2) — тренирует применение правила к новому стартовому числу."
+    },
+    {
+      "exercise_id": "L012-E004",
+      "exercise_ref": "L012-E004",
+      "type": "digit-trace-row",
+      "instruction": "Задание 4. Обведи цифру 3 по контуру в каждой клетке.",
+      "difficulty": "intro",
+      "cells": [
+        { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "3" }
+      ],
+      "correctional_note": "Тренировка руки (запрос пользователя 2026-08-20) — цифра 3 уже знакома ребёнку. Не входит в exercises.json — не разбирается устно с 30-секундной паузой."
+    }
+  ],
+  "assets_used": []
+}

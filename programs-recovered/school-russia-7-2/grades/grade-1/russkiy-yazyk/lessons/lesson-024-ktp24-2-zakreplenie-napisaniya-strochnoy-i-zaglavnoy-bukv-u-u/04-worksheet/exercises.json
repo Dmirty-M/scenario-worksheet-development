@@ -1,0 +1,70 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9058",
+  "description": "Задания урока (task_attempt/task_review) — лист 58.1. Различение букв у и о: обводка в чередовании, письмо по образцу, диктовка на выбор из двух букв.",
+  "exercises": [
+    {
+      "exercise_id": "L9058-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9058",
+      "objective_id": "obj-1-obvodka-u-o",
+      "skill_id": "trace-u-and-o",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "обводка двух похожих букв в чередовании с удержанием различающего признака",
+      "instruction": "Обведи буквы у и о.",
+      "task_content": { "rows": 4, "alternation": ["letter-u-lower-dot", "letter-o-lower-dot"], "upper_rows": 2, "kosaya_narrow": true },
+      "answer_model": { "критерий": ["петля идёт через одну букву", "овалы о замкнуты", "заглавные достают до пунктира"] },
+      "expected_error": "Две петли подряд — одна и та же буква написана дважды.",
+      "hint": "Веди пальцем по низу строки и смотри только на петли.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9058-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Траектории — 111/Поурочные разработки/Описание написания букв.docx."
+    },
+    {
+      "exercise_id": "L9058-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9058",
+      "objective_id": "obj-2-pismo-u-o",
+      "skill_id": "write-u-and-o",
+      "pedagogical_role": "check",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "самостоятельное письмо двух букв в чередовании",
+      "instruction": "Пропиши самостоятельно буквы по образцу.",
+      "task_content": { "rows": 5, "shape": "write-kosaya", "lead_shapes": ["u", "o"], "upper_rows": 3, "kosaya_narrow": true },
+      "answer_model": { "критерий": ["петля через одну", "рост заглавных до пунктира", "овал не сплющен"] },
+      "expected_error": "К концу строки овал становится узким; заглавные выходят ростом со строчные.",
+      "hint": "Перед каждой буквой говори вслух, какую пишешь.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9058-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Тот же источник."
+    },
+    {
+      "exercise_id": "L9058-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9058",
+      "objective_id": "obj-3-diktovka-u-ili-o",
+      "skill_id": "choose-u-or-o-by-ear",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "различение двух близких гласных по первому звуку слова",
+      "instruction": "Послушай внимательно слова. Запиши в каждую ячейку первую букву слова — у или о.",
+      "task_content": { "cells": 6, "words": ["УТРО", "ОСТРОВ", "УГОЛ", "ОБРУЧ", "УЛИЦА", "ОЛЕНЬ"] },
+      "answer_model": {
+        "ответ": ["у", "о", "у", "о", "у", "о"],
+        "разбор": "в словах УГОЛ и ОБРУЧ есть оба звука — решает только первый",
+        "проверка": "трижды у и трижды о"
+      },
+      "expected_error": "В словах УГОЛ и ОБРУЧ пишет букву по звуку из середины слова.",
+      "hint": "Скажи слово сам и посмотри на свои губы: трубочка или колечко.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9058-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Формат отбора по наличию звука — 111/Учебники/Азбука_1_класс_1_часть.md, стр. 39."
+    }
+  ]
+}

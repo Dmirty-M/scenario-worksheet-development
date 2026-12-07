@@ -1,0 +1,120 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0008",
+  "exercises": [
+    {
+      "exercise_id": "L008-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "objective_id": "obj-opredelenie-opisaniya",
+      "skill_id": "identifying-text-type",
+      "pedagogical_role": "practice",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "recognition",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Прочитай текст. Обведи карточку с верным типом текста.",
+      "task_content": {
+        "text": "Рыжая белка сидит на еловой ветке. У неё пушистый хвост, острые ушки с кисточками на кончиках и быстрые чёрные глазки. Мягкая рыжая шёрстка блестит на солнце.",
+        "answer_cards": ["Описание", "Повествование", "Рассуждение"],
+        "markers": "прилагательные-признаки (пушистый, острые, быстрые), нет событий и причинных связок"
+      },
+      "answer_model": { "correct_answer": "Описание", "distractor_objects": ["Повествование", "Рассуждение"], "distractor_note": "Текст без событий и без причинно-следственных связок." },
+      "estimated_time_seconds": 90,
+      "expected_error": "Ребёнок путает описание с повествованием, обращая внимание на глагол «сидит» как на действие.",
+      "hint": "Белка просто сидит — это признак, а не событие. На какой вопрос отвечает текст?",
+      "script_reference": "scene-03-zadanie-1-popytka",
+      "worksheet_location": "L008-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L008-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "objective_id": "obj-opredelenie-povestvovaniya",
+      "skill_id": "identifying-text-type",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "recognition",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Прочитай текст. Обведи карточку с верным типом текста.",
+      "task_content": {
+        "text": "Однажды щенок Дружок убежал со двора через открытую калитку. Сначала он весело носился по лугу, а потом забрался в глубокую лужу и не мог оттуда выбраться. Петя услышал жалобный лай и прибежал на помощь другу.",
+        "answer_cards": ["Описание", "Повествование", "Рассуждение"],
+        "markers": "слова-маркеры последовательности (однажды, сначала, а потом), цепочка действий"
+      },
+      "answer_model": { "correct_answer": "Повествование", "distractor_objects": ["Описание", "Рассуждение"], "distractor_note": "Есть цепочка событий во времени, нет причинных связок «потому что/поэтому»." },
+      "estimated_time_seconds": 100,
+      "expected_error": "Ребёнок выбирает «Описание», обращая внимание на слово «жалобный» как на отдельный признак.",
+      "hint": "Посмотри на слова «сначала» и «а потом» — они показывают порядок событий.",
+      "script_reference": "scene-06-zadanie-2-popytka",
+      "worksheet_location": "L008-E002",
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Механика ответа (read-and-circle-card: прочитать текст, обвести одну из трёх постоянных карточек типа) намеренно повторяет задание 1 — прямое требование OVZ Production Parameters (08-qa/methodology-qa.md п.4): единый формат ответа на всех 4 заданиях снижает нагрузку на понимание формата задания для ребёнка 7.2, позволяя сосредоточиться на смене содержательного признака (тип текста), а не на новом формате ответа каждый раз. Текст, опорный вопрос и правильный ответ — разные.",
+        "approved_by": "adaptation-7-2-methodologist (methodology-qa.md п.4), production-manager при формировании exercises.json"
+      },
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L008-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "objective_id": "obj-opredelenie-rassuzhdeniya",
+      "skill_id": "identifying-text-type",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "recognition",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Прочитай текст. Обведи карточку с верным типом текста.",
+      "task_content": {
+        "text": "Зимой медведь крепко спит в берлоге. Он засыпает, потому что зимой в лесу нет для него пищи: нет ягод, нет мёда, нет сочной травы. Поэтому осенью медведь наедается досыта и копит жир на всю холодную зиму.",
+        "answer_cards": ["Описание", "Повествование", "Рассуждение"],
+        "markers": "слова-связки «потому что», «поэтому», тезис + объяснение причины"
+      },
+      "answer_model": { "correct_answer": "Рассуждение", "distractor_objects": ["Описание", "Повествование"], "distractor_note": "Есть слова-связки причины, нет простой цепочки событий без объяснения." },
+      "estimated_time_seconds": 110,
+      "expected_error": "Ребёнок выбирает «Повествование», путая цепочку причин со сменой событий во времени.",
+      "hint": "Посмотри на слова «потому что» и «поэтому» — они объясняют причину.",
+      "script_reference": "scene-08-zadanie-3-popytka",
+      "worksheet_location": "L008-E003",
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Тот же принцип, что и в L008-E002 — единый формат ответа по прямому требованию OVZ Production Parameters п.4. Текст, опорный вопрос и правильный ответ — разные, это методически самый сложный тип текста урока.",
+        "approved_by": "adaptation-7-2-methodologist (methodology-qa.md п.4), production-manager при формировании exercises.json"
+      },
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L008-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "objective_id": "obj-primenenie-algoritma-posledovatelnogo-isklyucheniya",
+      "skill_id": "identifying-text-type-among-three",
+      "pedagogical_role": "check",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "classification",
+      "difficulty": "challenge",
+      "support_level": "minimal-support",
+      "visual_support": true,
+      "instruction": "Прочитай текст. Проверяй по очереди. Обведи карточку с верным типом текста.",
+      "task_content": {
+        "text": "У школьного крыльца растёт старый клён. Его резные листья стали ярко-красными и оранжевыми. Лёгкий ветер тихо качает тонкие ветки дерева.",
+        "answer_cards": ["Описание", "Повествование", "Рассуждение"],
+        "markers": "прилагательные-признаки, без предварительной подсказки типа — единственное задание урока, где тип не назван заранее"
+      },
+      "answer_model": { "correct_answer": "Описание", "distractor_objects": ["Повествование", "Рассуждение"], "distractor_note": "Первое задание, требующее применения полного алгоритма последовательного исключения без подсказки." },
+      "estimated_time_seconds": 120,
+      "expected_error": "Ребёнок пытается сравнить текст сразу со всеми тремя типами параллельно, не может выбрать.",
+      "hint": "Проверяй по одному шагу: сначала — про признаки?",
+      "script_reference": "scene-10-zadanie-4-popytka",
+      "worksheet_location": "L008-E004",
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Тот же формат ответа (OVZ Production Parameters п.4), но качественно другая когнитивная операция (classification вместо recognition — тип не подсказан заранее, требуется полный алгоритм последовательного исключения, а не просто узнавание по уже названному признаку). Новая тема текста (клён), не пересекается с предыдущими тремя (белка/щенок/медведь).",
+        "approved_by": "adaptation-7-2-methodologist (methodology-qa.md п.4), production-manager при формировании exercises.json"
+      },
+      "status": "DRAFT"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0038",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 38,
+  "title": "Слоги с буквой н",
+  "slug": "zakreplenie-napisaniya-strochnoy-i-zaglavnoy-bukv-n-n",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2649,
+    "calculated_duration_seconds": 2649,
+    "teacher_speech_seconds": 1619,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: закрепить написание строчной н и научить соединять её с гласной в слог.",
+    "Развивающие: развитие слогового слуха — услышать в слоге гласный звук и записать его буквой.",
+    "Коррекционные (вариант 7.2): согласная во всех слогах урока одна и та же (н) — выбор согласной снят, решается только гласная.",
+    "Воспитательные: буква нужна не сама по себе, а чтобы из неё получилось слово."
+  ],
+  "planned_results": {
+    "personal": [
+      "Доводит строку письма до конца, не бросая её на середине."
+    ],
+    "metasubject": [
+      "Слышит в коротком звучании две части и называет вторую."
+    ],
+    "subject": [
+      "Ребёнок пишет строчную н, пишет слоги ин и ни и определяет на слух гласный звук в слоге с н."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной буквы н (реальный урок 65).",
+    "Письмо заглавной буквы Н и правило «имя — большая буква» (реальный урок 66).",
+    "Гласные буквы а, о, и, ы, у (реальные уроки 37-64)."
+  ],
+  "new_concepts": [
+    "Слог — согласная и гласная вместе, за одно движение руки.",
+    "Соединение: из буквы н выходит линия вверх к следующей букве.",
+    "В слоге с буквой н гласная бывает разной, а согласная одна и та же."
+  ],
+  "vocabulary": [
+    "слог",
+    "соединение",
+    "гласный звук",
+    "согласный звук"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-lowercase-n-row",
+    "write-syllable-in-ni",
+    "hear-vowel-in-syllable"
+  ],
+  "correctional_development_focus": [
+    "Строки заданий 1 и 2 — вырезки прописи, разлиновка внутри каждого задания одинаковая.",
+    "Во всех слогах урока согласная одна и та же — ребёнок решает только про гласную.",
+    "Гласные в диктовке не идут по алфавиту и не повторяются подряд — ответ по инерции не проходит.",
+    "Количество клеток в задании 3 видно заранее, счёт продиктованных слогов не держится только на слух.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое из двух занятий темы КТП 38. Один лист 67, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "строки письма взяты из прописи, разметка настоящая",
+      "в каждой строке есть готовый образец в начале",
+      "согласная во всех слогах одна",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Закрепление написания строчной и заглавной букв Н, н» (КТП 38). ПЕРВОЕ из двух занятий темы, реестровый урок. Реальный номер урока в проекте — 67, рабочий лист 67 (номер листа = номер урока, см. .claude/rules/propis-rows-for-grade1-letters.md и память aschool-sheet-number-equals-lesson-number). Угол первого занятия: строчная н в соединении с гласной — первые слоги корпуса, потому что Н стала первой согласной буквой проекта (решение пользователя 2026-11-20, буква М вынесена на более поздний срок). Заглавная Н этого занятия закрепляется устно (сцены 2, 11) и в домашнем задании, а письменно — на следующем занятии (реальный урок 68): так каждое из двух занятий темы имеет свой письменный фокус, а тема «строчная И заглавная» закрывается парой. Строки письма — вырезки из 111/Прописи (обязательный режим для 1 класса с 2026-11-23)."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 67, 3 задания), answers.md, sources.md. Закрепление строчной н, первые слоги корпуса (ин, ни), гласный звук в слоге на слух. Строки письма — вырезки прописи: «Прописи. Часть 1», с. 14 (лист тренировок буквы н) и с. 16 (верхнее соединение с буквой н)."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 67: из заголовков заданий убраны номера; в задании 1 осталось четыре строки (пятая убрана); в задании 2 убраны две последние строки со слогом «ин», а первая строка каждого слога достроена бледными образцами до конца строки (новый ассет propis-n-soedinenie-6-strok-obvodka); в задании 3 убрана подпись «Слоги». Сцены 4, 5, 7 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

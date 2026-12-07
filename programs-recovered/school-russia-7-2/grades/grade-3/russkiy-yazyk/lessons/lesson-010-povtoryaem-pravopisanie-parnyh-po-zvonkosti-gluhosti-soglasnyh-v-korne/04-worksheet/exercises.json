@@ -1,0 +1,45 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0010",
+  "exercises": [
+    {
+      "exercise_id": "L010-E001", "lesson_id": "russkiy-yazyk-g3-l-0010", "objective_id": "obj-podbor-proverochnogo-slova-soglasnaya",
+      "skill_id": "checking-paired-consonant-in-root", "pedagogical_role": "practice", "exercise_type": "write-check-word",
+      "cognitive_operation": "application", "difficulty": "intro", "support_level": "example-provided", "visual_support": true,
+      "instruction": "Найди проверочное слово для каждого слова и запиши его рядом.",
+      "task_content": { "words": ["рука_", "гри_"], "correct_check_words": { "рукав": "рукава", "гриб": "грибы" }, "traps": [] },
+      "answer_model": { "correct_answer": "рукав → рукава; гриб → грибы", "distractor_objects": [], "distractor_note": "Без ловушек." },
+      "estimated_time_seconds": 90, "expected_error": "Ребёнок пропускает шаг 3 (не проверяет позицию звука).",
+      "hint": "Подобрал слово? Проверь — после согласного идёт гласный?", "script_reference": "scene-03-zadanie-1-popytka", "worksheet_location": "L010-E001", "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L010-E002", "lesson_id": "russkiy-yazyk-g3-l-0010", "objective_id": "obj-vstavit-bukvu-po-dannomu-slovu-soglasnaya",
+      "skill_id": "checking-paired-consonant-in-root", "pedagogical_role": "reinforce", "exercise_type": "fill-letter",
+      "cognitive_operation": "application", "difficulty": "core", "support_level": "visual-support", "visual_support": true,
+      "instruction": "Проверочное слово уже подобрано за тебя. Проверь его и вставь пропущенную букву.",
+      "task_content": { "word": "фла_", "given_check_word": "флаги", "correct_letter": "г", "traps": [] },
+      "answer_model": { "correct_answer": "флаг (проверочное слово: флаги)", "distractor_objects": [], "distractor_note": "Тренирует неотменяемость шага 3." },
+      "estimated_time_seconds": 100, "expected_error": "Ребёнок вписывает букву, не проверив шаг 3.",
+      "hint": "Слово дано — но всё равно проверь: после согласного идёт гласный?", "script_reference": "scene-06-zadanie-2-popytka", "worksheet_location": "L010-E002", "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L010-E003", "lesson_id": "russkiy-yazyk-g3-l-0010", "objective_id": "obj-naiti-oshibku-v-proverke-soglasnaya",
+      "skill_id": "distinguishing-valid-check-word", "pedagogical_role": "check", "exercise_type": "choose-correct-check-word",
+      "cognitive_operation": "comparison", "difficulty": "challenge", "support_level": "full-scaffold", "visual_support": true,
+      "instruction": "Из двух слов-кандидатов отметь кружком то, что подходит для проверки. Впиши нужную букву.",
+      "task_content": { "word": "берё_ка", "candidate_words": ["берёзки", "берёза"], "correct_check_word": "берёза", "wrong_check_word": "берёзки", "wrong_reason": "«берёзки» — «з» стоит перед согласным «к», позиция всё ещё неясная; «берёза» — «з» перед гласным «а», позиция ясная", "correct_letter": "з" },
+      "answer_model": { "correct_answer": "берёзка (верное: берёза; неверное: берёзки)", "distractor_objects": ["берёзки"], "distractor_note": "Единственная ловушка урока." },
+      "estimated_time_seconds": 90, "expected_error": "Ребёнок выбирает «берёзки», не проверив позицию звука.",
+      "hint": "После согласного в проверочном слове — гласный или ещё один согласный?", "script_reference": "scene-08-zadanie-3-popytka", "worksheet_location": "L010-E003", "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L010-E004", "lesson_id": "russkiy-yazyk-g3-l-0010", "objective_id": "obj-samostoyatelnaya-proverka-soglasnaya",
+      "skill_id": "checking-paired-consonant-in-root", "pedagogical_role": "check", "exercise_type": "write-check-word-and-letter",
+      "cognitive_operation": "application", "difficulty": "challenge", "support_level": "minimal-support", "visual_support": true,
+      "instruction": "Теперь полностью самостоятельно: подбери проверочные слова и впиши нужные буквы.",
+      "task_content": { "words": ["но_", "арбу_"], "correct_check_words": { "нож": "ножи", "арбуз": "арбузы" }, "traps": [] },
+      "answer_model": { "correct_answer": "нож → ножи; арбуз → арбузы", "distractor_objects": [], "distractor_note": "Новый материал, без ловушек — итоговая самостоятельность." },
+      "estimated_time_seconds": 110, "expected_error": "Ребёнок подбирает форму, где звук всё ещё неясен.",
+      "hint": "После согласного в проверочном слове точно идёт гласный?", "script_reference": "scene-10-zadanie-4-popytka", "worksheet_location": "L010-E004", "status": "DRAFT"
+    }
+  ]
+}

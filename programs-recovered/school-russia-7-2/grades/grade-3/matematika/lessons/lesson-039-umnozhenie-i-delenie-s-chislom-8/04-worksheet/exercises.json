@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g3-l-0039",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса): 2 на таблицы с 8 и 9, 2 текстовые задачи на смысл действий.",
+  "exercises": [
+    {
+      "exercise_id": "L039-E001", "lesson_id": "matematika-g3-l-0039", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Реши примеры с числом 8.",
+      "task_content": { "structure": ["8×4=?", "8×9=?", "56:8=?", "40:8=?"] },
+      "answer_model": { "8×4": 32, "8×9": 72, "56:8": 7, "40:8": 5 },
+      "worksheet_location": "L039-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L039-E002", "lesson_id": "matematika-g3-l-0039", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши примеры с числом 9.",
+      "task_content": { "structure": ["9×3=?", "9×7=?", "45:9=?", "72:9=?"] },
+      "answer_model": { "9×3": 27, "9×7": 63, "45:9": 5, "72:9": 8 },
+      "worksheet_location": "L039-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L039-E001",
+        "reason": "Тот же формат, но другая таблица и другой приём: в E001 — «от соседнего примера»/перестановка, в E002 — новый приём «×10 и отнять». Число 72 повторяется намеренно (8×9 в E001 и 72:9 в E002) — это одна тройка чисел 8, 9, 72, связь разбирается в проверке как вывод урока.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L039-E003", "lesson_id": "matematika-g3-l-0039", "exercise_type": "word-problem-grid", "difficulty": "core",
+      "instruction": "Реши задачу на деление по содержанию.",
+      "task_content": { "problem": "В один пакет помещается 9 яблок. Сколько пакетов нужно, чтобы разложить 63 яблока?" },
+      "answer_model": { "решение": "63:9=7", "ответ": "7 пакетов" },
+      "worksheet_location": "L039-E003", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L039-E004", "lesson_id": "matematika-g3-l-0039", "exercise_type": "word-problem-grid", "difficulty": "challenge",
+      "instruction": "Реши задачу, самостоятельно выбрав действие по слову-подсказке.",
+      "task_content": { "problem": "В коробке было 24 карандаша. Из них 8 карандашей отдали. Сколько карандашей осталось в коробке?" },
+      "answer_model": { "решение": "24−8=16", "ответ": "16 карандашей" },
+      "worksheet_location": "L039-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L039-E003",
+        "reason": "Тот же формат текстовой задачи, но противоположная проверяемая способность: в E003 действие подсказано смыслом «сколько раз по», в E004 числа намеренно провоцируют деление, а верное действие — вычитание. Это ядро темы Б, а не повтор.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    }
+  ],
+  "level_sheets_note": "Три уровневых листа (§7.3) в лимит max_exercises_by_grade НЕ входят: 20.2 обычный (маленькие множители, приём ×10 в подсказке, задача по образцу со словом «по»), 20.3 средний (пропущенное число в разных позициях, самостоятельная постановка знака действия, «в 3 раза больше»), 20.4 повышенный (задача в два действия с делением и вычитанием, разбор ошибки Веры, числовой ребус 9 × 8 − 8 = 64)."
+}

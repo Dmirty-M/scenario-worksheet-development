@@ -1,0 +1,54 @@
+{
+  "lesson_id": "russkiy-yazyk-g4-l-0001",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Русский язык как язык межнационального общения",
+  "student_instructions_header": "Реши задания. После каждого — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L001-E001",
+      "exercise_ref": "L001-E001",
+      "type": "circle-choose",
+      "instruction": "Обведи кружком слова, которые говорят о том, где мы слышим русский язык.",
+      "difficulty": "intro",
+      "items": [
+        "дома",
+        "в школе",
+        "на Луне",
+        "по телевизору",
+        "под водой",
+        "на улице"
+      ],
+      "answer_ref": "L001-E001"
+    },
+    {
+      "exercise_id": "L001-E002",
+      "exercise_ref": "L001-E002",
+      "type": "sort-classify",
+      "instruction": "Раздели слова на две группы и запиши каждое в свой столбик: «Народы России» и «Другие страны».",
+      "difficulty": "core",
+      "items": [
+        "татары",
+        "французы",
+        "буряты",
+        "японцы",
+        "башкиры",
+        "якуты"
+      ],
+      "columns": [
+        "Народы России",
+        "Другие страны"
+      ],
+      "answer_ref": "L001-E002"
+    },
+    {
+      "exercise_id": "L001-E003",
+      "exercise_ref": "L001-E003",
+      "type": "open-question",
+      "instruction": "Напиши (или продиктуй взрослому) один пример: зачем тебе может понадобиться русский язык?",
+      "difficulty": "core",
+      "example_given": "Например: чтобы читать книги.",
+      "answer_ref": "L001-E003"
+    }
+  ],
+  "assets_used": []
+}

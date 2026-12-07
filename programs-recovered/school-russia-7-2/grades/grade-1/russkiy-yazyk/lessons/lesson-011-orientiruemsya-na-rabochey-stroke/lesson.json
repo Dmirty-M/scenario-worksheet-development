@@ -1,0 +1,156 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Ориентируемся на рабочей строке",
+  "slug": "orientiruemsya-na-rabochey-stroke",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1825,
+    "student_activity_seconds": 365,
+    "worksheet_seconds": 315,
+    "pause_seconds": 195,
+    "transition_seconds": 200,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести понятие рабочей строки и её устройство — верхняя и нижняя границы, середина, начало и конец; научить удерживать линию в границах строки и различать верхнюю и нижнюю половину.",
+    "Развивающие: развитие пространственной ориентировки на листе и зрительно-двигательной координации в заданных границах.",
+    "Коррекционные (вариант 7.2): перевод абстрактных границ в бытовые образы «потолок» и «пол»; телесное освоение строки (ладонь как потолок, движение головы слева направо) до работы карандашом.",
+    "Воспитательные: аккуратность как следствие понятного правила, а не требования взрослого."
+  ],
+  "planned_results": {
+    "personal": ["Понимает, что у букв есть своё место, и относится к границам строки как к правилу игры, а не к придирке."],
+    "metasubject": ["Ориентируется в пространстве строки: различает верх, низ, середину, начало и конец; выполняет переход на новую строку."],
+    "subject": ["Ребёнок удерживает линию между границами строки, работает отдельно в верхней и нижней половине, обводит контур рисунка."]
+  },
+  "prerequisite_knowledge": [
+    "Умение вести прямую, наклонную, плавную и угловатую линию (реальные уроки 23–26).",
+    "Элементы букв: палочка, полуовал, зигзаг (реальный урок 26)."
+  ],
+  "new_concepts": [
+    "Рабочая строка.",
+    "Верхняя граница строки («потолок») и нижняя («пол»).",
+    "Середина строки; верхняя и нижняя половина.",
+    "Направление письма: слева направо; переход на новую строку — вниз и налево.",
+    "Разные буквы занимают разную высоту строки."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "keep-line-within-row-borders",
+    "use-row-midline",
+    "work-in-upper-and-lower-half",
+    "follow-left-to-right-direction",
+    "move-to-next-row",
+    "trace-picture-outline"
+  ],
+  "correctional_development_focus": [
+    "Абстрактные границы строки названы бытовыми словами — «потолок» и «пол»; ребёнок с ЗПР удерживает образ лучше, чем термин.",
+    "Строка осваивается телесно до работы карандашом: ладонь изображает потолок, движение головы — направление чтения.",
+    "Переход на новую строку отработан как отдельное движение («вниз и налево») — частая точка сбоя при начале письма.",
+    "В проверке задания 1 ищутся ДВА типа отклонения (выше потолка и недоведение до пола), причём исправлять не требуется — достаточно заметить.",
+    "Деление строки на половины сразу связано с реальными буквами: «А» во всю строку, «о» в нижнюю половину.",
+    "Третье задание меняет вид работы и связывает строку со свободным рисунком через общие фигуры."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода. Самостоятельного письма нет — только обводка и раскрашивание. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "бытовые образы «потолок» и «пол» вместо терминов",
+      "телесное освоение строки до карандаша",
+      "отдельная отработка перехода на новую строку",
+      "проверка без требования исправлять — достаточно заметить",
+      "связь половин строки с реальными буквами"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Первое прохождение темы КТП №11 «Ориентируемся на рабочей строке». Реальный номер урока в проекте — 27, рабочий лист — 27.1 (один лист, задания по ходу урока), по запросу пользователя 2026-09-12. Второе прохождение этой же темы — реальный урок 28 (russkiy-yazyk-g1-l-9011). Методическая основа — локальные источники 1 класса, см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-12", "author": "оркестратор (прямой запрос пользователя — комплекты уроков 24-28 русского языка 1 класса на локальных источниках)", "summary": "Полное производство: script.data.json (12 сцен, 45:00, без сцены vocabulary), рабочий лист 27.1 (3 задания: палочки от потолка до пола, дуги в верхней и нижней половине строки, обводка и раскрашивание совы), answers.md, sources.md, methodology.md. НОВАЯ тема относительно уроков 23-26: там отрабатывалось движение руки, здесь впервые вводится пространство строки — границы, середина, направление слева направо, переход на новую строку. Впервые использованы фигуры half-circle-top/half-circle-bottom из SHAPE_DRAWERS — наличие ключей проверено по коду шаблона до использования. Источник формулировок — раздел «Подготовка руки к письму» из 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md." }
+  ],
+  "created_at": "2026-08-19T09:16:56.735Z",
+  "updated_at": "2026-09-12T00:00:00.000Z"
+}

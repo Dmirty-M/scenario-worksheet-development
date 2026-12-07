@@ -1,0 +1,188 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0014",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 14,
+  "title": "Отрабатываем письмо элементов букв",
+  "slug": "otrabatyvaem-pismo-elementov-bukv",
+  "duration": 48,
+  "target_duration_minutes": 48,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2900,
+    "calculated_duration_seconds": 2900,
+    "teacher_speech_seconds": 1950,
+    "student_activity_seconds": 345,
+    "worksheet_seconds": 375,
+    "pause_seconds": 0,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: отработать письмо уже известных элементов букв в РИТМЕ — с равными промежутками, одинаковым темпом и сохранением качества до конца строки.",
+    "Развивающие: развитие чувства ритма и самоконтроля; умение сравнивать начало и конец собственной работы.",
+    "Коррекционные (вариант 7.2): внешний ритм в виде счёта вслух («раз-и, раз-и») вместо внутреннего самоконтроля; самопроверка промежутков взглядом на лист с вытянутой руки; плановая остановка в середине строки с разминкой кисти; новых форм не вводится — вся нагрузка на качество.",
+    "Воспитательные: понимание, что аккуратность — результат приёма и отдыха, а не старания «изо всех сил»."
+  ],
+  "planned_results": {
+    "personal": [
+      "Принимает отдых в середине работы как нормальный рабочий приём, а не как слабость."
+    ],
+    "metasubject": [
+      "Сравнивает две части собственной работы и делает вывод о том, что ему помогло."
+    ],
+    "subject": [
+      "Ребёнок пишет знакомые элементы под счёт с равными промежутками, удерживает качество до конца строки, проверяет промежутки взглядом на лист с вытянутой руки и сравнивает первый элемент строки с последним."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Пять элементов письма: палочка, крючок, овал, петля, полуовал (реальные уроки 29-30).",
+    "Устройство рабочей строки и мерка карандашом (реальные уроки 27-28, 30)."
+  ],
+  "new_concepts": [
+    "Ритм письма: на «раз» — деталь, на «и» — промежуток.",
+    "Промежутки между элементами одинаковые: строка издалека читается ровной дорожкой.",
+    "Признак усталости руки: последний элемент строки не похож на первый.",
+    "Плановый отдых в середине строки как рабочий приём."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "write-elements-in-rhythm",
+    "keep-equal-gaps",
+    "keep-rhythm-to-end-of-row",
+    "use-finger-as-gap-measure",
+    "take-planned-rest-mid-row",
+    "trace-picture-outline"
+  ],
+  "correctional_development_focus": [
+    "Счёт вслух задаёт внешний ритм — ребёнок с ЗПР опирается на голос ведущей, а не на собственный самоконтроль.",
+    "Промежутки проверяются взглядом с вытянутой руки: вблизи строка кажется ровной, а на расстоянии слипшиеся места и дырки видны сразу.",
+    "Плановая остановка в середине строки встроена в задание, а не оставлена на усмотрение ребёнка.",
+    "Проверка сведена к двум конкретным операциям: отодвинуть лист и сравнить первый элемент строки с последним.",
+    "Новых элементов нет — вся нагрузка урока приходится на качество, а не на освоение формы.",
+    "Физкультминутка построена на движениях под тот же счёт, что и письмо."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода. Самостоятельного письма букв нет — только обводка и раскрашивание. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "счёт вслух как внешний ритм",
+      "самопроверка взглядом с вытянутой руки",
+      "плановый отдых в середине строки",
+      "проверка двумя конкретными операциями",
+      "только знакомые элементы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Первое прохождение темы КТП №14 «Отрабатываем письмо элементов букв». Реальный номер урока в проекте — 33, рабочий лист 33.1, по запросу пользователя 2026-09-19. Второе прохождение этой же темы — реальный урок 34 (russkiy-yazyk-g1-l-9014). Методическая основа — Тест №1 и Тест №5 в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md, см. 01-sources/sources.md. Новых элементов урок не вводит: отрабатывается ритм письма."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.6",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-09-19",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 29-34»)",
+      "summary": "Полное производство урока: sources.md/methodology.md/script.data.json (12 сцен, 45:00)/exercises.json/content.json (лист 33.1, 3 задания)/answers.md. Тема отработки: ритм письма, равные промежутки, устойчивость до конца строки."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-10-04",
+      "author": "production-manager",
+      "summary": "Задания пересобраны на элементах присланных пользователем страниц прописи: в задание 1 добавлены ВЕРХНЯЯ ПЕТЛЯ и ПАРА КРЮЧКОВ (4 строки), задание 2 переделано с наклонных палочек на ритм ГРУППАМИ — «три овала — три палочки», одни овалы, шарики на ниточках (3 строки). Лист разбит на две страницы (33.1 задания 1-2, 33.2 обводка коровы) — на одну A4 перестал помещаться. Сцены 01, 04, 05, 07, 08, 11 сценария переписаны под новые задания, длительность 45:00 → 48:20. Отдельным запросом пользователя из урока ИСКЛЮЧЁН приём «мерка промежутка мизинцем»: самопроверка промежутков теперь — взгляд на лист с вытянутой руки."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-10-08",
+      "author": "production-manager (правка спикера к рабочему листу, передана пользователем)",
+      "summary": "Исправлена опечатка по правке спикера (1 класс, урок 33, задание 2): «па-поч-ка» -> «па-лоч-ка». Слово было разбито по слогам, поэтому поиском по «папочка» не находилось. Опечатка разошлась по 9 местам в 4 файлах: 04-worksheet/content.json (caption строки групп), 04-worksheet/exercises.json (caption + hint), 04-worksheet/worksheet.html (копия content.json в #worksheet-data), 03-script/script.data.json (presenter_text 2 раза, presenter_action, on_screen_text). worksheet.html правлен ТОЧЕЧНОЙ заменой строки, а не перегенерацией: печатные флаги (--display-lesson-number 33, --sheet-number 33.1, --exercises 0,1, --footer Aschool) в lesson.json не хранятся, и перегенерация вернула бы «Урок 14» вместо «Урок 33». После правки сверено, что #worksheet-meta обоих листов не изменился (Урок 33, 33.1/33.2, offset 0/2). Перегенерированы: script.md, teleprompter.md, teleprompter-text.txt, PDF листа 33.1, docx сценария, docx суфлёра, папка-поставка. Содержание урока и заданий не менялось — только одно слово. Спикер эту же опечатку уже исправила в своей копии конспекта."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-10-27",
+      "author": "worksheet-author",
+      "summary": "Лист 33.1: все элементы на частой косой линейке и посажены на строки; формулировки сокращены («Обведи элементы»); у петли вверх добавлен образец с точкой старта и стрелкой; элемент «шарик на ниточке» убран (задаёт неверное движение для круга)."
+    },
+    {
+      "version": "0.6",
+      "date": "2026-11-18",
+      "author": "production-manager (правки пользователя по записанному уроку)",
+      "summary": "Лист 33.1 приведён к версии, по которой урок УЖЕ ЗАПИСАН на видео. Задание 1 — четыре строчки (крючок с наклоном, петля вверх, петля вниз, два крючка вместе), пятая строка «овал и крючок» убрана. Задание 2 — две строчки (группы «три овала — три палочки» и строчка овалов), две строки полуовалов убраны; из формулировки ушла плановая остановка «выполни половину, остановись». Формулировки обоих заданий заданы пользователем дословно. Синхронно переписаны сцены 4, 5, 7, 8 сценария, answers.md и exercises.json (из него убрана строка «шарики на ниточках», которой на листе нет с 2026-10-04). Лист 33.2 (корова) не менялся."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:56.858Z",
+  "updated_at": "2026-11-18T00:00:00.000Z"
+}

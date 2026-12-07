@@ -1,0 +1,72 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0002",
+  "description": "Переписано 2026-08-27 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md — реальный урок 1 из 5, 1 класс, 3 задания без письма.",
+  "exercises": [
+    {
+      "exercise_id": "L0002-E001",
+      "lesson_id": "okruzhajuschij-mir-g1-l-0002",
+      "objective_id": "obj-country-name-recognition",
+      "skill_id": "country-name-choice",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "difficulty": "intro",
+      "support_level": "independent",
+      "visual_support": false,
+      "instruction": "Как называется наша страна? Обведи правильный ответ.",
+      "task_content": { "options": ["Россия", "Америка", "Китай"] },
+      "answer_model": { "correct": "Россия" },
+      "estimated_time_seconds": 20,
+      "expected_error": "Путает название своей страны с другой известной страной.",
+      "hint": "Вспомни карту, которую показывали в видео.",
+      "script_reference": "scene-07-pismennaya-zadacha-1",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L0002-E002",
+      "lesson_id": "okruzhajuschij-mir-g1-l-0002",
+      "objective_id": "obj-rodina-concept",
+      "skill_id": "home-as-rodina-recognition",
+      "pedagogical_role": "practice",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "difficulty": "intro",
+      "support_level": "independent",
+      "visual_support": true,
+      "instruction": "Родина — это место, где ты родился и живёшь, где твой дом. Обведи картинку своего дома.",
+      "task_content": { "options": [{ "icon": "🏠", "label": "Дом" }, { "icon": "🚗", "label": "Машина" }, { "icon": "🎈", "label": "Шарик" }] },
+      "answer_model": { "correct": "Дом" },
+      "estimated_time_seconds": 20,
+      "expected_error": "Выбирает случайную картинку, не связанную с понятием «дом».",
+      "hint": "Родина начинается с самого родного места.",
+      "script_reference": "scene-09-pismennaya-zadacha-2",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L0002-E003",
+      "lesson_id": "okruzhajuschij-mir-g1-l-0002",
+      "objective_id": "obj-rodina-concept",
+      "skill_id": "russia-rodina-dom-matching",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "match",
+      "cognitive_operation": "recognition",
+      "difficulty": "core",
+      "support_level": "independent",
+      "visual_support": false,
+      "instruction": "Соедини линией слово и его значение.",
+      "task_content": {
+        "pairs_to_match": [
+          { "слово": "Россия", "значение": "наша страна" },
+          { "слово": "Родина", "значение": "где ты родился и живёшь" },
+          { "слово": "Дом", "значение": "где живёт твоя семья" }
+        ]
+      },
+      "answer_model": { "Россия": "наша страна", "Родина": "где ты родился и живёшь", "Дом": "где живёт твоя семья" },
+      "estimated_time_seconds": 30,
+      "expected_error": "Путает значения слов «страна» и «Родина».",
+      "hint": "Вспомни объяснение в видео.",
+      "script_reference": "scene-11-pismennaya-zadacha-3",
+      "status": "DRAFT"
+    }
+  ]
+}

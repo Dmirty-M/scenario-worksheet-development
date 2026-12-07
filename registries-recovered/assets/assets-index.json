@@ -1,0 +1,2039 @@
+{
+  "description": "Реестр переиспользуемых ассетов (иллюстрации, иконки, шрифты, изображения) в assets/. Ведет asset-manager. Каждая запись фиксирует id, путь, лицензию/источник и уроки, где используется, чтобы избежать дублирования файлов и потери прав использования.",
+  "assets": [
+    {
+      "asset_id": "aschool-logo",
+      "path": "assets/branding/aschool-logo.webp",
+      "type": "logo",
+      "format": "webp",
+      "source": "Пользователь Aschool предоставил 2026-08-15 (папка C:\\Aschool\\worksheets\\111\\картинки для рабочих листов\\i (2).webp) — извлечено из реальных production HTML рабочих листов, где использовался как встроенный base64 <img class=\"logo\">. Выбран как самый качественный доступный вариант (полный логотип со словом Aschool, прозрачный фон), среди дублей i(1)/i(3)/i(4).webp (только иконка-метка, меньшего размера).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html"
+      ],
+      "registered_at": "2026-08-15T22:10:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя изучить и использовать файлы из папки 111/)"
+    },
+    {
+      "asset_id": "pik-hedgehog",
+      "path": "assets/illustrations/characters/pik-hedgehog.png",
+      "type": "character-illustration",
+      "format": "png",
+      "character_name": "Пик (ёжик)",
+      "source": "Пользователь Aschool предоставил 2026-08-15 (hedgehog-hero-web.png) — тот же персонаж, что используется в сценариях уроков (script.data.json, физкультминутки \"Пик и Тиша выполняют движения\") и в рабочих листах (класс .hero-side у нечётных заданий 1,3 согласно 111/Настройки листа.docx). Значок «P» на жилете персонажа подтверждает имя Пик.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html"
+      ],
+      "registered_at": "2026-08-15T22:10:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя изучить и использовать файлы из папки 111/)"
+    },
+    {
+      "asset_id": "tisha-turtle",
+      "path": "assets/illustrations/characters/tisha-turtle.webp",
+      "type": "character-illustration",
+      "format": "webp",
+      "character_name": "Тиша (черепаха)",
+      "source": "Пользователь Aschool предоставил 2026-08-15 (i (9).webp, наибольший файл среди дублей i(5)/i(6)/i(7)/i(8).webp turtle-рендеров). Второй персонаж пары \"Пик и Тиша\" из сценариев уроков — в рабочих листах используется у чётных заданий 2,4 (111/Настройки листа.docx). ВНИМАНИЕ: стиль отрисовки (3D-рендер) визуально отличается от Пика (плоская векторная иллюстрация) — это расхождение уже присутствует в предоставленных пользователем исходных материалах, не внесено при регистрации; требует единого стиля от иллюстратора в будущем (не блокирует использование сейчас).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html"
+      ],
+      "registered_at": "2026-08-15T22:10:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя изучить и использовать файлы из папки 111/)"
+    },
+    {
+      "asset_id": "propis-cat",
+      "path": "assets/illustrations/propis/cat.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-20 (положил в output/komplekty/.../урок 14/кошка.jpg) — дашд-контурная картинка «обведи и раскрась» для замены примитивного самодельного SVG (находка пользователя: «рисунок кота получился ужасно примитивным»).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"cat\")",
+        "russkiy-yazyk-g1-l-0005 (реальный урок 14)"
+      ],
+      "registered_at": "2026-08-20T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-dog",
+      "path": "assets/illustrations/propis/dog.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-20 (output/komplekty/.../урок 15/собака.jpg).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"dog\")",
+        "russkiy-yazyk-g1-l-9015 (реальный урок 15)"
+      ],
+      "registered_at": "2026-08-20T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-owl",
+      "path": "assets/illustrations/propis/owl.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-20 (output/komplekty/.../урок 16/сова.jpg).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"owl\")",
+        "russkiy-yazyk-g1-l-9016 (реальный урок 16)"
+      ],
+      "registered_at": "2026-08-20T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-house",
+      "path": "assets/illustrations/propis/house.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-20 (output/komplekty/.../урок 17/домик.jpg).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"house\")",
+        "russkiy-yazyk-g1-l-9017 (реальный урок 17)"
+      ],
+      "registered_at": "2026-08-20T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-tree",
+      "path": "assets/illustrations/propis/tree.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-20 (output/komplekty/.../урок 18/дерево.jpg).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"tree\")",
+        "russkiy-yazyk-g1-l-0006 (реальный урок 18)"
+      ],
+      "registered_at": "2026-08-20T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-giraffe",
+      "path": "assets/illustrations/propis/giraffe.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-24 (C:\\Users\\mgoup\\Downloads\\жираф.jpg) — дашд-контурная картинка «обведи и раскрась».",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"giraffe\")",
+        "russkiy-yazyk-g1-l-0007 (реальный урок 19)"
+      ],
+      "registered_at": "2026-08-24T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-hedgehog",
+      "path": "assets/illustrations/propis/hedgehog.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-24 (C:\\Users\\mgoup\\Downloads\\ежик.jpg) — дашд-контурная картинка «обведи и раскрась».",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"hedgehog\")",
+        "russkiy-yazyk-g1-l-9020 (реальный урок 20)"
+      ],
+      "registered_at": "2026-08-24T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-cow",
+      "path": "assets/illustrations/propis/cow.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-24 (C:\\Users\\mgoup\\Downloads\\корова.jpg) — дашд-контурная картинка «обведи и раскрась».",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"cow\")",
+        "russkiy-yazyk-g1-l-0008 (реальный урок 21)"
+      ],
+      "registered_at": "2026-08-24T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-elephant-calf",
+      "path": "assets/illustrations/propis/elephant-calf.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-24 (C:\\Users\\mgoup\\Downloads\\слоненок.jpg) — дашд-контурная картинка «обведи и раскрась».",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"elephant-calf\")",
+        "russkiy-yazyk-g1-l-9022 (реальный урок 22)"
+      ],
+      "registered_at": "2026-08-24T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-crocodile",
+      "path": "assets/illustrations/propis/crocodile.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-24 (C:\\Users\\mgoup\\Downloads\\крокодил.jpg) — дашд-контурная картинка «обведи и раскрась».",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"crocodile\")",
+        "russkiy-yazyk-g1-l-0009 (реальный урок 23)"
+      ],
+      "registered_at": "2026-08-24T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-russia-flag",
+      "path": "assets/illustrations/propis/russia-flag.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-08-27 (C:\\Users\\mgoup\\Downloads\\флаг.jpg) — контур волнистого флага для закрашивания, заменяет плоский прямоугольный SVG-ключ 'russia-flag' в PICTURE_SVG (тот остаётся fallback-ом на случай отсутствия файла).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (trace-and-color-picture, picture=\"russia-flag\")",
+        "okruzhajuschij-mir-g2-l-0001 (урок 1, задание 1)"
+      ],
+      "registered_at": "2026-08-27T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-flag-color",
+      "path": "assets/illustrations/propis/flag-color.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-08-27 (C:\\Users\\mgoup\\Downloads\\флаг цветной.png) — цветная иконка флага России, заменяет текстовое описание «картинка с тремя полосами» в match-задании.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"flag-color\")",
+        "okruzhajuschij-mir-g2-l-0001 (урок 1, задание 3)"
+      ],
+      "registered_at": "2026-08-27T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-gerb-color",
+      "path": "assets/illustrations/propis/gerb-color.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-08-27 (C:\\Users\\mgoup\\Downloads\\герб цветной.png) — цветное изображение герба России (короны, скипетр, держава, всадник, орёл видны), используется и как основная картинка задания 2 (найти элементы), и как иконка в задании 3.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, picture/icon_picture=\"gerb-color\")",
+        "okruzhajuschij-mir-g2-l-0001 (урок 1, задания 2 и 3)"
+      ],
+      "registered_at": "2026-08-27T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-gimn-poster",
+      "path": "assets/illustrations/propis/gimn-poster.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-08-27 (C:\\Users\\mgoup\\Downloads\\гимн.png) — плакат с текстом гимна РФ, заменяет текстовое описание «нотка / люди стоя» в match-задании.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"gimn-poster\")",
+        "okruzhajuschij-mir-g2-l-0001 (урок 1, задание 3)"
+      ],
+      "registered_at": "2026-08-27T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-piter",
+      "path": "assets/illustrations/propis/piter.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-06 (C:\\Users\\mgoup\\Downloads\\Питер.jpg) — фотография Санкт-Петербурга, заменяет текстовую подпись «город на Неве» в match-задании. Приведена к 800x600 (cover-crop) для одинакового размера с парными картинками этого же задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"piter\")",
+        "okruzhajuschij-mir-g2-l-0003 (урок 3, задание 3)"
+      ],
+      "registered_at": "2026-09-06T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-kazan",
+      "path": "assets/illustrations/propis/kazan.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-06 (C:\\Users\\mgoup\\Downloads\\Казань.jpg) — фотография Казани, заменяет текстовую подпись «старинный город на Волге» в match-задании. Приведена к 800x600 (cover-crop) для одинакового размера с парными картинками этого же задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"kazan\")",
+        "okruzhajuschij-mir-g2-l-0003 (урок 3, задание 3)"
+      ],
+      "registered_at": "2026-09-06T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-moskva-kreml",
+      "path": "assets/illustrations/propis/moskva-kreml.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-06 (C:\\Users\\mgoup\\Downloads\\Москва.jpg) — фотография Московского Кремля/Красной площади, заменяет текстовую подпись «Кремль и Красная площадь» в match-задании. Приведена к 800x600 (cover-crop) для одинакового размера с парными картинками этого же задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"moskva-kreml\")",
+        "okruzhajuschij-mir-g2-l-0003 (урок 3, задание 3)"
+      ],
+      "registered_at": "2026-09-06T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-pokrovskiy-sobor",
+      "path": "assets/illustrations/propis/pokrovskiy-sobor.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-06 (C:\\Users\\mgoup\\Downloads\\Ансамбль_Собора_Василия_Блаженного_на_Красной_площади_2023_03.jpg) — фотография собора Василия Блаженного (Покровский собор), заменяет текстовую подпись «Кремль / Покровский собор» в match-задании. Приведена к 800x600 (cover-crop) для одинакового размера с парной картинкой этого же задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"pokrovskiy-sobor\")",
+        "okruzhajuschij-mir-g2-l-0004 (урок 4, задание 3)"
+      ],
+      "registered_at": "2026-09-06T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-mednyy-vsadnik",
+      "path": "assets/illustrations/propis/mednyy-vsadnik.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-06 (C:\\Users\\mgoup\\Downloads\\Peter_The_Great_(165902631).jpeg) — фотография памятника «Медный всадник», заменяет текстовую подпись «Медный всадник» в match-задании. Приведена к 800x600 (cover-crop) для одинакового размера с парной картинкой этого же задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "templates/html/worksheet-template.html (match, icon_picture=\"mednyy-vsadnik\")",
+        "okruzhajuschij-mir-g2-l-0004 (урок 4, задание 3)"
+      ],
+      "registered_at": "2026-09-06T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-skan-izdelie",
+      "path": "assets/illustrations/propis/skan-izdelie.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\скань.jpg) — ажурная брошь-цветок из скрученной серебряной проволоки, заменяет текст «Тонкая проволока» в match-задании.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-9008 (реальный урок 8, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-vyshivka-platok",
+      "path": "assets/illustrations/propis/vyshivka-platok.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\вышивка.jpg) — белый платок с вышитой цветочной каймой по краю, заменяет текст «Нитки» в match-задании. Дополнительно иллюстрирует понятие каймы из задания 3 того же листа.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-9008 (реальный урок 8, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-bogorodskaya-igrushka",
+      "path": "assets/illustrations/propis/bogorodskaya-igrushka.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\богородская игрушка.jpg) — резной деревянный медведь с удочкой на подвижной подставке, без росписи; заменяет текст «Дерево» в match-задании и наглядно показывает главный признак промысла.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-9008 (реальный урок 8, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-dymkovskaya-igrushka",
+      "path": "assets/illustrations/propis/dymkovskaya-igrushka.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\дымковская игрушка.jpg) — фотография дымковского коня (белый фон, яркие красно-зелёные круги), заменяет текстовое описание приметы «яркие круги и полоски» в match-задании.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0006 (реальный урок 7, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-gzhel-uzor",
+      "path": "assets/illustrations/propis/gzhel-uzor.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\гжель.jpg) — образец гжельской росписи (синие цветы по белому), заменяет текстовое описание приметы «белый и синий» в match-задании.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0006 (реальный урок 7, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-hohloma-uzor",
+      "path": "assets/illustrations/propis/hohloma-uzor.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\хохлома.jpg) — хохломская тарелка (золотой фон, красные ягоды и птица на чёрном), заменяет текстовое описание приметы «золотые ягоды и травка» в match-задании.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0006 (реальный урок 7, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-kazakin",
+      "path": "assets/illustrations/propis/kazakin.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\казакин.jpg) — фотография башкирского казакина (приталенная верхняя одежда с просторными рукавами), заменяет текстовую подпись «Казакин» во втором столбце match-задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-9006 (реальный урок 6, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-poyas-narjadnyy",
+      "path": "assets/illustrations/propis/poyas-narjadnyy.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\пояс.jpg) — фотография нарядного пояса с серебряными накладками (осетинский костюм), заменяет текстовую подпись «Нарядный пояс» во втором столбце match-задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-9006 (реальный урок 6, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-odezhda-olenyi-shkury",
+      "path": "assets/illustrations/propis/odezhda-olenyi-shkury.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-10 (C:\\Users\\mgoup\\Downloads\\одежда из оленьих шкур.jpg) — фотография северной верхней одежды из оленьих шкур (коряки), заменяет текстовую подпись «Одежда из оленьих шкур» во втором столбце match-задания.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-9006 (реальный урок 6, задание 1)"
+      ],
+      "registered_at": "2026-09-10T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-eagle-bird-icon",
+      "path": "assets/illustrations/propis/eagle-outline.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-09 (C:\\Users\\mgoup\\Downloads\\Орел.jpg) — чёрно-белый контурный рисунок орла, заменяет текстовую подпись «Орёл» в circle-choose задании (какая птица изображена на гербе).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0003 (урок 3, задание 3)"
+      ],
+      "registered_at": "2026-09-09T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-sparrow-bird-icon",
+      "path": "assets/illustrations/propis/sparrow-outline.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-09 (C:\\Users\\mgoup\\Downloads\\Воробей.jpg) — чёрно-белый контурный рисунок воробья, заменяет текстовую подпись «Воробей» в circle-choose задании (какая птица изображена на гербе).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0003 (урок 3, задание 3)"
+      ],
+      "registered_at": "2026-09-09T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-owl-bird-icon",
+      "path": "assets/illustrations/propis/owl-outline.jpg",
+      "type": "worksheet-illustration",
+      "format": "jpg",
+      "source": "Пользователь Aschool предоставил 2026-09-09 (C:\\Users\\mgoup\\Downloads\\Сова.jpg) — чёрно-белый контурный рисунок совы, заменяет текстовую подпись «Сова» в circle-choose задании (какая птица изображена на гербе). Не путать с существующим asset_id 'propis-owl' (другая иллюстрация, другой урок/задание — trace-and-color-picture).",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0003 (урок 3, задание 3)"
+      ],
+      "registered_at": "2026-09-09T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-word-mylo",
+      "path": "assets/illustrations/propis/word-mylo.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-08 (папка-поставка урока 18, файл «мыло.jpg») — цветная предметная иллюстрация «мыло» для задания «сколько картинок начинается на звук [М]». До этой правки картинок на листе НЕ БЫЛО: они показывались только в видео, и лист в отрыве от записи был нерешаемым. Исходный .jpg сохранён рядом как оригинал; рендер использует .png — все четыре файла приведены к общему холсту 600x600 (предмет по центру, одинаковые поля), иначе в одинаковом боксе они выглядели картинками разного размера. Префикс word- намеренный: ключ 'house' уже занят КОНТУРНЫМ рисунком прописи, это другая картинка того же слова.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0006 (урок 18, лист 18.1, задание 3)"
+      ],
+      "registered_at": "2026-10-08T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-word-mysh",
+      "path": "assets/illustrations/propis/word-mysh.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-08 (папка-поставка урока 18, файл «мышь.jpg») — цветная предметная иллюстрация «мышь» для задания «сколько картинок начинается на звук [М]». До этой правки картинок на листе НЕ БЫЛО: они показывались только в видео, и лист в отрыве от записи был нерешаемым. Исходный .jpg сохранён рядом как оригинал; рендер использует .png — все четыре файла приведены к общему холсту 600x600 (предмет по центру, одинаковые поля), иначе в одинаковом боксе они выглядели картинками разного размера. Префикс word- намеренный: ключ 'house' уже занят КОНТУРНЫМ рисунком прописи, это другая картинка того же слова.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0006 (урок 18, лист 18.1, задание 3)"
+      ],
+      "registered_at": "2026-10-08T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-word-dom",
+      "path": "assets/illustrations/propis/word-dom.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-08 (папка-поставка урока 18, файл «дом.jpg») — цветная предметная иллюстрация «дом» для задания «сколько картинок начинается на звук [М]». До этой правки картинок на листе НЕ БЫЛО: они показывались только в видео, и лист в отрыве от записи был нерешаемым. Исходный .jpg сохранён рядом как оригинал; рендер использует .png — все четыре файла приведены к общему холсту 600x600 (предмет по центру, одинаковые поля), иначе в одинаковом боксе они выглядели картинками разного размера. Префикс word- намеренный: ключ 'house' уже занят КОНТУРНЫМ рисунком прописи, это другая картинка того же слова.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0006 (урок 18, лист 18.1, задание 3)"
+      ],
+      "registered_at": "2026-10-08T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-word-most",
+      "path": "assets/illustrations/propis/word-most.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-08 (папка-поставка урока 18, файл «мост.jpg») — цветная предметная иллюстрация «мост» для задания «сколько картинок начинается на звук [М]». До этой правки картинок на листе НЕ БЫЛО: они показывались только в видео, и лист в отрыве от записи был нерешаемым. Исходный .jpg сохранён рядом как оригинал; рендер использует .png — все четыре файла приведены к общему холсту 600x600 (предмет по центру, одинаковые поля), иначе в одинаковом боксе они выглядели картинками разного размера. Префикс word- намеренный: ключ 'house' уже занят КОНТУРНЫМ рисунком прописи, это другая картинка того же слова.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0006 (урок 18, лист 18.1, задание 3)"
+      ],
+      "registered_at": "2026-10-08T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-item-shishka",
+      "path": "assets/illustrations/propis/item-shishka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-18 (файл cute-brown-pine-cone-hand-drawn-trendy-flat-style-isolated_1103493-3176.avif) — рисованная шишка для ИНЛАЙН-замены эмодзи в items заданий. Эмодзи шишки в Unicode нет, и до этой правки в подписи «Шишка» стояло 🌲 (ёлка): картинка показывала не предмет, а дерево, а на листе 19 ещё и подсказывала ответ «Ель» в задании «соедини находку и дерево». Исходный .avif приведён к квадрату 512x512 с альфа-прозрачностью и одинаковыми полями через scripts/normalize-item-image.mjs — иначе в одном ряду с эмодзи картинка выглядела бы другого размера. Выводится шорткодом :shishka: (ITEM_ICON_IMG в templates/html/worksheet-template.html), высота 1em = размер соседних эмодзи.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "okruzhajuschij-mir-g1-l-0012 (урок 19, лист 19, задания 1 и 2)",
+        "okruzhajuschij-mir-g1-l-9020 (урок 20, лист 20, задание 2)"
+      ],
+      "registered_at": "2026-10-18T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-item-yod",
+      "path": "assets/illustrations/propis/item-yod.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-28 (файл йод.jpg) — рисованный предмет для ИНЛАЙН-замены эмодзи в items заданий. Узнаваемого эмодзи для слова «йод» в Unicode нет: пробный значок 🧴 читался как бутылочка с кремом, а не как лекарство. Исходник приведён к квадрату 512x512 с альфа-прозрачностью и одинаковыми полями через scripts/normalize-item-image.mjs — иначе в одном ряду с эмодзи картинка выглядела бы другого размера. Выводится шорткодом :yod: (ITEM_ICON_IMG в templates/html/worksheet-template.html), высота 1em = размер соседних эмодзи.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0018 (урок 35, лист 35.1, задание 2)"
+      ],
+      "registered_at": "2026-10-28T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "worksheet-item-yama",
+      "path": "assets/illustrations/propis/item-yama.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "Пользователь Aschool предоставил 2026-10-28 (файл яма.jpg) — рисованный предмет для ИНЛАЙН-замены эмодзи в items заданий. Узнаваемого эмодзи для слова «яма» в Unicode нет: пробный значок 🕳️ читался как тёмное пятно без признака выкопанной ямы. Исходник приведён к квадрату 512x512 с альфа-прозрачностью и одинаковыми полями через scripts/normalize-item-image.mjs — иначе в одном ряду с эмодзи картинка выглядела бы другого размера. Выводится шорткодом :yama: (ITEM_ICON_IMG в templates/html/worksheet-template.html), высота 1em = размер соседних эмодзи.",
+      "license_status": "USER_APPROVED",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0018 (урок 35, лист 35.1, задание 2)"
+      ],
+      "registered_at": "2026-10-28T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)"
+    },
+    {
+      "asset_id": "propis-o-2-stroki",
+      "path": "assets/illustrations/propis/propis-o-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 35 документа (печатная с. 34), задание 3 «Допиши букву о», первые две строки. Кроп 10,22,192,21 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 35 --crop 10,22,192,21 --dpi 600 --out assets/illustrations/propis/propis-o-2-stroki.png",
+      "real_size_mm": "181.7x14.2",
+      "css_size_mm": "205.1x16.0",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "— (снята с листа 61.1 2026-11-23: линейка 4.2 мм не совпадала с 8-мм строками «а», заменена на propis-o-oval-8mm/-2)"
+      ],
+      "registered_at": "2026-11-22T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "СТАНДАРТНАЯ косая линейка: рабочая строка 4.23 мм в оригинале. На нашем листе полоса масштабируется по ширине блока (188.3 CSS мм против нужных 205.1), то есть печатается в 91.8 % — рабочая строка выходит 3.88 мм. СНЯТА С ЛИСТА 2026-11-23 по решению пользователя; файл оставлен как готовая вырезка на случай листа, целиком собранного на стандартной 4.2-мм линейке."
+    },
+    {
+      "asset_id": "propis-a-3-stroki",
+      "path": "assets/illustrations/propis/propis-a-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 2 документа (печатная с. 1), задание 1 «Допиши недостающие элементы буквы а», первые три строки. Кроп 10,124,192,46 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 220 — иначе серая плашка пособия остаётся видимой). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 2 --crop 10,124,192,46 --dpi 600 --threshold 220 --out assets/illustrations/propis/propis-a-3-stroki.png",
+      "real_size_mm": "182.8x42.2",
+      "css_size_mm": "206.3x47.6",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9061 (урок 61, лист 61.1, ВАРИАНТ worksheet-propis.html, задание 1)"
+      ],
+      "registered_at": "2026-11-22T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "УВЕЛИЧЕННАЯ тренировочная линейка пособия: рабочая строка ~8.0 мм в оригинале. На нашем листе печатается в 91.8 % — рабочая строка выходит 7.3-7.6 мм."
+    },
+    {
+      "asset_id": "propis-o-oval-8mm",
+      "path": "assets/illustrations/propis/propis-o-oval-8mm.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 11 документа, блок «Подготовительные упражнения», задание 1 «Пропиши элементы на скорость», строка овалов. Кроп 10,35.5,192,10.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 11 --crop 10,35.5,192,10.5 --dpi 600 --out assets/illustrations/propis/propis-o-oval-8mm.png",
+      "real_size_mm": "182.1x8.7",
+      "css_size_mm": "205.5x9.8",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9061 (урок 61, лист 61.1, ВАРИАНТ worksheet-propis.html, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "УВЕЛИЧЕННАЯ тренировочная линейка: рабочая строка 8.0 мм в оригинале — та же, что у propis-a-3-stroki, ради однородности задания. Заменила propis-o-2-stroki (4.2 мм) по решению пользователя 2026-11-23."
+    },
+    {
+      "asset_id": "propis-o-oval-8mm-2",
+      "path": "assets/illustrations/propis/propis-o-oval-8mm-2.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 13 документа, блок «Подготовительные упражнения», задание 1 «Пропиши элементы на скорость», строка овалов. Кроп 10,33.8,192,12 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 13 --crop 10,33.8,192,12 --dpi 600 --out assets/illustrations/propis/propis-o-oval-8mm-2.png",
+      "real_size_mm": "182.2x9.0",
+      "css_size_mm": "205.6x10.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9061 (урок 61, лист 61.1, ВАРИАНТ worksheet-propis.html, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Вторая такая же строка овалов (страница буквы «ю»), чтобы у ребёнка было две строки практики, как в прежней вырезке из части 1. Линейка 8.0 мм."
+    },
+    {
+      "asset_id": "propis-u-2-stroki",
+      "path": "assets/illustrations/propis/propis-u-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 25 документа, задание ③ «Допиши элемент «Петля»», первые две строки. Кроп 10,100.6,192,24 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 25 --crop 10,100.6,192,24 --dpi 600 --out assets/illustrations/propis/propis-u-2-stroki.png",
+      "real_size_mm": "182.3x21.6",
+      "css_size_mm": "205.8x24.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9061 (урок 61, лист 61.1, ВАРИАНТ worksheet-propis.html, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "СТАНДАРТНАЯ линейка части 1: рабочая строка 3.98 мм. Высота кропа 24 мм, а не 20.4: при 20.4 у второй строки обрезалась нижняя петля «у» (найдено пользователем на готовом листе 2026-11-23) — петля ныряет под нижнюю линию почти на 4 мм, и трим по чернилам её не спасает, если она не попала в кроп. Нижняя граница 124.6 мм не доходит до верхней линии третьей строки (126.8 мм)."
+    },
+    {
+      "asset_id": "propis-y-3-stroki",
+      "path": "assets/illustrations/propis/propis-y-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 43 документа, задание ③ «Впиши букву «ы» между тремя наклонными линиями», три строки. Кроп 10,187.6,192,28.9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 43 --crop 10,187.6,192,28.9 --dpi 600 --out assets/illustrations/propis/propis-y-3-stroki.png",
+      "real_size_mm": "180.7x27.7",
+      "css_size_mm": "203.9x31.3",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "— (снята с листа 61.1 2026-11-23: в строках задания ③ нет пунктирных подсказок, ребёнок видел пустую разлиновку)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "СТАНДАРТНАЯ линейка части 1: рабочая строка 3.94–4.06 мм в оригинале, на листе ~3.67 мм. Полоса на 1.3 мм уже строки «у» (180.7 против 182.0) — при вписывании в ширину блока её строка выходит на 0.7 % крупнее, глазом неразличимо. СНЯТА С ЛИСТА 2026-11-23: пользователь указал, что внутри строки буква должна быть прописана пунктиром, а задание ③ с. 43 даёт только наклонные-ориентиры и образцы по краям. Заменена на propis-y-2-stroki-punktir + propis-y-stroka-kletka."
+    },
+    {
+      "asset_id": "propis-y-2-stroki-punktir",
+      "path": "assets/illustrations/propis/propis-y-2-stroki-punktir.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 44 документа, «Лист тренировок» буквы «ы», вторая и третья строки блока «Прописывай буквы «ы»». Кроп 10,62.6,192,17.4 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 44 --crop 10,62.6,192,17.4 --dpi 600 --out assets/illustrations/propis/propis-y-2-stroki-punktir.png",
+      "real_size_mm": "180.7x16.6",
+      "css_size_mm": "203.9x18.7",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9061 (урок 61, лист 61.1, ВАРИАНТ worksheet-propis.html, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Буква прописана пунктиром ЧЕРЕЗ ВСЮ строку: во второй строке — бледные «ы» целиком, в третьей — «ь» с точкой, крючок ребёнок дописывает. Линейка 4.03 и 3.93 мм. ПЕРВУЮ строку того же блока не берём: она на увеличенной линейке 8 мм и рядом с остальными выглядела бы разнобоем."
+    },
+    {
+      "asset_id": "propis-y-stroka-kletka",
+      "path": "assets/illustrations/propis/propis-y-stroka-kletka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 43 документа, задание ② «Впиши букву «ы» в клетку», единственная строка. Кроп 10,169.4,192,5.8 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 43 --crop 10,169.4,192,5.8 --dpi 600 --out assets/illustrations/propis/propis-y-stroka-kletka.png",
+      "real_size_mm": "180.7x4.9",
+      "css_size_mm": "203.9x5.5",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9061 (урок 61, лист 61.1, ВАРИАНТ worksheet-propis.html, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Третья строка «ы» задания: «ь» с точкой через всю строку, линейка 4.03 мм. Взята с самой с. 43, названной пользователем, — это единственная её строка с подсказками через всю длину."
+    },
+    {
+      "asset_id": "propis-caps-i-1-stroka",
+      "path": "assets/illustrations/propis/propis-caps-i-1-stroka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 1 документа, задание ② «Пропиши букву И», первая строка. Кроп 10,253.4,192,10.2 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 1 --crop 10,253.4,192,10.2 --dpi 600 --out assets/illustrations/propis/propis-caps-i-1-stroka.png",
+      "real_size_mm": "180.3x8.4",
+      "css_size_mm": "203.5x9.5",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Разлиновка пособия заглавных: рабочая строка ~4 мм ПЛЮС дополнительная рабочая строка сверху (ещё ~4 мм) — именно она показывает высоту заглавной. Поэтому наш пунктир cap_guide на таких строках не нужен."
+    },
+    {
+      "asset_id": "propis-caps-u-1-stroka",
+      "path": "assets/illustrations/propis/propis-caps-u-1-stroka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 5 документа, задание ② «Допиши недостающие элементы буквы У», первая строка. Кроп 10,141.7,192,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 5 --crop 10,141.7,192,9 --dpi 600 --out assets/illustrations/propis/propis-caps-u-1-stroka.png",
+      "real_size_mm": "180.8x8.3",
+      "css_size_mm": "204.1x9.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Первая попытка кропа (y=145.4) промахнулась на половину строки: первая линия блока стоит на 142.15, а не на 146.13 — окно замера начиналось ниже неё. Мерить положение линий надо с запасом ВЫШЕ предполагаемой строки."
+    },
+    {
+      "asset_id": "propis-caps-a-2-stroki",
+      "path": "assets/illustrations/propis/propis-caps-a-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 14 документа, задание ① «Допиши букву А» (способ 1), первые две строки. Кроп 10,133.62,192,21.7 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 14 --crop 10,133.62,192,21.7 --dpi 600 --out assets/illustrations/propis/propis-caps-a-2-stroki.png",
+      "real_size_mm": "180.3x20.5",
+      "css_size_mm": "203.5x23.1",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Кроп начинается на 133.62, а не на 133.0: при 133.0 в картинку попадал нижний край кружка «①» с номером задания. Способ 1 — тот, где «А» ведётся снизу: крючок → диагональная наклонная вверх → двойная наклонная вниз → боковая петля в средней трети. По этому же описанию построен наш SVG-глиф letter-a-upper-loop-tall-dot."
+    },
+    {
+      "asset_id": "propis-caps-o-snizu-1-stroka",
+      "path": "assets/illustrations/propis/propis-caps-o-snizu-1-stroka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 18 документа, задание ① «Напиши букву о, начиная снизу», первая строка. Кроп 10,229.4,192,10.2 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность (порог 235). Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 18 --crop 10,229.4,192,10.2 --dpi 600 --out assets/illustrations/propis/propis-caps-o-snizu-1-stroka.png",
+      "real_size_mm": "180.3x8.4",
+      "css_size_mm": "203.5x9.5",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Взята намеренно строка ВТОРОГО способа (письмо снизу) — пользователь назвал её прямо: «страница 18, 1 строку, где Заглавная О пишется начиная снизу». На с. 18 рядом напечатаны обе речевые формулы — «сверху» и «снизу»."
+    },
+    {
+      "asset_id": "propis-caps-i-pustaya",
+      "path": "assets/illustrations/propis/propis-caps-i-pustaya.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 2 документа, задание ① «Пропиши букву И между наклонными», четвёртая строка (первая из трёх БЕЗ наклонных). Кроп 10,68.4,172,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 2 --crop 10,68.4,172,9 --dpi 600 --out assets/illustrations/propis/propis-caps-i-pustaya.png",
+      "real_size_mm": "162.4x8.3",
+      "css_size_mm": "183.3x9.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Строка «образец слева + пустая строка». Ширина кропа 172 мм, а не 192: правый образец в конце строки срезан — пользователь просил оставить только первое написание буквы. На листе полоса растягивается на всю ширину блока, поэтому разлиновка выходит примерно на 5 % крупнее, чем у полос задания 1 (кроп 192 мм); глазом неразличимо."
+    },
+    {
+      "asset_id": "propis-caps-u-pustaya",
+      "path": "assets/illustrations/propis/propis-caps-u-pustaya.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 5 документа, задание ③ «Пропиши букву У между наклонными», первая строка без наклонных. Кроп 10,241.2,172,9.1 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 5 --crop 10,241.2,172,9.1 --dpi 600 --out assets/illustrations/propis/propis-caps-u-pustaya.png",
+      "real_size_mm": "162.3x8.4",
+      "css_size_mm": "183.2x9.5",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Строка «образец слева + пустая строка», правый образец срезан кропом."
+    },
+    {
+      "asset_id": "propis-caps-a-pustaya",
+      "path": "assets/illustrations/propis/propis-caps-a-pustaya.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 14 документа, задание ② «Пропиши букву А между наклонными», вторая строка снизу-вверх блока без наклонных. Кроп 10,242.3,172,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 14 --crop 10,242.3,172,9 --dpi 600 --out assets/illustrations/propis/propis-caps-a-pustaya.png",
+      "real_size_mm": "162.4x8.3",
+      "css_size_mm": "183.3x9.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Строка «образец слева + пустая строка». Первая попытка кропа (y=238.1) взяла низ предыдущей строки и верх нужной: блоки на этой странице идут с шагом ~12 мм, и граница блока не там, где кажется по превью."
+    },
+    {
+      "asset_id": "propis-caps-o-pustaya",
+      "path": "assets/illustrations/propis/propis-caps-o-pustaya.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 18 документа, задание ① «Напиши букву о, начиная снизу», третья строка. Кроп 10,254.4,172,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 18 --crop 10,254.4,172,9 --dpi 600 --out assets/illustrations/propis/propis-caps-o-pustaya.png",
+      "real_size_mm": "162.4x8.3",
+      "css_size_mm": "183.3x9.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9062 (урок 62, лист 62.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Единственная доступная строка «образец + пустая» для заглавной О, и она С НАКЛОННЫМИ: плоских строк без наклонных у этой буквы в пособии нет. В задании 2 листа 62.1 поэтому четыре строки без наклонных и одна с ними."
+    },
+    {
+      "asset_id": "propis-a-stroki-3-4",
+      "path": "assets/illustrations/propis/propis-a-stroki-3-4.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 2 документа, задание ① «Допиши недостающие элементы буквы а», строки 3 и 4 сверху. Кроп 10,156.9,192,25 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 2 --crop 10,156.9,192,25 --dpi 600 --out assets/illustrations/propis/propis-a-stroki-3-4.png",
+      "real_size_mm": "184.1x25.0",
+      "css_size_mm": "207.8x28.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0034 (урок 63, лист 63.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Линейка 8 мм. Строки на этой странице идут НЕ подряд: 125.3–133.3, 141.6–149.6, 157.4–165.3, 173.3–181.3 — между ними промежуток ~8 мм, поэтому «две строки» нельзя брать одним окном в 17 мм. Строка 3 (бледные овалы, ребёнок дописывает крючок) уже использована в ВАРИАНТЕ листа 61.1 в составе propis-a-3-stroki — пересечение материала между уроками 61 и 63."
+    },
+    {
+      "asset_id": "propis-i-povoroty-2-stroki",
+      "path": "assets/illustrations/propis/propis-i-povoroty-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 7 документа, задание ② «Пропиши самостоятельно повороты в букве и», две строки. Кроп 10,77.6,192,23.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 7 --crop 10,77.6,192,23.5 --dpi 600 --out assets/illustrations/propis/propis-i-povoroty-2-stroki.png",
+      "real_size_mm": "182.1x23.5",
+      "css_size_mm": "205.5x26.5",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0034 (урок 63, лист 63.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Страница «Пишем строчную и КРУПНЫМ ШРИФТОМ», поэтому линейка здесь 8 мм, а не стандартные 4 мм части 1. Это единственное место части 1 с увеличенной строкой, найденное на 2026-11-23."
+    },
+    {
+      "asset_id": "propis-y-2-stroki-obrazec",
+      "path": "assets/illustrations/propis/propis-y-2-stroki-obrazec.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 44 документа, «Лист тренировок» буквы «ы», строки 4 и 5 (образцы по краям, середина пустая). Кроп 10,84.3,192,15.6 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 44 --crop 10,84.3,192,15.6 --dpi 600 --out assets/illustrations/propis/propis-y-2-stroki-obrazec.png",
+      "real_size_mm": "180.7x15.6",
+      "css_size_mm": "204.0x17.6",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0034 (урок 63, лист 63.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Линейка 4 мм — других строк «ы» в пособии нет (8-мм строка есть ровно одна, первая на той же с. 44, и она с заготовками). Поэтому на листе 63.1 строки «ы» вдвое ниже строк «а» и «и». Строки 2-3 той же страницы заняты ВАРИАНТОМ листа 61.1 (propis-y-2-stroki-punktir) — здесь взяты следующие, повтора нет."
+    },
+    {
+      "asset_id": "propis-a-stroka-pustaya",
+      "path": "assets/illustrations/propis/propis-a-stroka-pustaya.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 3 документа, «Лист тренировок» буквы «а», четвёртая строка («а» в начале и в конце, середина пустая). Кроп 10,118.4,163,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 3 --crop 10,118.4,163,9 --dpi 600 --out assets/illustrations/propis/propis-a-stroka-pustaya.png",
+      "real_size_mm": "153.4x9.0",
+      "css_size_mm": "173.1x10.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0034 (урок 63, лист 63.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Единственная строка «образец + пустая» для «а» на увеличенной линейке 8 мм: ниже на той же странице линейка падает до 4 мм, а в задании ② с. 2 она тоже 4 мм. Верхняя линия строки стоит на 118.9 — при измерении окном от 120 она не видна, и кроп уезжает на полстроки (поймано на первом заходе). ПЕРЕРЕЗАНА 2026-11-23: ширина 163 мм вместо 192 — правый образец в конце строки срезан по запросу пользователя («в конце строк ничего нет»). При 170 мм от него оставался видимый хвост."
+    },
+    {
+      "asset_id": "propis-i-2-stroki-pustye",
+      "path": "assets/illustrations/propis/propis-i-2-stroki-pustye.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 7 документа, задание ③ «Впиши и между наклонными», обе строки. Кроп 10,227.7,170,24.2 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 7 --crop 10,227.7,170,24.2 --dpi 600 --out assets/illustrations/propis/propis-i-2-stroki-pustye.png",
+      "real_size_mm": "161.1x24.2",
+      "css_size_mm": "181.8x27.3",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0034 (урок 63, лист 63.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Линейка 8 мм (страница «крупным шрифтом»). В первой строке по верхней линии идут точки-ориентиры ритма из пособия — это не заготовки букв, а разметка расстояния; вторая строка чистая. ЗАМЕНЕНЫ СТРОКИ 2026-11-23: вместо задания ③ (по верхней линии идут точки-ориентиры ритма, строка не пустая) взято задание ⑤ — обе строки чистые; правый образец срезан шириной кропа."
+    },
+    {
+      "asset_id": "propis-y-2-stroki-pustye",
+      "path": "assets/illustrations/propis/propis-y-2-stroki-pustye.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 44 документа, «Лист тренировок» буквы «ы», строки 6 и 7. Кроп 10,105.5,170,15.3 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 44 --crop 10,105.5,170,15.3 --dpi 600 --out assets/illustrations/propis/propis-y-2-stroki-pustye.png",
+      "real_size_mm": "160.6x15.3",
+      "css_size_mm": "181.3x17.3",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0034 (урок 63, лист 63.1, задание 2)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Линейка 4 мм. Строки 4-5 той же страницы заняты заданием 1 этого же листа, строки 2-3 — вариантом листа 61.1; повтора материала нет. ПЕРЕРЕЗАНА 2026-11-23: правый образец в конце строк срезан шириной кропа."
+    },
+    {
+      "asset_id": "propis-n-obvodka",
+      "path": "assets/illustrations/propis/propis-n-obvodka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 12 файла (печатная «- 11 -»), задание ① «Обведи букву н по линиям, применяя речевую формулу», единственная строка. Кроп 10,142.7,192,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 12 --crop 10,142.7,192,9 --dpi 600 --out assets/illustrations/propis/propis-n-obvodka.png",
+      "real_size_mm": "182.1x9.0",
+      "css_size_mm": "205.5x10.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0037 (урок 65, лист 65.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Линейка 8 мм (страница «крупным шрифтом»). На листе 65.1 строка вставлена ДВАЖДЫ по запросу пользователя."
+    },
+    {
+      "asset_id": "propis-n-mostik",
+      "path": "assets/illustrations/propis/propis-n-mostik.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 12 файла (печатная «- 11 -»), задание ② «Пропиши элементы Мостик и Поворот в букве н», единственная строка. Кроп 10,165.1,192,9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 12 --crop 10,165.1,192,9 --dpi 600 --out assets/illustrations/propis/propis-n-mostik.png",
+      "real_size_mm": "182.1x9.0",
+      "css_size_mm": "205.5x10.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0037 (урок 65, лист 65.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Линейка 8 мм. На листе 65.1 вставлена дважды."
+    },
+    {
+      "asset_id": "propis-n-uzkaya-4-stroki",
+      "path": "assets/illustrations/propis/propis-n-uzkaya-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 13 файла (печатная «- 12 -»), задание ④ «Впиши букву н между тремя наклонными линиями», все четыре строки. Кроп 10,94.7,192,31.2 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 13 --crop 10,94.7,192,31.2 --dpi 600 --out assets/illustrations/propis/propis-n-uzkaya-4-stroki.png",
+      "real_size_mm": "182.3x31.2",
+      "css_size_mm": "205.8x35.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0037 (урок 65, лист 65.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Страница «Пишем строчную букву н в УЗКОЙ строке» — линейка 4 мм. Разница с предыдущими строками (8 мм) здесь содержательная: пособие ведёт ребёнка от крупной строки к узкой."
+    },
+    {
+      "asset_id": "propis-caps-n-5-strok",
+      "path": "assets/illustrations/propis/propis-caps-n-5-strok.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 30 документа (печатная «- 30 -», «Пишем заглавную букву Н»), задание ① «Допиши недостающие элементы в букве Н», все пять строк. Кроп 10,139.1,192,60.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 30 --crop 10,139.1,192,60.5 --dpi 600 --out assets/illustrations/propis/propis-caps-n-5-strok.png",
+      "real_size_mm": "180.4x60.0",
+      "css_size_mm": "203.6x67.7",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9066 (урок 66, лист 66.1, задание 1)"
+      ],
+      "registered_at": "2026-11-23T00:00:00.000Z",
+      "registered_by": "оркестратор (по прямому запросу пользователя)",
+      "notes": "Пять строк идут по нарастанию самостоятельности: в первой буква почти целая, в пятой остаются только опорные элементы. Разлиновка книги заглавных: рабочая строка + дополнительная сверху (она показывает высоту заглавной), поэтому наш пунктир cap_guide с этой вставкой не нужен. Файловый и печатный номер страницы здесь совпадают — 30."
+    },
+    {
+      "asset_id": "propis-n-trenirovka-3-stroki",
+      "path": "assets/illustrations/propis/propis-n-trenirovka-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 14 файла (печатная «- 13 -», «Лист тренировок» буквы «н»), блок «Прописывай буквы „н“», первые 3 строки. Кроп 10,85.5,192,41.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 14 --crop 10,85.5,192,41.5 --dpi 600 --out assets/illustrations/propis/propis-n-trenirovka-3-stroki.png",
+      "real_size_mm": "181.6x40.1",
+      "css_size_mm": "205.0x45.3",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0038 (урок 67, лист 67, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 8 мм. В каждой строке два готовых образца в начале, точки-ориентиры через всю строку и образец в конце — строка «пиши сам с опорой». Строки 1-3 блока; строки 4-6 того же блока остались свободными."
+    },
+    {
+      "asset_id": "propis-n-uzkie-4-stroki",
+      "path": "assets/illustrations/propis/propis-n-uzkie-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, та же с. 14 файла, узкие строки блока «Прописывай буквы „н“» (линейка 4 мм), 4 строки подряд. Кроп 10,194,192,39 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 14 --crop 10,194,192,39 --dpi 600 --out assets/illustrations/propis/propis-n-uzkie-4-stroki.png",
+      "real_size_mm": "181.3x38.3",
+      "css_size_mm": "204.6x43.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (урок 68, лист 68, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 4 мм. ПЕРВАЯ узкая строка страницы («на скорость») в кроп намеренно НЕ попала: она напечатана буквами целиком через всю строку, ребёнку там нечего писать. Кроп начинается со следующей строки — в ней два образца в начале и образец в конце."
+    },
+    {
+      "asset_id": "propis-n-soedinenie-5-strok",
+      "path": "assets/illustrations/propis/propis-n-soedinenie-5-strok.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 16 файла (печатная «- 15 -», «Учимся писать верхнее соединение с буквой „н“»), первые 5 строк. Кроп 10,69.7,192,52.3 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 16 --crop 10,69.7,192,52.3 --dpi 600 --out assets/illustrations/propis/propis-n-soedinenie-5-strok.png",
+      "real_size_mm": "181.5x51.7",
+      "css_size_mm": "204.9x58.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0038 (урок 67, лист 67, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 4 мм, одинаковая во всех пяти строках. Строки 1-3 — слог «ин», строки 4-5 — слог «ни»: в начале каждой строки три бледных слога-образца, дальше строка пустая. Первые слоги корпуса: до буквы «н» согласных в проекте не было, писать слоги было не из чего."
+    },
+    {
+      "asset_id": "propis-caps-n-naklonnye-4-stroki",
+      "path": "assets/illustrations/propis/propis-caps-n-naklonnye-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 30 документа («Пишем заглавную букву Н»), задание ② «Пропиши букву „Н“ между наклонными», первые 4 строки из пяти. Кроп 10,216.5,192,49.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 30 --crop 10,216.5,192,49.5 --dpi 600 --out assets/illustrations/propis/propis-caps-n-naklonnye-4-stroki.png",
+      "real_size_mm": "180.4x46.9",
+      "css_size_mm": "203.6x52.9",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (урок 68, лист 68, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Разлиновка книги заглавных: рабочая строка + дополнительная сверху, пунктир cap_guide не нужен. Строка самостоятельного письма: образец слева и справа, середина пустая, только наклонные-ориентиры. Задание ① той же страницы занято уроком 66 — это ДРУГОЙ блок той же страницы."
+    },
+    {
+      "asset_id": "propis-s-polukrug-2-stroki",
+      "path": "assets/illustrations/propis/propis-s-polukrug-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 30 файла (печатная «- 29 -», «Пишем строчную букву „с“»), задание ① «Допиши верхний и нижний „Полукруг“ в букве „с“», обе строки. Кроп 10,137,192,26.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 30 --crop 10,137,192,26.5 --dpi 600 --out assets/illustrations/propis/propis-s-polukrug-2-stroki.png",
+      "real_size_mm": "180.8x23.8",
+      "css_size_mm": "204.1x26.9",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0050 (урок 69, лист 69, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 8 мм. В начале строки целый образец и образец с недостающим полукругом, дальше точки начала. Первая строка буквы «с» в корпусе."
+    },
+    {
+      "asset_id": "propis-s-naklonnye-2-stroki",
+      "path": "assets/illustrations/propis/propis-s-naklonnye-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, та же с. 30 файла, задание ② «Пропиши букву „с“ между наклонными линиями», первые 2 строки (крупная линейка). Кроп 10,175.6,192,25.2 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 30 --crop 10,175.6,192,25.2 --dpi 600 --out assets/illustrations/propis/propis-s-naklonnye-2-stroki.png",
+      "real_size_mm": "180.8x23",
+      "css_size_mm": "204.1x26.0",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0050 (урок 69, лист 69, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 8 мм — та же, что у задания ①, поэтому обе вставки стоят в ОДНОМ задании листа без разнобоя. Образец в начале строки, дальше точки начала и наклонные-ориентиры."
+    },
+    {
+      "asset_id": "propis-s-uzkie-3-stroki",
+      "path": "assets/illustrations/propis/propis-s-uzkie-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, та же с. 30 файла, задание ② «Пропиши букву „с“ между наклонными линиями», 3 узкие строки (линейка 4 мм). Кроп 10,204.3,192,27.4 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 30 --crop 10,204.3,192,27.4 --dpi 600 --out assets/illustrations/propis/propis-s-uzkie-3-stroki.png",
+      "real_size_mm": "181.1x25.6",
+      "css_size_mm": "204.4x28.9",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0050 (урок 69, лист 69, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Продолжение задания ② на узкой линейке: пособие само ведёт от крупной строки к узкой. В листе стоит отдельным заданием, чтобы 8 мм и 4 мм не оказались рядом внутри одного задания."
+    },
+    {
+      "asset_id": "propis-s-samostoyatelno-4-stroki",
+      "path": "assets/illustrations/propis/propis-s-samostoyatelno-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, та же с. 30 файла, задание ③ «Пропиши букву „с“ самостоятельно», все 4 строки. Кроп 10,243.8,192,33.3 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 30 --crop 10,243.8,192,33.3 --dpi 600 --out assets/illustrations/propis/propis-s-samostoyatelno-4-stroki.png",
+      "real_size_mm": "180.7x31.2",
+      "css_size_mm": "204.0x35.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (урок 72, лист 72, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 4 мм. Образец только в начале строки, дальше пусто (во второй строке — точки начала). Строка «пиши сам» в терминах §5 каталога паттернов."
+    },
+    {
+      "asset_id": "propis-s-trenirovka-3-stroki",
+      "path": "assets/illustrations/propis/propis-s-trenirovka-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла (печатная «- 30 -», «Лист тренировок» буквы «с»), блок «Пропиши букву „с“», 3 крупные строки. Кроп 10,48.2,192,37.6 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,48.2,192,37.6 --dpi 600 --out assets/illustrations/propis/propis-s-trenirovka-3-stroki.png",
+      "real_size_mm": "180.8x35.4",
+      "css_size_mm": "204.1x40.0",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9071 (урок 71, лист 71, задание 1 — вставлена дважды)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 8 мм. Два образца в начале первых двух строк, один в третьей; дальше точки начала."
+    },
+    {
+      "asset_id": "propis-s-trenirovka-uzkie-4-stroki",
+      "path": "assets/illustrations/propis/propis-s-trenirovka-uzkie-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, та же с. 31 файла, тот же блок, 4 узкие строки (линейка 4 мм). Кроп 10,87.7,192,34.9 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,87.7,192,34.9 --dpi 600 --out assets/illustrations/propis/propis-s-trenirovka-uzkie-4-stroki.png",
+      "real_size_mm": "181.6x33.7",
+      "css_size_mm": "205.0x38.0",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 4 мм. Нижние строки того же блока остались свободными — их можно взять для будущих листов. НА ЛИСТАХ НЕ ИСПОЛЬЗУЕТСЯ (2026-11-24): строки этого блока разошлись между уроками 69 и 72 двумя отдельными полосами (-stroki-1-3 и -stroki-4-6)."
+    },
+    {
+      "asset_id": "propis-s-soedinenie-3-stroki",
+      "path": "assets/illustrations/propis/propis-s-soedinenie-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, та же с. 31 файла, блок «Пишем соединение с буквой „с“», строки «си», «ис», «сс». Кроп 10,225.2,192,22.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,225.2,192,22.5 --dpi 600 --out assets/illustrations/propis/propis-s-soedinenie-3-stroki.png",
+      "real_size_mm": "181.6x21.1",
+      "css_size_mm": "205.0x23.8",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9071 (урок 71, лист 71, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 4 мм, строки идут подряд без промежутка. Слоги напечатаны бледно через всю строку — это обводка, а не «пиши сам». Все буквы слогов изучены (с, и)."
+    },
+    {
+      "asset_id": "propis-s-slova-3-stroki",
+      "path": "assets/illustrations/propis/propis-s-slova-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, та же с. 31 файла, тот же блок, строки «сон», «сон», «усы». Кроп 10,248.9,192,25 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,248.9,192,25 --dpi 600 --out assets/illustrations/propis/propis-s-slova-3-stroki.png",
+      "real_size_mm": "180.8x24.3",
+      "css_size_mm": "204.1x27.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (урок 72, лист 72, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Линейка 4 мм. ПЕРВЫЕ СЛОВА, которые ребёнок пишет целиком. Две строки «сон» отличаются видом соединения (верхнее и нижнее) — так в пособии. Нижняя граница кропа опущена до 273.9 мм, чтобы в кадр попал выносной элемент «у» в слове «усы»."
+    },
+    {
+      "asset_id": "propis-caps-s-4-stroki",
+      "path": "assets/illustrations/propis/propis-caps-s-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 26 документа («Пишем заглавную букву С»), задание ① «Допиши недостающие элементы в букве „С“», все 4 строки. Кроп 10,126.7,192,49.1 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 26 --crop 10,126.7,192,49.1 --dpi 600 --out assets/illustrations/propis/propis-caps-s-4-stroki.png",
+      "real_size_mm": "181x46.4",
+      "css_size_mm": "204.3x52.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9070 (урок 70, лист 70, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Разлиновка книги заглавных (рабочая + дополнительная строка сверху), cap_guide не нужен. Опора убывает от строки к строке: в первой буква почти целая, в четвёртой остаётся крючок."
+    },
+    {
+      "asset_id": "propis-caps-s-naklonnye-3-stroki",
+      "path": "assets/illustrations/propis/propis-caps-s-naklonnye-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, та же с. 26 документа, задание ② «Пропиши букву „С“ между наклонными», первые 3 строки из семи. Кроп 10,191.6,192,36.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 26 --crop 10,191.6,192,36.5 --dpi 600 --out assets/illustrations/propis/propis-caps-s-naklonnye-3-stroki.png",
+      "real_size_mm": "181x33.7",
+      "css_size_mm": "204.3x38.0",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "notes": "Строка самостоятельного письма: образцы по краям, середина пустая. Оставшиеся 4 строки задания ② свободны. СНЯТА С ЛИСТА 70 (2026-11-24): заменена вырезкой всех семи строк блока (propis-caps-s-naklonnye-7-strok), потому что с тремя строками лист выходил недозаполненным. Файл оставлен как воспроизводимая вырезка."
+    },
+    {
+      "asset_id": "propis-n-trenirovka-stroki-4-5",
+      "path": "assets/illustrations/propis/propis-n-trenirovka-stroki-4-5.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 14 файла, блок «Прописывай буквы „н“», строки 4-5. Кроп 10,131.5,192,27.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 14 --crop 10,131.5,192,27.5 --dpi 600 --out assets/illustrations/propis/propis-n-trenirovka-stroki-4-5.png",
+      "real_size_mm": "181.3x27.5",
+      "css_size_mm": "204.6x31.0",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0038 (урок 67, лист 67, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Продолжение блока, начатого вырезкой propis-n-trenirovka-3-stroki. Вырезано отдельной полосой, потому что между строками 3 и 4 в пособии стоит промежуток — одним окном их не взять без лишнего белого поля. Линейка 8 мм, как и у первых трёх строк."
+    },
+    {
+      "asset_id": "propis-n-soedinenie-stroki-6-8",
+      "path": "assets/illustrations/propis/propis-n-soedinenie-stroki-6-8.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 16 файла, «Учимся писать верхнее соединение с буквой „н“», строки 6-8. Кроп 10,126.5,192,29.2 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 16 --crop 10,126.5,192,29.2 --dpi 600 --out assets/illustrations/propis/propis-n-soedinenie-stroki-6-8.png",
+      "real_size_mm": "181.5x28.9",
+      "css_size_mm": "204.9x32.6",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0038 (урок 67, лист 67, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Линейка 4 мм. Строка 6 — слог «ни», строки 7-8 — слог «ин» (проверено увеличением вырезки: на превью слоги неразличимы). Вместе с propis-n-soedinenie-5-strok закрывает весь блок страницы."
+    },
+    {
+      "asset_id": "propis-caps-n-naklonnye-stroka-5",
+      "path": "assets/illustrations/propis/propis-caps-n-naklonnye-stroka-5.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 30 документа, задание ② «Пропиши букву „Н“ между наклонными», пятая строка. Кроп 10,267.5,192,10.3 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 30 --crop 10,267.5,192,10.3 --dpi 600 --out assets/illustrations/propis/propis-caps-n-naklonnye-stroka-5.png",
+      "real_size_mm": "180.4x8.4",
+      "css_size_mm": "203.6x9.5",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (урок 68, лист 68, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Пятая строка блока взята отдельной полосой: при попытке захватить её вместе с первыми четырьмя в кадр попадал номер страницы «- 30 -». Высота окна подобрана так, чтобы нижняя линия строки вошла, а номер остался за кадром."
+    },
+    {
+      "asset_id": "propis-n-uzkie-stroki-5-7",
+      "path": "assets/illustrations/propis/propis-n-uzkie-stroki-5-7.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 14 файла, узкие строки блока «Прописывай буквы „н“», строки 5-7 вырезки (6-8 страницы). Кроп 10,226.5,192,29.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 14 --crop 10,226.5,192,29.5 --dpi 600 --out assets/illustrations/propis/propis-n-uzkie-stroki-5-7.png",
+      "real_size_mm": "181.6x28.5",
+      "css_size_mm": "205.0x32.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (урок 68, лист 68, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Линейка 4 мм. Продолжение propis-n-uzkie-4-stroki: вместе они дают семь узких строк подряд, не считая первой строки страницы («на скорость»), которая заполнена буквами целиком и в вырезки не входит."
+    },
+    {
+      "asset_id": "propis-s-trenirovka-uzkie-stroki-1-3",
+      "path": "assets/illustrations/propis/propis-s-trenirovka-uzkie-stroki-1-3.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла, «Лист тренировок» буквы с, узкие строки 1-3. Кроп 10,87.7,192,25.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,87.7,192,25.5 --dpi 600 --out assets/illustrations/propis/propis-s-trenirovka-uzkie-stroki-1-3.png",
+      "real_size_mm": "181.6x23.2",
+      "css_size_mm": "205.0x26.2",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0050 (урок 69, лист 69, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Линейка 4 мм. Первая половина узкого блока страницы; строки 4-6 того же блока — отдельная вырезка propis-s-trenirovka-uzkie-stroki-4-6."
+    },
+    {
+      "asset_id": "propis-s-trenirovka-uzkie-stroki-4-6",
+      "path": "assets/illustrations/propis/propis-s-trenirovka-uzkie-stroki-4-6.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла, «Лист тренировок» буквы с, узкие строки 4-6. Кроп 10,115.7,192,25.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,115.7,192,25.5 --dpi 600 --out assets/illustrations/propis/propis-s-trenirovka-uzkie-stroki-4-6.png",
+      "real_size_mm": "181.6x24.3",
+      "css_size_mm": "205.0x27.4",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (урок 72, лист 72, задание 1)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Линейка 4 мм. Вторая половина узкого блока страницы. В третьей строке точек начала нет — только образец слева."
+    },
+    {
+      "asset_id": "propis-caps-s-naklonnye-7-strok",
+      "path": "assets/illustrations/propis/propis-caps-s-naklonnye-7-strok.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 26 документа, задание ② «Пропиши букву „С“ между наклонными», все 7 строк. Кроп 10,191.6,192,87.1 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 26 --crop 10,191.6,192,87.1 --dpi 600 --out assets/illustrations/propis/propis-caps-s-naklonnye-7-strok.png",
+      "real_size_mm": "181x85.6",
+      "css_size_mm": "204.3x96.6",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9070 (урок 70, лист 70, задание 2)"
+      ],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Заменила раннюю вырезку propis-caps-s-naklonnye-3-stroki (первые 3 строки того же блока): лист 70 с тремя строками выходил недозаполненным. В пособии это один непрерывный ряд, делить его между уроками смысла нет."
+    },
+    {
+      "asset_id": "propis-s-slovo-sny",
+      "path": "assets/illustrations/propis/propis-s-slovo-sny.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 32 файла, блок «Пишем соединение с буквой „с“», строка «сны». Кроп 10,40.5,192,8.5 мм, 600 dpi, обрезка по содержимому, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 32 --crop 10,40.5,192,8.5 --dpi 600 --out assets/illustrations/propis/propis-s-slovo-sny.png",
+      "real_size_mm": "180.7x5.2",
+      "css_size_mm": "204.0x5.9",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [],
+      "registered_at": "2026-11-24T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 67-72», добор строк)",
+      "notes": "Единственная строка-слово страницы 32, все буквы которой изучены к уроку 72 (остальные — «сын», «нос», «насос» — заняты более ранними уроками корпуса, «сад» и «час» содержат неизученные буквы). На листах комплекта 67-72 НЕ использована: полоса высотой 5 мм рядом с 24-миллиметровым блоком читается как обрывок. Оставлена в реестре как готовая вырезка для будущих листов."
+    },
+    {
+      "asset_id": "propis-n-trenirovka-stroka-4",
+      "path": "assets/illustrations/propis/propis-n-trenirovka-stroka-4.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 14 файла. Кроп 10,131.5,192,13.8 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 14 --crop 10,131.5,192,13.8 --dpi 600 --out assets/illustrations/propis/propis-n-trenirovka-stroka-4.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0038 (реальный урок 67), задание 1"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Четвёртая строка блока «Прописывай буквы „н“» — одна, чтобы задание 1 листа 67 заканчивалось на четвёртой строке."
+    },
+    {
+      "asset_id": "propis-n-uzkaya-stroka-5",
+      "path": "assets/illustrations/propis/propis-n-uzkaya-stroka-5.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 14 файла. Кроп 10,226.5,192,9.8 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part1 --page 14 --crop 10,226.5,192,9.8 --dpi 600 --out assets/illustrations/propis/propis-n-uzkaya-stroka-5.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (реальный урок 68), задание 2"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Пятая узкая строка того же блока — одна, чтобы задание 2 листа 68 заканчивалось на пятой строке."
+    },
+    {
+      "asset_id": "propis-caps-n-naklonnye-3-stroki",
+      "path": "assets/illustrations/propis/propis-caps-n-naklonnye-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 30 файла. Кроп 10,216.5,192,37.2 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 30 --crop 10,216.5,192,37.2 --dpi 600 --out assets/illustrations/propis/propis-caps-n-naklonnye-3-stroki.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (реальный урок 68), задание 1"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Первые ТРИ строки задания ② «Пропиши букву „Н“ между наклонными» — только те, что идут с наклонными линиями; строки 4-5 пособия идут без них."
+    },
+    {
+      "asset_id": "propis-caps-n-naklonnaya-stroka",
+      "path": "assets/illustrations/propis/propis-caps-n-naklonnaya-stroka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 30 файла. Кроп 10,216.5,192,12.4 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 30 --crop 10,216.5,192,12.4 --dpi 600 --out assets/illustrations/propis/propis-caps-n-naklonnaya-stroka.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9068 (реальный урок 68), задание 1 (дважды)"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Одна строка того же задания, вставляется дважды вместо строк 4 и 5 пособия, чтобы разлиновка внутри задания была одинаковой."
+    },
+    {
+      "asset_id": "propis-s-trenirovka-uzkaya-stroka-1",
+      "path": "assets/illustrations/propis/propis-s-trenirovka-uzkaya-stroka-1.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла. Кроп 10,87.7,192,8.5 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,87.7,192,8.5 --dpi 600 --out assets/illustrations/propis/propis-s-trenirovka-uzkaya-stroka-1.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0050 (реальный урок 69), задание 2"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Первая узкая строка «Листа тренировок» буквы с — одна, чтобы задание 2 листа 69 заканчивалось на четвёртой строке."
+    },
+    {
+      "asset_id": "propis-caps-s-naklonnye-4-stroki",
+      "path": "assets/illustrations/propis/propis-caps-s-naklonnye-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 26 файла. Кроп 10,191.6,192,49.8 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs caps --page 26 --crop 10,191.6,192,49.8 --dpi 600 --out assets/illustrations/propis/propis-caps-s-naklonnye-4-stroki.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9070 (реальный урок 70), задание 2"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Первые ЧЕТЫРЕ строки задания ② «Пропиши букву „С“ между наклонными» (из семи)."
+    },
+    {
+      "asset_id": "propis-s-soedinenie-si",
+      "path": "assets/illustrations/propis/propis-s-soedinenie-si.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла. Кроп 10,225.2,192,7.5 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,225.2,192,7.5 --dpi 600 --out assets/illustrations/propis/propis-s-soedinenie-si.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9071 (реальный урок 71), задание 2 (дважды)"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Строка слога «си» блока «Пишем соединение с буквой „с“», вырезана отдельно."
+    },
+    {
+      "asset_id": "propis-s-soedinenie-is",
+      "path": "assets/illustrations/propis/propis-s-soedinenie-is.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла. Кроп 10,232.7,192,7.5 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,232.7,192,7.5 --dpi 600 --out assets/illustrations/propis/propis-s-soedinenie-is.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9071 (реальный урок 71), задание 2 (дважды)"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Строка слога «ис» того же блока, вырезана отдельно."
+    },
+    {
+      "asset_id": "propis-s-soedinenie-ss",
+      "path": "assets/illustrations/propis/propis-s-soedinenie-ss.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла. Кроп 10,240.2,192,7.5 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,240.2,192,7.5 --dpi 600 --out assets/illustrations/propis/propis-s-soedinenie-ss.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9071 (реальный урок 71), задание 2 (дважды)"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Строка слога «сс» того же блока, вырезана отдельно."
+    },
+    {
+      "asset_id": "propis-s-slovo-usy",
+      "path": "assets/illustrations/propis/propis-s-slovo-usy.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 31 файла. Кроп 10,265.6,192,8.4 мм, 600 dpi, белый фон в прозрачность. Вырезка воспроизводима: node scripts/extract-propis-element.mjs part2 --page 31 --crop 10,265.6,192,8.4 --dpi 600 --out assets/illustrations/propis/propis-s-slovo-usy.png",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (реальный урок 72), задание 2"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Строка слова «усы» блока «Пишем соединение с буквой „с“», вырезана отдельно."
+    },
+    {
+      "asset_id": "propis-n-soedinenie-6-strok-obvodka",
+      "path": "assets/illustrations/propis/propis-n-soedinenie-6-strok-obvodka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 1.pdf, с. 16 файла, «Учимся писать верхнее соединение с буквой „н“», строки 1-6 (кроп 10,69.7,192,62.8 мм, 600 dpi, без обрезки по содержимому, белый фон сохранён). ПОСЛЕ вырезки строки 1 и 4 достроены: один бледный образец слога (x 865-1215 px при 600 dpi) повторён вправо до конца строки. Сборка: scripts/extract-propis-element.mjs + повтор образца через Playwright-канвас (см. docs/production/PROPISI_INSERT_PATTERNS.md, паттерн «достройка бледных образцов»).",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0038 (реальный урок 67), задание 2"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Нужна там, где ребёнок должен ОБВОДИТЬ слог всю строку: в пособии бледные образцы стоят только в начале строки. Повторяется именно образец пособия — почерк и линейка остаются книжными, своих букв не рисовали."
+    },
+    {
+      "asset_id": "propis-s-slog-os",
+      "path": "assets/illustrations/propis/propis-s-slog-os.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf. Основа — пустая строка с косой линейкой со с. 32 (кроп 35,85.8,167,10.4 мм, 600 dpi); на неё наклеен фрагмент «ос» из слова «нос» той же строки (кроп 21.3,85.8,11,10.4 мм). Белый фон фрагмента снят, линии строки совпадают (верхняя y=23, нижняя y=116 px).",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (реальный урок 72), задание 1"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Готовой строки со слогом «ос» в пособии нет; собрана из материала пособия, почерк книжный."
+    },
+    {
+      "asset_id": "propis-s-slog-us",
+      "path": "assets/illustrations/propis/propis-s-slog-us.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf. Основа — та же пустая строка со с. 32; наклеен фрагмент «ус» из слова «усы» со с. 31 (кроп 16.8,262,12.3,14 мм), масштаб 1.257 и сдвиг dy=-58 px — линейка с. 31 мельче, фрагмент приведён к высоте рабочей строки основы.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (реальный урок 72), задание 1"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Слога «ус» на с. 32 нет, поэтому взят со с. 31 и масштабирован. Это единственный масштабированный фрагмент комплекта."
+    },
+    {
+      "asset_id": "propis-s-slog-sy",
+      "path": "assets/illustrations/propis/propis-s-slog-sy.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf. Основа — та же пустая строка со с. 32; наклеен фрагмент «сы» из слова «сын» той же страницы (кроп 19.3,52.27,10.6,10.4 мм).",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9072 (реальный урок 72), задание 1"
+      ],
+      "registered_at": "2026-11-27T00:00:00.000Z",
+      "registered_by": "оркестратор (правки пользователя по листам 67-72, 2026-11-27)",
+      "notes": "Готовой строки со слогом «сы» в пособии нет; собрана из материала пособия, почерк книжный."
+    },
+    {
+      "asset_id": "propis-k-element-fonarik-3-stroki",
+      "path": "assets/illustrations/propis/propis-k-element-fonarik-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 46 файла (печатная 45), задание ① «Допиши недостающие части в элементы „Фонарик“», три строки, кроп 10,109,192,35 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0046 (реальный урок 73), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Линейка 8 мм (строки 110.6-118.6, 122.4-130.3, 134.3-142.4). Вырезано без обрезки по содержимому, чтобы стоять в одном задании с «Двойным крючком» той же страницы без сдвига вправо."
+    },
+    {
+      "asset_id": "propis-k-element-kryuchok-2-stroki",
+      "path": "assets/illustrations/propis/propis-k-element-kryuchok-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 46 файла, задание ① «Допиши недостающие элементы „Двойного крючка“», две строки, кроп 10,253.6,192,23.4 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0046 (реальный урок 73), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Та же страница и та же линейка 8 мм, что у «Фонарика» (строки 255.1-263.1, 267.3-275.3) — в одном задании разнобоя нет."
+    },
+    {
+      "asset_id": "propis-k-4-stroki",
+      "path": "assets/illustrations/propis/propis-k-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 47 файла (печатная 46), задание ① «Допиши недостающие элементы буквы „к“», четыре крупные строки, кроп 10,187.5,192,57 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0046 (реальный урок 73), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Готовая методическая прогрессия пособия (Паттерн 8): бледная буква целиком → «Фонарик» и точка → только наклонная и точки → пустая строка с образцами по краям. Разбирать по строкам не нужно."
+    },
+    {
+      "asset_id": "propis-k-uzkie-4-stroki",
+      "path": "assets/illustrations/propis/propis-k-uzkie-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 47 файла, узкие строки 5-8 того же задания ①, кроп 10,244.6,192,33.4 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0047 (реальный урок 75), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Линейка 4 мм. Та же прогрессия, что в крупных строках, но в узкой строке."
+    },
+    {
+      "asset_id": "propis-k-trenirovka-3-stroki",
+      "path": "assets/illustrations/propis/propis-k-trenirovka-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла (печатная 47), «Лист тренировок», задание «Пропиши букву „к“», первые три крупные строки, кроп 10,56.5,192,37 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Линейка 8 мм (строки 58.0-66.0, 71.2-79.3, 84.6-92.5). В резерве: содержание повторяет с. 47, поэтому в комплект 73-76 не взято, чтобы задания листов не дублировали друг друга."
+    },
+    {
+      "asset_id": "propis-caps-k-4-stroki",
+      "path": "assets/illustrations/propis/propis-caps-k-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 32, задание ① «Допиши недостающие элементы в букве „К“», четыре строки, кроп 10,135.3,192,50.2 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9074 (реальный урок 74), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Разлиновка книги заглавных: рабочая строка ~4 мм ПЛЮС дополнительная строка сверху — она и показывает высоту заглавной, наш пунктир cap_guide с такой вставкой не нужен."
+    },
+    {
+      "asset_id": "propis-caps-k-naklonnye-4-stroki",
+      "path": "assets/illustrations/propis/propis-caps-k-naklonnye-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 32, задание ② «Пропиши букву „К“ между наклонными», первые четыре строки (те, что с наклонными), кроп 10,199.3,192,51 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9074 (реальный урок 74), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Строки 5 и 6 того же задания идут БЕЗ наклонных — рядом с первыми четырьмя они читались бы как другая разлиновка (та же причина, по которой пользователь правил лист 68), поэтому в кроп не взяты."
+    },
+    {
+      "asset_id": "propis-k-slog-ki",
+      "path": "assets/illustrations/propis/propis-k-slog-ki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла, блок «Пишем соединение с буквой „к“», строка слога «ки», кроп 10,176.6,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0047 (реальный урок 75), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Образец слога стоит только в начале строки, дальше строка пустая — формулировка задания обязана быть «напиши сам», а не «обведи»."
+    },
+    {
+      "asset_id": "propis-k-slog-ka",
+      "path": "assets/illustrations/propis/propis-k-slog-ka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла, тот же блок, строка слога «ка», кроп 10,184.9,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0047 (реальный урок 75), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Все шесть строк задания вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга (Паттерн 11)."
+    },
+    {
+      "asset_id": "propis-k-slog-uk",
+      "path": "assets/illustrations/propis/propis-k-slog-uk.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла, тот же блок, строка слога «ук», кроп 10,193.4,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0047 (реальный урок 75), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Нижняя линия этой строки в пособии напечатана жирнее остальных — так в книге, это не дефект вырезки."
+    },
+    {
+      "asset_id": "propis-k-slog-ko",
+      "path": "assets/illustrations/propis/propis-k-slog-ko.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла, тот же блок, строка слога «ко», кроп 10,205.5,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9076 (реальный урок 76), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "В пособии строка «ко» идёт дважды подряд; взята первая."
+    },
+    {
+      "asset_id": "propis-k-slog-ak",
+      "path": "assets/illustrations/propis/propis-k-slog-ak.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла, тот же блок, строка слога «ак», кроп 10,221.9,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9076 (реальный урок 76), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Слог с буквой «к» на конце: соединение а→к идёт от нижней линии, не от верхней."
+    },
+    {
+      "asset_id": "propis-k-slog-ok",
+      "path": "assets/illustrations/propis/propis-k-slog-ok.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 48 файла, тот же блок, строка слога «ок», кроп 10,230.1,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9076 (реальный урок 76), задание 1"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Та же строка служит источником фрагмента «ок» для собранных слов «сок» и «сынок»."
+    },
+    {
+      "asset_id": "propis-k-slovo-sok",
+      "path": "assets/illustrations/propis/propis-k-slovo-sok.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf. Основа — строка «со со» со с. 32 файла (кроп 10,17,192,8.4 мм, 600 dpi); второй образец «со» (x 31.6…41.2 мм) закрыт пустым куском ТОЙ ЖЕ строки (x 46…55.6 мм), после первого «со» (конец чернил x=25.14 мм) наклеен фрагмент «к» слога «ок» со с. 48 (кроп от x=20.9 мм, т. е. от верхнего выхода «о», масштаб 0.970 по отношению высот рабочих строк 3.94/4.06 мм).",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9076 (реальный урок 76), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Готовой строки со словом «сок» в пособии нет, а свои буквы в 1 классе рисовать нельзя. Оба соединения книжные: с→о взято из «со», о→к — из «ок». Наложение сделано режимом «темнее», поэтому косая разметка основы видна под фрагментом. ПРАВКА 2026-12-02 (замечание пользователя по листу 76): над буквой «о» оставался соединительный штрих базовой строки «со со», уходивший к следующему «со» ВЫШЕ верхней линии; после вклейки «к» он читался как лишний элемент. Вся полоса выше верхней линейки (y 0-47 px при 600 dpi) забелена целиком, а не прямоугольником вокруг штриха: точечная заплатка оставляла видимые вертикальные границы на фоне косой разметки. Верхняя линия строки (y 49-52) не тронута."
+    },
+    {
+      "asset_id": "propis-k-slovo-synok",
+      "path": "assets/illustrations/propis/propis-k-slovo-synok.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf. Основа — строка «сын» со с. 32 файла (кроп 10,51,192,8.4 мм, 600 dpi); после слова (конец чернил x=36.37 мм) наклеен слог «ок» со с. 48 (кроп 17.02…26.90 мм, масштаб 0.978).",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9076 (реальный урок 76), задание 2"
+      ],
+      "registered_at": "2026-12-01T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 73-76», буква К, к)",
+      "notes": "Буква «н» кончается подъёмом от нижней линии — ровно с такого подъёма начинается «о» в слоге «ок», поэтому стык книжный. Слово «носок» так собрать нельзя: «с» на конце слова пишется с завершающим, а не с соединительным штрихом."
+    },
+    {
+      "asset_id": "propis-t-element-fonarik-3-stroki",
+      "path": "assets/illustrations/propis/propis-t-element-fonarik-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 42 файла (печатная 41), задание ① «Допиши элемент „Фонарик“», три строки, кроп 10,82.5,192,35 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0054 (реальный урок 77), задание 1"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 8 мм. Опора в трёх строках убывает: элемент почти целиком → пунктир → только образец в начале строки."
+    },
+    {
+      "asset_id": "propis-t-3-stroki",
+      "path": "assets/illustrations/propis/propis-t-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 42 файла, нижний блок «Пишем строчную букву „т“», три крупные строки, кроп 10,235,192,41.5 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-0054 (реальный урок 77), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 8 мм, та же, что у «Фонарика» с этой же страницы, — два задания листа 77 читаются как одна работа. Прогрессия: бледная буква целиком → точки → образец в начале строки."
+    },
+    {
+      "asset_id": "propis-t-samostoyatelno-4-stroki",
+      "path": "assets/illustrations/propis/propis-t-samostoyatelno-4-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла (печатная 42), задание ①, строки 5-8 («т» в начале и в конце, середина пустая), кроп 10,70.5,192,37.5 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9079 (реальный урок 79), задание 1"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. Образцы стоят по ОБОИМ краям строки, поэтому формулировка задания — «пропиши сам», а не «обведи»; правый образец служит опорой для самопроверки."
+    },
+    {
+      "asset_id": "propis-caps-t-2-stroki",
+      "path": "assets/illustrations/propis/propis-caps-t-2-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 9, задание ① «Пропиши букву „Т“ по точкам», две строки, кроп 10,178,192,27 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9078 (реальный урок 78), задание 1"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Разлиновка книги заглавных: рабочая строка ~4 мм ПЛЮС дополнительная сверху — она и показывает высоту заглавной, наш пунктир cap_guide с такой вставкой не нужен. Кроп начат на 3 мм выше верхней линии, иначе горизонтальный крючок буквы уходит за границу."
+    },
+    {
+      "asset_id": "propis-caps-t-naklonnye-3-stroki",
+      "path": "assets/illustrations/propis/propis-caps-t-naklonnye-3-stroki.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Заглавные..pdf, с. 9, задание ② «Пропиши букву „Т“ между наклонными», первые три строки, кроп 10,216.5,192,36 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9078 (реальный урок 78), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Строки 4 и 5 того же задания идут БЕЗ наклонных — рядом с первыми тремя они читались бы как другая разлиновка, поэтому в кроп не взяты (та же причина, что у заглавной К)."
+    },
+    {
+      "asset_id": "propis-t-slog-ta",
+      "path": "assets/illustrations/propis/propis-t-slog-ta.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «та», косая разметка, образец только в начале, кроп 10,165,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9079 (реальный урок 79), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «та», косая разметка, образец только в начале. Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slog-to",
+      "path": "assets/illustrations/propis/propis-t-slog-to.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «то», кроп 10,174.3,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9079 (реальный урок 79), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «то». Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slog-ti",
+      "path": "assets/illustrations/propis/propis-t-slog-ti.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «ти», кроп 10,193.4,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9079 (реальный урок 79), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «ти»; гласная и делает букву т мягкой. Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slog-at",
+      "path": "assets/illustrations/propis/propis-t-slog-at.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «ат»: соединение к букве т идёт снизу, кроп 10,203,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9079 (реальный урок 79), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «ат»: соединение к букве т идёт снизу. Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slog-ot1",
+      "path": "assets/illustrations/propis/propis-t-slog-ot1.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «от», в середине строки образец слова «тот», кроп 10,212.5,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «от», в середине строки образец слова «тот»; БЕЗ косой разметки. Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slog-ot2",
+      "path": "assets/illustrations/propis/propis-t-slog-ot2.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «от» без слова в середине, кроп 10,223.4,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9080 (реальный урок 80), задание 1"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «от» без слова в середине; БЕЗ косой разметки. Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slog-ut",
+      "path": "assets/illustrations/propis/propis-t-slog-ut.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, блок «Пишем соединение с буквой „т“», строка слога «ут», в середине строки образец слова «утюги», кроп 10,233.1,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9080 (реальный урок 80), задание 1"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. строка слога «ут», в середине строки образец слова «утюги»; БЕЗ косой разметки. Все строки блока вырезаны по одной и с одинаковым режимом (--no-trim) — иначе строки «едут» вправо друг относительно друга. Строки с косой разметкой (та, то, ти, ат) и без неё (от, от, ут) разведены по РАЗНЫМ заданиям: рядом они читаются как брак."
+    },
+    {
+      "asset_id": "propis-t-slovo-lopata",
+      "path": "assets/illustrations/propis/propis-t-slovo-lopata.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, нижний блок, готовая строка со словом «лопата», кроп 10,247.3,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9080 (реальный урок 80), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. Готовая строка пособия — собирать слово из фрагментов, как для буквы к, не понадобилось: все соединения книжные. Образец стоит в начале строки, дальше строка пустая, поэтому формулировка задания — «напиши», а не «обведи»."
+    },
+    {
+      "asset_id": "propis-t-slovo-put",
+      "path": "assets/illustrations/propis/propis-t-slovo-put.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, нижний блок, готовая строка со словом «путь», кроп 10,258.2,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. В комплект 77-80 НЕ взято: в слове мягкий знак, который в корпусе 1 класса ещё не вводился. Остаётся в резерве."
+    },
+    {
+      "asset_id": "propis-t-slovo-salat",
+      "path": "assets/illustrations/propis/propis-t-slovo-salat.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла, нижний блок, готовая строка со словом «салат», кроп 10,270.2,192,6.8 мм, 600 dpi, --no-trim.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9080 (реальный урок 80), задание 2"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (комплект «1 класс, русский язык, реальные уроки 77-80», буква Т, т)",
+      "notes": "Линейка 4 мм. Готовая строка пособия — собирать слово из фрагментов, как для буквы к, не понадобилось: все соединения книжные. Образец стоит в начале строки, дальше строка пустая, поэтому формулировка задания — «напиши», а не «обведи»."
+    },
+    {
+      "asset_id": "propis-t-samostoyatelno-1-stroka",
+      "path": "assets/illustrations/propis/propis-t-samostoyatelno-1-stroka.png",
+      "type": "worksheet-illustration",
+      "format": "png",
+      "source": "111/Прописи/Прописи. Часть 2.pdf, с. 43 файла (печатная 42), задание ①, ОДНА строка (пятая на странице, первая в блоке «т» с образцами по краям), кроп 10,70.5,192,7 мм, 600 dpi.",
+      "license_status": "USER_APPROVED",
+      "license_note": "Права на пособие Лысенко О. В. подтверждены пользователем Aschool 2026-11-22, см. registries/sources/sources-index.json -> propisi-lysenko-use-approval.",
+      "used_by": [
+        "russkiy-yazyk-g1-l-9079 (реальный урок 79), задание 1"
+      ],
+      "registered_at": "2026-12-02T00:00:00.000Z",
+      "registered_by": "оркестратор (правка пользователя 2026-12-02: лист 79, задание 1 — оставить пять строк)",
+      "notes": "Линейка 4 мм, ширина после обрезки 180.9 мм — ровно как у блока propis-t-samostoyatelno-4-stroki, поэтому строки стоят друг под другом без сдвига. Нужна была, чтобы собрать РОВНО пять строк: блок даёт четыре, пятая берётся этой вырезкой."
+    }
+  ]
+}

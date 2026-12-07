@@ -1,0 +1,160 @@
+{
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "module": null,
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов предусмотрен только для уроков русского языка (config/lesson-structure.json -> vocabulary_forbidden_for_other_subjects)."
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z",
+  "lesson_id": "matematika-g1-l-0042",
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "lesson_number": 42,
+  "title": "Что такое задача",
+  "slug": "tekstovaya-zadacha-strukturnye-elementy-dopolnenie-teksta-do-zadachi",
+  "timing": {
+    "planned_duration_seconds": 2665,
+    "calculated_duration_seconds": 2665,
+    "teacher_speech_seconds": 1655,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 405,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести понятие текстовой задачи и её двух частей — условия и вопроса; научить отличать задачу от текста без вопроса.",
+    "Развивающие: развитие умения выделять числа условия из связного текста.",
+    "Коррекционные (вариант 7.2): задача разбирается на две части, каждая из которых называется своим словом и показывается отдельно.",
+    "Воспитательные: вопрос — это то, ради чего рассказ вообще нужен."
+  ],
+  "planned_results": {
+    "personal": [
+      "Понимает, зачем в рассказе нужен вопрос."
+    ],
+    "metasubject": [
+      "Выделяет в тексте части, нужные для решения."
+    ],
+    "subject": [
+      "Ребёнок отличает задачу от текста без вопроса, выписывает числа условия и записывает решение задачи в окошки."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Тройка «было — увеличили — стало» (реальный урок 73).",
+    "Сложение в пределах 10 и запись равенства (реальные уроки 68-75).",
+    "Дополнение до 10 (реальные уроки 74, 75)."
+  ],
+  "new_concepts": [
+    "Задача состоит из двух частей: условия и вопроса.",
+    "Условие — это то, что известно; вопрос — то, что надо узнать.",
+    "Текст без вопроса задачей не является: решать в нём нечего."
+  ],
+  "vocabulary": [
+    "задача",
+    "условие",
+    "вопрос",
+    "решение"
+  ],
+  "skills": [
+    "distinguish-task-from-text",
+    "extract-numbers-from-condition",
+    "write-solution-of-task"
+  ],
+  "correctional_development_focus": [
+    "Все тексты короткие: два предложения условия и одно предложение вопроса.",
+    "Ведущая читает каждый текст вслух — лист не требует самостоятельного чтения.",
+    "В задании 2 из текста надо достать только числа, решать ничего не нужно.",
+    "Числа во всех задачах в пределах 10, действие одно — сложение.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 405,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое занятие темы КТП 42. Один лист 76, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "каждый текст звучит вслух в сценарии",
+      "задача разобрана на две названные части",
+      "в задании 2 решать не нужно — только выписать числа",
+      "знак − не вводится, все задачи решаются сложением"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 42 «Текстовая задача: структурные элементы. Дополнение текста до задачи». ПЕРВОЕ из двух прохождений. Реальный номер урока в проекте — 76, рабочий лист 76. Угол занятия: две части задачи (условие и вопрос) и отличие задачи от текста без вопроса. Дополнение текста до задачи — угол второго прохождения (реальный урок 77).",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 72-79»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 76, 3 задания), answers.md, sources.md. Условие и вопрос, отличие задачи от текста без вопроса, выписывание чисел условия, запись решения."
+    }
+  ]
+}

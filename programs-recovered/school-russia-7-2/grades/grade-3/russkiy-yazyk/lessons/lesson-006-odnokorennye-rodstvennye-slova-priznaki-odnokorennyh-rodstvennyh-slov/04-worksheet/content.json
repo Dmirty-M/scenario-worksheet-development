@@ -1,0 +1,70 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0006",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Однокоренные (родственные) слова",
+  "student_instructions_header": "Рассмотри слова. Выполни задание карандашом.",
+  "exercises": [
+    {
+      "exercise_id": "L006-E001",
+      "exercise_ref": "L006-E001",
+      "type": "circle-mark",
+      "instruction": "Задание 1. Обведи одним цветом общую часть (корень) в каждом слове.",
+      "difficulty": "intro",
+      "items": [
+        { "role": "word", "label": "лес" },
+        { "role": "word", "label": "лесной" },
+        { "role": "word", "label": "лесник" },
+        { "role": "word", "label": "лесок" }
+      ],
+      "answer_ref": "L006-E001",
+      "correctional_note": "Единая цветовая маркировка корня, картинка леса рядом (methodology.md §3.3). Без слов-ловушек — тренирует только признак 1."
+    },
+    {
+      "exercise_id": "L006-E002",
+      "exercise_ref": "L006-E002",
+      "type": "cross-out-odd",
+      "instruction": "Задание 2. Отметь родственные слова одним цветом. Слово-подделку зачеркни.",
+      "difficulty": "core",
+      "items": [
+        { "role": "word", "label": "вода" },
+        { "role": "word", "label": "водный" },
+        { "role": "word", "label": "водяной" },
+        { "role": "word_trap", "label": "водитель" }
+      ],
+      "answer_ref": "L006-E002",
+      "correctional_note": "Картинка реки для родственной группы, отдельная картинка «человек за рулём» для ловушки, вне рамки «семья слов» (methodology.md §3.3)."
+    },
+    {
+      "exercise_id": "L006-E003",
+      "exercise_ref": "L006-E003",
+      "type": "sort-into-frames",
+      "instruction": "Задание 3. Распредели слова по двум рамкам: «Родственные слова» и «Просто похожи по смыслу».",
+      "difficulty": "core",
+      "columns": ["Родственные слова", "Просто похожи по смыслу"],
+      "items": [
+        { "role": "word", "label": "путь" },
+        { "role": "word", "label": "дорожка" },
+        { "role": "word", "label": "картошка" },
+        { "role": "word", "label": "картошечка" }
+      ],
+      "answer_ref": "L006-E003",
+      "correctional_note": "Две рамки визуально различны по цвету, маленькие иллюстрации к парам слов (methodology.md §3.3). Правка 2026-08-20 (находка пользователя): подписи рамок раньше не попадали в рендер — patternGroupColumns ожидает task_content.columns/groups, а не только текст в instruction; добавлено явное поле columns."
+    },
+    {
+      "exercise_id": "L006-E004",
+      "exercise_ref": "L006-E004",
+      "type": "circle-and-cross-out",
+      "instruction": "Задание 4. Отметь родственные слова одним цветом. Слово-подделку зачеркни.",
+      "difficulty": "challenge",
+      "items": [
+        { "role": "word", "label": "гора" },
+        { "role": "word", "label": "горный" },
+        { "role": "word", "label": "пригорок" },
+        { "role": "word_trap", "label": "гореть" }
+      ],
+      "answer_ref": "L006-E004",
+      "correctional_note": "Новый лексический материал относительно задания 2 (OVZ Production Parameters п.7). Картинка горы для группы, картинка костра для ловушки."
+    }
+  ],
+  "assets_used": []
+}

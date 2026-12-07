@@ -1,0 +1,41 @@
+{
+  "lesson_id": "matematika-g2-l-0015",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Миллиметр, сантиметр, дециметр",
+  "student_instructions_header": "Реши задания. После каждого — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L015-E001",
+      "exercise_ref": "L015-E001",
+      "type": "fill-in-box",
+      "instruction": "Задание 1. Заполни соотношения между единицами длины.",
+      "difficulty": "intro",
+      "items": ["1 дм = ⬜ см", "1 см = ⬜ мм", "1 дм = ⬜ мм"],
+      "answer_ref": "L015-E001",
+      "correctional_note": "Три соотношения по возрастанию сложности."
+    },
+    {
+      "exercise_id": "L015-E002",
+      "exercise_ref": "L015-E002",
+      "type": "compare-sign",
+      "instruction": "Задание 2. Сравни длины в разных единицах. Поставь знак >, < или =.",
+      "difficulty": "core",
+      "items": ["5 см ⬜ 40 мм", "3 дм ⬜ 30 см", "70 мм ⬜ 8 см"],
+      "answer_ref": "L015-E002",
+      "correctional_note": "Требует перевода к одной единице перед сравнением."
+    },
+    {
+      "exercise_id": "L015-E003",
+      "exercise_ref": "L015-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. Карандаш длиной 12 см. Ластик короче карандаша на 7 см. Найди длину ластика.",
+      "difficulty": "challenge",
+      "problem": "Карандаш — 12 см. Ластик короче карандаша на 7 см. Какова длина ластика?",
+      "structure": ["Действие: 12 − 7 = ______ см", "Длина ластика в мм: ______ мм"],
+      "answer_ref": "L015-E003",
+      "correctional_note": "Жизненная задача — вычитание и перевод единиц в одном задании."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "По списку рабочей программы — тема 15, реальный номер урока в проекте — 14 (одиночная тема). --real-lesson-number 14 --ktp-number 15 при экспорте docx/komplekt."
+}

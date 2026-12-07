@@ -1,0 +1,70 @@
+{
+  "lesson_id": "matematika-g1-l-9087",
+  "description": "Задания листа 87 (реальный урок 87). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L9087-E001",
+      "lesson_id": "matematika-g1-l-9087",
+      "objective_id": "obj-1-obvodka-po-lineyke",
+      "skill_id": "trace-figures-with-ruler",
+      "pedagogical_role": "practice",
+      "exercise_type": "grid-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "ведение линии по линейке вдоль готового контура",
+      "duplication_signature": "trace-grid-figures-with-ruler",
+      "instruction": "Задание 1. Обведи фигуры по линейке.",
+      "answer_model": {
+        "верхний ряд": "4 квадрата со стороной 3 клетки",
+        "нижний ряд": "3 прямоугольника 5 на 2 клетки"
+      },
+      "expected_error": "Обводит от руки, потому что так быстрее.",
+      "hint": "Если сторону неудобно вести — поверни лист.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9087-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Обводка по линейке как подготовка к самостоятельному черчению — приём рабочих тетрадей 1 класса («обведи по линейке»). Два ряда разных фигур дают заодно различение квадрата и прямоугольника без отдельного задания."
+    },
+    {
+      "exercise_id": "L9087-E002",
+      "lesson_id": "matematika-g1-l-9087",
+      "objective_id": "obj-2-kvadrat-i-proverka",
+      "skill_id": "draw-square-and-verify-sides",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw",
+      "difficulty": "core",
+      "cognitive_operation": "построение квадрата и проверка равенства всех сторон",
+      "duplication_signature": "draw-square-4-cells-verify",
+      "instruction": "Задание 2. Начерти по линейке от точки К квадрат со стороной 4 клетки.",
+      "answer_model": {
+        "фигура": "квадрат со стороной 4 клетки, замкнутый в точке К"
+      },
+      "expected_error": "Одна сторона вышла на клетку длиннее, и фигура не замкнулась.",
+      "hint": "Проверяй все четыре стороны, а не две.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9087-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Сторона 4 клетки выбрана автором: на реальном уроке 32 квадрат был со стороной 3 клетки, и повтор того же размера читался бы как то же задание."
+    },
+    {
+      "exercise_id": "L9087-E003",
+      "lesson_id": "matematika-g1-l-9087",
+      "objective_id": "obj-3-otkrytaya-figura",
+      "skill_id": "draw-open-polyline",
+      "pedagogical_role": "assessment",
+      "exercise_type": "draw",
+      "difficulty": "challenge",
+      "cognitive_operation": "построение незамкнутой фигуры с поворотами",
+      "duplication_signature": "draw-open-path-3-2-3",
+      "instruction": "Задание 3. Начерти по линейке от точки М: 3 клетки вправо, 2 вниз, 3 вправо.",
+      "answer_model": {
+        "фигура": "три отрезка подряд — 3, 2 и 3 клетки; начало и конец не совпадают"
+      },
+      "expected_error": "Дочерчивается четвёртый отрезок, чтобы «закрыть» фигуру.",
+      "hint": "Эта фигура не должна замкнуться — так и задумано.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9087-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Термин «ломаная» намеренно не вводится — это отдельная тема программы; ребёнок просто чертит три отрезка подряд."
+    }
+  ]
+}

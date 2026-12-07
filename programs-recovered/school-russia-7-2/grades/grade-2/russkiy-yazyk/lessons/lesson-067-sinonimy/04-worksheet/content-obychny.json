@@ -1,0 +1,41 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0067",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: слово — синонимы и антонимы",
+  "student_instructions_header": "Рабочий лист 17.2 — обычный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L0067-OB-E001",
+      "exercise_ref": "L0067-OB-E001",
+      "type": "match",
+      "instruction": "Соедини линией слово с его синонимом.",
+      "difficulty": "easy",
+      "left": ["большой", "маленький", "добрый"],
+      "right": ["крошечный", "хороший", "огромный"],
+      "answer_ref": "L0067-OB-E001",
+      "correctional_note": "Обычный уровень: более простые и знакомые синонимические пары."
+    },
+    {
+      "exercise_id": "L0067-OB-E002",
+      "exercise_ref": "L0067-OB-E002",
+      "type": "fill-in-box",
+      "instruction": "Вставь вместо пропуска синоним слова «хорошее» — например, «радостное» или «отличное».",
+      "difficulty": "easy",
+      "items": ["У Кати было хорошее настроение — оно было ⬜."],
+      "word_blanks": true,
+      "answer_ref": "L0067-OB-E002",
+      "correctional_note": "Один пропуск вместо двух — облегчённая версия приёма из основного листа."
+    },
+    {
+      "exercise_id": "L0067-OB-E003",
+      "exercise_ref": "L0067-OB-E003",
+      "type": "fill-in",
+      "instruction": "Подбери антоним к каждому слову.",
+      "difficulty": "easy",
+      "items": ["большой", "весёлый"],
+      "answer_ref": "L0067-OB-E003",
+      "correctional_note": "Простые, знакомые пары антонимов, не пересекающиеся с основным листом (день/ночь, высокий/низкий там)."
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,40 @@
+{
+  "gate": "GATE_3_METHODOLOGY",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "education-compliance-reviewer",
+  "author_agent": "primary-school-methodologist + adaptation-7-2-methodologist + mathematics-expert + lesson-script-architect/script-writer + worksheet-instructional-designer/exercise-content-designer + production-manager/content-director",
+  "verdict": "BLOCKED_NEEDS_SOURCE",
+  "findings": [
+    {
+      "summary": "В проекте физически отсутствует любой документ типа normative: sources/normative/ содержит только README.md, в registries/sources/sources-index.json нет ни одной записи с type: normative (0 из 92 записей). SOURCES_REQUIRED.md §1 фиксирует N1 (ФГОС НОО), N2 (ФГОС НОО ОВЗ / АООП вариант 7.2) и N3 (СанПиН) как NEEDS_SOURCE. Формальная сверка learning_objectives/planned_results/correctional_development_focus/adaptation.profile урока matematika-g1-l-0007 с текстом ФГОС НОО и ФГОС НОО ОВЗ невозможна. Это уже известный, ранее задокументированный пробел проекта (идентичная находка зафиксирована 2026-08-17 для соседнего урока matematika-g1-l-0003) — не новое открытие по данному уроку, отдельной повторной эскалации source-librarian/source-verifier не создается, действует ранее выполненная.",
+      "severity": "blocker",
+      "location": "sources/normative/README.md; registries/sources/sources-index.json; SOURCES_REQUIRED.md §1 (N1, N2, N3)"
+    },
+    {
+      "summary": "lesson.json.adaptation.profile и correctional_development_focus используют формулировку «АООП ЗПР 7.2» как обозначение нормативной рамки для конкретных производственных коррекционных параметров (дробление инструкции на 2 реплики, обязательный образец перед новым форматом, единый формат ответа), хотя ни один нормативный/методический документ по содержанию коррекционной методики варианта 7.2 в проекте не верифицирован (SOURCES_REQUIRED.md M2/N2 = NEEDS_SOURCE). Смягчающее обстоятельство: methodology.md §3.0 и lesson.json.provenance_overrides.correctional_development_focus уже явно и заблаговременно раскрывают эту оговорку текстом (приёмы явно помечены как общепедагогические, не как цитата норматива) — риск снижен, но короткий ярлык в самих полях adaptation.profile/correctional_development_focus по-прежнему может читаться отдельно от оговорки.",
+      "severity": "major",
+      "location": "lesson.json → adaptation.profile, correctional_development_focus, provenance_overrides.correctional_development_focus; 02-methodology/methodology.md §3.0"
+    },
+    {
+      "summary": "Единственный source_id в provenance учебных целей — рабочая программа programmy-onlayn-shkola-matematika-1-4-klass (type: curriculum_program, не норматив РФ). Её содержимое (.docx) технически не было прочитано при верификации, статус USER_APPROVED присвоен решением пользователя, не по факту сверки с ФГОС НОО. Уже честно отражено самим lesson.json.provenance_overrides.learning_objectives (status: DRAFT) — совпадает с независимым выводом, не противоречие.",
+      "severity": "note",
+      "location": "registries/sources/sources-index.json → programmy-onlayn-shkola-matematika-1-4-klass; lesson.json.provenance, provenance_overrides.learning_objectives"
+    },
+    {
+      "summary": "Источник pourochnye-razrabotki-matematika-1-klass (используется в methodology.md §0-2 для методической логики этапов, «своими словами») имеет статус DRAFT, не VERIFIED, в registries/sources/sources-index.json (обложка/титульный лист/выходные данные отсутствуют в файле). Уже отражено самой methodology.md явным примечанием для education-compliance-reviewer. Относится прежде всего к GATE_2_SOURCES, не блокирует содержательно GATE_3_METHODOLOGY, но является предпосылкой, которую сама methodology.md называет обязательной для своего раздела «Согласование».",
+      "severity": "note",
+      "location": "registries/sources/sources-index.json → pourochnye-razrabotki-matematika-1-klass; 02-methodology/methodology.md (примечание перед «Согласование»)"
+    },
+    {
+      "summary": "Содержательно (без доступа к VERIFIED тексту ФГОС, на основании общеизвестного содержания типовых программ 1 класса УМК «Школа России») явных признаков противоречия ФГОС НОО/ФГОС НОО ОВЗ в формулировках learning_objectives/planned_results/адаптационных приёмах не обнаружено; разграничение «адаптация формы, не цели» проведено методикой явно (methodology.md §3.4). Наблюдение не заменяет формальную сверку и не может быть основанием для PASS.",
+      "severity": "note",
+      "location": "lesson.json.learning_objectives, planned_results; 02-methodology/methodology.md §1, §3.4"
+    },
+    {
+      "summary": "Кросс-урочная терминологическая находка terminology-controller (matematika-g1-l-0003 → l-0007, ошибочное «вверху/внизу» вместо реально введённых в l-0003 «сверху/снизу») на момент этой проверки уже устранена в lesson.json/script.data.json l-0007 (см. changelog v0.4) — подтверждено построчной сверкой learning_objectives/prerequisite_knowledge, открытых расхождений не найдено.",
+      "severity": "note",
+      "location": "lesson.json.learning_objectives, prerequisite_knowledge, changelog (v0.4)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

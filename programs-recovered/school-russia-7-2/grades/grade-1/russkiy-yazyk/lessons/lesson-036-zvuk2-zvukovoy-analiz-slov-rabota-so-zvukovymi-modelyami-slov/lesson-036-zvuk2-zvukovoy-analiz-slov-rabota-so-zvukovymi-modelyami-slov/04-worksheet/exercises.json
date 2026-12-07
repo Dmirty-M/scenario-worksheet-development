@@ -1,0 +1,93 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9060",
+  "description": "Задания урока (task_attempt/task_review) — лист 60.1. Раскрашивание схемы по порядку звуков, сопоставление при совпадающих схемах, сопоставление по месту ударения.",
+  "exercises": [
+    {
+      "exercise_id": "L9060-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9060",
+      "objective_id": "obj-1-raskrasit-shemu",
+      "skill_id": "colour-sound-scheme",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "перевод последовательности звуков в последовательность цветов",
+      "instruction": "Послушай слово. Закрась клеточки: гласный звук — красным, согласный — синим.",
+      "task_content": { "rows": 4, "cells_per_row": 5, "words": ["ДЫМ", "СОК", "МУКА", "ШАРЫ"] },
+      "answer_model": {
+        "ответ": {
+          "ДЫМ": ["синий", "красный", "синий"],
+          "СОК": ["синий", "красный", "синий"],
+          "МУКА": ["синий", "красный", "синий", "красный"],
+          "ШАРЫ": ["синий", "красный", "синий", "красный"]
+        },
+        "наблюдение": "получаются две пары одинаковых схем"
+      },
+      "expected_error": "Закрашивает сначала все гласные, потом согласные — порядок теряется.",
+      "hint": "Иди по порядку, слева направо, как слышишь звуки.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9060-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9059-E001",
+        "reason": "Внешне та же форма (пять клеток, слово на слух), но операция другая: на уроке 59 проверялось только КОЛИЧЕСТВО звуков, здесь — ещё и тип каждого звука и его место. Это следующий шаг того же умения, а не повтор.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "111/Учебники/Азбука_1_класс_1_часть.md, стр. 16."
+    },
+    {
+      "exercise_id": "L9060-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9060",
+      "objective_id": "obj-2-odinakovye-shemy",
+      "skill_id": "match-word-to-scheme",
+      "pedagogical_role": "check",
+      "exercise_type": "match",
+      "difficulty": "core",
+      "cognitive_operation": "сопоставление в условиях, когда две схемы совпадают и верны оба варианта",
+      "instruction": "Соедини линией слово и его схему.",
+      "task_content": {
+        "pairs": [
+          { "word": "Дым", "scheme": ["синий", "красный", "синий"] },
+          { "word": "Сок", "scheme": ["синий", "красный", "синий"] },
+          { "word": "Мука", "scheme": ["синий", "красный", "синий", "красный"] }
+        ],
+        "note": "две схемы одинаковые — у задания два равноправных решения"
+      },
+      "answer_model": { "ответ": "МУКА — четырёхклеточная схема; ДЫМ и СОК — две одинаковые трёхклеточные, любая линия верна", "самопроверка": "свободных схем не остаётся" },
+      "expected_error": "Считает одну из одинаковых схем «неправильной» и перечёркивает работу.",
+      "hint": "Сначала найди слово, схема которого не похожа на остальные.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9060-E002",
+      "status": "CONTENT_READY",
+      "source_note": "«Почему у разных слов одинаковые схемы?» — тот же учебник, стр. 15."
+    },
+    {
+      "exercise_id": "L9060-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9060",
+      "objective_id": "obj-3-udarenie-v-sheme",
+      "skill_id": "match-scheme-by-stress",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "match",
+      "difficulty": "challenge",
+      "cognitive_operation": "определение ударного звука на слух и сопоставление его позиции со схемой",
+      "instruction": "Соедини линией схему и слово, где ударение падает на ту же клеточку.",
+      "task_content": {
+        "schemes": [
+          { "cells": 4, "stress": 4 },
+          { "cells": 5, "stress": 2 },
+          { "cells": 4, "stress": 2 }
+        ],
+        "words": ["Му́ха", "Гора́", "До́мик"]
+      },
+      "answer_model": { "ответ": { "Муха": "4 клетки, ударение на 2-й", "Гора": "4 клетки, ударение на 4-й", "Домик": "5 клеток, ударение на 2-й" } },
+      "expected_error": "Путает муху и гору: схемы одной длины, и выбор делается наугад.",
+      "hint": "Позови слово нараспев — какой звук тянется, на том и ударение.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9060-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «позови слово» — 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md."
+    }
+  ]
+}

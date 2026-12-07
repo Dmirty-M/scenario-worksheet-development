@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0080",
+  "description": "Массив педагогических записей заданий. Автор: production-manager, быстрый пилотный режим.",
+  "exercises": [
+    {
+      "exercise_id": "L080-E001", "lesson_id": "russkiy-yazyk-g2-l-0080", "exercise_type": "order-sequence", "difficulty": "intro",
+      "instruction": "Прочитай предложения. Напиши в окошке номер, показывающий верный порядок.",
+      "task_content": { "options": ["Тучи закрыли солнце.", "Пошёл дождь.", "На земле остались лужи."] },
+      "answer_model": { "Тучи закрыли солнце.": "1", "Пошёл дождь.": "2", "На земле остались лужи.": "3" },
+      "worksheet_location": "L080-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L080-E002", "lesson_id": "russkiy-yazyk-g2-l-0080", "exercise_type": "order-sequence", "difficulty": "core",
+      "instruction": "Прочитай предложения. Напиши в окошке номер, показывающий верный порядок.",
+      "task_content": { "options": ["Птицы построили гнездо.", "В гнезде появились птенцы.", "Птенцы научились летать."] },
+      "answer_model": { "Птицы построили гнездо.": "1", "В гнезде появились птенцы.": "2", "Птенцы научились летать.": "3" },
+      "worksheet_location": "L080-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L080-E001",
+        "reason": "Второй урок пары (закрепление) — намеренно устойчивая форма задания (order-sequence, 3 предложения). Разные тексты (дождь/птицы), не повтор одного и того же сюжета.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L080-E003", "lesson_id": "russkiy-yazyk-g2-l-0080", "exercise_type": "order-sequence", "difficulty": "challenge",
+      "instruction": "Прочитай четыре предложения. Напиши в окошке номер, показывающий верный порядок.",
+      "task_content": { "options": ["Осенью в саду созрели яблоки.", "Папа собрал яблоки в корзину.", "Мама сварила из яблок варенье.", "Семья пила чай с яблочным вареньем."] },
+      "answer_model": { "Осенью в саду созрели яблоки.": "1", "Папа собрал яблоки в корзину.": "2", "Мама сварила из яблок варенье.": "3", "Семья пила чай с яблочным вареньем.": "4" },
+      "worksheet_location": "L080-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L080-E001",
+        "reason": "Тот же навык, но 4 предложения вместо 3 — содержательное усложнение объёма (methodology.md §2), не механический повтор.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0067",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-007",
+  "module": null,
+  "lesson_number": 67,
+  "title": "Блок: слово — синонимы и антонимы",
+  "slug": "sinonimy",
+
+  "duration": 64,
+  "target_duration_minutes": 64,
+  "curriculum_hours": 4,
+
+  "timing": {
+    "planned_duration_seconds": 3860,
+    "calculated_duration_seconds": 3860,
+    "teacher_speech_seconds": 2700,
+    "student_activity_seconds": 340,
+    "worksheet_seconds": 220,
+    "pause_seconds": 230,
+    "transition_seconds": 250,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить понимать, что такое синонимы и антонимы; узнать, зачем синонимы используют в тексте (избегать повторов); наблюдать за использованием антонимов в пословицах и поговорках.",
+    "Развивающие: развитие словарного запаса и языкового чутья, умения подбирать слово, близкое или противоположное по значению.",
+    "Коррекционные (вариант 7.2): дробление большого объёма на 4 явных последовательных блока с промежуточным устным закреплением; сквозная пара слов («весёлый»/«радостный») используется в двух блоках подряд.",
+    "Воспитательные: интерес к выразительности русского языка через пословицы и поговорки, аккуратность речи (избегание ненужных повторов)."
+  ],
+  "planned_results": {
+    "personal": ["Не боится большого объёма урока — материал подан маленькими понятными блоками с промежуточной проверкой."],
+    "metasubject": ["Умеет подбирать синоним, чтобы избежать повтора слова в собственной речи."],
+    "subject": ["Ребёнок различает синонимы и антонимы, подбирает синоним/антоним к слову, находит антонимы в пословице."]
+  },
+  "prerequisite_knowledge": ["Значение слова, однозначные и многозначные слова (блок «Слово», урок 16)."],
+  "new_concepts": ["Синонимы.", "Антонимы.", "Замена повторяющегося слова синонимом.", "Антонимы в пословицах."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g2-slova",
+    "words": ["город", "группа", "декабрь"],
+    "letter_focus": [
+      { "index": 3, "type": "vowel" },
+      { "index": 3, "type": "consonant" },
+      { "index": 1, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((67−1)×3) mod 94=10. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): город — безударная «о» второго слога (индекс 3); группа — двойная «пп» (индекс 3, согласная); декабрь — безударная «е» первого слога (индекс 1)."
+  },
+  "skills": ["identify-synonyms", "replace-repeated-word-with-synonym", "identify-antonyms", "recognize-antonyms-in-proverbs"],
+  "correctional_development_focus": [
+    "Урок разбит на 4 содержательных блока с явным словесным переходом между ними — снижает риск потери нити при большом объёме.",
+    "Каждый блок объяснения завершается коротким устным примером с разбором ПЕРЕД следующим блоком.",
+    "Сквозная пара слов «весёлый»/«радостный», введённая в блоке A, повторно используется в блоке B (замена повтора в тексте) — снижает новизну материала за приём.",
+    "Наблюдение за антонимами дано на знакомых, ритмичных пословицах — облегчает запоминание через готовую речевую структуру."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 220,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — 4 темы КТП объединены в одно связное повествование о синонимах и антонимах, с явными переходами и промежуточным закреплением после каждого блока; официальная физкультминутка ровно одна (между заданием 1 и 2 листа 17.1), между содержательными блоками — дополнительные короткие сидячие паузы вне машинной схемы.",
+    "supports": ["4 явно обозначенных содержательных блока с переходами", "устный пример с разбором после каждого блока объяснения", "сквозная пара синонимов («весёлый»/«радостный») в двух блоках подряд", "наблюдение за антонимами на знакомых пословицах", "3 доп. листа разного уровня для самостоятельной практики дома"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 17.2 обычный / 17.3 средний / 17.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g2-l-0067", "ktp_number": 67, "title": "Синонимы" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0068", "ktp_number": 68, "title": "Синонимы в тексте" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0069", "ktp_number": 69, "title": "Антонимы" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0069", "ktp_number": 69, "title": "Наблюдение за использованием антонимов" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-08-23) — объединяет 4 из 9 тем КТП пользователя (см. merged_ktp_lessons); остальные 5 тем — урок 16 (russkiy-yazyk-g2-l-0064). Пользователь дал все 9 тем на «Урок 16», агент разделил на 2 реальных урока по логическому содержанию, предупредил пользователя явно. 2 темы КТП пользователя (Антонимы + Наблюдение за использованием антонимов) сходятся к ОДНОЙ реестровой записи russkiy-yazyk-g2-l-0069 «Антонимы. Наблюдение за использованием антонимов» — КТП пользователя детальнее рабочей программы (см. §1 п.15). Урок АНКЕРОВАН на russkiy-yazyk-g2-l-0067 «Синонимы» (первая из объединённых тем в этом уроке). Реальный номер урока в проекте — 17, рабочие листы — 17.1 (основной)/17.2/17.3/17.4 (уровни). Реестровые записи l-0068/l-0069 переведены в status=MERGED (§7.9)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков 2-4 класса. 64 минуты — расчётная длительность от реального объёма 4 объединённых тем КТП. check-timing.mjs не запускается автоматически для укрупнённых уроков (§1 п.17)."
+      }
+    ]
+  },
+
+  "version": "0.3",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-23", "author": "production-manager (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя — урок 16 разбит на 16+17)", "summary": "Полное производство укрупнённого урока: methodology.md/timing-plan (20 сцен, 64 мин)/script.data.json (4 содержательных блока: синонимы, синонимы в тексте, антонимы, антонимы в пословицах)/4 рабочих листа (17.1 основной 3 задания + 17.2/17.3/17.4 уровни)/answers.md. Реестровые темы-доноры l-0068/l-0069 переведены в status=MERGED, merged_into_lesson_id=russkiy-yazyk-g2-l-0067." },
+    { "version": "0.3", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя, обобщено в постоянное правило — см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §5 «2026-08-27»)", "summary": "Печатный номер листа сдвинут на −1 относительно номера урока (Лист 16.x вместо 17.x, «Урок 17» не менялся) — правило «у урока 1 никогда не было рабочего листа» ранее было применено к real10-14, но забыто для этого урока (real 17) при переходе на новую §7-структуру. Пересобраны все 4 worksheet*.html (16.1/16.2/16.3/16.4) + PDF, docx (--worksheet-number 16), komplekt." }
+  ],
+  "created_at": "2026-08-19T09:17:13.454Z",
+  "updated_at": "2026-08-23T00:00:00.000Z"
+}

@@ -1,0 +1,47 @@
+{
+  "lesson_id": "matematika-g3-l-0018",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Порядок действий и закономерности — повышенный уровень",
+  "student_instructions_header": "Дополнительный лист для тех, кто справился с обычным и средним уровнем. Подумай хорошо!",
+  "exercises": [
+    {
+      "exercise_id": "L018-PV-E001",
+      "exercise_ref": "L018-PV-E001",
+      "type": "write-answer-structured",
+      "instruction": "Расставь скобки так, чтобы равенство стало верным.",
+      "difficulty": "challenge",
+      "structure": [
+        "Дано: 2 + 3 × 4 = 20",
+        "[[12]]"
+      ],
+      "answer_ref": "L018-PV-E001",
+      "correctional_note": "Повышенный уровень (§7.7, банк «числовые ребусы») — нужно расставить скобки: (2+3)×4=20."
+    },
+    {
+      "exercise_id": "L018-PV-E002",
+      "exercise_ref": "L018-PV-E002",
+      "type": "write-answer-structured",
+      "instruction": "Найди закономерность и продолжи ряд.",
+      "difficulty": "challenge",
+      "structure": [
+        "2, 5, 8, 11, [[2]], [[2]]"
+      ],
+      "answer_ref": "L018-PV-E002",
+      "correctional_note": "Повышенный уровень (§7.7, банк «поиск закономерностей», пример из ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.7) — шаг +3, не связан с таблицей умножения на одно число."
+    },
+    {
+      "exercise_id": "L018-PV-E003",
+      "exercise_ref": "L018-PV-E003",
+      "type": "write-answer-structured",
+      "instruction": "Костя сказал: «7×8 и 8×7 — это разные примеры, поэтому у них разные ответы». Прав ли Костя?",
+      "difficulty": "challenge",
+      "structure": [
+        "7×8=[[2]], 8×7=[[2]]",
+        "Прав ли Костя? ______"
+      ],
+      "answer_ref": "L018-PV-E003",
+      "correctional_note": "Повышенный уровень (§7.7, банк «анализ чужого утверждения») — Костя неправ: оба произведения равны 56 (переместительное свойство)."
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,63 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0012",
+  "description": "Задания основного рабочего листа 12 (реальный урок 12). Три уровня по стандарту окружающего мира v5: узнавание → узнавание по описанию → применение (восстановление цепочки).",
+  "exercises": [
+    {
+      "exercise_id": "OMG2L0012-E001",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0012",
+      "objective_id": "obj-1-professiya-i-ee-delo",
+      "skill_id": "match-profession-to-its-work",
+      "pedagogical_role": "practice",
+      "exercise_type": "match",
+      "difficulty": "intro",
+      "cognitive_operation": "соотнесение профессии с её главным делом",
+      "instruction": "Соедини линией профессию и её дело.",
+      "task_content": { "left": ["Повар", "Строитель", "Врач", "Учитель"], "right": ["строит дома", "учит детей", "лечит людей", "готовит еду"] },
+      "answer_model": { "Повар": "готовит еду", "Строитель": "строит дома", "Врач": "лечит людей", "Учитель": "учит детей" },
+      "expected_error": "Ребёнок соединяет по порядку строк, не читая правый столбец.",
+      "hint": "Вспомни, что делает этот человек каждый рабочий день.",
+      "script_reference": "scene-11-zad1-popytka / scene-12-zad1-proverka",
+      "worksheet_location": "OMG2L0012-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Перечень профессий для разговора — учебник 2 класса, раздел «Все профессии важны». У каждой профессии в уроке названо ровно одно главное дело. Правый столбец перемешан относительно левого."
+    },
+    {
+      "exercise_id": "OMG2L0012-E002",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0012",
+      "objective_id": "obj-2-professiya-po-opisaniyu",
+      "skill_id": "identify-profession-by-description",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "узнавание профессии по описанию работы и инструменту",
+      "instruction": "Кто шьёт одежду? Обведи.",
+      "task_content": { "items": ["Швея", "Пекарь", "Водитель"] },
+      "answer_model": { "обвести": "Швея" },
+      "expected_error": "Ребёнок выбирает знакомую профессию наугад, не сверяясь с делом.",
+      "hint": "Работа с тканями и нитками, помогает швейная машина с иголкой.",
+      "script_reference": "scene-14-zad2-popytka / scene-15-zad2-proverka",
+      "worksheet_location": "OMG2L0012-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «определи профессию по описанию» и само описание швеи — задание учебника 2 класса («работают с тканями и нитками… специальная машина, в которую вставляется иголка»). Верный ответ стоит первым."
+    },
+    {
+      "exercise_id": "OMG2L0012-E003",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0012",
+      "objective_id": "obj-3-tsepochka-professiy",
+      "skill_id": "restore-chain-of-professions",
+      "pedagogical_role": "transfer",
+      "exercise_type": "order-sequence",
+      "difficulty": "core",
+      "cognitive_operation": "восстановление порядка звеньев цепочки труда",
+      "instruction": "Расставь по порядку: как хлеб попадает на стол. Поставь цифры 1, 2, 3, 4.",
+      "task_content": { "items": ["Пекарь печёт хлеб", "Комбайнёр убирает пшеницу", "Продавец продаёт хлеб в магазине", "Шофёр везёт зерно на мельницу"] },
+      "answer_model": { "1": "Комбайнёр убирает пшеницу", "2": "Шофёр везёт зерно на мельницу", "3": "Пекарь печёт хлеб", "4": "Продавец продаёт хлеб в магазине" },
+      "expected_error": "Ребёнок ставит первым пекаря, потому что хлеб ассоциируется именно с ним.",
+      "hint": "Всё начинается в поле, а заканчивается в магазине.",
+      "script_reference": "scene-16-zad3-popytka / scene-17-zad3-proverka",
+      "worksheet_location": "OMG2L0012-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Цепочка профессий — задание учебника 2 класса («что связывает профессии: агроном, тракторист, комбайнёр, шофёр, мукомол, пекарь»). В задании оставлено четыре звена вместо семи; слово «мукомол» в лист не выносится как трудное для чтения во 2 классе (мельница названа местом, куда везут зерно)."
+    }
+  ]
+}

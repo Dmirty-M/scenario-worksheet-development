@@ -1,0 +1,76 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0018",
+  "description": "Задания урока (task_attempt/task_review) — лист 35.1. Пропись листа 35.2 (L018-E004, L018-E005) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L018-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0018",
+      "objective_id": "obj-1-schet-slogov-na-sluh",
+      "skill_id": "count-syllables-by-air-pushes",
+      "pedagogical_role": "practice",
+      "exercise_type": "fill-in-box",
+      "difficulty": "intro",
+      "cognitive_operation": "деление слова на слоги на слух и запись количества цифрой",
+      "instruction": "Ведущая назовёт слово. Сосчитай части-слоги и впиши число в клетку.",
+      "task_content": { "items": ["🏠 дом — ⬜", "🐟 рыба — ⬜", "🐄 корова — ⬜", "☂️ зонт — ⬜", "🌵 кактус — ⬜"] },
+      "answer_model": { "дом": "1", "рыба": "2", "корова": "3", "зонт": "1", "кактус": "2" },
+      "expected_error": "Считает звуки вместо слогов; в коротком слове («дом», «зонт») пишет 0 или пропускает клетку.",
+      "hint": "Поднеси ладошку ко рту и скажи слово: сколько раз воздух толкнул ладошку, столько и слогов.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L018-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «ладошка ко рту» («приблизьте ладошку ко рту и произнесите слово мама. Сколько раз струя воздуха коснулась ладошки?») — 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md, урок «Слог как минимальная произносительная единица». Во всех четырёх словах число слогов равно числу гласных без исключений."
+    },
+    {
+      "exercise_id": "L018-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0018",
+      "objective_id": "obj-2-slovo-i-ego-shema",
+      "skill_id": "match-word-to-syllable-model",
+      "pedagogical_role": "check",
+      "exercise_type": "match",
+      "difficulty": "core",
+      "cognitive_operation": "соотнесение слова с его слоговой моделью",
+      "instruction": "Соедини линией картинку и схему слова.",
+      "task_content": { "left": ["🧀 сыр", "🌹 роза", "🦋 бабочка", "📺 телевизор"], "right": ["■ ■ ■", "■", "■ ■ ■ ■", "■ ■"] },
+      "answer_model": { "сыр": "■", "роза": "■ ■", "бабочка": "■ ■ ■", "телевизор": "■ ■ ■ ■" },
+      "expected_error": "Соединяет по порядку сверху вниз; считает квадратики, не сосчитав слоги.",
+      "hint": "Сначала сосчитай слоги ладошкой, потом ищи схему с таким же числом квадратиков.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L018-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L018-E001",
+        "reason": "Тот же навык (счёт слогов), но другая форма результата: не число, а МОДЕЛЬ слова из квадратиков, и другая операция — соотнесение, а не запись. Работа со слоговыми моделями — отдельная задача источника.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Анализировать слоговые модели слов, соотносить слово с его слоговой моделью» — цель урока из той же поурочной разработки. Схема нечитаемая (квадратики, не буквы): буквы вводятся только с реального урока 37. Порядок схем справа не совпадает с порядком картинок слева."
+    },
+    {
+      "exercise_id": "L018-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0018",
+      "objective_id": "obj-3-sravnenie-slov-po-chislu-slogov",
+      "skill_id": "compare-words-by-syllable-count",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "сравнение четырёх слов по числу слогов и выбор максимума",
+      "instruction": "Обведи картинку, в названии которой больше всего частей-слогов.",
+      "task_content": { "items": ["🍋 лимон", "🍎 яблоко", "🐺 волк", "🧦 носки"] },
+      "answer_model": { "обвести": "🍎 яблоко (3 слога)", "остальные": "лимон 2, волк 1, носки 2" },
+      "expected_error": "Обводит первое попавшееся; выбирает по длине написанного слова или по размеру предмета, а не по числу слогов.",
+      "hint": "Сосчитай слоги во всех четырёх словах, только потом выбирай.",
+      "estimated_time_seconds": 130,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L018-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L018-E002",
+        "reason": "Впервые требуется не назвать число слогов у одного слова, а СРАВНИТЬ четыре слова между собой и найти максимум. Форма ответа третья по счёту — обводка картинки.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Контрольный вопрос «Укажи слово, в котором большее количество слогов» — из теста той же поурочной разработки. Максимум единственный (2, 3, 1, 2). Ловушка — слово «волк»: большой зверь, солидное слово, один гласный и один слог."
+    }
+  ]
+}

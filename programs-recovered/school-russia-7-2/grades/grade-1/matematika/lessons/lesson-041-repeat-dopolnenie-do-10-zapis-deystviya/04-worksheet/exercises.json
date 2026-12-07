@@ -1,0 +1,122 @@
+{
+  "lesson_id": "matematika-g1-l-9075",
+  "description": "Задания урока (task_attempt/task_review) — лист 75. Пропущенное первое слагаемое, проверка записей на равенство десяти, обводка пар чисел до 10.",
+  "exercises": [
+    {
+      "exercise_id": "L9075-E001",
+      "lesson_id": "matematika-g1-l-9075",
+      "objective_id": "obj-1-propusk-vperedi",
+      "skill_id": "fill-missing-first-addend",
+      "pedagogical_role": "intro",
+      "exercise_type": "missing-first-addend-to-ten",
+      "difficulty": "intro",
+      "cognitive_operation": "узнавание знакомой задачи в изменённом оформлении записи",
+      "instruction": "Впиши пропущенное число.",
+      "task_content": {
+        "items": [
+          "⬜ + 4 = 10",
+          "⬜ + 7 = 10",
+          "⬜ + 3 = 10",
+          "⬜ + 9 = 10",
+          "⬜ + 5 = 10",
+          "⬜ + 2 = 10"
+        ]
+      },
+      "answer_model": {
+        "по строкам": [
+          6,
+          3,
+          7,
+          1,
+          5,
+          8
+        ]
+      },
+      "expected_error": "Пишет в окошко число, от которого считал, а не результат досчитывания.",
+      "hint": "Считай от написанного числа, даже если окошко стоит впереди.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9075-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Единственное отличие от задания 2 листа 74 — МЕСТО пропуска, и оно разбирается на доске до работы с листом. Второе слагаемое во всех шести записях разное, причём среди ответов есть пара 5 + 5, где оба числа совпадают: она разбирается отдельно на проверке как единственная такая пара в десятке."
+    },
+    {
+      "exercise_id": "L9075-E002",
+      "lesson_id": "matematika-g1-l-9075",
+      "objective_id": "obj-2-proverka-zapisi",
+      "skill_id": "check-sum-equals-ten",
+      "pedagogical_role": "practice",
+      "exercise_type": "check-and-fix-record",
+      "difficulty": "core",
+      "cognitive_operation": "сверка вычисленного значения левой части с заявленным значением правой",
+      "instruction": "Проверь записи. Зачеркни неверную и запиши рядом верную.",
+      "task_content": {
+        "items": [
+          "6 + 4 = 10",
+          "3 + 6 = 10",
+          "8 + 2 = 10",
+          "5 + 5 = 10",
+          "7 + 2 = 10"
+        ]
+      },
+      "answer_model": {
+        "неверные": [
+          "3 + 6 = 10 (надо 3 + 7)",
+          "7 + 2 = 10 (надо 7 + 3)"
+        ],
+        "верные": [
+          "6 + 4 = 10",
+          "8 + 2 = 10",
+          "5 + 5 = 10"
+        ]
+      },
+      "expected_error": "Считает запись верной потому, что справа написано десять.",
+      "hint": "Посчитай левую часть и сравни с десяткой.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9075-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Неверных записей ДВЕ, и ведущая предупреждает об этом заранее: найдя первую, ребёнок обычно останавливается. Ошибки стоят на второй и пятой позициях — не рядом и не в конце. Обе дают девять, то есть расхождение всего на единицу: запись с далёким числом отсеивалась бы на глаз. Десятка справа во всех пяти записях одна и та же — именно она и провоцирует согласиться без проверки."
+    },
+    {
+      "exercise_id": "L9075-E003",
+      "lesson_id": "matematika-g1-l-9075",
+      "objective_id": "obj-3-pary-obvodka",
+      "skill_id": "circle-pairs-to-ten",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-pairs-sum-ten",
+      "difficulty": "challenge",
+      "cognitive_operation": "отбор пар по заданной сумме среди близких по значению",
+      "instruction": "Обведи пары чисел, которые вместе дают 10.",
+      "task_content": {
+        "items": [
+          "5 и 5",
+          "4 и 7",
+          "2 и 8",
+          "6 и 3",
+          "9 и 1",
+          "3 и 6"
+        ]
+      },
+      "answer_model": {
+        "обвести": [
+          "5 и 5",
+          "2 и 8",
+          "9 и 1"
+        ],
+        "не обводить": [
+          "4 и 7 (11)",
+          "6 и 3 (9)",
+          "3 и 6 (9)"
+        ]
+      },
+      "expected_error": "Обводит пару, которая даёт девять или одиннадцать, не досчитав до конца.",
+      "hint": "Досчитай каждую пару, даже если кажется, что она подходит.",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9075-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Неподходящие пары выбраны БЛИЗКИМИ к десяти: 9, 11 и снова 9. Пара «4 и 7» единственная, которая даёт больше десяти, — ребёнок, привыкший, что «не хватает», должен увидеть и случай «перебрал». Пары «6 и 3» и «3 и 6» состоят из одних чисел и обе не подходят: это показывает, что перестановка ничего не меняет, без формулировки правила."
+    }
+  ]
+}

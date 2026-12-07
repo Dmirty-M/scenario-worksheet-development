@@ -1,0 +1,7 @@
+{
+  "lesson_id": "matematika-g2-l-0034",
+  "description": "Машиночитаемый timing-plan (см. timing-plan.md для читаемой версии). Заполняется lesson-timing-designer (блоки+время), затем script-activity-architect добавляет activity_type. Читается scripts/check-timing.mjs и lesson-script-architect (конвертирует блоки в скелет сцен script.data.json).",
+  "target_duration_seconds": 2700,
+  "draft_range_seconds": { "min": 2640, "max": 2760 },
+  "blocks": []
+}

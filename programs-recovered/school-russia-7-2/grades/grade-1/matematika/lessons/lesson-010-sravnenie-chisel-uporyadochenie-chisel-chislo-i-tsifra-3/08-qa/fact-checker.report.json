@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "fact-checker",
+  "author_agent": "script-writer / worksheet-instructional-designer / exercise-content-designer (быстрый пилотный режим оркестратора, см. lesson.json changelog v0.4)",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "Единственное неарифметическое проверяемое фактическое утверждение сценария — культурная опора «сказка про трёх медведей» / «Три медведя» (scene-02c1-tsifra-3-i-skazka, presenter_text и correct_answer), также упомянутая в lesson.json.planned_results.personal. ПОДТВЕРЖДЕНО: «Три медведя» — общеизвестная русская народная сказка в пересказе Л.Н. Толстого (адаптация «Golidlocks and the Three Bears»), где действуют ровно три персонажа-медведя (Михайло Иванович, Настасья Петровна, Мишутка). Утверждение фактически верно, использование числа 3 как культурной опоры корректно. Отдельного документального источника в sources/ для этого не требуется — общеизвестный факт детской культуры, не образовательный норматив и не предмет спора.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-02c1-tsifra-3-i-skazka (presenter_text, correct_answer, examples); lesson.json.planned_results.personal"
+    },
+    {
+      "summary": "Имена постоянных персонажей курса «Пик» (мальчик) и «Тиша» (девочка), встречающиеся в script.data.json (scene-01, scene-08 и др.), проверены на соответствие docs/production/LESSON_STYLE_GUIDE.md (строка 8: «Во всех 24 файлах, всех предметах и классах — Пик (мальчик) и Тиша (девочка)»). ПОДТВЕРЖДЕНО: написание имён и распределение по полу совпадает с установленным стандартом курса, новые/альтернативные персонажи не введены.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-01-privetstvie, scene-08-domashnee-zadanie; docs/production/LESSON_STYLE_GUIDE.md (строка 8)"
+    },
+    {
+      "summary": "Прочие фактические элементы сценария и рабочего листа (бытовые предметы для домашнего задания — «3 ложки, 3 карандаша, 3 пуговицы»; изображаемые объекты заданий — вишенки, зайцы/морковки, конфеты) — это обиходные, не подлежащие фактической верификации примеры (не даты/цифры-факты/исторические имена/названия, требующие источника). Иных проверяемых нематематических фактических утверждений (даты, статистика, географические/исторические/биографические сведения, названия учреждений и т.п.) в 03-script/script.data.json, 04-worksheet/content.json и 04-worksheet/exercises.json не найдено.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-08-domashnee-zadanie; 04-worksheet/content.json / exercises.json (L010-E001..E003)"
+    },
+    {
+      "summary": "Устный/графический образ цифры 3 («круглая с двух сторон, как две горочки друг над другом», scene-02c1; мнемоника «у тройки закругляются и верхний, и нижний уголок», scene-02c2) относится к предметно-математическому/графемному содержанию и уже независимо сверен с первоисточником (методичка, печ. с. 50) ролью mathematics-expert (08-qa/script-qa.md, заметка от 2026-08-17, раздел 1; 08-qa/content-qa.md, Находка 1, 2026-08-14) — не переверяется повторно в этом отчёте во избежание дублирования (maker-checker), фактических противоречий не обнаружено при чтении в рамках данной проверки.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-02c1-tsifra-3-i-skazka, scene-02c2-proverka-tsifry-3"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

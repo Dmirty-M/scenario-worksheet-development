@@ -1,0 +1,164 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9072",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 50,
+  "title": "Слова с буквой с",
+  "slug": "zakr2-zakreplenie-napisaniya-strochnoy-i-zaglavnoy-bukv-s-s",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2750,
+    "calculated_duration_seconds": 2750,
+    "teacher_speech_seconds": 1720,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать букву с без заготовки и записать первые целые слова.",
+    "Развивающие: развитие умения удерживать в строке не одну букву, а последовательность из трёх.",
+    "Коррекционные (вариант 7.2): слова для письма напечатаны бледно целиком — ребёнок не удерживает их в памяти, а ведёт карандаш по готовому следу.",
+    "Воспитательные: из букв получаются слова — это и есть письмо."
+  ],
+  "planned_results": {
+    "personal": [
+      "Видит результат четырёх уроков: написанное своей рукой слово."
+    ],
+    "metasubject": [
+      "Делит длинное действие на части и выполняет их по порядку."
+    ],
+    "subject": [
+      "Ребёнок пишет строчную с без заготовки, пишет слова «сон» и «усы» и находит имена среди напечатанных слов."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной и заглавной буквы с (реальные уроки 69, 70).",
+    "Письмо слогов си, ис, сс и соединение (реальные уроки 67, 71).",
+    "Правило «имя пишется с большой буквы» (реальные уроки 66, 68, 70)."
+  ],
+  "new_concepts": [
+    "Слово пишется одним движением руки от первой буквы до последней.",
+    "В слове «усы» у буквы у есть хвостик, который уходит под строку.",
+    "Одно и то же слово можно соединить по-разному — сверху и снизу."
+  ],
+  "vocabulary": [
+    "слово",
+    "соединение",
+    "имя",
+    "образец"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-lowercase-s-unaided",
+    "write-first-words",
+    "find-names-among-words"
+  ],
+  "correctional_development_focus": [
+    "Слова для письма напечатаны бледно целиком — удерживать их в памяти не нужно.",
+    "В каждом слове всего три буквы, и все они изучены.",
+    "В задании 3 имена и обычные слова идут не строго через одно.",
+    "Решение в задании 3 принимается по первой букве — читать слово целиком не требуется.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, четвёртое занятие буквы С, с (второе закрепление). Один лист 72, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "слова напечатаны бледно целиком — это обводка, а не запись по памяти",
+      "в слове всего три буквы, все изучены",
+      "ответ в задании 3 — обводка, писать ничего не нужно",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Урок назван пользователем 2026-11-24 как «Закрепление написания строчной и заглавной букв С, с» (второе из двух). Отдельной реестровой записи у закрепления буквы С в КТП НЕТ. Реальный номер урока в проекте — 72, рабочий лист 72. Угол занятия: ПЕРВЫЕ ЦЕЛЫЕ СЛОВА, которые ребёнок пишет своей рукой («сон» и «усы» — строки блока соединений с. 31 «Прописи. Часть 2»), и поиск имён среди напечатанных слов. Слова «сон» и «усы» заданы самим пособием и уже встречались в корпусе как ЗВУКОВОЙ материал (реальные уроки 1 класса по буквам о и у) — расхождение с правилом неповторяемости объяснено в 01-sources/sources.md §4."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 72, 3 задания), answers.md, sources.md. Буква с без заготовки, первые целые слова (сон, усы), поиск имён среди напечатанных слов."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 72: задание 1 переделано — вместо семи строк с буквой «с» три строки со слогами ос, ус, сы (строки собраны из материала пособия: пустая строка с косой линейкой + двухбуквенный фрагмент слова); в задании 2 убраны строки 4 и 5. Сцены 4 и 5 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

@@ -1,0 +1,139 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0008",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 8,
+  "title": "Народы России и их традиции",
+  "slug": "narody-povolzhya-i-drugih-territoriy-rf-traditsii-obychai",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2025,
+    "student_activity_seconds": 395,
+    "worksheet_seconds": 175,
+    "pause_seconds": 40,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT",
+    "note": "46:50 (2810 сек), 19 сцен — по эталону реального урока 6 этого класса. 45 минут — минимум, не потолок. Проверено scripts/check-timing.mjs → PASS (DELTA +00:00) и scripts/check-lesson-structure.mjs → PASS."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Объяснить, почему традиции у народов России разные: люди берут то, что есть рядом, — какая вокруг природа и чем заняты люди, такой и дом, и еда.",
+    "Показать связку «природа и занятие → жилище» на трёх примерах: марийцы в лесном Поволжье (дом из брёвен), ненцы в тундре (чум из оленьих шкур), осетины в горах (дом из камня).",
+    "Перенести то же правило на еду: чем заняты люди — такая и еда чаще на столе.",
+    "Отделить общее у всех народов (тёплый дом, сытная еда, свои праздники и песни, русский язык как государственный) от того, что у каждого народа своё.",
+    "Закрепить, что народ нельзя свести к одному дому, костюму или празднику: один пример — это иллюстрация, а не описание народа целиком."
+  ],
+  "planned_results": {
+    "personal": [
+      "Уважительное отношение к традициям разных народов России; понимание, что родной язык каждого народа дорог человеку и не бывает «неглавным».",
+      "Отказ от упрощения «народ = один костюм/дом/праздник»."
+    ],
+    "metasubject": [
+      "Сравнивает три народа по одному основанию — из чего построен старинный дом — и объясняет причину различия.",
+      "Отделяет общее от различного в списке признаков, включая пункты, которые в уроке напрямую не разбирались.",
+      "Применяет правило «люди берут то, что есть рядом» к народу, о котором на уроке не говорили."
+    ],
+    "subject": [
+      "Называет три народа и их старинное жилище: марийцы — дом из брёвен, ненцы — чум из оленьих шкур, осетины — дом из камня.",
+      "Объясняет, почему в тундре не строили дом из брёвен, а в горах складывали дом из камня.",
+      "Говорит, что в России живёт больше ста народов, у каждого свой родной язык, а государственный язык России — русский, он помогает людям из разных краёв понимать друг друга."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Из реального урока 2: Россия — многонациональное государство, понятие «традиция», русский язык как общий для всей страны, знакомство с несколькими народами и их традициями.",
+    "Бытовое представление о лесе, горах, снеге и о том, что дома строят из разных материалов."
+  ],
+  "new_concepts": ["Поволжье", "Волга", "марийцы", "ненцы", "тундра", "чум", "осетины"],
+  "vocabulary": ["традиция", "Поволжье", "тундра", "чум", "родной язык", "государственный язык"],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 175,
+    "diversity_status": "DRAFT",
+    "novelty_status": "DRAFT",
+    "answers_status": "DRAFT",
+    "note": "Три разные механики (Да/Нет, соединение, группировка) и три уровня v5: узнать → объяснить по признаку «чем заняты люди» → применить («общее» и «разное»). Порядок механик отличается и от листа 6 (соединение → обведение → группировка), и от листа 11 (группировка → обведение → соединение); механика «Да/Нет» в этом предмете и классе используется впервые. Задание 2 намеренно связывает ЗАНЯТИЕ и еду, а не народ и традицию: связка «народ → традиция» уже была механикой листа 2."
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства. Полная реестровая тема урока: «Народы Поволжья и других территорий РФ: традиции, обычаи, праздники. Родной край, населенный пункт». По прямому указанию пользователя (2026-09-27) реальный урок 8 покрывает ТОЛЬКО первую половину этой записи — народы и традиции; вторая половина («Родной край, населённый пункт») выделена в отдельный реальный урок 9 и в этом уроке не затрагивается. Поле title сокращено до «Народы России и их традиции», потому что из него строится имя папки-поставки и docx (см. память проекта aschool-lesson-title-short-for-komplekt-folder). Само деление реестровой записи на два урока в registries/curriculum/curriculum.json НЕ внесено — это отдельная задача curriculum-architect."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-27", "author": "claude-code", "summary": "Произведён сценарий (19 сцен, 46:50) по стандарту окружающего мира v5, рабочий лист (3 задания, 3 уровня, 3 разные механики), ответы, источники. Взята ТОЛЬКО первая половина реестровой темы — народы и традиции; «Родной край, населённый пункт» оставлен реальному уроку 9. Title сокращён для имени папки-поставки, полная реестровая тема сохранена в provenance.note. Применены обязательные фактические правки §9 (больше ста народов без спорной цифры; народ не сводится к одному признаку; государственный и родные языки) и §11 (домашнее задание без раскрытия личных данных и состава семьи). Сгенерированы script.md/teleprompter, worksheet.html, PDF, docx и папка-поставка. check-lesson-structure и check-timing — PASS." }
+  ],
+  "created_at": "2026-08-19T09:17:16.788Z",
+  "updated_at": "2026-08-19T09:17:16.788Z"
+}

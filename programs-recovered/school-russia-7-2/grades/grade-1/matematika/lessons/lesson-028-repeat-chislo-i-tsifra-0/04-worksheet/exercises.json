@@ -1,0 +1,75 @@
+{
+  "lesson_id": "matematika-g1-l-9051",
+  "description": "Задания урока (task_attempt/task_review) — лист 51.1. Ноль получается только тогда, когда убрали всё; проверка чужого ответа.",
+  "exercises": [
+    {
+      "exercise_id": "L9051-E001",
+      "lesson_id": "matematika-g1-l-9051",
+      "objective_id": "obj-1-tsifra-0-po-pamyati",
+      "skill_id": "write-digit-0",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение замкнутого овала без опоры",
+      "instruction": "Напиши цифру 0. Овал закрывай до конца.",
+      "task_content": { "rows": [ { "caption": "Одна с точками — дальше сам.", "dotted": 1, "cells_total": 8 }, { "caption": "А эта строчка — по памяти, самая аккуратная.", "dotted": 0, "cells_total": 8 } ] },
+      "answer_model": { "критерий": "овал замкнут и вытянут по высоте; строка по памяти похожа на первую" },
+      "expected_error": "Овал не замкнут; ноль написан лежачим.",
+      "hint": "Веди одним движением и вернись туда, откуда начал.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9051-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0028-E001", "reason": "Та же цифра при меньшей опоре: вторая строка полностью по памяти. Критерий сокращён с двух примет до одной главной.", "approved_by": "production-manager" },
+      "source_note": "111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 33."
+    },
+    {
+      "exercise_id": "L9051-E002",
+      "lesson_id": "matematika-g1-l-9051",
+      "objective_id": "obj-2-kogda-poluchaetsya-nol",
+      "skill_id": "find-remainder",
+      "pedagogical_role": "check",
+      "exercise_type": "trace-rows",
+      "difficulty": "core",
+      "cognitive_operation": "удержание разной инструкции в соседних строках и запись остатка",
+      "instruction": "Зачеркни то, что скажет ведущая, и напиши в клетке, сколько осталось.",
+      "task_content": { "rows": [ { "caption": "Печенье: зачеркни ВСЕ.", "icon": "🍪", "count": 3, "ответ": 0 }, { "caption": "Кексы: зачеркни ОБА.", "icon": "🧁", "count": 2, "ответ": 0 }, { "caption": "Яблоки: зачеркни ТОЛЬКО ОДНО.", "icon": "🍏", "count": 4, "ответ": 3 } ] },
+      "answer_model": { "ответ": [0, 0, 3], "критерий": "зачёркнуто ровно столько, сколько названо; в клетке — число НЕзачёркнутых" },
+      "expected_error": "Пишет ноль во все три клетки, потому что слово «зачеркни» связалось с нулём.",
+      "hint": "Сосчитай те, которые остались не зачёркнутыми.",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9051-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L9045-E003", "reason": "Зачёркивание с записью остатка знакомо по реальному уроку 45, но там во всех строках убирали ровно один предмет и ответ всегда был «на один меньше». Здесь инструкция в строках РАЗНАЯ, и именно переключение между «все» и «одно» составляет трудность задания.", "approved_by": "production-manager" },
+      "source_note": "«Если из числа вычесть то же самое число, получится 0» — тот же источник, урок 33. Запись вычитания не используется, ребёнок зачёркивает и считает остаток."
+    },
+    {
+      "exercise_id": "L9051-E003",
+      "lesson_id": "matematika-g1-l-9051",
+      "objective_id": "obj-3-proverka-chuzhogo-otveta",
+      "skill_id": "verify-statement",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "true-false",
+      "difficulty": "challenge",
+      "cognitive_operation": "оценка истинности чужого утверждения по одному названному признаку",
+      "instruction": "Я сказала, что осталось ноль. Отметь Да, если я права, и Нет, если я ошиблась.",
+      "task_content": {
+        "items": [
+          { "text": "Было три конфеты, съели все. Осталось 0", "верно": true },
+          { "text": "Было четыре шарика, улетел один. Осталось 0", "верно": false, "правильный остаток": 3 },
+          { "text": "Было два утёнка, оба убежали. Осталось 0", "верно": true },
+          { "text": "Было пять ромашек, сорвали одну. Осталось 0", "верно": false, "правильный остаток": 4 }
+        ]
+      },
+      "answer_model": { "ответ": ["Да", "Нет", "Да", "Нет"], "итог": "два «да» и два «нет»" },
+      "expected_error": "Отмечает ДА везде, потому что в каждой истории что-то убрали.",
+      "hint": "Слушай слово: убрали ВСЕ или только ОДНОГО?",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9051-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Найди ошибку» (учитель называет неверные ответы, дети исправляют) — тот же источник, урок 33, фронтальная работа. В комплекте реальных уроков 40-50 заданий на проверку чужого ответа не было."
+    }
+  ]
+}

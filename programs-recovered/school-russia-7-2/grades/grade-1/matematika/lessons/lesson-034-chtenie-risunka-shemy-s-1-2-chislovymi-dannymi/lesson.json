@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-0034",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 34,
+  "title": "Читаем рисунок с числами",
+  "slug": "chtenie-risunka-shemy-s-1-2-chislovymi-dannymi",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2650,
+    "calculated_duration_seconds": 2650,
+    "teacher_speech_seconds": 1620,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить читать рисунок, у которого количество задано цифрой, и выбирать нужное из двух числовых данных.",
+    "Развивающие: развитие точности пересчёта больших групп предметов приёмом «считай пальчиком».",
+    "Коррекционные (вариант 7.2): признак назван словами — рисунок показывает КТО, цифра показывает СКОЛЬКО; порядок действий «сначала вопрос, потом число» проговаривается до работы.",
+    "Воспитательные: печатное число можно и нужно проверить, а не принимать на веру."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет готовую подпись, а не соглашается с ней автоматически."
+    ],
+    "metasubject": [
+      "Сначала находит вопрос, потом ищет данные для ответа."
+    ],
+    "subject": [
+      "Ребёнок читает число, подписанное у рисунка, выбирает из двух данных нужное и находит подпись, не совпадающую с количеством предметов."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Числа и цифры в пределах 10 (реальные уроки 13-53).",
+    "Знаки больше, меньше, равно (реальные уроки 36, 37).",
+    "Чтение таблицы с готовыми данными (реальные уроки 28, 29)."
+  ],
+  "new_concepts": [
+    "Цифра рядом с рисунком говорит, сколько предметов, даже если нарисован один.",
+    "На одном рисунке бывает два числа, а ответ на вопрос один.",
+    "Подпись под рисунком бывает неверной, её проверяют счётом."
+  ],
+  "vocabulary": [
+    "прочитать",
+    "подпись",
+    "сколько",
+    "проверить"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "match-picture-to-number",
+    "read-required-number-of-two",
+    "verify-number-label-by-counting"
+  ],
+  "correctional_development_focus": [
+    "Новое действие вводится после знакомого: сначала счёт (задание 1), только потом чтение готового числа (задание 2).",
+    "Порядок «сначала прочитай вопрос, потом ищи число» назван отдельным правилом и показан рукой.",
+    "Ловушка задания 2 разобрана в проверке на конкретной третьей строке, а не названа общей фразой.",
+    "В задании 3 неверная подпись стоит на самом коротком рисунке — ошибка доступна ребёнку с медленным счётом.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое занятие по чтению рисунка с числовыми данными. Один лист 60.1, три задания. Нужен только карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "числа в пределах 10",
+      "ни одного вычисления: знаки + и − ещё не изучены",
+      "один ответ на строку, клетка одна",
+      "неверная подпись в задании 3 только одна"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Чтение рисунка, схемы с 1—2 числовыми данными (значениями данных величин)» (КТП 34). ПЕРВОЕ из двух занятий по теме: здесь читается РИСУНОК, на реальном уроке 61 — СХЕМА (целое и части). Реальный номер урока в проекте — 60, рабочий лист 60.1 (запрос пользователя 2026-11-20). Короткий title выбран потому, что из него строятся имя папки-поставки и имя docx. Методическая основа — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 60-65»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 60.1, 3 задания), answers.md, sources.md. Первое занятие темы КТП 34: рисунок с подписанными числовыми данными, выбор нужного из двух данных, проверка подписи счётом."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-22",
+      "author": "worksheet-author + script-writer (правки пользователя по листам)",
+      "summary": "Правки пользователя по листу 60: задание 2 переведено с выбора из двух подписанных чисел на пересчёт предметов (6 строк «вопрос — ряд картинок — клетка», количества 6/8/4/9/5/7, новый тип count-pictures-row); задание 3 — новая формулировка «проверь и исправь» + клетка справа от каждого числа, ряд сокращён с 5 до 4 записей по месту на A4. Пересобраны content.json, exercises.json, answers.md, сцены 7-10 сценария, worksheet.html/PDF/PNG, docx сценария и суфлёра, папка-поставка."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.300Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

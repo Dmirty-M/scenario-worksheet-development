@@ -1,0 +1,126 @@
+{
+  "lesson_id": "matematika-g2-l-0011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Работа с величинами: измерение длины (единица длины — метр)",
+  "slug": "rabota-s-velichinami-izmerenie-dliny-edinitsa-dliny-metr",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1735,
+    "student_activity_seconds": 305,
+    "worksheet_seconds": 290,
+    "pause_seconds": 195,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести метр как единицу длины для больших предметов и расстояний.",
+    "Закрепить соотношение 1 м = 10 дм = 100 см через сравнение величин.",
+    "Тренировать решение и самостоятельное составление практических задач на сложение/вычитание с метрами (без умножения/деления)."
+  ],
+  "planned_results": {
+    "personal": ["Понимание, что для разных по размеру предметов удобны разные единицы измерения."],
+    "metasubject": ["Перенос уже освоенной «лестницы единиц» (мм-см-дм) на новую, более крупную единицу."],
+    "subject": ["Ребёнок называет соотношение 1м=100см=10дм, решает практические задачи с метрами, сравнивает величины в разных единицах, самостоятельно составляет задачу."]
+  },
+  "prerequisite_knowledge": ["Дециметр, сантиметр, миллиметр (matematika-g2-l-0009, реальный урок 8).", "Сложение/вычитание в пределах 100."],
+  "new_concepts": ["Метр (м) — 1 м = 100 см = 10 дм."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Решение практических задач с метрами.", "Сравнение величин в разных единицах.", "Самостоятельное составление задачи."],
+  "correctional_development_focus": [
+    "Метр вводится ЧЕРЕЗ уже знакомую лестницу единиц (мм→см→дм→м) — снижает нагрузку, не изолированная новая тема.",
+    "Функциональное введение («зачем нужен метр» — для больших предметов), не абстрактное.",
+    "Задание 2 подобрано так, чтобы получить все три знака (>, =, <) — проверка понимания, не угадывания.",
+    "Задание 3 — самостоятельное составление задачи (запрос пользователя 2026-08-20) с явным правилом самопроверки («отрезали» ≤ «было»)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 290,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс — новая единица вводится через уже знакомую лестницу единиц; функциональное объяснение «зачем нужен метр»; постепенный переход к самостоятельному составлению задачи.",
+    "supports": ["мостик от уже знакомых единиц (см/дм/мм)", "1 устный пример-задача перед листом", "словесный маркер смены типа перед каждым заданием", "физкультминутка строго сидячая, контраст большой/маленькой единицы", "явное правило самопроверки для открытого задания 3"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0011, точное совпадение названия с позицией 11 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил двойную нумерацию: по списку 11, реальный номер урока в проекте — 10 (--real-lesson-number 10 при экспорте docx/komplekt)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 2 из 5, реальный урок 10)", "summary": "Полное производство: methodology/timing-plan/script.data.json (1 устный пример перед листом, физкультминутка строго сидячая, Пик/Тиша — немые визуальные спутники)/content.json+exercises.json (3 задания: практическая задача-сложение, сравнение м/см, самостоятельное составление задачи — все БЕЗ умножения/деления)/answers.md. exercises.total=3 (лимит 2 класса), provenance с двойной нумерацией (список 11 / реальный 10)." }
+  ],
+  "created_at": "2026-08-19T09:17:05.011Z",
+  "updated_at": "2026-08-20T09:40:00.000Z"
+}

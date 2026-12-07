@@ -1,0 +1,31 @@
+{
+  "lesson_id": "matematika-g2-l-0022",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Час, минута, секунда — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L022-OB-E001",
+      "exercise_ref": "L022-OB-E001",
+      "type": "fill-in",
+      "instruction": "Определи время.",
+      "difficulty": "intro",
+      "items": ["Часовая стрелка на цифре 5, минутная на цифре 12. Который час?"],
+      "numeric_blanks": true,
+      "answer_ref": "L022-OB-E001",
+      "correctional_note": "Обычный уровень — одно чтение времени вместо двух на основном листе. numeric_blanks добавлено 2026-09-15 по правилу «цифровой ответ = клетка»."
+    },
+    {
+      "exercise_id": "L022-OB-E002",
+      "exercise_ref": "L022-OB-E002",
+      "type": "fill-in-box",
+      "instruction": "Заполни соотношение.",
+      "difficulty": "intro",
+      "items": ["1 час = ⬜ минут"],
+      "answer_ref": "L022-OB-E002",
+      "correctional_note": "Обычный уровень — прямое повторение самого простого соотношения без вычислений."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Дополнительный лист (§7.3) — обычный уровень (★☆☆)."
+}

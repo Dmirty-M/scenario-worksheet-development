@@ -1,0 +1,142 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9006",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 4,
+  "title": "Народы России. Народов дружная семья",
+  "slug": "ktp3-2-narody-rossii-narodov-druzhnaya-semya",
+
+  "duration": 47,
+  "target_duration_minutes": 47,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2060,
+    "student_activity_seconds": 280,
+    "worksheet_seconds": 320,
+    "pause_seconds": 0,
+    "transition_seconds": 150,
+    "timing_status": "DRAFT",
+    "note": "46:50 (2810 сек). Полный урок 45+ минут — прямое подтверждение пользователя 2026-09-09 (45 минут — минимум, не потолок). Хронометраж набран реальным содержанием из 111/ (три новых народа с подробным разбором, а не растягиванием пауз): осетины, коряки, башкиры. Проверено scripts/check-timing.mjs → PASS (сумма сцен сходится с целью, оценка времени на лист совпадает с exercises.json)."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Расширить представление о народах России на примерах, не звучавших в реальном уроке 5 (там были русские, татары, буряты): осетины, коряки, башкиры.",
+    "Показать связь между природными условиями края и традиционной одеждой народа (Север — оленьи шкуры; горы Кавказа — пояс и шаль).",
+    "Закрепить главную мысль темы: народы России разные, но их связывает общая Родина, взаимное уважение и дружба."
+  ],
+  "planned_results": {
+    "personal": ["уважительное отношение к традициям разных народов России"],
+    "metasubject": ["умение соотнести природные условия края с тем, как одевается народ"],
+    "subject": [
+      "называет несколько народов России помимо изученных ранее",
+      "объясняет, почему на Севере шьют одежду из оленьих шкур",
+      "знает, что народы России связывает общая Родина и дружба"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "народы России, праздники Масленица/Сабантуй/Сурхарбан из okruzhajuschij-mir-g1-l-0004 (реальный урок 5)",
+    "Россия — самая большая страна, у неё есть флаг, герб, гимн (реальные уроки 3 и 4)"
+  ],
+  "new_concepts": ["осетины", "коряки", "башкиры", "Каргатуй", "оленевод"],
+  "vocabulary": ["народ", "костюм", "оленевод", "праздник"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades)." },
+  "skills": [
+    "соотнесение народа с природой его края",
+    "выбор подходящей одежды по погодным условиям",
+    "рисование узора по образцу традиционного орнамента"
+  ],
+  "correctional_development_focus": [
+    "Второе прохождение темы строится на ПОЛНОСТЬЮ новых примерах народов — закрепление через новизну, а не механический повтор урока 5.",
+    "Каждый народ подаётся через один яркий зримый признак (шкуры оленя / пояс / казакин), а не через список сведений — снижение объёма информации на один эпизод.",
+    "Задания рабочего листа только соединение, обведение и рисование — самостоятельное письмо запрещено (прямое требование пользователя, вариант 7.2, 1 класс).",
+    "Сквозные персонажи Пик (ёжик) и Тиша (черепашка) удерживают внимание и связывают эпизоды урока в одно путешествие."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — один народ за эпизод, зримый признак вместо перечня сведений, устный ответ и жест вместо письма, персонажи-проводники Пик и Тиша.",
+    "supports": [
+      "каждый новый народ вводится вопросом к ребёнку, а не сообщением",
+      "связь «какая погода — такая одежда» проговаривается на каждом примере",
+      "перед каждым заданием ведущий показывает, куда смотреть на листе"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "КТП3 (второе прохождение — первое: okruzhajuschij-mir-g1-l-0004, реальный урок 5), тема сама по себе в реестре curriculum.json как отдельная позиция не заведена (аналогично прецедентам КТП1/1-2 и КТП2/2-2 этого же предмета). Источник — curriculum.json okruzhajuschij-mir-g1-l-0004, source_ids programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass. Фактическое содержание (осетины, коряки, башкиры, Каргатуй) взято из 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md и 111/Учебники/Окружающий_мир_1_класс_1_часть.md — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.2", "date": "2026-09-10", "author": "оркестратор (прямой запрос пользователя — правки рабочего листа 6)", "summary": "Две правки листа 6 (сценарий НЕ менялся). (1) Задание 1: второй столбец переведён с текстовых подписей на реальные ФОТОГРАФИИ одежды, предоставленные пользователем — казакин, нарядный пояс, одежда из оленьих шкур. Файлы скопированы в assets/illustrations/propis/ и зарегистрированы в registries/assets/assets-index.json (propis-kazakin, propis-poyas-narjadnyy, propis-odezhda-olenyi-shkury). Попутно исправлен общий шаблон: правило .match-grid.has-icons жёстко отдавало широкую колонку ЛЕВОЙ стороне (во всех прежних уроках картинки были слева) — теперь ширина отдаётся той стороне, где картинки реально стоят (новая функция matchIconSide + класс has-icons-right). (2) Задание 3: внутри поля рисования заданы ГРАНИЦЫ ПОЯСА — верхняя и нижняя линии на расстоянии 4 см (новый параметр band_mm в паттерне draw-free). К расстоянию применена документированная поправка печати MM_PRINT_CALIBRATION=0.886, как в measure-line-objects, чтобы на бумаге линейкой измерялись именно 4 см. Размеры подобраны так, чтобы лист остался одностраничным: первый прогон с иконками 28мм и полем 60мм вытолкнул футер за край страницы, итоговые значения — 23мм и 50мм, футер на месте (проверено на PDF). answers.md обновлён." },
+    { "version": "0.1", "date": "2026-09-09", "author": "оркестратор (прямой запрос пользователя — комплекты уроков 6–10 окружающего мира 1 класса)", "summary": "Урок создан: КТП3, второе прохождение темы «Народы России» (первое — okruzhajuschij-mir-g1-l-0004, реальный урок 5). Реальный номер в проекте — 6, печатный лист — 6. Народы взяты ДРУГИЕ, чем в уроке 5 (там русские/татары/буряты): осетины, коряки, башкиры — прямое требование пользователя «не повторяйся, расскажи о других народах». Содержание из 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md (осетинский костюм и пояс, коряки-оленеводы Камчатки, башкирский казакин, праздник Каргатуй) и 111/Учебники/Окружающий_мир_1_класс_1_часть.md (перечень народов, главная мысль «общая Родина, взаимное уважение и дружба»). Хронометраж 46:30 — полный урок 45+ минут по подтверждению пользователя. Сквозные персонажи Пик и Тиша возвращены в текст ведущего (в уроках 3–5 они не упоминались ни разу — замечание пользователя). Рабочий лист 6: 3 задания только соединение/обведение/рисование, без самостоятельного письма." }
+  ],
+  "created_at": "2026-09-09T00:00:00.000Z",
+  "updated_at": "2026-09-09T00:00:00.000Z"
+}

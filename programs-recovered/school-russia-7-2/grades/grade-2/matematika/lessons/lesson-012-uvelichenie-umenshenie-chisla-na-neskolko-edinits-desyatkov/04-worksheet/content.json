@@ -1,0 +1,54 @@
+{
+  "lesson_id": "matematika-g2-l-0012",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Увеличение, уменьшение числа на несколько единиц/десятков",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L012-E001",
+      "exercise_ref": "L012-E001",
+      "type": "write-answer-structured",
+      "instruction": "Задание 1. Увеличь или уменьши число на единицы.",
+      "difficulty": "intro",
+      "structure": [
+        "36 + 3 = [[2]]",
+        "58 − 4 = [[2]]",
+        "24 + 5 = [[2]]"
+      ],
+      "answer_ref": "L012-E001",
+      "correctional_note": "Числа без перехода через разряд — фокус на понимании «единицы», не на вычислительной сложности."
+    },
+    {
+      "exercise_id": "L012-E002",
+      "exercise_ref": "L012-E002",
+      "type": "write-answer-structured",
+      "instruction": "Задание 2. Увеличь или уменьши число на десятки.",
+      "difficulty": "core",
+      "structure": [
+        "45 + 30 = [[2]]",
+        "67 − 20 = [[2]]",
+        "18 + 40 = [[2]]"
+      ],
+      "answer_ref": "L012-E002",
+      "correctional_note": "Тот же формат, что задание 1, но десятки вместо единиц.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Общая тема (увеличение/уменьшение числа), но другая операция — работа с десятками вместо единиц, требует другого разряда.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L012-E003",
+      "exercise_ref": "L012-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. У Кати было 27 наклеек. Ей подарили ещё 10 наклеек. Сколько наклеек стало у Кати?",
+      "difficulty": "challenge",
+      "structure": [
+        "27 + 10 = [[2]]"
+      ],
+      "answer_ref": "L012-E003",
+      "correctional_note": "Самостоятельное письмо (запрос пользователя 2026-08-20) — перенос темы урока в текстовую задачу."
+    }
+  ],
+  "assets_used": []
+}

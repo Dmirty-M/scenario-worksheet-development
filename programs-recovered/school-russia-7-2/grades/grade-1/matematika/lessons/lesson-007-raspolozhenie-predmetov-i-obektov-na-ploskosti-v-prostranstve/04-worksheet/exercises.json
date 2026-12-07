@@ -1,0 +1,108 @@
+{
+  "lesson_id": "matematika-g1-l-0007",
+  "description": "Массив педагогических записей заданий по схеме schemas/exercise.schema.json. Source of truth для СОДЕРЖАНИЯ задания. 04-worksheet/content.md ссылается сюда через exercise_ref для верстки. Автор: exercise-content-designer (оркестрация без отдельного subagent-прохода, быстрый пилотный режим по решению координатора). Новые/уникальные записи регистрируются exercise-novelty-auditor в registries/exercises/exercises-index.json оркестратором после сведения всех 5 параллельных уроков — не этим файлом напрямую (см. задание, раздел «параллельная работа»).",
+  "exercises": [
+    {
+      "exercise_id": "MG1L0007-E001",
+      "lesson_id": "matematika-g1-l-0007",
+      "objective_id": "obj-direction-from-named-object",
+      "skill_id": "direction-relative-to-object",
+      "pedagogical_role": "practice",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "instruction": "Найди на картинке чашку (она обведена кружком). Что находится слева от чашки? Обведи этот предмет.",
+      "task_content": {
+        "scene": "Композиция из 5 предметов: книга и мяч — сверху; кубик, цветок и чашка — снизу (слева направо: кубик, цветок, чашка). Чашка обведена кружком-подсказкой как опорный предмет.",
+        "anchor_object": "чашка",
+        "direction": "слева",
+        "options": ["книга", "мяч", "кубик", "цветок"]
+      },
+      "answer_model": "цветок",
+      "estimated_time_seconds": 120,
+      "expected_error": "Называет предмет, который находится слева на всей картинке (например, книгу в верхнем левом углу), а не предмет рядом именно с чашкой — отвечает от общего «слева» на картинке, а не от названного предмета (перенос стереотипа «от себя»/«от листа» из matematika-g1-l-0003).",
+      "hint": "Сначала найди чашку. Потом посмотри, что стоит рядом с ней слева — не на всей картинке, а именно рядом с чашкой.",
+      "script_reference": "scene-03-zadanie-1-formulirovka",
+      "worksheet_location": "MG1L0007-E001",
+      "duplication_signature": {
+        "text_signature": "naidi-predmet-slева-ot-nazvannogo-obekta-chashka",
+        "structure_signature": "circle-choose+application+select-from-scene",
+        "semantic_signature": "direction-relative-to-object+practice+spatial-relations-g1"
+      },
+      "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "MG1L0007-E002",
+      "lesson_id": "matematika-g1-l-0007",
+      "objective_id": "obj-two-step-direction-instruction",
+      "skill_id": "two-step-instruction-with-direction",
+      "pedagogical_role": "practice",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "guided-steps",
+      "instruction": "Найди на картинке цветок. Сначала обведи предмет, который находится справа от цветка. Теперь обведи предмет, который находится слева от цветка.",
+      "task_content": {
+        "scene": "Та же композиция, что в Задании 1 (книга, мяч сверху; кубик, цветок, чашка снизу), цветок подсвечен рамкой как опорный предмет, чашка не обведена.",
+        "anchor_object": "цветок",
+        "steps": [
+          { "step": 1, "direction": "справа", "expected": "чашка" },
+          { "step": 2, "direction": "слева", "expected": "кубик" }
+        ]
+      },
+      "answer_model": { "step_1_справа_от_цветка": "чашка", "step_2_слева_от_цветка": "кубик" },
+      "estimated_time_seconds": 130,
+      "expected_error": "Выполняет только первое действие и забывает про второе, или путает порядок — обводит сначала «слева», хотя просили начать со «справа» (типично для первого предъявления двусоставной инструкции).",
+      "hint": "Делай по шагам: сначала — справа от цветка. Обвёл — теперь слева от цветка.",
+      "script_reference": "scene-07-zadanie-2-formulirovka",
+      "worksheet_location": "MG1L0007-E002",
+      "justified_repetition": {
+        "repeats_exercise_id": "MG1L0007-E001",
+        "reason": "Формат ответа (обвести предмет кружком, circle-choose) и когнитивная операция (application) намеренно совпадают с MG1L0007-E001 — по OVZ Production Parameters (08-qa/methodology-qa.md п.6 «форма ответа») способ ответа держится единым по всему листу, чтобы ребёнок не тратил ресурс рабочей памяти на смену формата реакции. Педагогически задания РАЗНЫЕ: E001 тренирует направление от одного предмета (skill_id direction-relative-to-object), E002 — удержание порядка двух последовательных действий (skill_id two-step-instruction-with-direction), см. 02-methodology/methodology.md §0 таблицу эскалации. Это не случайный генеративный дубль (см. docs/methodology/OVZ_CONTENT_STANDARD.md — «REPETITION IS NOT AUTOMATICALLY AN ERROR»), а осознанное единообразие формата ради снижения нагрузки.",
+        "approved_by": "adaptation-7-2-methodologist (08-qa/methodology-qa.md, OVZ Production Parameters п.6), оркестрация без отдельного subagent-прохода"
+      },
+      "duplication_signature": {
+        "text_signature": "dva-deystviya-sprava-sleva-ot-tsvetka",
+        "structure_signature": "circle-choose+application+two-step-select-from-scene",
+        "semantic_signature": "two-step-instruction-with-direction+practice+spatial-relations-g1"
+      },
+      "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "MG1L0007-E003",
+      "lesson_id": "matematika-g1-l-0007",
+      "objective_id": "obj-read-simple-scheme",
+      "skill_id": "reading-simple-scheme",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "application",
+      "difficulty": "challenge",
+      "support_level": "example-provided",
+      "instruction": "Посмотри на схему комнаты. Кровать — главный значок. Что нарисовано справа от кровати? Обведи этот значок.",
+      "task_content": {
+        "scene": "Упрощённая схема комнаты сверху: 3 подписанных крупных значка — шкаф (слева), кровать (в центре, опорная точка), стол (справа). Каждый значок подписан словом.",
+        "anchor_object": "кровать",
+        "direction": "справа",
+        "note": "Демонстрационная точка (образец, разбирается ведущим ДО самостоятельной части, scene-09) — «что слева от кровати» = шкаф. Самостоятельная точка (ребёнок выполняет сам, scene-10) — «что справа от кровати» = стол. В exercises.json как задание рабочего листа фиксируется только самостоятельная точка — образец не является пунктом листа, это устная демонстрация."
+      },
+      "answer_model": "стол",
+      "estimated_time_seconds": 110,
+      "expected_error": "Путает условное обозначение предмета (значок) с самим предметом — не соотносит значок на схеме с реальным объектом; либо ориентируется на собственное «право-лево», а не на положение относительно кровати.",
+      "hint": "Сначала найди кровать. Потом посмотри, какой значок нарисован справа от неё.",
+      "script_reference": "scene-10-zadanie-3-formulirovka",
+      "worksheet_location": "MG1L0007-E003",
+      "justified_repetition": {
+        "repeats_exercise_id": "MG1L0007-E001",
+        "reason": "Формат ответа (обвести значок кружком, circle-choose) и когнитивная операция (application) намеренно совпадают с MG1L0007-E001/E002 — единый способ ответа по всему листу снижает нагрузку на переключение формата реакции (OVZ Production Parameters п.6). Педагогически задание отдельное: E003 тренирует перенос уже отработанных направлений на условно-графическую схему (skill_id reading-simple-scheme) — единственный полностью новый формат материала урока (02-methodology/methodology.md §0). Не случайный дубль — намеренное единообразие формата ради снижения нагрузки при варианте 7.2.",
+        "approved_by": "adaptation-7-2-methodologist (08-qa/methodology-qa.md, OVZ Production Parameters п.6), оркестрация без отдельного subagent-прохода"
+      },
+      "duplication_signature": {
+        "text_signature": "shema-komnaty-sprava-ot-krovati",
+        "structure_signature": "circle-choose+application+select-from-scheme",
+        "semantic_signature": "reading-simple-scheme+check+spatial-relations-g1"
+      },
+      "status": "CONTENT_READY"
+    }
+  ]
+}

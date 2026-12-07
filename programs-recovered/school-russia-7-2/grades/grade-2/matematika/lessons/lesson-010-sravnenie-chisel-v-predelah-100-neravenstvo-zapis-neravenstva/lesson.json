@@ -1,0 +1,162 @@
+{
+  "lesson_id": "matematika-g2-l-0010",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 10,
+  "title": "Сравнение чисел в пределах 100. Неравенство, запись неравенства",
+  "slug": "sravnenie-chisel-v-predelah-100-neravenstvo-zapis-neravenstva",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 3215,
+    "teacher_speech_seconds": 2235,
+    "student_activity_seconds": 0,
+    "worksheet_seconds": 255,
+    "pause_seconds": 260,
+    "transition_seconds": 335,
+    "timing_status": "DRAFT_OUT_OF_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "m2-9-draft"],
+
+  "learning_objectives": [
+    "Ввести знаки сравнения «больше», «меньше», «равно» и мнемонику «крокодил» (пасть открывается к большему числу).",
+    "Научить сравнивать однозначные числа, затем двузначные (сначала по разряду десятков, при равенстве десятков — по разряду единиц).",
+    "Научить сравнивать цепочку из трёх чисел подряд (последовательное применение того же правила)."
+  ],
+  "planned_results": {
+    "personal": ["Спокойно относится к разбору чужой типичной ошибки (демонстрация «7>20» как неверный пример) — не как к критике себя."],
+    "metasubject": ["Применяет одно усвоенное правило (сравнение по разрядам) многократно на новых числах без повторного объяснения."],
+    "subject": ["Сравнивает однозначные и двузначные числа, расставляет знаки >, <, =.", "Сравнивает цепочку из 3 чисел подряд."]
+  },
+  "prerequisite_knowledge": [
+    "Счёт и запись чисел в пределах 100, разрядный состав двузначного числа (десятки/единицы)."
+  ],
+  "new_concepts": ["Знаки сравнения > (больше), < (меньше), = (равно); мнемоника «крокодил»."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Урок математики, не русского языка — см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects."
+  },
+  "skills": ["compare-numbers-100", "compare-number-chain"],
+  "correctional_development_focus": [
+    "Устойчивая визуальная мнемоника («крокодил открывает пасть к большему числу») вместо абстрактного правила — опора на образ, а не только на формулировку.",
+    "Единое правило (сравнение по разрядам: сначала десятки, потом единицы) применяется многократно на новых числах без изменения формулировки — снижает нагрузку на понимание нового формата задания.",
+    "Явный разбор типичной ошибки направления знака (демонстрация «7>20» как неверный пример) — проговаривание, ПОЧЕМУ это ошибка, а не только исправление."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 230,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2. ИСКЛЮЧЕНИЕ (см. qa.waivers): урок производится из источника m2-9-draft МАКСИМАЛЬНО ДОСЛОВНО по прямому запросу пользователя («сценарий не менять»), включая места, отклоняющиеся от общих проектных стандартов адаптации (объяснение через гипотетическую ошибку в сцене 9, отсутствие индивидуальных пауз в блоке устной практики сцен 5/7/8/10 — там пауза короче стандартных 30 сек, т.к. это устная, не листовая, практика).",
+    "supports": [
+      "мнемоника «крокодил» — устойчивый визуальный образ для запоминания направления знака",
+      "правило сравнения по разрядам вводится один раз и применяется многократно без изменения формулировки",
+      "явный разбор типичной ошибки направления знака (сцена 9)",
+      "образец решения цепочки из 3 чисел перед аналогичным заданием 4 листа"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "m2-9-draft"],
+    "status": "DRAFT",
+    "note": "Место урока в программе — programmy-onlayn-shkola-matematika-1-4-klass (DRAFT, не подтверждён source-verifier). Содержание урока (сценарий+рабочий лист) — m2-9-draft (USER_APPROVED, зарегистрирован 2026-08-19). Реестровая позиция подтверждена по точному совпадению заголовка темы (не по номеру «УРОК 9» сотрудника, который сдвинут на 1 относительно реестра — та же картина, что в m2-6-7). Итоговый статус — DRAFT, наследуется от непроверенного узла программы."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "WAIVED_BY_HUMAN",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "WAIVED_BY_HUMAN",
+      "EXERCISE_COUNT_LIMIT_PASS": "WAIVED_BY_HUMAN",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": [
+      {
+        "gate": "TIMING_PLAN_READY",
+        "approved_by": "пользователь Aschool (решение в диалоге, 2026-08-19)",
+        "reason": "check-timing.mjs FAIL: длительность 53:35 вместо целевых 45:00 (коридор 44:00-46:00), дельта +08:35. Пользователь прямо запросил не менять сценарий источника m2-9-draft (устная часть уже занимала 29 мин) и не сокращать содержание — 4 полных цикла task_attempt/task_review с фиксированной паузой 30 сек (config/lesson-structure.json) физически не умещаются в оставшиеся 16 минут исходного тайминга.",
+        "date": "2026-08-19"
+      },
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "approved_by": "пользователь Aschool (решение в диалоге, 2026-08-19)",
+        "reason": "Тот же дефицит времени, что и TIMING_PLAN_READY — независимый пересчёт (check-timing.mjs) подтверждает то же превышение.",
+        "date": "2026-08-19"
+      },
+      {
+        "gate": "LESSON_STRUCTURE_PASS",
+        "approved_by": "пользователь Aschool (решение в диалоге, 2026-08-19)",
+        "reason": "check-lesson-structure.mjs FAIL [PHYSICAL_BREAK_BEFORE_REVIEW1]: физкультминутка расположена ПЕРЕД первым обращением к рабочему листу (сцена 12, после устной части источника), а не между task_review задания 1 и task_attempt задания 2, как требует required_stage_sequence. Источник m2-9-draft размещает разминку именно там — по прямому запросу пользователя порядок сцен не менялся.",
+        "date": "2026-08-19"
+      },
+      {
+        "gate": "EXERCISE_COUNT_LIMIT_PASS",
+        "approved_by": "пользователь Aschool (решение в диалоге, 2026-08-19)",
+        "reason": "check-lesson-structure.mjs FAIL [EXERCISE_COUNT_OVER_LIMIT]: 4 задания на листе вместо лимита 3 для 2 класса (max_exercises_by_grade). Источник m2-9-draft содержит ровно 4 задания в приложении «Задания для рабочих листов к уроку 9» — пользователь прямо запросил извлечь задания из сценария без сокращения. config/lesson-structure.json НЕ изменён — лимит остаётся 3 для всех остальных/будущих уроков 2 класса.",
+        "date": "2026-08-19"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry (node scripts/create-lessons.mjs)." },
+    { "version": "0.2", "date": "2026-08-19", "author": "production-manager (по прямому запросу пользователя: «по этому уроку... нужно сделать рабочий лист, занести его в папку как урок 9, сценарий не менять, задания для рабочих листов извлечь из сценария»)", "summary": "Урок собран из источника m2-9-draft (docx извлечён и прочитан целиком через ZipFile+document.xml). Реестровая позиция определена по точному совпадению заголовка темы — matematika-g2-l-0010 (не l-0009, другая тема), пользователь подтвердил реальный печатный номер = 9. 03-script/script.data.json (18 сцен, 53:35) — устная часть (сцены 1-10) перенесена ДОСЛОВНО из источника (исправлены только явные опечатки), 3 места восполнены (переход 29-32 мин, блок из 4 заданий рабочего листа с индивидуальными паузами/разборами, домашнее задание — все три места были пустыми в источнике). 04-worksheet/content.json — 4 задания (24 пункта сравнения + 2 цепочки) перенесены дословно из приложения источника, лист разбит на 2 физические страницы «Лист 9.1»/«Лист 9.2» (не помещался на 1 страницу — контент молча обрезался, обнаружено визуальной проверкой, не по счётчику /Type/Page, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md). ПРИНЯТЫ КАК ИСКЛЮЧЕНИЕ (WAIVED_BY_HUMAN, см. qa.waivers, конфигурация проекта НЕ изменена): превышение целевой длительности (+8:35), физкультминутка перед заданием 1 вместо между заданием 1 и 2, 4 задания вместо лимита 3 для 2 класса. Регрессия pdf:all+qa:pdf — см. отдельную запись."}
+  ],
+  "created_at": "2026-08-19T00:00:00.000Z",
+  "updated_at": "2026-08-19T00:00:00.000Z"
+}

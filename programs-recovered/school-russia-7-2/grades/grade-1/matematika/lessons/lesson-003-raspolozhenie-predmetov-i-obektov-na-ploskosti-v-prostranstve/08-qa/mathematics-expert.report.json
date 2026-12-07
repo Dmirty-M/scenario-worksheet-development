@@ -1,0 +1,45 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "mathematics-expert",
+  "author_agent": "script-writer + worksheet-instructional-designer + exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Формулировки понятий «слева/справа» (03-script/script.data.json, 04-worksheet/content.json) корректны: единая точка отсчёта на весь урок (левая рука ребёнка, маркер-браслет), не смешивается с системой отсчёта персонажа. Риск зеркальности конструктивно исключён — персонаж нигде не развёрнут лицом к ребёнку в заданиях на лево/право, задание 1 использует только предметные изображения без персонажа.",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-01..scene-02, scene-05, scene-06; 04-worksheet/content.json L003-E001"
+    },
+    {
+      "summary": "«Сверху/снизу» введено верно, без подмены синонимами «над/под/выше/ниже» (проверено по всему тексту script.data.json — не встречаются). Задание 2 однозначно решаемо.",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-03, scene-08, scene-09; 04-worksheet/content.json L003-E002"
+    },
+    {
+      "summary": "Тернарность понятия «между» соблюдена последовательно: оба ориентира называются вместе в каждой формулировке (устный пример, задание 3, разбор, итоги), нигде нет усечённой формулировки с одним ориентиром. Раскладка коллинеарна (ёлка-гриб-заяц-пенёк в один ряд), обманка (пенёк) корректно расположена вне сегмента между двумя ориентирами, а не произвольно — соответствует методологии mathematics-expert (02-methodology/methodology.md §1a.1, §1a.3).",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-04, scene-10, scene-11; 04-worksheet/content.json L003-E003; 04-worksheet/exercises.json L003-E003"
+    },
+    {
+      "summary": "Терминология полностью совпадает между script.data.json (student_question сцен task_attempt) и content.json (instruction заданий) — «слева от мяча», «сверху от чашки», «между ёлкой и зайцем» — расхождений не найдено. Задачи однозначно решаемы (единственный корректный ответ на каждое задание, дистракторы соответствуют противоположным/смежным, но не идентичным отношениям).",
+      "severity": "note",
+      "location": "03-script/script.data.json ↔ 04-worksheet/content.json"
+    },
+    {
+      "summary": "Тема не вводит вычислительных приёмов и не забегает вперёд программы: prerequisite_knowledge (счёт в пределах 3 из matematika-g1-l-0002) используется только фоново, финальные задания используют предметный ряд, а не числовой — соответствует методической экспертизе mathematics-expert из methodology.md §1a.4.",
+      "severity": "note",
+      "location": "lesson.json prerequisite_knowledge; 02-methodology/methodology.md §1a.4"
+    },
+    {
+      "summary": "04-worksheet/worksheet.html — CSS-паттерн circle-choose (.pics{grid-template-columns:repeat(3,1fr)}) фиксирован на 3 колонки без адаптации к числу items. Для L003-E003 (4 предмета: ёлка, гриб, заяц, пенёк) это визуально перенесёт 4-й предмет (пенёк) на вторую строку сетки при рендере, нарушая обязательное требование строгой коллинеарности «в один ряд» для понятия «между» (methodology.md §1a.1 п.2, exercises.json objects_layout: horizontal-row-4-collinear). Не является ошибкой самих script.data.json/content.json (раскладка в данных задана верно) — это дефект HTML-шаблона рендеринга, относится к worksheet-html-engineer / GATE_7_WORKSHEET / GATE_11_HTML_PDF. Требуется визуальная проверка (скриншот/PDF) задания 3 на предмет строгого одного ряда до закрытия этих гейтов.",
+      "severity": "major",
+      "location": "04-worksheet/worksheet.html (.pics CSS, ~line 219; patternPicsCircle, ~line 681)"
+    },
+    {
+      "summary": "05-answers/answers.md и lesson.json.qa.gates.ANSWER_KEY_PASS честно зафиксированы как NOT_STARTED — независимая проверка корректности каждого конкретного ответа (math-verifier) не проведена в рамках этого прохода (проверялась предметная корректность формулировок и математической модели понятий, не идентичная роль по maker-checker).",
+      "severity": "note",
+      "location": "05-answers/answers.md; lesson.json.qa.gates.ANSWER_KEY_PASS"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

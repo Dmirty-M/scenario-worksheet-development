@@ -1,0 +1,79 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0006",
+  "description": "Задания урока (task_attempt/task_review). Пропись-задания — только в content.json (L006-E004/E005), см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §3.1.",
+  "exercises": [
+    {
+      "exercise_id": "L006-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0006",
+      "exercise_type": "true-false",
+      "difficulty": "intro",
+      "instruction": "Послушай пару слов. Отметь Да, если первый звук одинаковый, и Нет — если разный.",
+      "task_content": {
+        "options": [
+          "мяч — мама",
+          "сад — банка",
+          "лук — лампа"
+        ]
+      },
+      "answer_model": {
+        "мяч — мама": true,
+        "сад — банка": false,
+        "лук — лампа": true
+      },
+      "worksheet_location": "L006-E001",
+      "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L006-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0006",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "instruction": "Обведи картинку, чьё название начинается на ДРУГОЙ звук.",
+      "task_content": {
+        "options": [
+          "кот",
+          "кит",
+          "рыба"
+        ]
+      },
+      "answer_model": "рыба",
+      "worksheet_location": "L006-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L006-E001",
+        "reason": "Общая тема урока (сравнение первого звука) одна на все 3 задания. exercise_type РАЗНЫЙ (true-false vs circle-choose), операция сложнее — поиск лишнего среди ТРЁХ слов, а не сравнение пары.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L006-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0006",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "instruction": "Сколько картинок начинается на звук [М]? Обведи число.",
+      "task_content": {
+        "options": [
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "answer_model": "3",
+      "worksheet_location": "L006-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L006-E002",
+        "reason": "Тот же exercise_type (circle-choose), что и в задании 2, но операция другая — количественный подсчёт слов с заданным первым звуком среди четырёх, а не поиск одного лишнего среди трёх.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      },
+      "pictures": [
+        "word-mylo",
+        "word-mysh",
+        "word-dom",
+        "word-most"
+      ],
+      "pictures_per_row": 2,
+      "pictures_height_mm": 45
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "lesson_id": "matematika-g1-l-9051",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 28,
+  "title": "Ноль — это нисколько",
+  "slug": "repeat-chislo-i-tsifra-0",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2665,
+    "calculated_duration_seconds": 2665,
+    "teacher_speech_seconds": 1645,
+    "student_activity_seconds": 340,
+    "worksheet_seconds": 405,
+    "pause_seconds": 90,
+    "transition_seconds": 165,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "pourochnye-razrabotki-matematika-1-klass"],
+
+  "learning_objectives": [
+    "Образовательные: закрепить запись нуля и отделить случаи, когда ноль получается (убрали всё), от случаев, когда остаток есть; закрепить, что ноль меньше любого числа, и обратный счёт до нуля.",
+    "Развивающие: развитие позиции проверяющего — ребёнок оценивает чужой ответ, а не только даёт свой.",
+    "Коррекционные (вариант 7.2): разная инструкция в трёх соседних строках тренирует переключение; ловушка названа заранее и честно.",
+    "Воспитательные: не соглашаться с ответом по инерции, а проверять его."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет чужой ответ, прежде чем согласиться."],
+    "metasubject": ["Различает условия, при которых результат равен нулю и при которых нет."],
+    "subject": ["Ребёнок пишет цифру 0 по памяти, записывает остаток после зачёркивания и определяет, верно ли утверждение «осталось ноль»."]
+  },
+  "prerequisite_knowledge": [
+    "Число и цифра 0, место нуля в числовом ряду (реальный урок 50).",
+    "Уменьшение числа на один и запись остатка (реальный урок 45).",
+    "Счёт и обратный счёт в пределах девяти (реальные уроки 48, 49)."
+  ],
+  "new_concepts": [
+    "Ноль получается только тогда, когда убрали ВСЁ до последнего.",
+    "Если убрали часть — остаток есть, и ноля не будет.",
+    "Ноль меньше любого числа.",
+    "Чужой ответ можно и нужно проверять."
+  ],
+  "vocabulary": ["ноль", "остаток", "все", "только одно", "проверить"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке математики нет." },
+  "skills": ["write-digit-0", "find-remainder", "verify-statement"],
+  "correctional_development_focus": [
+    "Ловушка задания 2 (две строки с нулём подряд, третья без) названа ведущей заранее и подписана на самом листе заглавными — ребёнок с ЗПР не ловится врасплох, а тренируется удерживать инструкцию.",
+    "Подписи строк напечатаны на листе полностью: сбившись, ребёнок перечитывает условие сам, не дожидаясь повтора с экрана.",
+    "В задании 3 признак для решения ровно один и назван словом (ВСЕ/ОБА против ОДИН/ОДНУ).",
+    "Верные и неверные истории чередуются через одну — однообразная стратегия не срабатывает.",
+    "Честное предупреждение о ловушке («я буду ошибаться, поймаешь?») заменяет ребёнку внутренний контроль внимания.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; в ней та же оппозиция «спрячь один / спрячь все», что и в задании 2, но телом."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 405, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, четвёртый урок комплекта реальных уроков 48-53. Один лист 51.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["ловушка названа заранее", "условия строк напечатаны на листе", "один признак для решения", "чередование верных и неверных историй"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "pourochnye-razrabotki-matematika-1-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №28. НЕ реестровый урок: реестровая запись одна — matematika-g1-l-0028 (реальный урок 50). Реальный номер урока в проекте — 51, рабочий лист 51.1 (запрос пользователя 2026-10-17). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 33; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, математика, реальные уроки 48-53»)", "summary": "Урок создан и произведён целиком: script.data.json (12 сцен, 44:25), exercises.json, content.json (лист 51.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 28, пара к реальному уроку 50. Главное содержание: ноль получается только при убирании ВСЕГО; проверка чужого ответа." }
+  ],
+  "created_at": "2026-10-17T00:00:00.000Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

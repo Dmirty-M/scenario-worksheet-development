@@ -1,0 +1,57 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9011",
+  "description": "Задания урока (task_attempt/task_review) — лист 28.1. Один лист на урок, задания выполняются по ходу урока вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L9011-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9011",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "instruction": "Обводи палочки. Дойдёшь до середины строки — остановись и разомни руку.",
+      "task_content": { "style": "straight", "row_count": 2 },
+      "answer_model": { "критерий": "вторая половина строки по качеству близка к первой; границы строки удержаны; последний штрих не хуже первых" },
+      "worksheet_location": "L9011-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Продолжи штриховку» — раздел «Подготовка руки к письму» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md. Критерий изменён под тему урока: оценивается удержание качества до конца строки."
+    },
+    {
+      "exercise_id": "L9011-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9011",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "instruction": "Обведи овалы одинакового размера.",
+      "task_content": {
+        "rows": [
+          { "shape": "oval", "repetitions": 8, "caption": "Овалы одного размера — от начала до конца строки." },
+          { "shape": "oval", "repetitions": 8, "caption": "Вторая строка — не забудь остановиться на середине." }
+        ]
+      },
+      "answer_model": { "критерий": "овалы примерно одного размера по всей строке; обводка плавная и замкнутая" },
+      "worksheet_location": "L9011-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9011-E001",
+        "reason": "Другая фигура (замкнутый овал вместо прямого штриха) и другой контролируемый параметр: не границы строки, а постоянство размера по её длине.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Фигура oval взята из SHAPE_DRAWERS шаблона — наличие ключа проверено по коду templates/html/worksheet-template.html до использования."
+    },
+    {
+      "exercise_id": "L9011-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9011",
+      "exercise_type": "trace-and-color-picture",
+      "difficulty": "intro",
+      "instruction": "Обведи ёжика по контуру и раскрась его.",
+      "task_content": { "picture": "hedgehog" },
+      "answer_model": { "критерий": "контур обведён по линии без значительных отклонений; рисунок раскрашен" },
+      "worksheet_location": "L9011-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9011-E002",
+        "reason": "Итоговое задание блока: те же фигуры (овал, уголки), но в свободном крупном масштабе вне строки. Служит не тренировкой нового навыка, а сборкой всего освоенного за шесть уроков в один узнаваемый объект — это проговаривается в проверке.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Формулировка «Обведи рисунок» — из того же раздела «Подготовка руки к письму». Ключ картинки hedgehog проверен по PICTURE_IMAGE_AVAILABLE. Картинка отличается от использованных в уроках 24 (house) и 27 (owl) — повтора в блоке нет."
+    }
+  ]
+}

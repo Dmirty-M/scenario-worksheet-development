@@ -1,0 +1,160 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Проводим параллельные линии",
+  "slug": "provodim-parallelnye-linii",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1820,
+    "student_activity_seconds": 255,
+    "worksheet_seconds": 300,
+    "pause_seconds": 160,
+    "transition_seconds": 165,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести понятие параллельных линий; познакомить с косой разлиновкой рабочего листа; научить проводить три вида линии — прямую, с наклоном вправо и с наклоном влево.",
+    "Развивающие: развитие мелкой моторики и зрительно-двигательной координации, подготовка руки к письму букв.",
+    "Коррекционные (вариант 7.2): отработка каждого движения сначала в воздухе без карандаша; по одному виду линии на задание, без смешивания; прямое снятие тревоги за качество линии в каждой проверке.",
+    "Воспитательные: спокойное отношение к неровной линии как к этапу обучения."
+  ],
+  "planned_results": {
+    "personal": ["Не боится неровной линии: понимает, что качество придёт с практикой."],
+    "metasubject": ["Повторяет показанное движение сначала в воздухе, затем переносит его на лист; сравнивает свою работу с образцом."],
+    "subject": ["Ребёнок обводит штрихи прямой линии, линии с наклоном вправо и с наклоном влево, не отрывая карандаш; узнаёт косую разлиновку и её назначение."]
+  },
+  "prerequisite_knowledge": [
+    "Правильный захват карандаша тремя пальцами и посадка за столом.",
+    "Опыт работы с рабочим листом на предыдущих уроках добукварного периода."
+  ],
+  "new_concepts": [
+    "Параллельные линии — идут рядом и не пересекаются.",
+    "Косая разлиновка рабочего листа и её назначение (помогает держать единый наклон).",
+    "Три вида линии: прямая, с наклоном вправо, с наклоном влево."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет — это соответствует конфигурации, а не пропуск."
+  },
+  "skills": [
+    "draw-straight-line",
+    "draw-right-slanted-line",
+    "draw-left-slanted-line",
+    "use-oblique-ruling-guide",
+    "trace-picture-outline"
+  ],
+  "correctional_development_focus": [
+    "Каждое движение сначала отрабатывается в воздухе пальцем и только потом карандашом — снижает нагрузку на кисть и страх перед листом.",
+    "На одно задание — один вид линии; виды не смешиваются внутри строки.",
+    "Косая направляющая разлиновки служит внешней опорой для наклона, ребёнку не нужно удерживать угол самостоятельно.",
+    "В каждой проверке прямо сказано, что неровная линия — не ошибка («не страшно, мы ещё потренируемся»); тон проверки не зависит от результата.",
+    "Физкультминутка строго между заданием 1 и заданием 2 разгружает кисть в середине письменной работы.",
+    "Пропись с крупной картинкой вынесена на отдельный лист и не выполняется в общем темпе урока — ребёнок работает над ней в своём ритме."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 300,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода — первый урок проекта с косой разлиновкой (oblique-line-practice). Самостоятельного письма нет: только обводка по образцу и раскрашивание. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "отработка движения в воздухе до работы карандашом",
+      "косая направляющая как внешняя опора для наклона",
+      "по одному виду линии на задание",
+      "проверка без оценки качества, с прямым снятием тревоги",
+      "отдельный лист-пропись для работы в своём темпе"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "propis_sheet",
+      "note": "Лист 23.2 — пропись: крупная картинка (крокодил, assets/illustrations/propis/crocodile.jpg) для обводки по контуру и раскрашивания. Задание L009-E004 в 04-worksheet/content.json, файл 04-worksheet/worksheet-p2.html. Собственной сцены task_attempt не имеет: анонсируется в итоговой сцене урока как отдельная самостоятельная работа, поэтому в exercises.json и в лимит заданий основного листа НЕ входит."
+    }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Урок произведён по прямому запросу пользователя (2026-08-24, комплект 5 из 5, реальный урок 23). Реестровая позиция — КТП №9 «Проводим параллельные линии», номер по КТП пользователя — 13, реальный номер урока в проекте — 23. Рабочие листы: 23.1 (основной, косая разлиновка) и 23.2 (пропись-картинка). Второе прохождение этой же темы — реальный урок 24 (russkiy-yazyk-g1-l-9009). Методическая основа — локальные источники 1 класса, см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.4",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-24", "author": "production-manager (комплект 5 из 5, реальный урок 23)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+answers.md — графомоторный урок (не фонетический), 3 задания на отработку параллельных линий (прямая/наклон вправо/наклон влево) на НОВОМ типе листа — косая разлиновка (8мм/65°/3.7мм, ровно по параметрам пользователя), новый паттерн oblique-line-practice + CSS в templates/html/worksheet-template.html (угол 115deg проверен эмпирически тестовым рендером). Лист 23.2 — только картинка (крокодил, assets/illustrations/propis/crocodile.jpg); отдельного задания на фигуры на этом листе нет — уже покрыто листом 23.1 (см. methodology.md, уточнение по опечатке в исходном промпте). script.md/teleprompter.md/worksheet.html/worksheet-p2.html/PDF/docx/komplekt сгенерированы." },
+    { "version": "0.3", "date": "2026-08-24", "author": "production-manager", "summary": "Запрос пользователя: линии на листе 23.1 сделаны тоньше в 2 раза — толщина линий косой разлиновки (шаблон, .oblique-row) 0.28мм → 0.14мм, толщина обводимых штрихов (OBLIQUE_STROKE_ATTRS) 1.6 → 0.8. Изменение в общем шаблоне (templates/html/worksheet-template.html), затрагивает только паттерн oblique-line-practice (используется исключительно этим уроком). worksheet.html/PDF/komplekt лист 23.1 перегенерированы." },
+    { "version": "0.4", "date": "2026-09-13", "author": "оркестратор (запрос пользователя — дозаполнить урок 23)", "summary": "Урок был произведён содержательно в августе, но его метаданные остались шаблонными: status=PLANNED, exercises.total=0, пустые learning_objectives/planned_results/skills/correctional_development_focus/adaptation, timing=null, provenance.status=NEEDS_SOURCE. Дозаполнено по фактическому содержанию урока, без изменения самого контента. Кроме метаданных исправлены три технических несоответствия, из-за которых check-lesson-structure.mjs давал FAIL: (1) паузы в task_attempt приведены к требуемым 30 сек (были 40; config/lesson-structure.json → task_pause_seconds) — duration_seconds сцен не менялись, общая длительность урока осталась 2700 сек; (2) заполнены пустые correct_answer/common_mistake в трёх сценах task_review (критерии графомоторного задания, а не «правильный ответ»); (3) заполнен пустой exercises.json — 3 задания листа 23.1 с justified_repetition между ними. Лист 23.2 (пропись-картинка) внесён в additional_products, а не в exercises.json: у него нет собственной сцены task_attempt, он анонсируется в итоге урока как отдельная работа — поэтому лимит заданий 1 класса (3) не нарушен. Гейты LESSON_STRUCTURE_PASS/EXERCISE_COUNT_LIMIT_PASS/VOCABULARY_BLOCK_PASS выставлены в PASS по фактическому прогону check-lesson-structure.mjs. Пересобраны script.md, teleprompter.md, docx, komplekt." }
+  ],
+  "created_at": "2026-08-19T09:16:56.735Z",
+  "updated_at": "2026-09-13T00:00:00.000Z"
+}

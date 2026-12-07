@@ -1,0 +1,115 @@
+{
+  "lesson_id": "matematika-g1-l-0003",
+  "exercises": [
+  {
+    "exercise_id": "L003-E001",
+    "lesson_id": "matematika-g1-l-0003",
+    "objective_id": "obj-left-right-up-down",
+    "skill_id": "recognition-of-spatial-position",
+    "pedagogical_role": "practice",
+    "exercise_type": "circle-choose",
+    "cognitive_operation": "recognition",
+    "difficulty": "intro",
+    "support_level": "example-provided",
+    "visual_support": true,
+    "instruction": "Найди предмет слева от мяча. Обведи его карандашом.",
+    "task_content": {
+      "scene_description": "Три предмета строго в один горизонтальный ряд, вид сбоку/сверху, без персонажа в кадре (запрет разворота лицом к ребёнку, OVZ §3): кубик — мяч — мишка (слева направо). Мяч — предмет-ориентир в центре.",
+      "objects_layout": "horizontal-row-3",
+      "anchor_object": "мяч",
+      "left_object": "кубик",
+      "right_object": "мишка",
+      "target_relation": "слева от мяча",
+      "visual_markers": "рамка вокруг задания обязательна (OVZ §3); цветовой маркер стороны согласован с телесным браслетом на левой руке ребёнка (тот же цвет/символ); не более одного пространственного признака подсвечено цветом одновременно (OVZ §3, п.5)",
+      "continuity_note": "Повторяет пару «кубик слева от мячика» из устного примера scene-02-vvod-levo-pravo — намеренное повторение объектов как опора (justified_repetition, не механическое дублирование)."
+    },
+    "answer_model": {
+      "correct_object": "кубик",
+      "relation": "слева от мяча",
+      "distractor_objects": ["мишка"],
+      "distractor_note": "мишка стоит справа от мяча — верный ответ был бы для противоположного вопроса «что справа», не для этого задания"
+    },
+    "estimated_time_seconds": 60,
+    "expected_error": "Ребёнок обводит мишку (предмет справа от мяча) вместо кубика — путает стороны либо не опирается на руку с браслетом (methodology.md §4).",
+    "hint": "Посмотри на руку с браслетом — это твоя левая рука. Предмет рядом с ней и есть слева от мяча.",
+    "script_reference": "scene-05-zadanie-1-popytka",
+    "worksheet_location": "L003-E001",
+    "status": "DRAFT"
+  },
+  {
+    "exercise_id": "L003-E002",
+    "lesson_id": "matematika-g1-l-0003",
+    "objective_id": "obj-left-right-up-down",
+    "skill_id": "recognition-of-spatial-position",
+    "pedagogical_role": "reinforce",
+    "exercise_type": "circle-choose",
+    "cognitive_operation": "recognition",
+    "difficulty": "core",
+    "support_level": "visual-support",
+    "visual_support": true,
+    "instruction": "Найди предмет сверху от чашки. Обведи его карандашом.",
+    "task_content": {
+      "scene_description": "Три предмета строго в один вертикальный ряд: книга (наверху) — чашка (в середине, ориентир) — кот-игрушка (внизу). Персонаж в кадре допустим (риска зеркальности для верх/низ нет, methodology.md §1a.1), но в самом задании — только предметные изображения.",
+      "objects_layout": "vertical-column-3",
+      "anchor_object": "чашка",
+      "top_object": "книга",
+      "bottom_object": "кот-игрушка",
+      "target_relation": "сверху от чашки",
+      "visual_markers": "вертикальная стрелка вверх/вниз — отдельный визуальный маркер, отличный от горизонтального маркера задания 1 (OVZ §3, п.5: разные признаки — разные маркеры); рамка вокруг задания обязательна",
+      "continuity_note": "Опирается на устный приём «движение предмета» (кубик поднимается/опускается, scene-03-vvod-verkh-niz) — та же логика переносится на новую пару предметов, не тот же набор, что в устном примере (избегает путаницы с примером «между» на чашке/ложке/тарелке из scene-04)."
+    },
+    "answer_model": {
+      "correct_object": "книга",
+      "relation": "сверху от чашки",
+      "distractor_objects": ["кот-игрушка"],
+      "distractor_note": "кот-игрушка стоит снизу от чашки — верный ответ для противоположного вопроса «что снизу», не для этого задания"
+    },
+    "estimated_time_seconds": 65,
+    "expected_error": "Ребёнок путает сверху/снизу с лево/право по инерции после физкультминутки (движения вверх/вниз/влево/вправо только что были в физкультминутке), либо обводит кота-игрушку (снизу) вместо книги (methodology.md §4).",
+    "hint": "Вспомни: кубик поднимался вверх — это «сверху». Какой предмет стоит так же, наверху картинки?",
+    "script_reference": "scene-08-zadanie-2-popytka",
+    "worksheet_location": "L003-E002",
+    "justified_repetition": {
+      "repeats_exercise_id": "L003-E001",
+      "reason": "Механика ответа (circle-choose: три предмета в ряд, один ориентир в центре, обвести карандашом предмет с нужной стороны) намеренно повторяет задание 1 — для детей 1 класса с ОВЗ 7.2 устойчивая, уже отработанная в задании 1 форма ответа снижает когнитивную нагрузку на понимание формата задания и позволяет ребёнку сосредоточиться на смене содержательного признака (слева/справа → сверху/снизу), а не заново разбираться, что вообще нужно делать. Ось отношения, объекты, направление раскладки (вертикальная вместо горизонтальной) и визуальный маркер — разные (methodology.md §3, OVZ Production Parameters п.3.5). Соответствует принципу docs/methodology/OVZ_CONTENT_STANDARD.md: 'REPETITION IS NOT AUTOMATICALLY AN ERROR' — повтор формы ответа, не задания целиком.",
+      "approved_by": "adaptation-7-2-methodologist (методология §3), production-manager при формировании exercises.json"
+    },
+    "status": "DRAFT"
+  },
+  {
+    "exercise_id": "L003-E003",
+    "lesson_id": "matematika-g1-l-0003",
+    "objective_id": "obj-between",
+    "skill_id": "recognition-of-spatial-position",
+    "pedagogical_role": "check",
+    "exercise_type": "circle-choose",
+    "cognitive_operation": "comparison",
+    "difficulty": "challenge",
+    "support_level": "full-scaffold",
+    "visual_support": true,
+    "instruction": "Найди предмет между ёлкой и зайцем. Обведи его карандашом.",
+    "task_content": {
+      "scene_description": "Четыре предмета строго в один горизонтальный ряд (коллинеарно — methodology.md §1a.1, обязательно для «между»): ёлка — гриб — заяц — пенёк (слева направо). Ёлка и заяц — крайние ориентиры, выделены цветом/обводкой ЗАРАНЕЕ на самом листе (OVZ §3, обязательный параметр для этого задания). Пенёк — обязательная «обманка»: стоит рядом с зайцем, но вне сегмента между ёлкой и зайцем.",
+      "objects_layout": "horizontal-row-4-collinear",
+      "landmark_objects": ["ёлка", "заяц"],
+      "middle_candidate": "гриб",
+      "decoy_object": "пенёк",
+      "target_relation": "между ёлкой и зайцем",
+      "visual_markers": "рамка вокруг задания обязательна; ёлка и заяц обведены/выделены цветом заранее (не подсказка ответа — сами ориентиры, не искомый предмет); визуальное выделение сегмента «между» рамкой появляется только при разборе (task_review), не до попытки ребёнка (methodology.md §3.3)",
+      "continuity_note": "Раскладка идентична примеру 3 из methodology.md §1a.3 и обязательному устному показу перед заданием 3 (scene-04-vvod-mezhdu, OVZ п.7) — не новый набор объектов, намеренное совпадение с показанным образцом."
+    },
+    "answer_model": {
+      "correct_object": "гриб",
+      "relation": "между ёлкой и зайцем",
+      "distractor_objects": ["пенёк"],
+      "distractor_note": "пенёк стоит рядом с зайцем (соседний с одним ориентиром), но не между ёлкой и зайцем — вне сегмента; классическая подмена тернарного отношения «между» бинарным «рядом» (methodology.md §1a.2, §4)"
+    },
+    "estimated_time_seconds": 75,
+    "expected_error": "Ребёнок обводит пенёк вместо гриба — путает «между» (два ориентира одновременно) и «рядом» (близость к одному ориентиру), methodology.md §4, §1a.2.",
+    "hint": "Веди пальцем от ёлки к зайцу по дорожке. Какой предмет встретится тебе по пути?",
+    "script_reference": "scene-10-zadanie-3-popytka",
+    "worksheet_location": "L003-E003",
+    "status": "DRAFT"
+  }
+  ]
+}

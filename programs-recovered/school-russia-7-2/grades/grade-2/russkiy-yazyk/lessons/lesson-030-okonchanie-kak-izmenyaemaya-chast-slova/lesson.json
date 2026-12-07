@@ -1,0 +1,179 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0030",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-004",
+  "module": null,
+  "lesson_number": 30,
+  "title": "Блок: состав слова — окончание (1 часть)",
+  "slug": "okonchanie-kak-izmenyaemaya-chast-slova",
+
+  "duration": 66,
+  "target_duration_minutes": 66,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 3960,
+    "calculated_duration_seconds": 3960,
+    "teacher_speech_seconds": 2750,
+    "student_activity_seconds": 510,
+    "worksheet_seconds": 320,
+    "pause_seconds": 100,
+    "transition_seconds": 280,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести понятие окончания как изменяемой части слова; научить находить окончание, изменяя форму слова; научить различать изменяемые и неизменяемые слова.",
+    "Развивающие: развитие операции сравнения двух форм одного слова и умения действовать по фиксированной процедуре из трёх шагов.",
+    "Коррекционные (вариант 7.2): одна процедура «изменить — сравнить — обвести» на весь урок; вопросы-помощники всегда напечатаны рядом с пропуском; в каждом задании ровно одна новая трудность.",
+    "Воспитательные: привычка проверять, а не угадывать по внешнему виду слова."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет слово действием, а не по последней букве."],
+    "metasubject": ["Выполняет действие по заданной последовательности шагов и проговаривает её словами."],
+    "subject": ["Ребёнок находит окончание, изменяя форму слова; изменяет форму слова двумя способами (один — много, по вопросу); отличает изменяемые слова от неизменяемых; вставляет нужное окончание в предложении."]
+  },
+  "prerequisite_knowledge": [
+    "Корень, однокоренные слова, два признака однокоренных слов (реальный урок 19, russkiy-yazyk-g2-l-0032).",
+    "Различение форм слова и однокоренных слов (реальный урок 20, russkiy-yazyk-g2-l-0035) — прямая опора первой минуты урока."
+  ],
+  "new_concepts": [
+    "Окончание — изменяемая часть слова.",
+    "Способ нахождения окончания: изменить слово и сравнить формы.",
+    "Два способа изменить форму слова: «один — много» и вопрос-помощник.",
+    "Неизменяемые слова (пальто, метро, кино, какао) — окончания не имеют.",
+    "Окончание связывает слова в предложении."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g2-slova",
+    "words": ["щавель", "шёл", "чувствовать"],
+    "letter_focus": [
+      { "index": 1, "type": "vowel" },
+      { "index": 1, "type": "vowel" },
+      { "index": 2, "type": "consonant" }
+    ],
+    "note": "Окно по формуле §3 LESSON_STRUCTURE_STANDARD.md: ((30−1)×3) mod 94 = 87 → индексы 87–89 списка russkiy-yazyk-g2-slova (чувствовать, шёл, щавель). Окно свободно: пересечений со словарными окнами других уроков 2 класса нет (проверено по всем lesson.json раздела). Порядок подачи в сценарии изменён на «щавель → шёл → чувствовать» — от простого к трудному, состав окна не менялся. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): щавель — безударная «а» (индекс 1); шёл — «ё» на месте слышимого «о» (индекс 1); чувствовать — непроизносимая «в» (индекс 2). Связь с темой урока: «щавель» и «шёл» проверяются изменением формы (щавеля, щавелю; шла, шли) — тот же приём, что в заданиях."
+  },
+  "skills": [
+    "find-ending-by-changing-word-form",
+    "change-word-form-singular-plural",
+    "change-word-form-by-question",
+    "distinguish-changeable-and-unchangeable-words",
+    "write-correct-ending-in-sentence"
+  ],
+  "correctional_development_focus": [
+    "Единая процедура из трёх шагов («изменить — сравнить — обвести») проговаривается в каждой проверке и служит опорой во всех трёх заданиях.",
+    "Сквозное слово объяснения «сосна» на рабочем листе не используется — задание не сводится к списыванию с экрана.",
+    "Неизменяемые слова показаны действием: ведущая пробует изменить слово «пальто» и каждый раз получает то же самое.",
+    "Вопросы-помощники напечатаны рядом с каждым пропуском — ребёнок не удерживает их в памяти.",
+    "В задании 2 ровно одна ловушка (гласная в конце слова), и она заранее разобрана на других словах.",
+    "Приём комментированного проговаривания: сначала сказал окончание вслух, потом написал.",
+    "Физкультминутка построена на материале урока: «можно изменить — шаг, нельзя — руки вверх», ошибка не фиксируется письменно.",
+    "Нулевое окончание сознательно НЕ вводится — оно отдано уроку 22, чтобы в этом уроке была одна новая идея, а не две."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 320,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — 2 темы КТП объединены в первую часть блока «Состав слова». Официальная физкультминутка ровно одна (между заданием 1 и заданием 2 листа 20.1), между блоками C и D — дополнительная короткая сидячая пауза вне машинной схемы.",
+    "supports": [
+      "процедура из трёх шагов как единственный способ действия",
+      "вопросы-помощники напечатаны на листе",
+      "предметная демонстрация неизменяемости слова",
+      "проговаривание вслух перед письмом",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 20.2 обычный / 20.3 средний / 20.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g2-l-0030", "ktp_number": 30, "title": "Окончание как изменяемая часть слова" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0031", "ktp_number": 31, "title": "Изменение формы слова с помощью окончания. Различение изменяемых и неизменяемых слов" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-09-19 «урок 21 БЛОК „Состав слова\" (1/3)»). Объединяет 2 реестровые записи: l-0030 «Окончание как изменяемая часть слова» (анкер) и l-0031 «Изменение формы слова с помощью окончания. Различение изменяемых и неизменяемых слов» (донор, переведён в MERGED). Реальный номер урока в проекте — 21, рабочие листы 20.1 (основной)/20.2/20.3/20.4 (уровни); печатный номер листа на 1 меньше номера урока по §5 «2026-08-27». Методическая основа — локальные источники 2 класса (учебник, раздел «Что такое формы слова? Что такое окончание?»; поурочные разработки — приёмы проговаривания), см. 01-sources/sources.md. Весь словесный материал урока новый относительно реальных уроков 19–20 (2 класс) и уроков 13–14 (3 класс) — сверено по их content.json."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок объединяет 2 темы КТП; хронометраж 66 минут превышает 45-минутную рамку намеренно. Пользователь снял ограничение по длительности для укрупнённых уроков (решение 2026-09-18, подтверждено профилем производства).",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-09-19"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-19", "author": "production-manager (комплект «2 класс, русский язык, блок „Состав слова\", реальные уроки 21-23»)", "summary": "Урок создан как укрупнённый (анкер l-0030 + донор l-0031): sources.md, methodology.md, timing-plan.json, script.data.json (19 сцен, 66:00)." },
+    { "version": "0.2", "date": "2026-09-19", "author": "production-manager", "summary": "Произведён рабочий лист 20.1 (3 задания) и 3 листа уровней 20.2/20.3/20.4, answers.md. Весь словесный материал проверен на неповторяемость с уроками 19–20 (2 класс) и 13–14 (3 класс): слова «трамвай» и «тарелка» убраны из заданий там, где они пересекались с объяснением, «шкаф» оставлен как единственный случай появляющегося окончания." }
+  ],
+  "created_at": "2026-09-19T00:00:00.000Z",
+  "updated_at": "2026-09-19T00:00:00.000Z"
+}

@@ -1,0 +1,162 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0046",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 46,
+  "title": "Пишем букву к",
+  "slug": "pismo-strochnoy-i-zaglavnoy-bukv-k-k",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2730,
+    "calculated_duration_seconds": 2730,
+    "teacher_speech_seconds": 1702,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 418,
+    "pause_seconds": 110,
+    "transition_seconds": 165,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: познакомить со звуком [к] и научить писать строчную букву к из двух элементов — «Фонарик» и «Двойной крючок».",
+    "Развивающие: развитие умения собирать букву из двух частей и удерживать порядок этих частей.",
+    "Коррекционные (вариант 7.2): буква разбирается по частям — сначала каждый элемент отдельной строкой, и только потом буква целиком.",
+    "Воспитательные: трудную букву можно освоить, если разделить её на части."
+  ],
+  "planned_results": {
+    "personal": [
+      "Видит, что из двух знакомых элементов получается новая буква."
+    ],
+    "metasubject": [
+      "Делит сложное действие на два шага и выполняет их по порядку."
+    ],
+    "subject": [
+      "Ребёнок называет звук [к], прописывает элементы «Фонарик» и «Двойной крючок», пишет строчную букву к и находит звук [к] в названиях картинок."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчных букв а, о, и, ы, у, н, с (реальные уроки 15-72).",
+    "Понятия «верх строки», «середина строки», «нижняя линия» (реальные уроки 11-14).",
+    "Умение находить звук в слове на слух (реальные уроки 19-22)."
+  ],
+  "new_concepts": [
+    "Звук [к] — согласный, глухой: голос в нём не участвует, слышен только щелчок.",
+    "Буква к состоит из двух элементов: «Фонарик» и «Двойной крючок».",
+    "«Двойной крючок» начинается не сверху, а от середины строки."
+  ],
+  "vocabulary": [
+    "звук [к]",
+    "согласный",
+    "элемент",
+    "Фонарик",
+    "Двойной крючок"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-element-fonarik",
+    "write-element-dvoynoy-kryuchok",
+    "write-lowercase-k",
+    "find-sound-k-in-word"
+  ],
+  "correctional_development_focus": [
+    "Каждый элемент буквы отрабатывается ОТДЕЛЬНОЙ строкой до того, как появляется буква целиком.",
+    "В задании 2 строки идут с убывающей опорой: бледная буква целиком → «Фонарик» и точка → только наклонная и точки → пустая строка.",
+    "В задании 3 читать не нужно: ребёнок слушает название картинки и решает на слух.",
+    "Все строки письма взяты из пособия — почерк и разлиновка книжные.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 418,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое занятие буквы К, к. Один лист 73, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "буква разобрана на два элемента, каждый отрабатывается своей строкой",
+      "в задании 2 опора убывает постепенно, а не исчезает сразу",
+      "в задании 3 ответ — обводка, писать ничего не нужно",
+      "ни одного слова с буквой м"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 46 «Письмо строчной и заглавной букв К, к». ПЕРВОЕ из двух прохождений (в 1 классе по варианту 7.2 каждая тема КТП преподаётся дважды, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14). Реальный номер урока в проекте — 73, рабочий лист 73. Угол занятия: СТРОЧНАЯ к и два её элемента. Заглавная К вынесена во второе прохождение (реальный урок 74), потому что в пособии она разбирается отдельной страницей и имеет собственную речевую формулу.",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 73-76»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 73, 3 задания), answers.md, sources.md. Звук [к], элементы «Фонарик» и «Двойной крючок», строчная буква к, поиск звука [к] в названиях картинок. Строки письма вырезаны из «Прописи. Часть 2», с. 46-47."
+    }
+  ],
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z"
+}

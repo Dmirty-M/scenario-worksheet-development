@@ -1,0 +1,32 @@
+{
+  "lesson_id": "matematika-g2-l-0015",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Миллиметр, сантиметр, дециметр — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L015-OB-E001",
+      "exercise_ref": "L015-OB-E001",
+      "type": "match",
+      "instruction": "Соедини одинаковые записи длины.",
+      "difficulty": "intro",
+      "left": ["1 дм", "1 см"],
+      "right": ["10 см", "10 мм"],
+      "answer_ref": "L015-OB-E001",
+      "correctional_note": "Обычный уровень — прямое повторение соотношений без вычислений, только узнавание."
+    },
+    {
+      "exercise_id": "L015-OB-E002",
+      "exercise_ref": "L015-OB-E002",
+      "type": "circle-choose",
+      "instruction": "Сравни отрезки В ОДНОЙ единице (без перевода). Обведи тот, что длиннее.",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": ["6 см", "9 см"],
+      "answer_ref": "L015-OB-E002",
+      "correctional_note": "Обычный уровень — сравнение без перевода единиц (та же единица у обеих длин), меньше шагов, чем на основном листе."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Дополнительный лист (§7.3) — обычный уровень (★☆☆). НЕ входит в exercises.json/лимит заданий, не разбирается устно."
+}

@@ -1,0 +1,51 @@
+{
+  "lesson_id": "matematika-g3-l-0016",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Круглые числа и сумма на число — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Смотри на образец и продолжай так же.",
+  "exercises": [
+    {
+      "exercise_id": "L016-OB-E001",
+      "exercise_ref": "L016-OB-E001",
+      "type": "write-answer-structured",
+      "instruction": "Реши по образцу: считай десятки, возвращай ноль к ответу.",
+      "difficulty": "support",
+      "structure": [
+        "Образец: 10 × 3 = 30",
+        "10 × 4 = [[2]]",
+        "20 × 2 = [[2]]",
+        "3 × 10 = [[2]]"
+      ],
+      "answer_ref": "L016-OB-E001",
+      "correctional_note": "Обычный уровень (§7.4) — задан наглядный образец решённого примера того же типа."
+    },
+    {
+      "exercise_id": "L016-OB-E002",
+      "exercise_ref": "L016-OB-E002",
+      "type": "write-answer-structured",
+      "instruction": "Реши по образцу: раздели десятки.",
+      "difficulty": "support",
+      "structure": [
+        "Образец: 40 : 2 = 20",
+        "30 : 10 = [[1]]",
+        "50 : 10 = [[1]]",
+        "20 : 10 = [[1]]"
+      ],
+      "answer_ref": "L016-OB-E002",
+      "correctional_note": "Тот же приём для деления, тоже с образцом."
+    },
+    {
+      "exercise_id": "L016-OB-E003",
+      "exercise_ref": "L016-OB-E003",
+      "type": "write-answer-structured",
+      "instruction": "Заполни только последний шаг — остальное уже посчитано.",
+      "difficulty": "support",
+      "structure": [
+        "23 × 3 = (20 + 3) × 3 = 20×3 + 3×3 = 60 + 9 = [[2]]"
+      ],
+      "answer_ref": "L016-OB-E003",
+      "correctional_note": "Максимальная опора — все шаги, кроме итогового сложения, уже выполнены."
+    }
+  ],
+  "assets_used": []
+}

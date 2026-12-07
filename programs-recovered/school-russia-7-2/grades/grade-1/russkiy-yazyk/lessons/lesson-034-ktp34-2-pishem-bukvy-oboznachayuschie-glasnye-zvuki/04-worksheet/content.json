@@ -1,0 +1,180 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9064",
+  "template_id": "worksheet-template",
+  "title": "Выбираем гласную",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей. Сядь ровно, локоть на столе.",
+  "production_note": "Лист 64. Номер листа = номер урока, суффикс \".1\" снят 2026-11-23 по запросу пользователя. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 64 --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9064-E001",
+      "exercise_ref": "L9064-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Напиши буквы по очереди до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-a-lower-propis",
+            "letter-o-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-i-lower-propis",
+            "letter-y-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-u-lower-propis",
+            "letter-a-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-o-lower-propis",
+            "letter-u-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-y-lower-propis",
+            "letter-a-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-i-lower-propis",
+            "letter-o-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-o-lower-propis",
+            "letter-i-lower-propis",
+            "letter-u-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-a-lower-propis",
+            "letter-y-lower-propis",
+            "letter-o-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-u-lower-propis",
+            "letter-i-lower-propis",
+            "letter-y-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        },
+        {
+          "shape": "write-kosaya",
+          "lead_shapes": [
+            "letter-y-lower-propis",
+            "letter-o-lower-propis",
+            "letter-a-lower-propis"
+          ],
+          "no_slants": true,
+          "narrow_line": true,
+          "lead_solid": true
+        }
+      ],
+      "correctional_note": "Разминка руки перед слуховой работой: все строки самостоятельные, обводки нет совсем. Пары букв подобраны так, чтобы рядом стояли НЕПОХОЖИЕ буквы (овальная и крючковая) — так чередование не сбивается в одну форму. Последняя строка из трёх букв — самая трудная, она идёт после двух более лёгких. Правка 2026-11-23 по запросу пользователя: косые направляющие убраны, строки узкие (no_slants + narrow_line, 8 → 6 мм), линии письма контрастнее — без наклонных вся опора держится на них. Буквы-образцы в начале строки печатаются сплошным контуром (lead_solid): пунктирный образец в задании «пиши сам» читается как «обведи и хватит». Порядок букв и чередований не менялся. Начертание букв 2026-11-23 приведено к прописи (ключи -propis): у каждого элемента есть соединительный штрих вверх, овал уже и наклоннее. Прежние ключи -dot не тронуты — выпущенные листы остаются как были."
+    },
+    {
+      "exercise_id": "L9064-E002",
+      "exercise_ref": "L9064-E002",
+      "type": "digit-trace-row",
+      "instruction": "Задание 2. Послушай слова. Запиши в каждую клетку первую букву слова.",
+      "difficulty": "core",
+      "cells": [
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        }
+      ],
+      "correctional_note": "Слуховой выбор из пяти гласных: первый звук в каждом слове ударный и слышится отчётливо. Ответы не повторяются подряд, а две пары слов начинаются с одной буквы (о и у встречаются дважды) — значит, нельзя решить «все буквы разные» и подобрать ответ логикой."
+    },
+    {
+      "exercise_id": "L9064-E003",
+      "exercise_ref": "L9064-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Послушай слово. Запиши в клетку гласную, которая слышится в середине.",
+      "difficulty": "challenge",
+      "cells": [
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        }
+      ],
+      "correctional_note": "Самая трудная работа комплекта: звук стоит не в начале слова, а ВНУТРИ, и чтобы его найти, слово нужно протянуть целиком. Слова короткие, из трёх-четырёх звуков, и в каждом ровно одна гласная — поэтому ответ однозначный, а задача остаётся слуховой, а не аналитической."
+    }
+  ],
+  "assets_used": []
+}

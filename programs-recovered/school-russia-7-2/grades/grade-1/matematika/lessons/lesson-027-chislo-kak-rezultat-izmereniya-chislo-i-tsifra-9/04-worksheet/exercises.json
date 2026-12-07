@@ -1,0 +1,91 @@
+{
+  "lesson_id": "matematika-g1-l-0027",
+  "description": "Задания урока (task_attempt/task_review) — лист 48.1. Число и цифра 9; число как результат измерения мерками.",
+  "exercises": [
+    {
+      "exercise_id": "L0027-E001",
+      "lesson_id": "matematika-g1-l-0027",
+      "objective_id": "obj-1-pismo-tsifry-9",
+      "skill_id": "write-digit-9",
+      "pedagogical_role": "introduce",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение траектории цифры по проговариваемому счёту",
+      "instruction": "Обведи цифру 9, а потом пиши сам. Считай: раз — кружок, два — дуга вниз.",
+      "task_content": {
+        "rows": [
+          { "caption": "Обведи две первые, дальше пиши сам.", "dotted": 2, "cells_total": 8 },
+          { "caption": "Здесь с точками только одна.", "dotted": 1, "cells_total": 8 },
+          { "caption": "А эта строчка — совсем без точек.", "dotted": 0, "cells_total": 8 }
+        ]
+      },
+      "answer_model": { "критерий": "кружок замкнут; дуга плавная, без уголка; кружок в ВЕРХНЕЙ половине клетки; третья строка похожа на первую" },
+      "expected_error": "Кружок написан внизу — получается шестёрка; дуга ломается уголком.",
+      "hint": "Начинай всегда с кружка и держи его в верхней половинке клетки.",
+      "estimated_time_seconds": 175,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0027-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Порядок письма цифры 9 — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 27: «наверху рисуй кружок, вниз — дугу наискосок; начинай писать с кружка, да не делай уголка; у девятки нет углов»."
+    },
+    {
+      "exercise_id": "L0027-E002",
+      "lesson_id": "matematika-g1-l-0027",
+      "objective_id": "obj-2-devyat-eto-vosem-i-odin",
+      "skill_id": "count-to-nine",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "cognitive_operation": "пересчёт групп, отношение «на один больше» и независимость числа от вида предметов",
+      "instruction": "Сосчитай картинки в каждой строчке и напиши цифру в клетке.",
+      "task_content": {
+        "numeric_blanks": true,
+        "blank_cells": 1,
+        "items": [
+          { "label": "Шарики", "icon": "🎈", "count": 9 },
+          { "label": "Божьи коровки", "icon": "🐞", "count": 8 },
+          { "label": "Колокольчики", "icon": "🔔", "count": 9 }
+        ]
+      },
+      "answer_model": { "ответ": [9, 8, 9], "устно": "шариков больше коровок на один; шарики и колокольчики разные, а число одно" },
+      "expected_error": "Пропускает одну картинку при счёте и пишет 8 вместо 9.",
+      "hint": "Веди пальцем по одной картинке и считай вслух.",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0027-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0026-E002", "reason": "Формат «сосчитай строчку и напиши цифру» знаком по реальному уроку 46, но там обе строки давали одно и то же число 8. Здесь три строки и два разных числа, причём ДВА РАЗНЫХ предмета дают одно и то же число — задание впервые работает не на счёт, а на отношение «на один больше» и на независимость числа от вида предметов.", "approved_by": "production-manager" },
+      "layout_note": "Девять объектов в клеточном ряду вместе с клеткой ответа не помещаются в строку листа (предел — 9 клеток, поймано рендером), поэтому тип задания инлайновый (fill-in-box), а ответ — ОДНА клетка через numeric_blanks + blank_cells.",
+      "source_note": "«Положите 8 жёлтых кругов, рядом положите 1 красный круг. Сколько стало кругов? (9)» — тот же источник, урок 27. Запись равенства намеренно не используется."
+    },
+    {
+      "exercise_id": "L0027-E003",
+      "lesson_id": "matematika-g1-l-0027",
+      "objective_id": "obj-3-chislo-kak-rezultat-izmereniya",
+      "skill_id": "measure-with-unit",
+      "pedagogical_role": "introduce",
+      "exercise_type": "fill-in-box",
+      "difficulty": "challenge",
+      "cognitive_operation": "измерение укладыванием одинаковой мерки и упорядочение длин по числу мерок",
+      "instruction": "Сосчитай, сколько мерок уложилось в дорожке, и напиши число.",
+      "task_content": {
+        "numeric_blanks": true,
+        "blank_cells": 1,
+        "items": [
+          { "label": "Первая дорожка", "icon": "🟧", "count": 9 },
+          { "label": "Вторая дорожка", "icon": "🟧", "count": 6 },
+          { "label": "Третья дорожка", "icon": "🟧", "count": 8 }
+        ]
+      },
+      "answer_model": { "ответ": [9, 6, 8], "устно": "самая длинная — первая дорожка, самая короткая — вторая; при одинаковой мерке длиннее та, в которую уложилось больше мерок" },
+      "expected_error": "Решает «длиннее та, где мерки крупнее», не глядя на их число; считает мерки через одну; путает самую длинную и самую короткую.",
+      "hint": "Мерка во всех трёх дорожках одинаковая — значит, сравнивать можно просто по числу.",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0027-E003",
+      "status": "CONTENT_READY",
+      "layout_note": "Мерки печатаются БЕЗ пробелов между знаками (в задании 2 пробелы есть) — на листе они ложатся вплотную, как и положено при измерении. Это не оформление, а условие задачи.",
+      "source_note": "«Синий отрезок длиннее фиолетового, так как 7 мерок больше, чем 6 мерок» — тот же источник, урок 27, задание на полях. Линейка на этом уроке не вводится: она появится позже по рабочей программе."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Ориентируемся на рабочей строке",
+  "slug": "ktp11-2-orientiruemsya-na-rabochey-stroke",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1825,
+    "student_activity_seconds": 365,
+    "worksheet_seconds": 315,
+    "pause_seconds": 195,
+    "transition_seconds": 200,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить удерживать качество работы до конца строки — не терять размер, границы и наклон к её концу; закрепить устройство рабочей строки.",
+    "Развивающие: развитие произвольного контроля и распределения усилия во времени; умение замечать собственное утомление и реагировать на него.",
+    "Коррекционные (вариант 7.2): объяснение причин ухудшения работы к концу строки (усталость, спешка, потеря контроля за границами) и три конкретных приёма против них; обучение самомассажу кисти.",
+    "Воспитательные: видение собственного прогресса за весь блок уроков."
+  ],
+  "planned_results": {
+    "personal": ["Видит собственный прогресс: сравнивает нынешнюю работу с ранними и замечает разницу."],
+    "metasubject": ["Замечает утомление и применяет приём отдыха; сравнивает начало и конец собственной работы."],
+    "subject": ["Ребёнок доводит строку до конца без потери качества, удерживает одинаковый размер фигур, обводит замкнутый овал одним движением."]
+  },
+  "prerequisite_knowledge": [
+    "Устройство рабочей строки: потолок, пол, середина, направление (реальный урок 27).",
+    "Полуовал как элемент буквы (реальный урок 26).",
+    "Непрерывное ведение линии (реальный урок 25)."
+  ],
+  "new_concepts": [
+    "Удержание качества до конца строки.",
+    "Три приёма: остановка на середине, замедление в конце, проверка границ глазами.",
+    "Постоянство размера фигур по всей строке.",
+    "Целый овал (в отличие от двух полуовалов урока 26).",
+    "Самомассаж кисти при утомлении."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "sustain-quality-across-row",
+    "pause-and-rest-mid-row",
+    "keep-consistent-figure-size",
+    "trace-closed-oval",
+    "self-massage-hand",
+    "compare-own-progress"
+  ],
+  "correctional_development_focus": [
+    "Ухудшение работы к концу строки объяснено тремя объективными причинами — ребёнок понимает, что дело не в его небрежности.",
+    "Против каждой причины дан конкретный приём, а не общее требование «старайся».",
+    "Остановка на середине строки встроена в задание как обязательное правило, а не как разрешение — это снимает вину за отдых.",
+    "Приём проверки «закрой ладонью половину строки» делает сравнение начала и конца наглядным и выполнимым без взрослого.",
+    "Физкультминутка содержит самомассаж кисти — навык, которым ребёнок сможет пользоваться самостоятельно при письме.",
+    "Урок завершается сравнением нынешней работы с ранними: зафиксированный прогресс — главный мотивирующий ресурс перед переходом к буквам."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, завершающий графомоторный урок блока 23–28. Самостоятельного письма нет — только обводка и раскрашивание. Одна официальная физкультминутка строго между заданием 1 и заданием 2, плюс обязательная остановка на середине каждой строки внутри заданий.",
+    "supports": [
+      "объяснение причин утомления",
+      "три конкретных приёма удержания",
+      "обязательная остановка на середине строки",
+      "приём сравнения половин строки ладонью",
+      "самомассаж кисти",
+      "фиксация прогресса за весь блок"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "repeat_of_lesson_id": "russkiy-yazyk-g1-l-0011",
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ ПРОХОЖДЕНИЕ темы КТП №11 «Ориентируемся на рабочей строке» по прямому запросу пользователя (2026-09-12, «урок 28 в реальности, Повтор»). Первое прохождение — russkiy-yazyk-g1-l-0011, реальный урок 27. Собственной записи в curriculum.json не создаётся, связь через repeat_of_lesson_id. Реальный номер урока в проекте — 28, рабочий лист — 28.1 (один лист, задания по ходу урока). Завершающий урок графомоторного блока 23–28: в итоговой сцене подводится результат всех шести уроков. Методическая основа — локальные источники 1 класса, см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-12", "author": "оркестратор (прямой запрос пользователя — комплекты уроков 24-28 русского языка 1 класса на локальных источниках)", "summary": "Урок создан как второе прохождение темы КТП 11 (первое — russkiy-yazyk-g1-l-0011, реальный урок 27). Полное производство: script.data.json (12 сцен, 45:00, без сцены vocabulary), рабочий лист 28.1 (3 задания: палочки с остановкой на середине, овалы одинакового размера, обводка и раскрашивание ёжика), answers.md, sources.md, methodology.md. Содержательное отличие от урока 27: там вводилось устройство строки, здесь отрабатывается УДЕРЖАНИЕ строки на всю длину — объяснены причины ухудшения работы к концу строки и даны три приёма против них; введён самомассаж кисти. Завершающий урок блока 23–28: в итоге зафиксирован прогресс за все шесть уроков. Впервые использована фигура oval из SHAPE_DRAWERS и картинка hedgehog — оба ключа проверены до использования; картинки всех трёх уроков блока (house/owl/hedgehog) различны." }
+  ],
+  "created_at": "2026-09-12T00:00:00.000Z",
+  "updated_at": "2026-09-12T00:00:00.000Z"
+}

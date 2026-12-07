@@ -1,0 +1,25 @@
+{
+  "gate": "EXERCISE_COUNT_LIMIT_PASS",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "exercise-diversity-controller",
+  "author_agent": "exercise-content-designer, worksheet-instructional-designer, lesson-script-architect",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "Число заданий рабочего листа = 3 (04-worksheet/exercises.json: MG1L0007-E001, MG1L0007-E002, MG1L0007-E003), совпадает с числом заданий в 04-worksheet/content.json (те же 3 exercise_id/exercise_ref). Лимит для 1 класса по config/lesson-structure.json → max_exercises_by_grade[\"1\"] = 3 — не превышен (ровно на границе лимита, не выше).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json; 04-worksheet/content.json; config/lesson-structure.json (max_exercises_by_grade.1 = 3)"
+    },
+    {
+      "summary": "Число пар task_attempt/task_review в 03-script/script.data.json = 3, с корректным чередованием и exercise_number/worksheet_link, однозначно сопоставленными заданиям листа: scene-03/scene-04 (exercise_number 1, worksheet_link MG1L0007-E001), scene-07/scene-08 (exercise_number 2, → MG1L0007-E002, подтверждено scene_id task_attempt-паттерном), scene-11/scene-12 (exercise_number 3, → MG1L0007-E003). physical_break присутствует ровно один раз, между task_review первого задания и task_attempt второго — соответствует required_stage_sequence.",
+      "severity": "note",
+      "location": "03-script/script.data.json — lesson_stage последовательность (greeting, explanation, task_attempt, task_review, physical_break, explanation, task_attempt, task_review, explanation, task_attempt, task_review, summary, homework)"
+    },
+    {
+      "summary": "Ограничение метода: `node scripts/check-lesson-structure.mjs <lesson-dir>` не запускался в этой сессии напрямую (нет доступа к инструменту выполнения shell-команд у ревьюера в этом проходе) — вердикт основан на ручной сверке трёх источников (exercises.json, content.json, script.data.json) и config/lesson-structure.json. Рекомендуется production-manager/оркестратору при следующей возможности прогнать сам скрипт для машинного подтверждения (детерминированный precheck), расхождений при ручной сверке не найдено.",
+      "severity": "note",
+      "location": "процедура проверки — companion 08-qa/exercise-count-limit.report.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

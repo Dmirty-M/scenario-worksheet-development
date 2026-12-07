@@ -1,0 +1,84 @@
+{
+  "lesson_id": "matematika-g1-l-0032",
+  "description": "Задания урока (task_attempt/task_review) — лист 58.1. Сантиметр: измерение отрезка, построение отрезка заданной длины, сравнение по измеренным числам.",
+  "exercises": [
+    {
+      "exercise_id": "L0032-E001",
+      "lesson_id": "matematika-g1-l-0032",
+      "objective_id": "obj-1-izmerit-otrezok",
+      "skill_id": "measure-segment-cm",
+      "pedagogical_role": "practice",
+      "exercise_type": "measure-line-objects",
+      "difficulty": "intro",
+      "cognitive_operation": "измерение напечатанного отрезка линейкой с совмещением нуля и начала",
+      "instruction": "Измерь каждый отрезок линейкой и напиши, сколько в нём сантиметров.",
+      "task_content": {
+        "unit": "см",
+        "blank_cells": 1,
+        "items": [
+          { "label": "Первый отрезок", "length_mm": 50 },
+          { "label": "Второй отрезок", "length_mm": 30 },
+          { "label": "Третий отрезок", "length_mm": 70 }
+        ]
+      },
+      "answer_model": { "ответ": ["5 см", "3 см", "7 см"], "признак ошибки": "все ответы на единицу меньше — линейка приложена не к нулю" },
+      "expected_error": "Систематическая ошибка на один сантиметр из-за прикладывания к единице или к краю линейки.",
+      "hint": "Начало отрезка — ровно к нулю, линейку прижми пальцами.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0032-E001",
+      "status": "CONTENT_READY",
+      "source_note": "111/Учебники/Математика_1_класс_1_часть.md, стр. 69: «Измерь длины предметов в сантиметрах»; 111/Поурочные разработки, урок 31 «Сантиметр»."
+    },
+    {
+      "exercise_id": "L0032-E002",
+      "lesson_id": "matematika-g1-l-0032",
+      "objective_id": "obj-2-postroit-otrezok",
+      "skill_id": "draw-segment-cm",
+      "pedagogical_role": "check",
+      "exercise_type": "draw-segments-list",
+      "difficulty": "core",
+      "cognitive_operation": "построение отрезка заданной длины от точки по линейке",
+      "instruction": "Начерти по линейке отрезок такой длины, как написано.",
+      "task_content": { "items": [{ "label": "4 см", "height_mm": 15 }, { "label": "6 см", "height_mm": 15 }] },
+      "answer_model": {
+        "критерий": ["линия начинается ровно у точки", "линия прямая", "измерение подтверждает длину"],
+        "ответ": ["4 см", "6 см"]
+      },
+      "expected_error": "Начинает линию в стороне от точки — длина выходит больше заданной.",
+      "hint": "Поставь ноль линейки ровно на точку.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0032-E002",
+      "status": "CONTENT_READY",
+      "source_note": "«Чертить отрезки заданной длины» — тот же учебник, стр. 66."
+    },
+    {
+      "exercise_id": "L0032-E003",
+      "lesson_id": "matematika-g1-l-0032",
+      "objective_id": "obj-3-sravnit-po-chislam",
+      "skill_id": "compare-by-measurement",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "measure-line-objects",
+      "difficulty": "challenge",
+      "cognitive_operation": "сравнение двух длин через измерение, а не прикладыванием",
+      "instruction": "Измерь два отрезка. Напиши их длины и обведи тот, который длиннее.",
+      "task_content": {
+        "unit": "см",
+        "blank_cells": 1,
+        "items": [
+          { "label": "Тропинка к дому", "length_mm": 60 },
+          { "label": "Тропинка к реке", "length_mm": 80 }
+        ]
+      },
+      "answer_model": { "ответ": ["6 см", "8 см"], "обвести": "тропинку к реке (8 больше 6)" },
+      "expected_error": "Обводит линию до измерения, по первому впечатлению.",
+      "hint": "Сначала измерь обе, потом сравни числа.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0032-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Проблемная ситуация «ни один из знакомых способов сравнения не подходит» — 111/Поурочные разработки, урок 31."
+    }
+  ]
+}

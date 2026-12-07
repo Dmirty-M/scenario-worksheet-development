@@ -1,0 +1,54 @@
+{
+  "lesson_id": "matematika-g1-l-9049",
+  "template_id": "worksheet-template",
+  "title": "Собираем девятку",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 49.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 49 --sheet-number \"49.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9049-E001",
+      "exercise_ref": "L9049-E001",
+      "type": "trace-rows",
+      "instruction": "Задание 1. Напиши цифру 9. Кружок — сверху.",
+      "difficulty": "intro",
+      "rows": [
+        { "caption": "Одна с точками — дальше сам.", "cells": [ { "cell": "digit", "value": "9" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "А эта строчка — по памяти.", "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "И ещё одна — самая аккуратная.", "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Опора убывает до нуля: одна пунктирная цифра, потом пустая строка. Критерий сокращён до ОДНОЙ главной приметы — кружок сверху: на реальном уроке 48 ребёнок уже проверял три приметы, и на втором проходе удерживать все три одновременно не требуется. Шестёрка здесь не ошибка «по невнимательности», а закономерная путаница формой, поэтому исправление описано как пометка точкой, а не как переписывание строки."
+    },
+    {
+      "exercise_id": "L9049-E002",
+      "exercise_ref": "L9049-E002",
+      "type": "trace-rows",
+      "instruction": "Задание 2. Дорисуй кружки так, чтобы в каждой строчке стало девять.",
+      "difficulty": "core",
+      "rows": [
+        { "caption": "Здесь шесть. Дорисуй до девяти.", "cells": [ { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "А здесь семь. Тоже до девяти.", "cells": [ { "cell": "icon", "icon": "🟣" }, { "cell": "icon", "icon": "🟣" }, { "cell": "icon", "icon": "🟣" }, { "cell": "icon", "icon": "🟣" }, { "cell": "icon", "icon": "🟣" }, { "cell": "icon", "icon": "🟣" }, { "cell": "icon", "icon": "🟣" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "А здесь пять. Дорисовывать придётся больше всего.", "cells": [ { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Число пустых клеток точно равно числу недостающих кружков — подсказка физическая, а не словесная. Дорисовав, ребёнок получает три из четырёх пар частей девятки (6 и 3, 7 и 2, 5 и 4), то есть выполняет состав числа действием, а не заучиванием: именно это и разбирается в проверке. Четвёртая пара (8 и 1) остаётся устной — она уже прозвучала в объяснении как самая простая. Строки идут в порядке УБЫВАНИЯ имеющегося: 6, 7 — и только потом 5, где дорисовывать больше всего; трудная строка стоит последней, когда приём уже отработан на двух лёгких."
+    },
+    {
+      "exercise_id": "L9049-E003",
+      "exercise_ref": "L9049-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Впиши числа, которых не хватает в дорожке.",
+      "difficulty": "challenge",
+      "caption": "Три окошка пустые.",
+      "cells": [
+        { "cell": "icon", "icon": "3" },
+        { "cell": "empty" },
+        { "cell": "icon", "icon": "5" },
+        { "cell": "icon", "icon": "6" },
+        { "cell": "empty" },
+        { "cell": "icon", "icon": "8" },
+        { "cell": "empty" }
+      ],
+      "correctional_note": "Новая механика комплекта: не счёт предметов, а восстановление ПОРЯДКА чисел. Напечатанные числа стоят в клетках того же размера, что и пустые, — ребёнок видит дорожку как единый ряд, а не как «картинки и поля». Пропуски намеренно разного типа и идут по нарастанию трудности: четвёрка и семёрка восстанавливаются по ДВУМ соседям сразу, девятка — только по левому, потому что справа от девятки в этом уроке ещё ничего нет."
+    }
+  ],
+  "assets_used": []
+}

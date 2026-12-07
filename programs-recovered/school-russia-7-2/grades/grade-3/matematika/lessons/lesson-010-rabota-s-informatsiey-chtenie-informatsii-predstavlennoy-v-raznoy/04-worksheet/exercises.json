@@ -1,0 +1,108 @@
+{
+  "lesson_id": "matematika-g3-l-0010",
+  "production_note": "worksheet-instructional-designer + exercise-content-designer выполнены напрямую (быстрый режим). Синхронизировано 1:1 с 03-script/script.data.json. Числа проверены mathematics-expert (реальный Agent-tool проход, methodology.md §1a — подтверждены без изменений).",
+  "exercises": [
+    {
+      "exercise_id": "L010-E001",
+      "lesson_id": "matematika-g3-l-0010",
+      "objective_id": "obj-read-table",
+      "skill_id": "extract-data-from-table",
+      "pedagogical_role": "practice",
+      "exercise_type": "read-table-answer",
+      "cognitive_operation": "extraction",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Прочитай таблицу. Ответь на вопросы.",
+      "task_content": {
+        "table_title": "Книги по дням",
+        "table_data": { "Пн": 2, "Вт": 3, "Ср": 1, "Чт": 4 },
+        "questions": ["Сколько книг прочитали в четверг?", "В какой день прочитали меньше всего книг?"],
+        "demo_example_in_script": "Таблица «Яблоки по дням» Пн-3, Вт-5, Ср-2 (scene-02a, НЕ входит в задание)"
+      },
+      "answer_model": { "q1": 4, "q2": "среда" },
+      "estimated_time_seconds": 90,
+      "expected_error": "Путает строку и столбец таблицы (methodology.md §4).",
+      "hint": "Найди нужный день пальцем в строке, потом посмотри на число рядом.",
+      "script_reference": "scene-03a-zadanie1-popytka",
+      "worksheet_location": "L010-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L010-E002",
+      "lesson_id": "matematika-g3-l-0010",
+      "objective_id": "obj-read-diagram-basic",
+      "skill_id": "read-bar-diagram-basic",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "read-diagram-answer",
+      "cognitive_operation": "extraction",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Прочитай диаграмму. Ответь на вопросы.",
+      "task_content": {
+        "diagram_title": "Фрукты",
+        "diagram_data": { "яблоки": 6, "груши": 4, "сливы": 2 },
+        "questions": ["Сколько груш продали?", "Каких фруктов продали больше всего?"],
+        "note": "Только базовый уровень чтения — без построения и сложных вычислений (граница с matematika-g3-l-0029, mathematics-expert §1a).",
+        "demo_example_in_script": "Диаграмма «Игрушки» машинки-4, куклы-3 (scene-02b, НЕ входит в задание)"
+      },
+      "answer_model": { "q1": 4, "q2": "яблоки" },
+      "estimated_time_seconds": 90,
+      "expected_error": "Сравнивает столбики неточно, не сверяясь со шкалой (methodology.md §4).",
+      "hint": "Чем выше столбик, тем больше число. Сверься со шкалой сбоку.",
+      "script_reference": "scene-05a-zadanie2-popytka",
+      "worksheet_location": "L010-E002",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L010-E003",
+      "lesson_id": "matematika-g3-l-0010",
+      "objective_id": "obj-extract-from-text-compute",
+      "skill_id": "extract-data-from-text-and-compute",
+      "pedagogical_role": "check",
+      "exercise_type": "read-text-compute",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": false,
+      "instruction": "Прочитай текст. Найди нужные числа и сложи их.",
+      "task_content": {
+        "text": "В зоопарке живут: 5 обезьян, 8 попугаев, 3 тигра.",
+        "question": "Сколько всего попугаев и тигров?"
+      },
+      "answer_model": { "action": "8 + 3 = 11", "answer": 11 },
+      "estimated_time_seconds": 100,
+      "expected_error": "Забывает одно из двух чисел; путает попугаев с обезьянами (methodology.md §4).",
+      "hint": "Найди в тексте число попугаев и число тигров. Сложи их.",
+      "script_reference": "scene-06a-zadanie3-popytka",
+      "worksheet_location": "L010-E003",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L010-E004",
+      "lesson_id": "matematika-g3-l-0010",
+      "objective_id": "obj-compare-forms-find-mismatch",
+      "skill_id": "compare-data-across-forms",
+      "pedagogical_role": "check",
+      "exercise_type": "compare-and-find-error",
+      "cognitive_operation": "comparison",
+      "difficulty": "challenge",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Сравни таблицу и то, что сказала Оля. Найди её ошибку.",
+      "task_content": {
+        "table_reused_from": "L010-E001 (та же таблица «Книги по дням», остаётся видна на листе рядом с текстом)",
+        "statement": "Оля сказала: «В понедельник прочитали 2 книги, во вторник — 3, а в среду — целых 2 книги!»",
+        "layout": "таблица физически видна на том же развороте, что и текст (adaptation-7-2-methodologist §3)"
+      },
+      "answer_model": { "error": "Оля сказала про среду 2 книги, а по таблице — 1 книга" },
+      "estimated_time_seconds": 110,
+      "expected_error": "Не сверяется с таблицей заново, отвечает по памяти неточно (methodology.md §4).",
+      "hint": "Сверь каждое число, которое сказала Оля, с таблицей — по одному дню за раз.",
+      "script_reference": "scene-07a-zadanie4-popytka",
+      "worksheet_location": "L010-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

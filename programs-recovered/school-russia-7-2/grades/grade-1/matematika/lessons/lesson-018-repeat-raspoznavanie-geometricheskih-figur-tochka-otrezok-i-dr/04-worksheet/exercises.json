@@ -1,0 +1,79 @@
+{
+  "lesson_id": "matematika-g1-l-9031",
+  "description": "Задания урока (task_attempt/task_review) — лист 31.1. Строка обводки цифр (L9031-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L9031-E001",
+      "lesson_id": "matematika-g1-l-9031",
+      "objective_id": "obj-1-otrezki-v-figurah",
+      "skill_id": "count-segments-in-shape",
+      "pedagogical_role": "introduce",
+      "exercise_type": "match",
+      "difficulty": "intro",
+      "cognitive_operation": "соотнесение фигуры и количества её сторон-отрезков",
+      "instruction": "Соедини линией фигуру и число — сколько в ней отрезков.",
+      "task_content": { "left": ["Отрезок", "Треугольник", "Квадрат"], "right": ["4", "1", "3"] },
+      "answer_model": { "Отрезок": 1, "Треугольник": 3, "Квадрат": 4 },
+      "expected_error": "Считает вершины (уголки) вместо сторон.",
+      "hint": "Веди пальцем по дорожкам между уголками и считай именно дорожки.",
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L9031-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Связка «отрезок — сторона многоугольника» опирается на источник: в поурочных разработках отрезок рассматривается рядом с ломаной и треугольником («Назовите фигуры. Отрезок, ломаная линия, треугольник»). Треугольник и квадрат изучены на реальных уроках 20-21."
+    },
+    {
+      "exercise_id": "L9031-E002",
+      "lesson_id": "matematika-g1-l-9031",
+      "objective_id": "obj-2-samyy-korotkiy",
+      "skill_id": "compare-segment-lengths",
+      "pedagogical_role": "practice",
+      "exercise_type": "example-figures",
+      "difficulty": "core",
+      "cognitive_operation": "счёт клеток и поиск наименьшей длины",
+      "instruction": "Сосчитай клетки в каждом отрезке. Обведи самый КОРОТКИЙ отрезок.",
+      "task_content": {
+        "figures": [
+          { "kind": "segment", "cells": 3, "labels": ["К", "Л"] },
+          { "kind": "segment", "cells": 5, "labels": ["М", "Н"] },
+          { "kind": "segment", "cells": 2, "labels": ["О", "П"] }
+        ]
+      },
+      "answer_model": { "КЛ": 3, "МН": 5, "ОП": 2, "обвести": "ОП — самый короткий" },
+      "expected_error": "По привычке обводит самый длинный отрезок (МН), не дочитав задание.",
+      "hint": "Чем меньше клеток — тем отрезок короче.",
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L9031-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9031-E001",
+        "reason": "Общая тема (отрезок), но другая операция: в задании 1 отрезки считают внутри фигуры, здесь сравнивают длины трёх отдельных отрезков. Относительно реального урока 30 вопрос обратный — самый короткий вместо самого длинного.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Приём счёта длины по клеткам — 111/Поурочные разработки, урок 18. Сравнение выражено словом «короткий», знаки >, < не используются."
+    },
+    {
+      "exercise_id": "L9031-E003",
+      "lesson_id": "matematika-g1-l-9031",
+      "objective_id": "obj-3-postroenie-otrezka-4-kletki",
+      "skill_id": "draw-segment-by-two-points",
+      "pedagogical_role": "check",
+      "exercise_type": "draw",
+      "difficulty": "challenge",
+      "cognitive_operation": "построение отрезка заданной длины по двум точкам",
+      "instruction": "Отсчитай от точки К четыре клетки вправо и поставь вторую точку. Соедини точки по линейке.",
+      "task_content": { "start_point": { "label": "К" }, "length_cells": 4 },
+      "answer_model": { "критерий": "вторая точка через четыре клетки от К; линия начерчена по линейке; точки на обоих концах" },
+      "expected_error": "Отсчитывает три клетки по памяти прошлого урока или забывает точку на конце.",
+      "hint": "Считай клетки пальцем: одна, две, три, четыре — и ставь точку.",
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L9031-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9031-E002",
+        "reason": "Та же величина (длина в клетках), но обратное действие: в задании 2 длина ЧИТАЕТСЯ с готового чертежа, здесь СТРОИТСЯ по заданному числу. Относительно реального урока 30 изменено число (4 клетки вместо 3) и буква точки.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Как начертить отрезок? Поставить две точки и соединить их» — 111/Поурочные разработки, урок 18."
+    }
+  ]
+}

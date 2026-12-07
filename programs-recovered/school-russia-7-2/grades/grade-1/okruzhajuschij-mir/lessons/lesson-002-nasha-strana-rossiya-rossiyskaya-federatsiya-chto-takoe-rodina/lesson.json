@@ -1,0 +1,128 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0002",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 2,
+  "title": "Наша страна – Россия, Российская Федерация. Что такое Родина?",
+  "slug": "nasha-strana-rossiya-rossiyskaya-federatsiya-chto-takoe-rodina",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1092,
+    "calculated_duration_seconds": 1092,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 (по модели пилота okruzhajuschij-mir-g1-l-0004) — честный хронометраж 1092 сек (18:12) вместо прежних фиктивных 2700 сек (45:00). Требование пользователя — 20 минут реального хронометража; для этой узкой темы (1 класс, первое знакомство со страной/Родиной) честный потолок без выдумывания фактов — 18:12."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Познакомить с названием страны Россия и её столицей Москвой (учебник Плешакова 1кл ч.1, с. 10-11).",
+    "Сформировать первичное понятие «Родина» через знакомые ребёнку образы дома и семьи."
+  ],
+  "planned_results": {
+    "personal": ["чувство принадлежности к своей стране и дому"],
+    "metasubject": ["умение соотносить слово с его значением (Россия/Родина/Дом)"],
+    "subject": ["знает название страны — Россия", "знает, что столица России — Москва", "понимает, что Родина — место, где родился и живёшь"]
+  },
+  "prerequisite_knowledge": ["бытовое представление о своём доме и семье"],
+  "new_concepts": ["Россия", "Родина", "столица", "Москва"],
+  "vocabulary": ["Россия", "Родина", "столица", "Москва"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades)." },
+  "skills": [],
+  "correctional_development_focus": [
+    "Опора на уже знакомый бытовой опыт (дом, семья) перед введением абстрактного понятия «Родина».",
+    "Задания рабочего листа только в форматах обведения/соединения — без самостоятельного письма (вариант 7.2, 1 класс).",
+    "Устная проверка памяти перед письменными заданиями снижает нагрузку и число ошибок (стандарт v5)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-24", "author": "production-manager (комплект 1 из 5, реальный урок 1)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+answers.md — 3 задания (название страны, узнавание образа «дом» как Родины, Да/Нет-закрепление), все БЕЗ самостоятельного письма (запрос пользователя — только обведение/Да-Нет), единственный лист урока (без прописи). script.md/teleprompter.md/worksheet.html/PDF/docx/komplekt сгенерированы." },
+    { "version": "0.3", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 1 класса окружающий мир, урок 1 из 5)", "summary": "ЗАМЕНЕНА старая версия (2026-08-24, старая модель task_attempt/task_review без выделенных устных заданий) на docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4): приветствие → единое подробное объяснение (Россия/Москва/понятие Родины через дом и семью) → устная задача 1 (столица) → проверка → физкультминутка → устная задача 2 (да/нет: одна ли Родина) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → итог → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен). Рабочий лист: задание 3 заменено с true-false на match («только соединение/обведение» — прямой запрос пользователя для этой партии из 5 уроков), задания 1-2 (circle-choose) оставлены как в предыдущей версии — уже соответствовали правилу. lesson.json заполнены learning_objectives/planned_results/prerequisite_knowledge/new_concepts/vocabulary/correctional_development_focus (ранее пустые, несмотря на v0.2). Пересобраны worksheet.html (--display-lesson-number 1, проверено визуально — «Лист 1»/«Урок 1»), PDF, script.md/teleprompter.md, docx, komplekt. Статус PLANNED → SCRIPT_DRAFT. QA-гейты не проходились — независимая проверка не проводилась." },
+    { "version": "0.4", "date": "2026-08-29", "author": "оркестратор (по прямому запросу пользователя — анализ и исправление уроков окружающего мира на основе новых источников 111/)", "summary": "Объяснение (scene-02) обогащено реальными фактами и стихотворением из 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md (Урок 2 «Что такое Родина?»): масштаб России (10 000 км с запада на восток), Кремль в центре Москвы, стихотворение В. Степанова «Что мы Родиной зовём?». Задания/структура/тайминг не менялись (2700 сек, 15 сцен — сумма проверена). 01-sources/sources.md заполнен (ранее был TODO): учебник (VERIFIED) + поурочные разработки (VERIFIED) 1 класса. Пересобраны script.md/teleprompter.md, docx, komplekt — worksheet.html/PDF не менялись (content.json не тронут)." },
+    { "version": "0.5", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 с пилота okruzhajuschij-mir-g1-l-0004 на остальные 8 уроков — прямое требование пользователя, включая «20 минут реального хронометража»)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА script.data.json по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5: честный хронометраж 1092 сек (18:12) вместо фиктивных 2700 сек (45:00) с искусственно растянутыми проверками (130-175 сек речи на разбор одного ответа). Убраны запрещённые фразы («Родина одна, как мама» — заменено на инклюзивную формулировку «Родина и малая родина»; «ты молодец»; «если ты ответил по-другому — не страшно»; «давай ещё раз вместе повторим»). Стихотворение В. Степанова заменено плейсхолдером `[ТРЕБУЕТ ПРОВЕРКИ АВТОРСКИХ ПРАВ]` до проверки прав (было процитировано дословно без проверки). ФАКТИЧЕСКАЯ ПРАВКА: история Кремля теперь в ТРИ этапа (деревянная крепость → белокаменные стены → краснокирпичный Кремль) вместо двух. Добавлены новые устные фрагменты для честного расширения хронометража без выдумывания фактов: вопрос о часовых поясах, сравнение понятий «страна»/«Родина» (готовит к заданию 3), два личных безопасных вопроса (без раскрытия адреса/данных), устная проверка памяти перед письменными заданиями. Физкультминутка перенесена между письменными заданиями 1 и 2 (структурное соответствие CLAUDE.md). Рабочий лист (content.json, 3 задания circle-choose/circle-choose/match) не изменён — уже соответствовал ограничению «только match+circle-choose». Пересобраны script.md/teleprompter.md, docx, komplekt." }
+  ],
+  "created_at": "2026-08-19T09:17:02.081Z",
+  "updated_at": "2026-08-30T00:00:00.000Z"
+}

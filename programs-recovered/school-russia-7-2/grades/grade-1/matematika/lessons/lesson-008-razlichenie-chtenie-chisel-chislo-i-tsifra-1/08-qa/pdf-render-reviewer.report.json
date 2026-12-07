@@ -1,0 +1,36 @@
+{
+  "gate": "GATE_11_HTML_PDF",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "pdf-render-reviewer",
+  "author_agent": "worksheet-html-engineer/print-css-engineer (04-worksheet/worksheet.html, templates/print/print.css — не эта роль, maker-checker соблюден); PDF сгенерирован scripts/export-pdf.mjs (детерминированный build, не авторский контент)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Автоматический прогон scripts/qa-pdf.mjs (qa/reports/pdf-qa-report.json, checkedAt 2026-08-17T10:50:55.961Z) по 04-worksheet/worksheet.html этого урока дал findings: [] и verdict: PASS. Screenshot: qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-008-razlichenie-chtenie-chisel-chislo-i-tsifra-1/worksheet.png.",
+      "severity": "note",
+      "location": "qa/reports/pdf-qa-report.json"
+    },
+    {
+      "summary": "Независимая визуальная проверка: output/pdf/school-russia-7-2/grade-1/matematika/lesson-008-razlichenie-chtenie-chisel-chislo-i-tsifra-1/worksheet.pdf — ровно 1 страница (извлечена и просмотрена напрямую), точный A4, без горизонтального overflow. Все три .exercise-block (Задание 1, 2, 3) целиком помещаются на одной странице, ни один блок не обрезан и не разорван между страницами (страница вообще одна) — соответствует правилу break-inside: avoid / page-break-inside: avoid из templates/print/print.css. Футер с полями «Имя:»/«Дата:» полностью виден, не обрезан.",
+      "severity": "note",
+      "location": "output/pdf/school-russia-7-2/grade-1/matematika/lesson-008-razlichenie-chtenie-chisel-chislo-i-tsifra-1/worksheet.pdf"
+    },
+    {
+      "summary": "Фон/цвет печатается корректно (printBackground: true в scripts/export-pdf.mjs подтвержден визуально): градиентная плашка заголовка листа, цветные левые бордюры блоков заданий (красный/оранжевый/синий), светло-голубая заливка ячеек-карточек — все видны на PDF, не потеряны при печати.",
+      "severity": "note",
+      "location": "output/pdf/school-russia-7-2/grade-1/matematika/lesson-008-razlichenie-chtenie-chisel-chislo-i-tsifra-1/worksheet.pdf; scripts/export-pdf.mjs"
+    },
+    {
+      "summary": "worksheet.pdf для этого урока проверен и PASS. Однако output/pdf/school-russia-7-2/grade-1/matematika/lesson-008-razlichenie-chtenie-chisel-chislo-i-tsifra-1/answers.pdf физически не найден в output/pdf/ — 05-answers/answers.html.placeholder ещё не заменён на реальный answers.html (существует только 05-answers/answers.md), поэтому answers.pdf не может быть сгенерирован/проверен. GATE_11_HTML_PDF по документации покрывает оба артефакта (worksheet.pdf и answers.pdf); PDF-рендер ответов для этого урока не проверен по причине отсутствия файла, а не из-за найденного дефекта рендера.",
+      "severity": "major",
+      "location": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-008-razlichenie-chtenie-chisel-chislo-i-tsifra-1/05-answers/answers.html.placeholder"
+    },
+    {
+      "summary": "Не дефект PDF-рендера (страница A4 цела, обрезки нет), но перекрестная ссылка на уже задокументированный в 08-qa/worksheet-qa.md (раздел instruction-consistency-reviewer) minor-finding: паттерн patternPicsCircle в Задании 1 кладёт все 6 карточек в единый 3-колоночный CSS-грид без использования поля item.row для визуальной группировки пар — видно и на PDF-скриншоте. Это вопрос HTML/CSS-дизайна (зона worksheet-html-engineer/visual-designer), не PDF-продакшна — не блокирует этот гейт.",
+      "severity": "minor",
+      "location": "04-worksheet/worksheet.html#patternPicsCircle; output/pdf/.../worksheet.pdf стр.1, Задание 1"
+    }
+  ],
+  "checked_at": "2026-08-17T12:00:00Z",
+  "notes": "Проверка ограничена A4/page-breaks/обрезкой контента/печатью фона (GATE_11_HTML_PDF), не содержанием заданий, не типографикой шрифтов/интервалов (отдельный под-гейт, не пройден другой ролью — см. чек-лист worksheet-qa.md), не доступностью. HTML/CSS не редактировались. npm run qa:pdf не перезапускался повторно этим проходом (использован существующий свежий отчет от 2026-08-17T10:50:55.961Z, соответствующий текущему worksheet.html) — вместо этого выполнен собственный визуальный просмотр PDF и скриншота, как того требует роль (qa-pdf.mjs — не замена визуальной проверки). Единственная блокирующая для полноты гейта находка — отсутствие answers.pdf (файл не сгенерирован, не дефект рендера worksheet.pdf). worksheet.pdf сам по себе — PASS без единой находки уровня blocker/major."
+}

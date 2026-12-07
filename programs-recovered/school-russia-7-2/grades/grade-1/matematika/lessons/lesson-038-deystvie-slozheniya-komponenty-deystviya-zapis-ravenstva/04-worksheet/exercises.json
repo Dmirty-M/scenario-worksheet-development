@@ -1,0 +1,120 @@
+{
+  "lesson_id": "matematika-g1-l-0038",
+  "description": "Задания урока (task_attempt/task_review) — лист 68. Введение действия сложения: знаки + и =, запись равенства по рисунку, проверка готовой записи.",
+  "exercises": [
+    {
+      "exercise_id": "L0038-E001",
+      "lesson_id": "matematika-g1-l-0038",
+      "objective_id": "obj-1-znak-plus",
+      "skill_id": "read-plus-sign",
+      "pedagogical_role": "practice",
+      "exercise_type": "picture-sum-write-result",
+      "difficulty": "intro",
+      "cognitive_operation": "объединение двух групп предметов в одну и запись результата цифрой",
+      "instruction": "Рассмотри рисунки. Сложи предметы и впиши нужное число в окошко.",
+      "task_content": {
+        "rows": [
+          "3 апельсина + 2 апельсина",
+          "2 кита + 4 кита",
+          "4 киви + 3 киви",
+          "5 кактусов + 4 кактуса"
+        ],
+        "answer": "5 6 7 9"
+      },
+      "answer_model": {
+        "клетки": [
+          "5",
+          "6",
+          "7",
+          "9"
+        ],
+        "критерий": [
+          "посчитаны ВСЕ картинки строки, обе группы вместе"
+        ]
+      },
+      "expected_error": "Считает только одну группу — ту, что стоит после знака +.",
+      "hint": "Веди пальцем через знак плюс, не останавливаясь.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0038-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Числа под группами не подписаны: подписанное число ребёнок списывает, не считая."
+    },
+    {
+      "exercise_id": "L0038-E002",
+      "lesson_id": "matematika-g1-l-0038",
+      "objective_id": "obj-2-risunok-i-zapis",
+      "skill_id": "match-picture-and-equality",
+      "pedagogical_role": "practice",
+      "exercise_type": "match-picture-to-expression",
+      "difficulty": "core",
+      "cognitive_operation": "соотнесение рисунка из двух групп с записью вида «число + число»",
+      "instruction": "Подбери к каждому рисунку подходящий пример и соедини их линией.",
+      "task_content": {
+        "pairs": [
+          "6 арбузов + 2 арбуза → 6 + 2",
+          "2 автобуса + 3 автобуса → 2 + 3",
+          "4 краба + 6 крабов → 4 + 6",
+          "3 колокольчика + 4 колокольчика → 3 + 4"
+        ]
+      },
+      "answer_model": {
+        "пары": [
+          "🍉 6 + 2 → 6 + 2",
+          "🚌 2 + 3 → 2 + 3",
+          "🦀 4 + 6 → 4 + 6",
+          "🔔 3 + 4 → 3 + 4"
+        ],
+        "критерий": [
+          "порядок чисел в записи совпадает с порядком групп на рисунке"
+        ]
+      },
+      "expected_error": "Соединяет сверху вниз по порядку, не пересчитывая группы.",
+      "hint": "Сначала посчитай первую группу, потом вторую.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0038-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Записи справа стоят не в порядке рисунков слева — соединить сверху вниз нельзя. Между группами картинок с 2026-11-27 стоит крупный знак + вместо союза «и»."
+    },
+    {
+      "exercise_id": "L0038-E003",
+      "lesson_id": "matematika-g1-l-0038",
+      "objective_id": "obj-3-proverka-ravenstva",
+      "skill_id": "check-equality",
+      "pedagogical_role": "check",
+      "exercise_type": "find-and-fix-wrong-sum",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка готового равенства счётом, без опоры на рисунок",
+      "instruction": "Найди ошибки в примерах. Зачеркни неверный ответ, а в пустом окошке напиши верный.",
+      "task_content": {
+        "items": [
+          "2 + 3 = 5",
+          "4 + 4 = 9",
+          "6 + 1 = 7",
+          "5 + 3 = 7"
+        ],
+        "answer": "окошко пустое, 8, окошко пустое, 8"
+      },
+      "answer_model": {
+        "ответы": [
+          "2 + 3 = 5 — верно, окошко пустое",
+          "4 + 4 = 9 — девятка зачёркнута, в окошке 8",
+          "6 + 1 = 7 — верно, окошко пустое",
+          "5 + 3 = 7 — семёрка зачёркнута, в окошке 8"
+        ],
+        "критерий": [
+          "верных и неверных поровну",
+          "в верных строках окошко остаётся пустым"
+        ]
+      },
+      "expected_error": "Оставляет все окошки пустыми: запись выглядит аккуратной, и проверять её кажется необязательным.",
+      "hint": "Посчитай сам и сравни с числом после знака равно; неверное зачеркни, верное напиши в окошке.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0038-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Форма ответа изменена 2026-11-27 по правке пользователя: вместо отметок «Да/Нет» ребёнок зачёркивает неверный ответ и пишет верный в окошке."
+    }
+  ]
+}

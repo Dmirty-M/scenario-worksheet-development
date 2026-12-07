@@ -1,0 +1,51 @@
+{
+  "lesson_id": "matematika-g2-l-0020",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Закономерность. Проверяем ответ",
+  "student_instructions_header": "Реши задания. После каждого — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L020-E001",
+      "exercise_ref": "L020-E001",
+      "type": "fill-in-box",
+      "instruction": "Задание 1. Найди закономерность. Допиши по два числа в каждом ряду.",
+      "difficulty": "intro",
+      "items": ["2, 4, 6, 8, ⬜, ⬜", "20, 18, 16, ⬜, ⬜"],
+      "answer_ref": "L020-E001",
+      "correctional_note": "Возрастание и убывание — разные направления закономерности."
+    },
+    {
+      "exercise_id": "L020-E002",
+      "exercise_ref": "L020-E002",
+      "type": "circle-choose",
+      "instruction": "Задание 2. Ряд фигур: 🔺🔺🟥🔺🔺🟥🔺🔺 — какая фигура идёт следующей? Обведи её.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": ["🔺 треугольник", "🟥 квадрат", "⚪ круг"],
+      "answer_ref": "L020-E002",
+      "correctional_note": "Закономерность на материале фигур: цикл «два треугольника, квадрат»."
+    },
+    {
+      "exercise_id": "L020-E003",
+      "exercise_ref": "L020-E003",
+      "type": "true-false",
+      "instruction": "Задание 3. Было 8 воздушных шариков, 3 лопнуло. Ученик ответил: «Осталось 11 шариков». Проверь: верный ли это ответ?",
+      "difficulty": "core",
+      "items": ["Ответ «Осталось 11 шариков» — верный?"],
+      "answer_ref": "L020-E003",
+      "correctional_note": "Проверка готового ответа на достоверность."
+    },
+    {
+      "exercise_id": "L020-E004",
+      "exercise_ref": "L020-E004",
+      "type": "open-question",
+      "instruction": "Задание 4. В гараже стояло 15 машин. 6 машин уехали. Вычисление: 15 − 6 = 9. Вопрос задачи: «Сколько машин осталось в гараже?» Напиши полный ответ предложением.",
+      "difficulty": "challenge",
+      "example_given": "Вопрос задачи: «Сколько машин осталось в гараже?»",
+      "answer_ref": "L020-E004",
+      "correctional_note": "Самостоятельное формулирование полного ответа, соответствующего вопросу."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "§7-режим — урок объединяет темы КТП 20 и 21, реальный номер урока в проекте — 17. Донор matematika-g2-l-0021 → MERGED. 4 задания (не 3) — EXERCISE_COUNT_LIMIT_PASS=WAIVED_BY_HUMAN. --real-lesson-number 17 при экспорте docx/komplekt."
+}

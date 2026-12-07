@@ -1,0 +1,73 @@
+{
+  "lesson_id": "matematika-g1-l-0020",
+  "description": "Задания урока (task_attempt/task_review) — лист 34.1. Строка обводки цифр (L0020-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L0020-E001",
+      "lesson_id": "matematika-g1-l-0020",
+      "objective_id": "obj-1-vybor-po-opisaniyu",
+      "skill_id": "choose-object-by-description",
+      "pedagogical_role": "practice",
+      "exercise_type": "circle-choose",
+      "difficulty": "intro",
+      "cognitive_operation": "выбор объекта по двум признакам одновременно",
+      "instruction": "Послушай описание и обведи подходящую фигуру: круг, красный.",
+      "task_content": { "items": ["🔴", "🟢", "🟦", "🟥"], "description": ["форма: круг", "цвет: красный"] },
+      "answer_model": { "обвести": "🔴 — красный круг" },
+      "expected_error": "Обводит зелёный круг (услышал только форму) или красный квадрат (только цвет).",
+      "hint": "Отбрасывай по очереди: сначала оставь только круги, потом среди них найди красный.",
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L0020-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Признаки предмета (форма, цвет, размер) — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md: «Предметы могут отличаться по форме, размеру и цвету». Размер в заданиях не используется: на печатных значках он одинаковый."
+    },
+    {
+      "exercise_id": "L0020-E002",
+      "lesson_id": "matematika-g1-l-0020",
+      "objective_id": "obj-2-sbor-dannyh",
+      "skill_id": "match-description-to-object",
+      "pedagogical_role": "check",
+      "exercise_type": "match",
+      "difficulty": "core",
+      "cognitive_operation": "соотнесение описания и объекта по двум признакам",
+      "instruction": "Соедини линией описание и подходящую фигуру.",
+      "task_content": { "left": ["Красный круг", "Синий квадрат", "Зелёный круг"], "right": ["🟦", "🟢", "🔴"] },
+      "answer_model": { "Красный круг": "🔴", "Синий квадрат": "🟦", "Зелёный круг": "🟢" },
+      "expected_error": "Соединяет по одному признаку — например, оба круга подряд, не глядя на цвет.",
+      "hint": "Проверяй два признака: сначала форма, потом цвет.",
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L0020-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0020-E001",
+        "reason": "Тот же принцип (два признака), но операция другая: в задании 1 одно описание и один выбор, здесь ТРИ пары сразу, и правильность каждой зависит от остальных (лишних фигур не остаётся). Формат ответа — линия, а не обводка.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Приём «один называет признак — остальные проверяют» из источника превращён в соотнесение описания и фигуры."
+    },
+    {
+      "exercise_id": "L0020-E003",
+      "lesson_id": "matematika-g1-l-0020",
+      "objective_id": "obj-3-klassifikatsiya-po-forme",
+      "skill_id": "sort-shapes-by-one-feature",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "sort-into-frames",
+      "difficulty": "challenge",
+      "cognitive_operation": "классификация по одному признаку при наличии второго, мешающего",
+      "instruction": "Нарисуй каждую фигуру в нужной рамке: Круги / Квадраты.",
+      "task_content": { "items": ["🔴", "🟦", "🟢", "🟥"], "columns": ["Круги", "Квадраты"] },
+      "answer_model": { "Круги": ["🔴", "🟢"], "Квадраты": ["🟦", "🟥"] },
+      "expected_error": "Делит фигуры по цвету, а не по форме.",
+      "hint": "Сегодня смотрим только на форму. Цвет не важен.",
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L0020-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0020-E002",
+        "reason": "Тот же материал (те же четыре фигуры), но обратная по сложности задача: не соединить объект с описанием по ДВУМ признакам, а сознательно проигнорировать один признак и разделить по другому. Формат ответа — перерисовка в рамку.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Деление по выбранному признаку — прямое содержание источника («Чем отличаются фигуры в первом ряду? — Размером… во втором — цветом… в третьем — формой»)."
+    }
+  ]
+}

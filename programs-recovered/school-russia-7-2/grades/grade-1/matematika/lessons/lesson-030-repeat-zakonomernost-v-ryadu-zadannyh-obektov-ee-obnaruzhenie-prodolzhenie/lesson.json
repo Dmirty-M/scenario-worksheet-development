@@ -1,0 +1,160 @@
+{
+  "lesson_id": "matematika-g1-l-9055",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 30,
+  "title": "Правило работает в обе стороны",
+  "slug": "repeat-zakonomernost-v-ryadu-zadannyh-obektov-ee-obnaruzhenie-prodolzhenie",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 450,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить применять правило ряда тремя способами — продолжать ряд вправо, восстанавливать пропуск в середине и достраивать начало ряда.",
+    "Развивающие: развитие двусторонней проверки — число в середине проверяется по левому и правому соседу сразу.",
+    "Коррекционные (вариант 7.2): пустые клетки стоят подряд, а не вразбивку, — ребёнок не ищет, ГДЕ пусто, и решает только, ЧТО туда поставить.",
+    "Воспитательные: привычка — не повод не читать новый ряд заново."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет свой ответ с двух сторон, а не ограничивается первой догадкой."
+    ],
+    "metasubject": [
+      "Читает ряд не только слева направо, но и справа налево."
+    ],
+    "subject": [
+      "Ребёнок продолжает ряд с правилом из трёх фигур и с фигурами парами, заполняет пропуски в середине числового ряда и достраивает начало ряда."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Понятие правила ряда и приём «скажи три — проверь четвёртое» (реальный урок 54).",
+    "Шаг числового ряда, в том числе шаг два (реальный урок 54).",
+    "Обратный счёт в пределах десяти (реальные уроки 45, 53)."
+  ],
+  "new_concepts": [
+    "Пропуск в середине ряда проверяется по двум соседям сразу.",
+    "Ряд можно достроить влево: у него есть не только продолжение, но и начало.",
+    "Правило бывает разным: фигуры идут по очереди или парами."
+  ],
+  "vocabulary": [
+    "правило",
+    "шаг",
+    "назад",
+    "парами",
+    "сосед слева",
+    "сосед справа"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке математики нет."
+  },
+  "skills": [
+    "continue-pattern-row",
+    "restore-middle-of-row",
+    "extend-pattern-backwards"
+  ],
+  "correctional_development_focus": [
+    "Ошибка во втором ряду задания 1 запланирована: ребёнок переносит правило прошлого урока, и это разбирается как привычка, а не как глупость.",
+    "Пустые клетки задания 3 стоят подряд в начале ряда — поиск места и выбор фигуры разведены.",
+    "Самый трудный ряд (назад с шагом два) стоит последним в задании 2.",
+    "Физкультминутка — телесная модель задания 2: ведущая пропускает одно движение, ребёнок вставляет недостающее.",
+    "Все ответы проверяемы ребёнком без взрослого: число — с двух сторон, ряд фигур — чтением слева направо целиком."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе прохождение темы закономерности. Один лист 55.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "начало ряда напечатано пунктиром и обводится",
+      "пустые клетки задания 3 стоят подряд",
+      "двусторонняя проверка названа словами",
+      "число пустых клеток кратно длине правила"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №30. НЕ реестровый урок: реестровая запись одна — matematika-g1-l-0030 (реальный урок 54). Реальный номер урока в проекте — 55, рабочий лист 55.1 (запрос пользователя 2026-11-02). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, уроки 4, 17, 31 и 111/Учебники/Математика_1_класс_1_часть.md; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-02",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 54-59»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 55.1, 3 задания), answers.md, sources.md. Второе прохождение темы 30. Новое: пропуск в середине ряда и достройка начала ряда; правило из трёх фигур и правило парами."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:51.777Z",
+  "updated_at": "2026-11-02T00:00:00.000Z"
+}

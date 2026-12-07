@@ -1,0 +1,63 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0010",
+  "description": "Задания основного рабочего листа 10 (реальный урок 10). Три уровня по стандарту окружающего мира v5: узнавание → различение по признаку → связь.",
+  "exercises": [
+    {
+      "exercise_id": "OMG2L0010-E001",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0010",
+      "objective_id": "obj-1-nezhivaya-i-zhivaya-priroda",
+      "skill_id": "classify-nature-objects-living-nonliving",
+      "pedagogical_role": "practice",
+      "exercise_type": "sort-classify",
+      "difficulty": "intro",
+      "cognitive_operation": "отнесение объекта к группе по трём признакам живого",
+      "instruction": "Раздели объекты природы на две группы.",
+      "task_content": { "items": ["солнце", "гриб", "камень", "ёлка", "звезда", "ромашка"], "columns": ["Неживая природа", "Живая природа"] },
+      "answer_model": { "Неживая природа": ["солнце", "камень", "звезда"], "Живая природа": ["гриб", "ёлка", "ромашка"] },
+      "expected_error": "Ребёнок относит гриб к неживой природе, потому что тот не двигается.",
+      "hint": "Проверь по трём признакам: дышит, питается, растёт.",
+      "script_reference": "scene-11-zad1-popytka / scene-12-zad1-proverka",
+      "worksheet_location": "OMG2L0010-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Состав групп — 111/Учебники/Окружающий_мир_2_класс_1_часть.md («Солнце, звёзды, воздух, вода, камни — объекты неживой природы; растения, грибы, животные, человек — живой»). Гриб включён намеренно: это разобранный в объяснении трудный случай."
+    },
+    {
+      "exercise_id": "OMG2L0010-E002",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0010",
+      "objective_id": "obj-2-yavlenie-prirody",
+      "skill_id": "distinguish-natural-phenomenon-from-human-action",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "различение по признаку «происходит само / делает человек»",
+      "instruction": "Обведи явление природы.",
+      "task_content": { "items": ["Падает снег", "Дети лепят снеговика", "Дворник чистит дорожку"] },
+      "answer_model": { "обвести": "Падает снег" },
+      "expected_error": "Ребёнок выбирает по слову «снег», которое есть во всех трёх строчках.",
+      "hint": "Спроси себя: это происходит само или это сделал человек?",
+      "script_reference": "scene-14-zad2-popytka / scene-15-zad2-proverka",
+      "worksheet_location": "OMG2L0010-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Определение явления природы — учебник 2 класса («все изменения, происходящие в природе, называются явлениями природы»). Все три варианта намеренно про снег: выбор возможен только по признаку, а не по знакомому слову."
+    },
+    {
+      "exercise_id": "OMG2L0010-E003",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0010",
+      "objective_id": "obj-3-svyazi-zhivogo-i-nezhivogo",
+      "skill_id": "link-living-needs-to-nonliving-nature",
+      "pedagogical_role": "transfer",
+      "exercise_type": "match",
+      "difficulty": "core",
+      "cognitive_operation": "восстановление связи «объект неживой природы → что он даёт живому»",
+      "instruction": "Соедини линией: что живые существа берут из неживой природы.",
+      "task_content": { "left": ["Солнце", "Воздух", "Вода"], "right": ["им дышат все живые существа", "её пьют люди и животные", "свет и тепло"] },
+      "answer_model": { "Солнце": "свет и тепло", "Воздух": "им дышат все живые существа", "Вода": "её пьют люди и животные" },
+      "expected_error": "Ребёнок соединяет по порядку строк, не читая правый столбец.",
+      "hint": "Читай сначала слово слева, потом ищи объяснение справа.",
+      "script_reference": "scene-16-zad3-popytka / scene-17-zad3-proverka",
+      "worksheet_location": "OMG2L0010-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Вывод учебника: «Живые существа не могут жить без неживой природы. Солнце — источник света и тепла… необходимы также воздух и вода». Правый столбец перемешан относительно левого."
+    }
+  ]
+}

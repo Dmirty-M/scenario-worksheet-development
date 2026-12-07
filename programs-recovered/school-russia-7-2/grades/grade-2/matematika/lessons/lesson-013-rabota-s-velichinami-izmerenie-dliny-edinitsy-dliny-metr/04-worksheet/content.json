@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g2-l-0013",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Работа с величинами: измерение длины (метр, дециметр, сантиметр, миллиметр)",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L013-E001",
+      "exercise_ref": "L013-E001",
+      "type": "write-answer-structured",
+      "instruction": "Задание 1. Заполни переводы между единицами.",
+      "difficulty": "intro",
+      "structure": [
+        "1 м = [[3]] см",
+        "1 дм = [[2]] см",
+        "1 см = [[2]] мм"
+      ],
+      "answer_ref": "L013-E001",
+      "correctional_note": "Три отдельных факта из полной лестницы единиц, повторённой в объяснении."
+    },
+    {
+      "exercise_id": "L013-E002",
+      "exercise_ref": "L013-E002",
+      "type": "compare-sign",
+      "instruction": "Задание 2. Сравни величины в разных единицах. Поставь знак «>», «<» или «=».",
+      "difficulty": "core",
+      "items": ["2 дм ⬜ 15 см", "1 м ⬜ 100 см", "50 мм ⬜ 6 см"],
+      "answer_ref": "L013-E002",
+      "correctional_note": "Числа подобраны так, чтобы получить все три знака (>, =, <) — задействованы все 4 единицы."
+    },
+    {
+      "exercise_id": "L013-E003",
+      "exercise_ref": "L013-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. Ширина стола 90 см. Ширина стула на 30 см меньше. Какова ширина стула?",
+      "difficulty": "challenge",
+      "structure": [
+        "90 − 30 = [[2]] см"
+      ],
+      "answer_ref": "L013-E003",
+      "correctional_note": "Самостоятельное письмо (запрос пользователя 2026-08-20) — практическая жизненная задача, слово «меньше» → вычитание."
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,164 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0050",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 50,
+  "title": "Пишем букву с",
+  "slug": "pismo-strochnoy-i-zaglavnoy-bukv-s-s",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2664,
+    "calculated_duration_seconds": 2664,
+    "teacher_speech_seconds": 1634,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: познакомить со звуком [с] и научить писать строчную букву с.",
+    "Развивающие: развитие фонематического слуха — услышать звук [с] не только в начале слова.",
+    "Коррекционные (вариант 7.2): буква с состоит из одного непрерывного движения — в ней нет частей, которые можно перепутать местами.",
+    "Воспитательные: новая буква открывает новые слова."
+  ],
+  "planned_results": {
+    "personal": [
+      "Берётся за новую букву спокойно, опираясь на уже знакомый порядок работы."
+    ],
+    "metasubject": [
+      "Находит заданный звук внутри слова, а не только в его начале."
+    ],
+    "subject": [
+      "Ребёнок слышит звук [с], пишет строчную букву с на крупной и на узкой строке и находит звук [с] в названиях картинок."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Буква н — строчная и заглавная, слоги с н (реальные уроки 65-68).",
+    "Гласные буквы а, о, и, ы, у (реальные уроки 37-64).",
+    "Различение гласного и согласного звука (реальные уроки 59, 60, 63, 64)."
+  ],
+  "new_concepts": [
+    "Звук [с] — согласный: воздух идёт через узкую щель между зубами и шипит.",
+    "Буква с пишется одним движением, без отрыва: полукруг влево и крючок внизу.",
+    "Буква с не замыкается в кружок — у неё остаётся открытая сторона."
+  ],
+  "vocabulary": [
+    "полукруг",
+    "крючок",
+    "согласный звук",
+    "узкая строка"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "hear-sound-s",
+    "write-lowercase-s-wide-row",
+    "write-lowercase-s-narrow-row"
+  ],
+  "correctional_development_focus": [
+    "Буква с пишется одним движением — порядок частей перепутать невозможно.",
+    "Строки заданий 1 и 2 — вырезки прописи; внутри каждого задания разлиновка одинаковая.",
+    "В задании 3 картинок со звуком и без него поровну — «обвести всё» не срабатывает.",
+    "Названия картинок ведущая проговаривает вслух, чтобы снять разночтения.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое занятие буквы С, с. Один лист 69, три задания. Нужен карандаш и цветной карандаш для обводки картинок. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "буква пишется одним непрерывным движением",
+      "образец в начале каждой строки письма",
+      "картинки без подписей — задание решается на слух",
+      "три картинки со звуком и три без него"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Письмо строчной и заглавной букв С, с» (КТП 50). ПЕРВОЕ из двух занятий темы, реестровый урок. Реальный номер урока в проекте — 69, рабочий лист 69. Порядок букв задаёт пользователь, а не последовательность КТП: после Н, н (КТП 37-38) идёт С, с (КТП 50), записи КТП 39-49 выпускаются позже. Решение зафиксировано запросом пользователя 2026-11-24 и продолжает решение от 2026-11-20 о переносе буквы М. Угол первого занятия: звук [с] и строчная буква с. Заглавная С — на следующем занятии (реальный урок 70)."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 69, 3 задания), answers.md, sources.md. Знакомство со звуком [с] и письмо строчной буквы с. Строки письма — вырезки прописи: «Прописи. Часть 2», с. 30 файла, задания ①, ② и ③."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 69: в заданиях 1 и 2 убраны строки 5 и 6, формулировки заменены на «Пропиши букву с» и «Пропиши букву „с“ в узкой строке». Сцены 4 и 7 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

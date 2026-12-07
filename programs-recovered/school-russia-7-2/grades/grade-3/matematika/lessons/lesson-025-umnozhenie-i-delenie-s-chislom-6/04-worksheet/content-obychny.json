@@ -1,0 +1,47 @@
+{
+  "lesson_id": "matematika-g3-l-0025",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Умножение и деление с 6 и 7 — обычный уровень",
+  "student_instructions_header": "Дополнительный лист. Работай по образцу — он подскажет порядок действий.",
+  "exercises": [
+    {
+      "exercise_id": "L025-OB-E001",
+      "exercise_ref": "L025-OB-E001",
+      "type": "write-answer-structured",
+      "instruction": "Реши примеры с числом 6. Образец: 6 × 2 = 12 (взяли 6 два раза).",
+      "difficulty": "intro",
+      "structure": [
+        "6 × 3 = [[2]]",
+        "6 × 7 = [[2]]",
+        "18 : 6 = [[1]]"
+      ],
+      "answer_ref": "L025-OB-E001",
+      "correctional_note": "Опора — образец с пояснением смысла умножения прямо в инструкции. Примеры идут от начала таблицы, где числа меньше."
+    },
+    {
+      "exercise_id": "L025-OB-E002",
+      "exercise_ref": "L025-OB-E002",
+      "type": "write-answer-structured",
+      "instruction": "Реши примеры с числом 7. Подсказка: 7 × 2 — это то же, что 2 × 7.",
+      "difficulty": "intro",
+      "structure": [
+        "7 × 2 = [[2]]",
+        "7 × 8 = [[2]]",
+        "14 : 7 = [[1]]"
+      ],
+      "answer_ref": "L025-OB-E002",
+      "correctional_note": "Подсказка про перестановку множителей оставлена в задании — на обычном уровне приём ещё поддерживается."
+    },
+    {
+      "exercise_id": "L025-OB-E003",
+      "exercise_ref": "L025-OB-E003",
+      "type": "blank-grid",
+      "instruction": "Начерти квадрат: 4 клетки на 4 клетки. Раздели его на 4 одинаковых квадрата. Проведи линии по линейке.",
+      "difficulty": "core",
+      "blank_rows": 10,
+      "answer_ref": "L025-OB-E003",
+      "correctional_note": "Простейший случай разбиения: две линии через середину. Считать общее число фигур на этом уровне не требуется — только выполнить разбиение."
+    }
+  ],
+  "assets_used": []
+}

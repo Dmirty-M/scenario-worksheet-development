@@ -1,0 +1,112 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9049",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 32,
+  "title": "Буква И в именах",
+  "slug": "zakr1-zakreplenie-napisaniya-strochnoy-i-zaglavnoy-bukv-i-i",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 390,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "propisi-1kl-1ch-shkola-rossii", "azbuka-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: закрепить письмо обеих букв И и и в чередовании внутри одной строки; научить выбирать букву по первому звуку из трёх (и, о, а) и применять правило «имя — большая буква».",
+    "Развивающие: удержание двух признаков одновременно — какой звук и какой рост буквы.",
+    "Коррекционные (вариант 7.2): голосовое проговаривание заменяет внутренний контроль ритма; в задании с двумя решениями объём снижен с шести элементов до четырёх.",
+    "Воспитательные: слушать слово до конца, а не угадывать по началу."
+  ],
+  "planned_results": {
+    "personal": ["Проговаривает вслух то, что собирается написать."],
+    "metasubject": ["Удерживает два правила одновременно."],
+    "subject": ["Ребёнок чередует большую и маленькую И внутри строки, пишет первую букву слова на слух и выбирает заглавную букву для имени."]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной и заглавной И (реальные уроки 47, 48).",
+    "Чередование букв внутри строки на материале О/о (реальный урок 43).",
+    "Правило «имя — большая буква» (реальные уроки 39, 43).",
+    "Письмо букв а, А, о, О (реальные уроки 37-44)."
+  ],
+  "new_concepts": [
+    "Большая и маленькая буква могут чередоваться внутри одной строки.",
+    "Порядок чередования можно задать и обратный — рука не должна выучивать его наизусть.",
+    "Букв для выбора на слух теперь три: и, о, а."
+  ],
+  "vocabulary": ["чередовать", "первый звук", "имя", "заглавная буква", "ритм"],
+  "spelling_vocabulary": { "status": "SUSPENDED", "entry_id": null, "words": [], "note": "Словарные слова в 1 классе приостановлены. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["alternate-letter-height", "choose-letter-by-sound", "capital-for-name"],
+  "correctional_development_focus": [
+    "Голосовое проговаривание перед каждой буквой — внешний носитель ритма вместо внутреннего.",
+    "Две строки с ОБРАТНЫМ порядком: задание нельзя выполнить «на автомате».",
+    "Диктовка идёт в клеточную строку: одна клетка на одно слово, ребёнок не теряет место.",
+    "В задании с двумя решениями (буква и её рост) элементов четыре, а не шесть.",
+    "Контраст между заданиями 2 и 3 (все буквы низкие против всех высоких) проговаривается вслух.",
+    "Физкультминутка отрабатывает то же чередование телом, причём второй заход начинается с противоположного движения.",
+    "Домашнее задание — ОДНО задание; буква И ищется ВНУТРИ слова, а не в начале, — это следующий шаг после урока 47."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 410, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, третий урок комплекта реальных уроков 47-54. Один лист 49.1, три задания, слов ребёнок не пишет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["проговаривание вслух", "обратный порядок во второй половине задания 1", "клетка на слово в диктовке", "четыре элемента вместо шести в самом трудном задании"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "propisi-1kl-1ch-shkola-rossii", "azbuka-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "ЗАКРЕПЛЕНИЕ темы №32. НЕ реестровый урок: в реестре на букву И одна запись (russkiy-yazyk-g1-l-0032, реальный урок 47), уроки закрепления добавлены по ПРЯМОМУ указанию пользователя 2026-10-17 («Урок 49 Закрепление написания строчной и заглавной букв И, и; Урок 50 ...»). Реальный номер урока в проекте — 49, рабочий лист 49.1. Реестр при этом не изменялся: расширение зафиксировано здесь и в 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 47-54»)", "summary": "Урок создан и произведён целиком: script.data.json (12 сцен, 41:45), exercises.json, content.json (лист 49.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — закрепление темы 32 по прямому указанию пользователя. Главное содержание: чередование И/и внутри строки, выбор буквы по первому звуку из трёх и правило «имя — большая буква»." }
+  ],
+  "created_at": "2026-10-17T00:00:00.000Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

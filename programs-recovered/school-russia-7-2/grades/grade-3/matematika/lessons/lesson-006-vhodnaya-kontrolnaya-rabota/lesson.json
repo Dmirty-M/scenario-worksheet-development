@@ -1,0 +1,173 @@
+{
+  "lesson_id": "matematika-g3-l-0006",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "matematika",
+  "section": "matematika-g3-sec-001",
+  "module": null,
+  "lesson_number": 6,
+  "title": "Входная контрольная работа",
+  "slug": "vhodnaya-kontrolnaya-rabota",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1590,
+    "student_activity_seconds": 315,
+    "worksheet_seconds": 390,
+    "pause_seconds": 190,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Проверить владение вычислительными навыками сложения и вычитания в пределах 100 (устные и письменные приёмы, переход через разряд).",
+    "Проверить умение сравнивать числа и выражения в пределах 100 (знаки >, <, =).",
+    "Проверить умение находить неизвестный компонент арифметического действия сложения/вычитания (слагаемое, уменьшаемое, вычитаемое).",
+    "Проверить умение решать текстовую задачу в одно действие на сложение/вычитание.",
+    "Снизить тревожность перед проверочной работой — сформировать спокойное отношение к диагностике как к обычной части учёбы (специфически важно для варианта 7.2, см. 02-methodology/methodology.md §3)."
+  ],
+  "planned_results": {
+    "personal": [
+      "Спокойное, неоценочное отношение к проверочной работе; понимание, что ошибка в начале года — это нормально и помогает понять, чему учиться дальше."
+    ],
+    "metasubject": [
+      "Умение работать самостоятельно по инструкции в отведённое время (пауза task_pause_seconds = 30 сек).",
+      "Умение проверять полученный результат — приём прикидки/проверки обратным действием, отработанный на уроке matematika-g3-l-0005 и перенесённый в ситуацию проверочной работы."
+    ],
+    "subject": [
+      "Правильно выполняет вычисления сложения/вычитания в пределах 100, с переходом и без перехода через разряд.",
+      "Сравнивает числа и выражения в пределах 100 знаками >, <, =.",
+      "Находит неизвестный компонент действия сложения/вычитания (слагаемое, уменьшаемое, вычитаемое).",
+      "Решает текстовую задачу в 1 действие на сложение/вычитание."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Числа от 1 до 100: чтение, запись, разрядный (десятичный) состав.",
+    "Устные и письменные приёмы сложения и вычитания в пределах 100, включая переход через разряд.",
+    "Компоненты действий сложения и вычитания: слагаемое, сумма, уменьшаемое, вычитаемое, разность; нахождение неизвестного компонента.",
+    "Знаки сравнения >, <, = и их использование для сравнения чисел и выражений.",
+    "Решение текстовых задач в одно-два действия на смысл сложения/вычитания.",
+    "Приём прикидки/проверки результата вычисления обратным действием (уже отдельно отработан на уроке matematika-g3-l-0005)."
+  ],
+  "new_concepts": [],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов не создаётся: урок математики, не русского языка — см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects."
+  },
+  "skills": [
+    "computation-addition-subtraction-100",
+    "comparison-numbers-100",
+    "find-unknown-component",
+    "word-problem-1-step"
+  ],
+  "correctional_development_focus": [
+    "Снижение тревожности, специфичной именно для формата «контрольная работа» (не общей учебной тревожности): переопределение цели проверки в начале урока без оценочной лексики (баллы/отметки/сравнение с другими детьми), явное разрешение ошибаться, данное до первого задания, — необходимое условие, чтобы диагностика показывала реальный уровень знаний, а не уровень тревоги ребёнка.",
+    "Формирование одинаковой, предсказуемо поддерживающей структуры обратной связи после каждого из 4 заданий независимо от правильности ответа — трёхшаговый разбор (повторение задания → рассуждение вслух → ответ), без констатации ошибки как первого шага и без изменения тона при серии неверных ответов подряд.",
+    "Реактивация (не повторное обучение) вычислительных и понятийных навыков конца 2 класса через обязательный устный образец перед каждым из 4 заданий, компенсирующая эффект «остывшего» за лето навыка без превращения диагностики в обучающий урок.",
+    "Перенос уже сформированного на уроке matematika-g3-l-0005 приёма самопроверки (прикидка/проверка обратным действием) в более напряжённую ситуацию проверочной работы — через прямое словесное указание в explanation, что этим приёмом можно пользоваться и сегодня."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 390,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2, диагностический (не обучающий) урок: снятие оценочной коннотации слова «контрольная» без запрета его произносить, запрет лексики баллов/отметок/сравнения с другими детьми, обязательный устный образец перед КАЖДЫМ из 4 заданий на числах, не входящих в задание, единый трёхшаговый алгоритм task_review (повторение задания → рассуждение вслух → ответ, без констатации ошибки первым словом), одно действие в инструкции за раз, печатная разрядная сетка для задания 1, структура «Действие/Ответ» вместо свободной записи для задания 4 (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters).",
+    "supports": [
+      "устный образец перед каждым из 4 заданий на числах, отсутствующих в самом задании",
+      "печатная разрядная сетка (столбик) для задания 1 — снижение риска технической ошибки смещения разряда",
+      "заранее заданная структура «Действие / Ответ» для текстовой задачи (задание 4), не свободная запись",
+      "единая трёхшаговая, неоценочная форма разбора task_review для всех 4 заданий, тон не зависит от результата и от числа предыдущих ошибок",
+      "запрет оценочной лексики (баллы/отметки/сравнение с другими детьми) на протяжении всего урока",
+      "словесный маркер смены типа задания перед заданиями 3 и 4",
+      "короткая однозначная письменная форма ответа (число/знак/число в окошке), без требования развёрнутого устного рассуждения от ребёнка",
+      "адресная поддержка при регулярных ошибках переносится в homework, а не в содержание самой диагностики"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник programmy-onlayn-shkola-matematika-1-4-klass подтверждён USER_APPROVED пользователем Aschool 2026-08-14 на уровне registries/curriculum/curriculum.json (узлы grade-3→matematika и matematika-g3-sec-001, verified_by: curriculum-architect по решению пользователя Aschool, 2026-08-14) — примечание этих узлов явно фиксирует, что решение разблокировало производство уроков matematika-g3-l-0006..0010. Запись самого урока matematika-g3-l-0006 внутри curriculum.json унаследовала DRAFT по умолчанию от статуса документа-источника в sources-index.json и не была точечно переведена в USER_APPROVED отдельной правкой узла урока — это не противоречие, а тот же паттерн, что уже применён к matematika-g1-l-0003 (см. lesson.json этого урока, provenance.note): подтверждение на уровне раздела/предмета явно и по имени покрывает урок. Соответствующий вспомогательный материал (учебник matematika-3-klass-1-chast, VERIFIED; методический референс pourochnye-razrabotki-matematika-3-klass, DRAFT, только стилистический референс) — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "PASSED",
+      "GATE_5_ADAPTATION": "PASSED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "PASSED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "production-manager (первое обновление lesson.json после серии реальных subagent-проходов и последующего быстрого режима по решению координатора)",
+      "summary": "Честная сводка процесса. РЕАЛЬНЫЕ независимые Agent-tool проходы: primary-school-methodologist (00-brief/brief.md, 01-sources/sources.md, 02-methodology/methodology.md §1/§2/§4/§5 — ревизия 2026-08-15, заменила более раннюю однопроходную версию), mathematics-expert (methodology.md §1a — предметная точность 4 заданий, точные числа, типичные ошибки, решения по TODO: 3 из 4 примеров задания 1 с переходом через разряд, задание 4 — 1 действие не 2), adaptation-7-2-methodologist (methodology.md §3 — коррекционно-развивающие приёмы для формата именно 'контрольной', §3.7 correctional_development_focus), ovz-lesson-adapter (08-qa/methodology-qa.md → OVZ Production Parameters, 8 пунктов производственных параметров), lesson-timing-designer (03-script/timing-plan.json/.md, 13 блоков, 2700 сек), script-activity-architect (уточнение activity_type блока block-01: greeting не explanation), math-verifier (08-qa/math-verification.md — 19 независимых пересчитанных вычислений, verdict PASS, расхождений между script/exercises/answers не найдено). ПОСЛЕ этого координатор переключил процесс в быстрый режим: 03-script/script.data.json, script.md, 03-script/worksheet-mapping.md, 04-worksheet/exercise-plan.md, exercises.json, content.json, content.md, 05-answers/answers.md написаны НАПРЯМУЮ, без отдельных Agent-tool вызовов lesson-script-architect/script-writer/presenter-speech-editor/script-timing-auditor/worksheet-instructional-designer/exercise-content-designer/exercise-diversity-controller — вместо этого использованы технические скрипты: node scripts/check-timing.mjs → PASS (расчётная длительность 2700 сек = 45:00 ровно, дельта 0); node scripts/check-lesson-structure.mjs → PASS (обязательная 11-шаговая структура соблюдена, физкультминутка строго между заданием 1 и 2, блок vocabulary корректно отсутствует для математики, 4 задания = лимит 3 класса, не превышен); node scripts/check-duplicates.mjs local и --global → PASS (дублей внутри урока нет; сверка с 19 существующими записями registries/exercises/exercises-index.json пересечений не выявила). НАХОДКА (не ошибка этой сессии): на диске в 04-worksheet/ на момент начала этого прохода существовали ORPHAN-файлы (exercises.json, exercise-plan.md, content.md с датой 2026-08-14), не отражённые ни в одной версии lesson.json/changelog — черновик из более раннего незавершённого/нетрекнутого прохода, использовавший другие числа и текстовую задачу В ДВА действия, что прямо противоречило итоговой рекомендации mathematics-expert §1a ('1 действие, не 2'). Эти orphan-файлы ПЕРЕЗАПИСАНЫ текущей версией, согласованной с реальным проходом mathematics-expert (зафиксировано также в шапке 04-worksheet/exercises.json → production_note). Novelty: на момент этого урока (первый производимый урок раздела matematika-g3-sec-001 из батча 6-10) других уже готовых уроков раздела для сравнения ещё нет; global-проверка registries/exercises/exercises-index.json (19 записей) пересечений не нашла — novelty_status=PASSED на этом основании, без ручного сравнения с несуществующими соседями. registries/exercises/exercises-index.json НЕ редактировался (по решению координатора — единый проход после производства всех 5 уроков батча 6-10). templates/html/ и HTML/PDF-стадия НЕ начаты (известный блокер проекта, вне scope этого прохода). Честно оставлены NOT_STARTED: ANSWER_KEY_PASS (math-verifier подтвердил математическую корректность ответов, но независимая проверка формы/полноты ответов answer-key-reviewer не проводилась), SCRIPT_WORKSHEET_ALIGNMENT_PASS (worksheet-mapping.md написан напрямую координатором, формальный script-worksheet-alignment-reviewer не проводился), OVZ_CONTENT_REVIEW_PASS (correctional-pedagogy-reviewer/cognitive-load-reviewer финальный проход по готовому сценарию и листу не проводился — только методическое планирование adaptation-7-2-methodologist/ovz-lesson-adapter на этапе до написания сценария), GATE_1_CURRICULUM (отдельный curriculum-alignment-reviewer проход не проводился, хотя содержание соответствует записи реестра), GATE_6/7/8/9/10/11/12 (соответствующие стадии/проверки ещё не пройдены). Побочное наблюдение: чек-лист 'Согласование' в конце 02-methodology/methodology.md не обновлён (пункты §1a/§3 отмечены как невыполненные, хотя содержательно оба раздела полностью заполнены) — техническая недоработка оформления документа, не влияет на честность qa.gates этой записи, т.к. оценка гейтов здесь основана на фактическом содержании файлов, а не на чек-листе внутри methodology.md; отмечено как находка для авторов методики. Провенанс: provenance.status переведён NEEDS_SOURCE → USER_APPROVED на основании подтверждения источника programmy-onlayn-shkola-matematika-1-4-klass на уровне узлов grade-3→matematika и matematika-g3-sec-001 в registries/curriculum/curriculum.json (2026-08-14, разблокировало производство уроков 6-10), по аналогии с уже принятым решением для matematika-g1-l-0003. Статус: PLANNED → WORKSHEET_DRAFT (переход через фактически пройденные, хотя не зафиксированные отдельными промежуточными записями lesson.json, стадии SOURCES_READY → BRIEF_READY → METHODOLOGY_READY, подтверждённые готовыми 01-sources/sources.md, 00-brief/brief.md, 02-methodology/methodology.md §1-§5 — тот же паттерн одного катч-ап обновления, что уже применён в лог matematika-g1-l-0003 v0.2/v0.3; конечный статус WORKSHEET_DRAFT валиден как следующий узел графа от METHODOLOGY_READY по config/statuses.json). templates/html/, registries/curriculum/curriculum.json и registries/exercises/exercises-index.json этим обновлением не затронуты."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.443Z",
+  "updated_at": "2026-08-15T21:22:13.188Z"
+}

@@ -1,0 +1,14 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0011",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: корень слова — однокоренные слова и безударные гласные",
+  "student_instructions_header": "Рабочий лист 11.2 — обычный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    { "exercise_id": "L0011-OB-E001", "exercise_ref": "L0011-OB-E001", "type": "sort-classify", "instruction": "Раздели слова на две группы: однокоренные к «вода» и формы слова «вода».", "difficulty": "easy", "items": ["водный", "воды", "водяной", "водой", "подводный"], "columns": ["Однокоренные слова", "Формы слова"], "answer_ref": "L0011-OB-E001", "correctional_note": "Обычный уровень: то же слово-опора «вода», что и в устном примере блока A — знакомый материал." },
+    { "exercise_id": "L0011-OB-E002", "exercise_ref": "L0011-OB-E002", "type": "open-question", "instruction": "Напиши по одному однокоренному слову к словам: зима, сад.", "difficulty": "easy", "items": ["зима", "сад"], "answer_ref": "L0011-OB-E002", "correctional_note": "Всего 2 слова вместо 3 на основном листе — облегчённый объём." },
+    { "exercise_id": "L0011-OB-E003", "exercise_ref": "L0011-OB-E003", "type": "fill-in", "instruction": "Проверочное слово уже дано в скобках — впиши букву.", "difficulty": "easy", "items": ["тр_ва (травы)", "м_ря (море)", "л_сной (лес)"], "answer_ref": "L0011-OB-E003", "correctional_note": "Проверочное слово дано — снижена нагрузка по сравнению с основным листом, где его нужно подбирать самому." },
+    { "exercise_id": "L0011-OB-E004", "exercise_ref": "L0011-OB-E004", "type": "fill-in", "instruction": "Вставь непроверяемую букву — знакомые словарные слова.", "difficulty": "easy", "items": ["п_нал", "к_рандаш", "тетр_дь"], "answer_ref": "L0011-OB-E004", "correctional_note": "Слова, уже знакомые с 1-2 класса — облегчённое повторение." },
+    { "exercise_id": "L0011-OB-E005", "exercise_ref": "L0011-OB-E005", "type": "fill-in", "instruction": "Однокоренные слова или форма? Стол—столик, стол—столов.", "difficulty": "easy", "items": ["стол — столик", "стол — столов"], "answer_ref": "L0011-OB-E005", "correctional_note": "2 пары вместо 4 на основном листе." }
+  ],
+  "assets_used": []
+}

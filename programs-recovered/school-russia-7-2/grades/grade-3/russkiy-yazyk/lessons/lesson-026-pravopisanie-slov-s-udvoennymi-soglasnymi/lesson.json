@@ -1,0 +1,202 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0026",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-005",
+  "module": null,
+  "lesson_number": 26,
+  "title": "Правописание слов с удвоенными согласными",
+  "slug": "pravopisanie-slov-s-udvoennymi-soglasnymi",
+  "duration": 57,
+  "target_duration_minutes": 57,
+  "curriculum_hours": 2,
+  "timing": {
+    "planned_duration_seconds": 3420,
+    "calculated_duration_seconds": 3420,
+    "teacher_speech_seconds": 2265,
+    "student_activity_seconds": 285,
+    "worksheet_seconds": 275,
+    "pause_seconds": 245,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить узнавать удвоенную согласную в слове; различать три позиции удвоенной согласной (в корне / на стыке приставки и корня / на стыке корня и суффикса); ввести понятие «словарное слово» применительно к удвоенным согласным в корне.",
+    "Развивающие: развитие орфографической зоркости, умения анализировать состав слова (корень/приставка/суффикс) для объяснения написания.",
+    "Коррекционные (вариант 7.2): дробление материала на 2 явных блока (изучение → отработка) с промежуточным устным закреплением из 5 примеров после каждого блока; опора на уже знакомое понятие «состав слова», не вводится с нуля.",
+    "Воспитательные: аккуратность и внимательность при письме, привычка сверяться со словарём при сомнении в написании слова."
+  ],
+  "planned_results": {
+    "personal": [
+      "Не боится слов, которые нельзя «проверить» правилом — знает, что для этого существует орфографический словарь."
+    ],
+    "metasubject": [
+      "Умеет анализировать состав слова, чтобы объяснить, почему в нём удвоенная согласная."
+    ],
+    "subject": [
+      "Ребёнок узнаёт удвоенную согласную в слове и определяет её позицию (корень / стык приставки и корня / стык корня и суффикса)."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Разбор слова по составу — корень, приставка, суффикс, окончание."
+  ],
+  "new_concepts": [
+    "Удвоенная согласная.",
+    "Три позиции удвоенной согласной (корень / стык приставки-корня / стык корня-суффикса)."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": [
+      "рисунок",
+      "ромашка",
+      "рябина"
+    ],
+    "letter_focus": [
+      {
+        "index": 1,
+        "type": "vowel"
+      },
+      {
+        "index": 1,
+        "type": "vowel"
+      },
+      {
+        "index": 1,
+        "type": "vowel"
+      }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((26−1)×3) mod 101=75. Слова с индексами 75/76/77 списка russkiy-yazyk-g3-slova — рисунок/ромашка/рябина, проверено по registries/vocabulary/vocabulary-index.json. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): рисунок — безударная «и» первого слога (индекс 1, ударение на «у»); ромашка — безударная «о» первого слога (индекс 1, ударение на «а»); рябина — безударная «я» первого слога (индекс 1, ударение на «и»)."
+  },
+  "skills": [
+    "recognize-doubled-consonant",
+    "classify-doubled-consonant-position",
+    "parse-word-by-composition-for-spelling"
+  ],
+  "correctional_development_focus": [
+    "Урок разбит на 2 содержательных блока (изучение → отработка) с явным словесным переходом между ними.",
+    "После КАЖДОГО блока объяснения — отдельная сцена «5 устных примеров подряд».",
+    "Ровно 4 письменных задания на листе (лёгкий профиль, укладывается в лимит max_exercises_by_grade.3=4, waiver не требуется).",
+    "Опора на уже усвоенный навык разбора слова по составу — снижает объём принципиально новой информации."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 275,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) с лёгким профилем по прямому запросу пользователя (2026-09-02): 4 письменных задания на лист (не 5), 5 устных примеров на тему, хронометраж не ограничен.",
+    "supports": [
+      "2 явно обозначенных содержательных блока с переходом",
+      "блок из 5 устных примеров подряд после каждого объяснения",
+      "опора на уже усвоенный разбор слова по составу",
+      "3 доп. листа разного уровня со звёздами сложности"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 15.2 обычный / 15.3 средний / 15.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json."
+    }
+  ],
+  "merged_ktp_lessons": [
+    {
+      "lesson_id": "russkiy-yazyk-g3-l-0026",
+      "ktp_number": 26,
+      "title": "Правописание слов с удвоенными согласными"
+    },
+    {
+      "lesson_id": "russkiy-yazyk-g3-l-0027",
+      "ktp_number": 27,
+      "title": "Отработка правописания слов с удвоенными согласными"
+    }
+  ],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-09-02) — объединяет 2 темы КТП, обе логически об одном орфографическом явлении (изучение + отработка), объединены без разбиения на 2 урока (прецедент — уроки 11 и 16). Реальный номер урока в проекте — 15, рабочие листы — 15.1 (основной)/15.2/15.3/15.4 (уровни). Методическое содержание — на основе `111\\Поурочные разработки\\Поурочные_разработки_по_русскому_языку_3_класс.md` (уроки 64-65, строки ~9593-9885), пересказано собственными словами, без ссылок на страницы/номера упражнений (`docs/production/METHODOLOGY_SOURCES_STANDARD.md`). Реестровая запись l-0027 переведена в status=MERGED (§7.9)."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков 2-4 класса. check-timing.mjs не запускается автоматически (§1 п.17)."
+      }
+    ]
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-09-02",
+      "author": "production-manager (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя — урок 15, лёгкий профиль объёма)",
+      "summary": "Полное производство укрупнённого урока: methodology.md/timing-plan/script.data.json (2 содержательных блока + практика из 5 устных примеров на тему + 4 задания с проверкой)/4 рабочих листа (15.1 основной 4 задания + 15.2/15.3/15.4 уровни)/answers.md. Реестровая тема-донор l-0027 переведена в status=MERGED."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-10-19",
+      "author": "оркестратор (прямой запрос пользователя — правки к рабочим листам 15.1-15.4)",
+      "summary": "Лист 15.1: порядок заданий по нарастающей (прежнее 3 -> 1, 1 -> 2, 2 -> 3), новые формулировки заданий 2 и 3, слово «ссора» заменено на «беззаботный» (у «ссоры» в школьном разборе нет приставки, а новая формулировка требует её выделить). Сценарий синхронизирован: содержание слотов сцен 06a/06b, 08a/08b, 09a/09b переставлено, хронометраж слотов не менялся. Лист 15.2: новые формулировки заданий 1-2, добавлены слова «су_ма», «грамм», «рассыпать», образец вынесен в подсказку, задание 4 перенесено на лист 15.3 (лист разгружен до 3 заданий). Лист 15.3: новые формулировки заданий 1-2, задание 3 сокращено с 5 утверждений до 3, добавлено задание 5 (перенесённое с 15.2, в новой формулировке — списать предложение и подчеркнуть). Лист 15.4: все 4 задания переработаны (к письменному ответу подводит практическая работа; выбор из трёх слов вместо самостоятельного подбора; вопрос-ловушка заменён отработкой разбора по составу), лист разбит на 2 печатные страницы. Из сцены домашнего задания убрано упоминание тьюторов (.claude/rules/no-tutor-mention-in-script.md). Перегенерированы HTML/PDF/PNG всех листов, script.md/teleprompter/docx/сufler, папка-поставка."
+    }
+  ],
+  "created_at": "2026-08-19T09:17:25.581Z",
+  "updated_at": "2026-09-02T00:00:00.000Z"
+}

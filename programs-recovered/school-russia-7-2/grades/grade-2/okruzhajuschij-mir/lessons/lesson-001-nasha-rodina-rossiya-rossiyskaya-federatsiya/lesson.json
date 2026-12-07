@@ -1,0 +1,149 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0001",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 1,
+  "title": "Наша Родина ‒ Россия, Российская Федерация",
+  "slug": "nasha-rodina-rossiya-rossiyskaya-federatsiya",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": null,
+    "calculated_duration_seconds": null,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "NOT_STARTED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Познакомить учеников с полным названием страны — Россия, Российская Федерация — и объяснить простыми словами значение слова «федерация» (учебник, с. 6–7).",
+    "Познакомить с государственными символами РФ — гербом, флагом, гимном: как выглядят герб и флаг, для чего нужен гимн, как нужно вести себя, когда звучит гимн (учебник, с. 8–9).",
+    "Сформировать первичное представление о Родине как о своей стране, воспитать уважительное отношение к государственным символам."
+  ],
+  "planned_results": {
+    "personal": [
+      "чувство принадлежности к своей стране (России)",
+      "уважительное отношение к государственным символам РФ"
+    ],
+    "metasubject": [
+      "умение узнавать герб и флаг России по внешним признакам среди других изображений",
+      "умение слушать короткий текст (фрагмент гимна) и выделять в нём главное"
+    ],
+    "subject": [
+      "знает полное название страны — Россия, Российская Федерация",
+      "понимает (на доступном уровне) значение слова «федерация»",
+      "умеет назвать и узнать герб, флаг РФ",
+      "знает, что при звучании гимна принято вставать"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "бытовое представление, что он живёт в России (из курса 1 класса «Окружающий мир» — тема «Родная страна» на уровне «моя страна», «мой дом», «моя семья»)",
+    "видел флаг и/или герб России в повседневной жизни (школа, документы, телевидение), возможно слышал гимн (линейка, спортивные трансляции) — без осознанного знания значения символов"
+  ],
+  "new_concepts": ["Россия", "Российская Федерация", "федерация", "Родина", "герб", "флаг", "гимн"],
+  "vocabulary": ["Россия", "Российская Федерация", "федерация", "Родина", "герб", "флаг", "гимн"],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [
+    "Пошаговое, дозированное введение трёх государственных символов (сначала флаг, затем герб, затем гимн) с обязательным зрительным образцом на протяжении всей паузы — снижение нагрузки на удержание последовательности (порядок цветов флага) в памяти.",
+    "Профилактика смешения герба и флага через отдельное задание на явное сопоставление названия и изображения — компенсация трудностей дифференциации близких по способу предъявления объектов, типичных для варианта 7.2.",
+    "Изолированное, отдельно повторяемое проговаривание поведенческого правила «при гимне встают» вне общего рассказа о гимне — снижение нагрузки на вычленение главного из связного текста.",
+    "Опора на уже имеющийся бытовой зрительный опыт ребёнка (приём «покажи и назови») перед введением новых терминов — снижение стартовой абстрактности материала."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 0,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "PASSED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.11",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-25", "author": "production-manager", "summary": "Статус PLANNED → SOURCES_READY. Источники определены и внесены в 01-sources/sources.md (основной source_id programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass остаётся DRAFT — .docx не читается инструментарием; вспомогательный источник okruzhayuschiy-mir-2-klass-1-chast — VERIFIED). source-verifier подтвердил 2026-08-25 постраничную сверку с. 6–9 (герб/флаг/гимн РФ, «федерация») и достаточность источников для перехода." },
+    { "version": "0.3", "date": "2026-08-25", "author": "production-manager", "summary": "Статус SOURCES_READY → BRIEF_READY. 00-brief/brief.md (world-around-us-expert) проверен на полноту и согласованность с lesson.json/01-sources/sources.md — целей, планируемых результатов, стартового уровня и словаря достаточно, противоречий с источниками не найдено, правок формулировок не потребовалось. Поля learning_objectives, planned_results (personal/metasubject/subject), prerequisite_knowledge, new_concepts, vocabulary перенесены из brief.md §2–5 в lesson.json (ранее заполнен был только .md). correctional_development_focus оставлен пустым — brief.md явно помечает раздел как TODO для adaptation-7-2-methodologist, самостоятельно не формулировался." },
+    { "version": "0.4", "date": "2026-08-25", "author": "adaptation-7-2-methodologist", "summary": "Заполнен раздел 3 «Коррекционно-развивающие приёмы (вариант 7.2)» в 02-methodology/methodology.md (провенанс: SOURCES_REQUIRED.md M2 — NEEDS_SOURCE, специализированного документа по коррекционной методике 7.2 нет; опора на docs/methodology/OVZ_CONTENT_STANDARD.md и уже установленный в проекте прецедент matematika-g1-l-0003/matematika-g3-l-0007, применённый к рискам, уже зафиксированным в §2/§4 этого урока и в brief.md §4/§8). correctional_development_focus (4 пункта) перенесён из итогового списка §3 methodology.md в lesson.json — темп/дозировка/опоры/повтор соответствуют разрешённым для мини-блока типам заданий (закрашивание, обведение по контуру, соединение линией), не завышают сложность уровня 2 класса." },
+    { "version": "0.5", "date": "2026-08-25", "author": "production-manager", "summary": "Статус BRIEF_READY → METHODOLOGY_READY. Проверены 02-methodology/methodology.md (§1 структура, §2 приёмы, §3 коррекционный раздел, §4 типичные ошибки, §5 дифференциация — полностью заполнены, согласованы с correctional_development_focus в lesson.json, 3 задания = лимиту 2 класса), 08-qa/methodology-qa.md (OVZ Production Parameters §1–8 — заполнены содержательно, с явным provenance из §3/§4 methodology.md) и 03-script/timing-plan.md+.json (бюджет 45:00 = 2700 сек, в коридоре DRAFT 44:00–46:00; activity_type проставлен для каждого из 9 блоков, обоснование ритма подтверждает отсутствие смежных explanation-блоков и practice-блоков подряд без разделителя-проверки/физминутки). GATE_3_METHODOLOGY=PASSED, GATE_4_SUBJECT_ACCURACY=PASSED (постраничная сверка source-verifier зафиксирована в v0.2/v0.3, world-around-us-expert), TIMING_PLAN_READY=PASSED (по docs/qa/QA_GATES.md этот под-гейт самоудостоверяется его же авторами lesson-timing-designer+script-activity-architect). Мелкий процессный пробел: чекбоксы «Согласование» для primary-school-methodologist и subject-expert в methodology.md не отмечены, хотя содержание §1–2 фактически написано и сверено с VERIFIED-учебником — не блокирует переход, рекомендуется донастроить чек-лист на будущее. GATE_5_ADAPTATION и OVZ_CONTENT_REVIEW_PASS сознательно ОСТАВЛЕНЫ NOT_STARTED: 08-qa/methodology-qa.md сам явно пишет «Вердикт: не проставляется на этом шаге... GATE_5_ADAPTATION/OVZ_CONTENT_REVIEW_PASS по факту готового сценария и рабочего листа», а docs/qa/QA_GATES.md → «Консолидация повторных ролей» прямо утверждает, что GATE_5_ADAPTATION не может закрыться раньше стадии, когда существуют И сценарий, И рабочий лист (независимый проверяющий correctional-pedagogy-reviewer, не ovz-lesson-adapter/adaptation-7-2-methodologist — авторы, а не checker). По той же логике ACTIVITY_BALANCE_PASS оставлен NOT_STARTED: его reviewer по таблице под-гейтов — cognitive-load-reviewer (не script-activity-architect, спроектировавший ритм), а 08-qa/timing-qa.md прямо помечает чекбокс невыполненным и «Вердикт: TODO» — независимое постфактум-подтверждение ещё не получено." },
+    { "version": "0.6", "date": "2026-08-25", "author": "production-manager", "summary": "Статус METHODOLOGY_READY → SCRIPT_DRAFT. Автор (script-writer) сообщил о завершении черновика 03-script (сценарий мини-блока «Россия — Родина», урок 1 из 5). Независимый аудит script-timing-auditor подтвердил FINAL_TIMING_PASS в 08-qa/timing-qa.md (итоговый прогон REVISION 4, вердикт PASS), технические проверки scripts/check-timing.mjs и scripts/check-lesson-structure.mjs — PASS. FINAL_TIMING_PASS=PASSED, LESSON_STRUCTURE_PASS=PASSED на основании этих отчетов. GATE_6_SCRIPT сознательно ОСТАВЛЕН NOT_STARTED — по прямому указанию пользователя дальнейшие ревью-проверки сценария (child-language-editor, engagement-designer, storyboard и т.д., то есть полное содержательное ревью, покрывающее GATE_6_SCRIPT) на этом этапе пропущены, чтобы сразу перейти к производству рабочих листов по всем 5 урокам мини-блока. Это осознанный, явно запрошенный пользователем пропуск шага пайплайна, а не забытая проверка — GATE_6_SCRIPT остается открытым и должен быть закрыт до FINAL_QA/APPROVED." },
+    { "version": "0.7", "date": "2026-08-25", "author": "production-manager", "summary": "Технический production-проход по прямому срочному запросу пользователя (DOCX + рабочий лист PDF для уроков 1–5 мини-блока «Россия — Родина»): 04-worksheet/worksheet.html пересобран из актуального content.json (scripts/generate-worksheet-html.mjs), 03-script/script.md и teleprompter.md пересобраны из script.data.json (scripts/generate-script-md.mjs), отрендерен output/pdf/.../worksheet.pdf (scripts/export-pdf.mjs) и output/docx/.../okruzhajuschij-mir-g2-l-0001.docx (scripts/export-docx.mjs). Технический QA рендера scripts/qa-pdf.mjs — PASS, 0 находок (обрезки контента/page-break проблем нет). Это МЕХАНИЧЕСКАЯ сборка уже существующих утверждённых данных в производственные форматы, не новый контент. GATE_11_HTML_PDF сознательно ОСТАВЛЕН NOT_STARTED — технический скрипт не заменяет независимое ревью pdf-render-reviewer (визуальная проверка). GATE_6_SCRIPT/GATE_7_WORKSHEET/GATE_8_ANSWERS/GATE_9_ALIGNMENT/GATE_10_LANGUAGE/GATE_12_FINAL по-прежнему NOT_STARTED — содержательное ревью не запускалось, статус лесson остаётся SCRIPT_DRAFT. answers.html/PDF НЕ создавались — в проекте нет ни одного прецедента такого артефакта ни для одного урока (ответы поставляются как 05-answers/answers.md), пользовательский запрос буквально просил DOCX + рабочий лист PDF." },
+    { "version": "0.8", "date": "2026-08-27", "author": "оркестратор (по прямому детальному запросу пользователя)", "summary": "Правка содержания рабочего листа по 6 пунктам пользователя. Задание 1 (OMG2L0001-E001): тип draw → trace-and-color-picture, инструкция «Раскрась флаг России. Вспомни последовательность цветов.», добавлена реальная картинка волнистого контура флага (assets/illustrations/propis/russia-flag.jpg, предоставлена пользователем). Задание 2 (OMG2L0001-E002): инструкция заменена на «Соедини названия с элементами на гербе. Найди: короны, скипетр, державу, всадника.», добавлена реальная картинка герба (gerb-color.png) над списком, «Орёл» перенесён из текста инструкции в отдельную пару-образец с нарисованной линией-стрелкой (новое поле tc.example_pair). Задание 3 (OMG2L0001-E003) перенесено на отдельный физический лист «1.1» (--exercises 2 --sheet-suffix \".1\" --index-offset 2 в generate-worksheet-html.mjs); слова «герб»/«флаг»/«гимн» в left-массиве заменены на реальные картинки (icon_picture: gerb-color/flag-color/gimn-poster) — задание стало «картинка ↔ слово». ТЕХНИЧЕСКОЕ РАСШИРЕНИЕ ОБЩЕГО ШАБЛОНА (templates/html/worksheet-template.html, затрагивает ВСЕ уроки — см. CLAUDE.md §11): PICTURE_IMAGE_AVAILABLE теперь принимает строку-расширение файла (не только true='jpg', см. resolveImageSrc) — обратная совместимость сохранена (все существующие записи остались true); patternMatch расширен для необязательных tc.picture (картинка над списком пар), tc.example_pair (готовая пара-образец с CSS-линией/стрелкой между боксами) и icon_picture-объектов в left/right (картинка вместо текста в паре) — при отсутствии этих полей рендер ИДЕНТИЧЕН прежнему (только строки, только текст). Также добавлен tc.picture_height_mm (необязательное переопределение высоты картинки, по умолчанию не меняет существующие 95мм/55мм). Первая версия (без picture_height_mm) вызвала обрезание задания 2 (пропадал пункт «Всадник» без переноса на 2-ю страницу) — обнаружено визуальной проверкой PDF, исправлено уменьшением картинок этого урока (62мм/38мм) БЕЗ изменения дефолтов для других уроков. Регенерированы worksheet.html (сцены 1-2) + worksheet-p2.html (сцена 3, «Лист 1.1»), оба PDF, docx, komplekt (теперь 2 PDF-файла — «часть 1»/«часть 2»). Синхронизированы 04-worksheet/exercises.json, content.md, 05-answers/answers.md с новыми формулировками/картинками. Новые ассеты зарегистрированы в registries/assets/assets-index.json (propis-russia-flag, propis-flag-color, propis-gerb-color, propis-gimn-poster, все USER_APPROVED) и в 06-visuals/assets.json урока. Верификация правки — точечный рендер и визуальная проверка PDF именно этого урока (Read на итоговый worksheet.pdf/worksheet-p2.pdf), НЕ полный npm run pdf:all/qa:pdf по всему проекту (по установленному предпочтению пользователя — см. memory aschool-no-broad-verification-sweeps); полный regression-qa по шаблону остаётся рекомендованным, но не запускался в рамках этой правки. Это НЕ содержательное ревью (GATE_7_WORKSHEET/EXERCISE_CONTENT_PASS/EXERCISE_DIVERSITY_PASS по-прежнему NOT_STARTED) — прямая точная реализация формулировок и картинок, продиктованных пользователем." },
+    { "version": "0.9", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Перенумерация листов по прямому запросу пользователя: печатный номер 1-й страницы «Лист 1» → «Лист 1.1» (--sheet-suffix \".1\"), 2-й страницы «Лист 1.1» → «Лист 1.2» (--sheet-suffix \".2\", index-offset не менялся — задание 3 по-прежнему показывает номер «3»). Файлы worksheet.html/worksheet-p2.html не переименовывались (имена — техническая условность, не печатный номер). Пересобраны оба PDF, проверено визуально (Read worksheet.pdf — «Лист 1.1», содержимое заданий 1-2 не пострадало при регенерации), обновлён komplekt (docx не содержит sheet_number — не требовал пересборки, но перегенерирован заодно вместе с PDF для консистентности дат)." },
+    { "version": "0.10", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Лист 1.2 (задание OMG2L0001-E003): картинки распределены по площади листа пропорционально — гимн ~50% (читаем целиком, весь текст помещается), герб и флаг — по ~25% каждая. ТЕХНИЧЕСКОЕ РАСШИРЕНИЕ ШАБЛОНА (templates/html/worksheet-template.html, затрагивает все уроки — CLAUDE.md §11): у объекта icon_picture в left/right/example_pair добавлено необязательное поле icon_height_mm (высота картинки в мм, по умолчанию 11мм как раньше — обратная совместимость); .match-grid/.match-example-row получили класс has-icons (автоопределение — есть ли хоть одна icon_picture ячейка), задающий колонке с картинкой 3fr вместо 1fr (картинка шире, слово уже) — без картинок класс не ставится, верстка не меняется. Итоговые значения после 2 итераций проверки реальным PDF: первая попытка 58/58/116мм переполнила страницу (текст гимна обрезался, футер ушёл на 2-ю страницу) — уменьшено до 48/48/96мм (сохранено соотношение площадей 1:1:2 = 25%/25%/50%), проверено — весь текст гимна и футер помещаются на одном листе. Пересобраны worksheet-p2.html/.pdf и komplekt." },
+    { "version": "0.11", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Убран приём «готовая пара-образец» из ОБОИХ match-заданий урока по прямому запросу пользователя («в заданиях на соединение элементов убери «уже соединены», ребёнок должен соединять всё сам» — применено ко всем 5 урокам мини-блока «Россия — Родина», см. аналогичные записи в уроках 2-5). Задание 2 (OMG2L0001-E002): «Орёл» возвращён из отдельного поля example_pair в обычный перемешанный список — теперь 5 пар вместо 4+пример, полный derangement (ни одна строка не совпадает по смыслу). Задание 3 (OMG2L0001-E003): «Флаг» аналогично возвращён в общий список — 3 пары, полный derangement. Инструкции обоих заданий переформулированы без слов «уже соединены»/«отмечен». СИНХРОНИЗАЦИЯ СО СЦЕНАРИЕМ (важно для GATE_9_ALIGNMENT): 03-script/script.data.json сцена scene-07-task-attempt-2 — presenter_text раньше буквально говорил ребёнку «здесь уже подписан один элемент: орёл», review-сцена scene-08 спрашивала «что уже было подписано на образце» — оба места переформулированы (presenter_text теперь называет все 5 элементов без исключения, review-вопрос заменён на «какая часть герба самая крупная» с тем же верным ответом «орёл»). presenter_action во всех match-сценах этого урока избавлен от показа конкретной решённой пары на экране — заменён на нейтральное «показывает жестом, как рисовать линию, без готового ответа». Пересобраны script.md/teleprompter.md, worksheet.html + worksheet-p2.html (оба листа проверены визуально по итоговому PDF — все 5/3 элементов видны, обрезки нет), оба PDF, docx, komplekt (2 части). Обновлены exercises.json/content.md/answers.md." }
+  ],
+  "created_at": "2026-08-19T09:17:16.460Z",
+  "updated_at": "2026-08-25T02:00:00.000Z"
+}

@@ -1,0 +1,82 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9012",
+  "description": "Задания урока (task_attempt/task_review) — лист 30.1. Один лист на урок: все три задания графомоторные, отдельная страница-пропись не нужна (§3.1 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md).",
+  "exercises": [
+    {
+      "exercise_id": "L9012-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9012",
+      "objective_id": "obj-1-petlya",
+      "skill_id": "write-loop-element",
+      "pedagogical_role": "introduce",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение длинного непрерывного движения с возвратом",
+      "instruction": "Обведи петли. Веди вниз, глубоко, петелька — и вверх.",
+      "task_content": {
+        "rows": [
+          { "shape": "loop-bottom", "repetitions": 6, "caption": "Петля: вниз — глубоко — петелька — вверх." }
+        ]
+      },
+      "answer_model": { "критерий": "петелька внизу плавная и круглая, а не острая; петли опускаются примерно на одинаковую глубину; движение доведено до конца — линия возвращается вверх" },
+      "expected_error": "Острая петелька (рука спешит внизу) и разная глубина петель в одной строке.",
+      "hint": "Положи карандаш под строчку, вдоль нижних точек петель: сразу видно, у всех ли одинаковая глубина.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9012-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Элемент «петля» — Тест №5 «Письмо элементов букв» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md. Ключ loop-bottom добавлен в SHAPE_DRAWERS шаблона 2026-09-19 специально под эту тему."
+    },
+    {
+      "exercise_id": "L9012-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9012",
+      "objective_id": "obj-2-poluovaly",
+      "skill_id": "write-half-oval-both-directions",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "воспроизведение зеркальных дуг с удержанием одинакового размера",
+      "instruction": "Обведи полуовалы. В первой строчке дуги открыты вправо, во второй — влево. Все дуги одного размера.",
+      "task_content": {
+        "rows": [
+          { "shape": "half-oval-missing-right", "repetitions": 8, "caption": "Левый полуовал — почти буква «с»." },
+          { "shape": "half-oval-missing-left", "repetitions": 8, "caption": "Правый полуовал — дуга в другую сторону." }
+        ]
+      },
+      "answer_model": { "критерий": "дуги в строке одинакового размера (положенный сверху карандаш касается каждой); в первой строке дуги открыты вправо, во второй — влево" },
+      "expected_error": "Дуги разного размера в одной строке; вторая строка написана в том же направлении, что и первая.",
+      "hint": "Написал дугу — посмотри на соседнюю и сравни, только потом пиши следующую.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9012-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9012-E001",
+        "reason": "Тот же вид работы (обводка элементов в строке), но другое движение и другой критерий: в задании 1 оценивается плавность одной длинной петли, здесь — одинаковый размер коротких зеркальных дуг и правильное направление каждой строки.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Ключи half-oval-missing-right / half-oval-missing-left проверены по SHAPE_DRAWERS: имя ключа называет НЕДОСТАЮЩУЮ сторону, то есть missing-right = виден ЛЕВЫЙ полуовал."
+    },
+    {
+      "exercise_id": "L9012-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9012",
+      "objective_id": "obj-3-perenos-na-risunok",
+      "skill_id": "trace-picture-outline",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "trace-and-color-picture",
+      "difficulty": "intro",
+      "cognitive_operation": "перенос отработанного движения на крупный свободный контур",
+      "instruction": "Обведи собаку по контуру и раскрась её.",
+      "task_content": { "picture": "dog" },
+      "answer_model": { "критерий": "контур обведён по линии без значительных отклонений; рисунок раскрашен" },
+      "expected_error": "Карандаш уходит в сторону на закруглениях — ожидаемо, невыполнением не считается.",
+      "hint": "Уши обводи как полуовалы: одно в одну сторону, другое в другую.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9012-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9012-E002",
+        "reason": "Те же дуговые движения, но в крупном масштабе и вне строки; в проверке ребёнок сам находит полуовалы (уши) и петлю (хвост) в рисунке.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Формулировка «Обведи рисунок» — Тест №1 того же файла. Картинка dog не использовалась с реального урока 15; ключ проверен по PICTURE_IMAGE_AVAILABLE."
+    }
+  ]
+}

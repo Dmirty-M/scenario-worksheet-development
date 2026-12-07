@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g2-l-0011",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L011-E001", "lesson_id": "matematika-g2-l-0011", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Практическая задача: заяц пробежал 5 м, потом ещё 3 м — сколько всего?",
+      "task_content": { "structure": ["5+3=? м"] },
+      "answer_model": { "5+3": 8 },
+      "worksheet_location": "L011-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L011-E002", "lesson_id": "matematika-g2-l-0011", "exercise_type": "compare-sign", "difficulty": "core",
+      "instruction": "Сравни: 1м⬜90см, 1м⬜100см, 1м⬜120см.",
+      "task_content": { "items": ["1 м ⬜ 90 см", "1 м ⬜ 100 см", "1 м ⬜ 120 см"] },
+      "answer_model": { "1 м ⬜ 90 см": ">", "1 м ⬜ 100 см": "=", "1 м ⬜ 120 см": "<" },
+      "worksheet_location": "L011-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Другая операция — сравнение величин в разных единицах, а не решение текстовой задачи сложением.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L011-E003", "lesson_id": "matematika-g2-l-0011", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Самостоятельное составление и решение задачи про метры (вычитание).",
+      "task_content": { "structure": ["Было ? м. Отрезали ? м. Осталось ? м."] },
+      "answer_model": "Открытый ответ — любые числа, где «отрезали» ≤ «было», верно посчитанная разность.",
+      "worksheet_location": "L011-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Тот же тип, но открытое самостоятельное составление задачи (запрос пользователя 2026-08-20) вместо решения готовой.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

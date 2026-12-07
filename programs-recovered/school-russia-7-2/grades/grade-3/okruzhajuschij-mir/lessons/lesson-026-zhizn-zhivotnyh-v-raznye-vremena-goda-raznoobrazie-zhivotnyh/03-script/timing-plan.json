@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g3-l-0026",
+  "real_lesson_number": 26,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Требование пользователя 2026-09-26 + правило «45:00 — пол».",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie", "content": "летний и зимний двор; куда делись животные" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 190, "scene": "scene-02-shest-grupp", "content": "зоология; шесть групп, признак почти везде — покров тела" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 185, "scene": "scene-03-trudnaya-para", "content": "земноводные против пресмыкающихся; черепаха как ловушка" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 180, "scene": "scene-04-teploe-telo-i-holodnoe", "content": "тело тёплое или остывает — ключ ко второй половине урока" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 160, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — какая группа; летучая мышь как ловушка" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 190, "scene": "scene-06-osen-podgotovka", "content": "осень: насекомые прячутся, птицы делятся надвое, три способа зверей" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 180, "scene": "scene-07-zima-i-vesna", "content": "три способа зимовки и связь с группой; весна и лето" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 155, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — как переживёт зиму; ласточка против синицы" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 140, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 125, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 70 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 135, "scene": "scene-11-zad1-proverka", "exercise_number": 1, "content": "две ловушки «похожи, да не те»: черепаха и тритон" },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "способы зимовки телом, сидя" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 115, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 55 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 125, "scene": "scene-14-zad2-proverka", "exercise_number": 2, "content": "три группы — три разных покрова; перо, мех и чешуйка на столе" },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 170, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 90 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 155, "scene": "scene-16-zad3-proverka", "exercise_number": 3, "content": "возврат к двум дворам из сцены 1; три ответа вместо одного" },
+    { "block_id": "block-17", "stage": "summary", "seconds": 145, "scene": "scene-17-itog", "content": "3 главные мысли + чем кормить птиц и чем нельзя" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie", "content": "кто рядом, кормушка, вопрос взрослому" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1895,
+    "student_activity_seconds": 465,
+    "worksheet_seconds": 215,
+    "transition_seconds": 125,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

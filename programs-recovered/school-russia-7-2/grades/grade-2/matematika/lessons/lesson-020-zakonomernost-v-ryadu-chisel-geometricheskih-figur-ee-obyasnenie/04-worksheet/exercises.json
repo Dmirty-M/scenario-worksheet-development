@@ -1,0 +1,57 @@
+{
+  "lesson_id": "matematika-g2-l-0020",
+  "description": "Задания урока (task_attempt/task_review), реальный урок 17 (§7-режим, укрупнённый — темы КТП 20+21). 4 задания вместо 3 — EXERCISE_COUNT_LIMIT_PASS=WAIVED_BY_HUMAN.",
+  "exercises": [
+    {
+      "exercise_id": "L020-E001", "lesson_id": "matematika-g2-l-0020", "exercise_type": "fill-in-box", "difficulty": "intro",
+      "instruction": "Найди закономерность. Допиши по два числа в каждом ряду.",
+      "task_content": { "items": ["2, 4, 6, 8, ⬜, ⬜", "20, 18, 16, ⬜, ⬜"] },
+      "answer_model": { "1": "10, 12", "2": "14, 12" },
+      "worksheet_location": "L020-E001", "status": "CONTENT_READY",
+      "estimated_time_seconds": 110,
+      "correctional_note": "КТП тема 20 (закономерность в числовом ряду). Первый ряд — возрастание на 2, второй — убывание на 2 (разные направления, не механическое повторение)."
+    },
+    {
+      "exercise_id": "L020-E002", "lesson_id": "matematika-g2-l-0020", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Определи закономерность ряда фигур. Обведи фигуру, которая идёт следующей.",
+      "task_content": { "options": ["🔺 треугольник", "🟥 квадрат", "⚪ круг"], "sequence_shown": "🔺🔺🟥🔺🔺🟥🔺🔺" },
+      "answer_model": "🟥 квадрат",
+      "worksheet_location": "L020-E002", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "КТП тема 20 на материале фигур (не чисел) — цикл «два треугольника, квадрат», третий вариант (круг) не входит в цикл вовсе.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L020-E001",
+        "reason": "Общая тема (закономерность) одна на все 4 задания, но здесь материал — геометрические фигуры, а не числа, и операция — выбор одного варианта, а не заполнение пропусков.",
+        "approved_by": "production-manager (§7-режим, по запросу пользователя)"
+      }
+    },
+    {
+      "exercise_id": "L020-E003", "lesson_id": "matematika-g2-l-0020", "exercise_type": "true-false", "difficulty": "core",
+      "instruction": "Было 8 воздушных шариков, 3 лопнуло. Ученик ответил: «Осталось 11 шариков». Верно ли это?",
+      "task_content": { "items": ["Ответ «Осталось 11 шариков» — верный?"] },
+      "answer_model": "НЕТ",
+      "worksheet_location": "L020-E003", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "КТП тема 21 (проверка готового ответа на достоверность) — ответ явно неправдоподобен (стало больше при уменьшении).",
+      "justified_repetition": {
+        "repeats_exercise_id": "L020-E002",
+        "reason": "Общая содержательная область урока одна на все 4 задания, но здесь — проверка достоверности ГОТОВОГО ответа к задаче, а не поиск закономерности в ряду.",
+        "approved_by": "production-manager (§7-режим, по запросу пользователя)"
+      }
+    },
+    {
+      "exercise_id": "L020-E004", "lesson_id": "matematika-g2-l-0020", "exercise_type": "open-question", "difficulty": "challenge",
+      "instruction": "В гараже стояло 15 машин. 6 машин уехали. Вычисление: 15 − 6 = 9. Напиши полный ответ предложением.",
+      "task_content": { "example_given": "Вопрос задачи: «Сколько машин осталось в гараже?»" },
+      "answer_model": "В гараже осталось 9 машин.",
+      "worksheet_location": "L020-E004", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "КТП тема 21 (формулирование ответа, соответствие поставленному вопросу) — самое сложное задание, требует продуктивной письменной формулировки, не выбора/заполнения готовой структуры.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L020-E003",
+        "reason": "Обе задания относятся к теме 21 (работа с ответом задачи), но здесь — САМОСТОЯТЕЛЬНОЕ формулирование полного ответа предложением, а не проверка уже готового чужого ответа.",
+        "approved_by": "production-manager (§7-режим, по запросу пользователя)"
+      }
+    }
+  ]
+}

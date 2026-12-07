@@ -1,0 +1,184 @@
+{
+  "lesson_id": "matematika-g1-l-0007",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 7,
+  "title": "Расположение предметов и объектов на плоскости, в пространстве: установление пространственных отношений",
+  "slug": "raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2720,
+    "teacher_speech_seconds": 1555,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 360,
+    "pause_seconds": 140,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Закрепить умение различать и называть пространственные отношения «сверху — снизу», «слева — справа», введенные на уроке matematika-g1-l-0003",
+    "Научить определять направление («слева/справа/сверху/снизу») относительно ОДНОГО названного предмета на картинке (а не относительно себя/листа и не симметричного «между двумя соседями»)",
+    "Научить выполнять инструкцию из двух последовательных действий, каждое из которых требует определения стороны/расположения",
+    "Дать опыт «чтения» простой схемы/плана комнаты или маршрута со словами «сверху», «снизу», «слева», «справа»"
+  ],
+  "planned_results": {
+    "personal": [
+      "проявляет интерес к решению практических пространственных задач («где спрятался предмет», «как пройти по схеме»)",
+      "принимает и удерживает учебную задачу на протяжении всего урока при пошаговой поддержке ведущего"
+    ],
+    "metasubject": [
+      "ориентируется в пространстве листа и простой схемы по словесной инструкции из двух шагов",
+      "сравнивает расположение нескольких предметов относительно друг друга (не только относительно себя)",
+      "контролирует свой ответ по образцу, который дает ведущий при разборе"
+    ],
+    "subject": [
+      "называет расположение предмета «сверху/снизу/слева/справа» относительно другого названного предмета",
+      "выполняет инструкцию из двух действий, связанных с пространственным расположением",
+      "находит нужный объект на простой схеме (плане комнаты/маршруте), ориентируясь по словам «сверху», «снизу», «слева», «справа»"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Значение слов «сверху», «снизу», «слева», «справа» по отношению к себе и к листу бумаги — введено на уроке matematika-g1-l-0003",
+    "Определение правой и левой руки как опоры для «слева»/«справа»",
+    "Умение слушать и выполнять инструкцию из одного действия на рабочем листе"
+  ],
+  "new_concepts": [],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Не применимо — блок словарных слов предусмотрен только для уроков русского языка, см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects."
+  },
+  "skills": [
+    "определение направления относительно названного предмета (а не себя)",
+    "выполнение двусоставной инструкции с сохранением порядка действий",
+    "чтение простой графической схемы/плана"
+  ],
+  "correctional_development_focus": [
+    "тренировка удержания в рабочей памяти связки «опорный предмет → искомый предмет» через промежуточное звено «от себя» (мостик, не скачок)",
+    "тренировка выполнения инструкции из двух последовательно предъявляемых действий с внешней речевой опорой «сначала… — теперь…»",
+    "введение работы со схемой как облегчённой переходной формы условно-графической деятельности"
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 360,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "DRAFT"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: замедленный темп, дробление составной инструкции на 2 реплики с паузой-переключением, обязательный визуальный/устный образец перед новым форматом задания (Задание 3 — схема), единый формат ответа «обвести» по всему листу, без синонимической вариативности терминов (см. 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "визуальные опоры (опорный предмет/значок обведён-подсвечен)",
+      "короткие инструкции по одному действию за реплику",
+      "обязательный образец перед новым форматом (Задание 3)",
+      "дробление двусоставной инструкции на 2 реплики с паузой",
+      "единый формат ответа по всему листу"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "DRAFT",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник programmy-onlayn-shkola-matematika-1-4-klass переведен в USER_APPROVED пользователем 2026-08-14 (registries/sources/sources-index.json), разблокировано производство l-0003/l-0007/l-0008/l-0009/l-0010 (см. registries/curriculum/curriculum.json, provenance раздела/урока). Покрывает title/lesson_number/section/hours. Детализация learning_objectives/planned_results/prerequisite_knowledge/correctional_development_focus — методическая проработка (см. provenance_overrides), не дословно из источника."
+  },
+  "provenance_overrides": {
+    "learning_objectives": {
+      "source_ids": [
+        "programmy-onlayn-shkola-matematika-1-4-klass"
+      ],
+      "status": "DRAFT",
+      "note": "Программа дает только заголовок урока («...установление пространственных отношений») без детализации целей/результатов по уроку (см. DECISIONS.md D19). Детализация — методическая проработка primary-school-methodologist на основе сопоставления с matematika-g1-l-0003 (см. 00-brief/brief.md §8, 02-methodology/methodology.md §0) и методички pourochnye-razrabotki-matematika-1-klass (DRAFT). Требует source-verifier/primary-school-methodologist перед GATE_3."
+    },
+    "correctional_development_focus": {
+      "source_ids": [],
+      "status": "DRAFT",
+      "note": "В проекте нет специализированного источника по коррекционной методике варианта 7.2 (SOURCES_REQUIRED.md M2/N2, NEEDS_SOURCE). Сформулировано adaptation-7-2-methodologist на основе общепринятых принципов специальной педагогики для ЗПР (рабочая память, поэтапное разворачивание ориентировочной основы действия), явно помечено как общепедагогическое, не как цитата несуществующего норматива варианта 7.2. См. 02-methodology/methodology.md §3.0."
+    }
+  },
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+  "version": "0.4",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-14",
+      "author": "production-manager (orchestration)",
+      "summary": "brief.md/methodology.md/content-qa.md (subject accuracy PASS) заполнены; sources.md заполнен; lesson.json learning_objectives/planned_results/prerequisite_knowledge/skills/correctional_development_focus/provenance обновлены из brief.md; timing-plan.md/.json спроектированы (lesson-timing-designer) и ритм активности назначен (script-activity-architect), TIMING_PLAN_READY=PASSED. Ключевое методическое решение: l-0007 — урок закрепления и усложнения темы l-0003 (переход от определения стороны относительно себя/симметричного «между» к направленному определению относительно ОДНОГО названного предмета + двусоставная инструкция + работа со схемой/маршрутом), зафиксировано с обоснованием в brief.md §1/§8 и methodology.md §0 (проверено mathematics-expert, content-qa.md PASS). Статус: METHODOLOGY_READY."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-14",
+      "author": "claude (быстрый пилотный режим, по решению координатора — оркестрация без отдельных subagent-проходов, аналогично russkiy-yazyk-g4-l-0001 v0.2)",
+      "summary": "Скелет сцен/текст сценария (03-script/script.data.json, 13 сцен) созданы через subagent-цепочку (lesson-script-architect → script-writer → presenter-speech-editor) ДО смены режима координатором; после смены режима — exercises.json (3 задания E001-E003, педагогическое содержание из methodology.md §1), exercise-plan.md, content.md, answers.md, worksheet-mapping.md написаны напрямую, без отдельных subagent-проходов. worksheet_link в сценарии приведён к валидному по schemas/exercise.schema.json exercise_id (MG1L0007-E00N вместо изначального matematika-g1-l-0007-E00N, который не проходил pattern-валидацию). Исправлено расхождение со scripts/check-lesson-structure.mjs: демо-сцены перед Заданием 2/3 (образец «сначала-теперь» и образец чтения схемы) переклассифицированы с lesson_stage=task_attempt на lesson_stage=explanation (это показ ведущего, не самостоятельная попытка ребёнка) — по одному task_attempt на задание сохранено. Технические проверки: node scripts/check-timing.mjs → RESULT=PASS (TOTAL 45:20, коридор 44:00-46:00, WORKSHEET (exercises estimate) PASS после калибровки estimated_time_seconds под script worksheet_seconds=360); node scripts/check-lesson-structure.mjs → RESULT=PASS (LESSON_STRUCTURE_PASS, EXERCISE_COUNT_LIMIT_PASS, VOCABULARY_BLOCK_PASS — блок vocabulary корректно отсутствует для математики); node scripts/check-duplicates.mjs (локально и --global, read-only) → 1 группа MECHANICAL_DUPLICATE (все 3 задания используют одинаковый exercise_type=circle-choose/cognitive_operation=application по замыслу — единый формат ответа для снижения нагрузки при варианте 7.2, OVZ Production Parameters п.6), объяснена через justified_repetition (E002/E003 → repeats E001), exit code 0. node scripts/export-docx.mjs → output/docx/matematika-g1-l-0007.docx создан успешно. lesson.json: timing/exercises/adaptation/script_worksheet_alignment синхронизированы с фактическим состоянием; технические гейты (TIMING_PLAN_READY, EXERCISE_PLAN_READY, FINAL_TIMING_PASS, LESSON_STRUCTURE_PASS, EXERCISE_COUNT_LIMIT_PASS, VOCABULARY_BLOCK_PASS, WORKSHEET_TIMING_PASS, EXERCISE_DIVERSITY_PASS, EXERCISE_NOVELTY_PASS) — PASSED на основании реально запущенных скриптов; формальные многоагентные review-гейты (GATE_1..GATE_12, ACTIVITY_BALANCE_PASS, OVZ_CONTENT_REVIEW_PASS, EXERCISE_CONTENT_PASS, ANSWER_KEY_PASS, SCRIPT_WORKSHEET_ALIGNMENT_PASS) оставлены NOT_STARTED честно — не проводились в этом производственном цикле, это зона будущих /qa-script и /qa-worksheet. Кросс-урочная регистрация в registries/exercises/exercises-index.json НЕ выполнена (по требованию задания — только чтение общих реестров, запись делает оркестратор одним проходом после всех 5 параллельных уроков секции matematika-g1-sec-001). Статус: WORKSHEET_DRAFT."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T04:02:48.730Z",
+  "updated_at": "2026-08-16T22:47:36.077Z"
+}

@@ -1,0 +1,7 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g3-l-0014",
+  "description": "Машиночитаемый timing-plan. Фактический хронометраж урока зафиксирован в 03-script/script.data.json (18 сцен, 2920 сек = 48:40). Блоки не дублируются здесь, чтобы не было двух расходящихся источников истины.",
+  "target_duration_seconds": 2700,
+  "draft_range_seconds": { "min": 2640, "max": 2760 },
+  "blocks": []
+}

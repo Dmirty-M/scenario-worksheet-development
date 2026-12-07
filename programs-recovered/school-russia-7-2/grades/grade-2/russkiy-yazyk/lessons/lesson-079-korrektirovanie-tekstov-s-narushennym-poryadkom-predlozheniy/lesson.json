@@ -1,0 +1,141 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0079",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-007",
+  "module": null,
+  "lesson_number": 79,
+  "title": "Корректирование текстов с нарушенным порядком предложений. Тренинг",
+  "slug": "korrektirovanie-tekstov-s-narushennym-poryadkom-predlozheniy",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": null,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "NOT_STARTED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "ktp-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести стратегию восстановления правильного порядка предложений в тексте: искать, какое событие было первым, что произошло дальше, чем закончилось (причина → действие → результат).",
+    "Научить опираться на слова-подсказки последовательности («сначала», «потом», «наконец»), когда они есть в тексте.",
+    "Потренироваться в определении правильного порядка на нескольких коротких текстах (3 предложения)."
+  ],
+  "planned_results": {
+    "personal": ["Не боится, что текст «перепутан» — воспринимает это как игру-загадку, а не как ошибку, которую надо было избежать."],
+    "metasubject": ["Удерживает все 3 предложения текста одновременно, прежде чем принять решение о порядке (не решает по первому попавшемуся предложению)."],
+    "subject": ["Восстанавливает верный порядок 3 предложений в коротком тексте (записывает номер 1/2/3 у каждого предложения).", "Использует слова «сначала»/«потом»/«наконец» как опору для порядка, если они есть в тексте."]
+  },
+  "prerequisite_knowledge": [
+    "Понятие «текст» и что текст состоит из предложений (KTП урок 4, 6 — раздел «Текст»).",
+    "Понятие «заголовок текста», отражающий тему/основную мысль (KTП уроки 8-10).",
+    "Уверенное чтение коротких предложений (3-6 слов) без больших затруднений."
+  ],
+  "new_concepts": ["Порядок предложений в тексте", "Слова-подсказки последовательности (сначала/потом/наконец)"],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "slovarnye-slova-russkiy-yazyk-grade-2",
+    "words": ["октябрь", "осина", "отец"],
+    "letter_focus": [
+      { "index": 0, "type": "vowel" },
+      { "index": 0, "type": "vowel" },
+      { "index": 0, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((79−1)×3) mod 94=46. letter_focus добавлен 2026-08-23 (запрос пользователя): все три слова — безударная «о» в первом слоге (индекс 0)."
+  },
+  "skills": ["restore-sentence-order-in-text"],
+  "correctional_development_focus": [
+    "Явная, называемая словами стратегия (не интуитивное «угадывание» порядка): 1) найди, что было ПЕРВЫМ по смыслу/времени; 2) найди, что случилось В КОНЦЕ; 3) оставшееся — середина.",
+    "Опора на слова-подсказки («сначала»/«потом»/«наконец»), когда они есть в тексте — снижает нагрузку на самостоятельный логический вывод.",
+    "Короткие тексты (ровно 3 предложения, простая бытовая/природная тематика, знакомая ребёнку) — не перегружать объёмом на первом уроке новой темы."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "ktp-russkiy-yazyk-1-4-klass"],
+    "status": "DRAFT",
+    "note": "Место/номер в рабочей программе — programmy-onlayn-shkola-russkiy-yazyk-1-4-klass (DRAFT, lesson_number=79 — внутренний порядок ВАРИАНТА 2 рабочей программы НЕ совпадает с фактическим календарным порядком КТП). Подтверждено по названию темы (дословное совпадение) с ktp-russkiy-yazyk-1-4-klass, урок №12 раздела «2 КЛАСС» (USER_APPROVED). РЕАЛЬНЫЙ номер урока в проекте — 10 (подтверждено пользователем в диалоге 2026-08-19, см. lesson.json.changelog v0.2 и ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §13 «Двойная нумерация»). lesson_id/номер папки (079) НЕ меняются — технический идентификатор стабилен."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.4",
+  "changelog": [
+    { "version": "0.4", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для 3 слов (октябрь/осина/отец), worksheet.html/PDF пересобраны." },
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-19", "author": "production-manager (по запросу пользователя — комплект 1 из 5, реальный урок 10)", "summary": "Заголовок дополнен по КТП («. Тренинг»), заполнены цели/результаты/словарные слова, exercises.total=3, provenance зафиксировал двойную нумерацию (реестр 79 / КТП 12 / реальный 10)." },
+    { "version": "0.3", "date": "2026-08-22", "author": "production-manager (прямой запрос пользователя — нумерация рабочих листов по русскому языку 2 класс)", "summary": "Печатный номер САМОГО ЛИСТА («Лист 9») теперь ОТДЕЛЁН от номера урока («Урок 10», без изменений) — новый флаг --sheet-number в generate-worksheet-html.mjs (по умолчанию не передаётся, поведение остальных уроков проекта не меняется). docx перегенерирован с --worksheet-number 9 (строка «Рабочий лист: 9» отделена от «Реальный урок в проекте: 10»). Содержание урока не менялось." }
+  ],
+  "created_at": "2026-08-19T09:17:10.382Z",
+  "updated_at": "2026-08-22T00:00:00.000Z"
+}

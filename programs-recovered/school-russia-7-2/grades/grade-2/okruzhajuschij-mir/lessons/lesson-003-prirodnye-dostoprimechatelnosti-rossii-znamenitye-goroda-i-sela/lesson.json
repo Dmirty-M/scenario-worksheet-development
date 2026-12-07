@@ -1,0 +1,152 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0003",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 3,
+  "title": "Природные достопримечательности России. Знаменитые города и села",
+  "slug": "prirodnye-dostoprimechatelnosti-rossii-znamenitye-goroda-i-sela",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1223,
+    "calculated_duration_seconds": 1223,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 — честный хронометраж 1223 сек (20:23) вместо фиктивных 2700 сек. FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS требуют повторного прохождения для новой версии сценария."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Познакомить с картой России (города, моря, горы, реки) и показать масштаб и разнообразие территории страны (учебник ч.2, с. 90–91).",
+    "Познакомить с примерами природных достопримечательностей России: Северный Ледовитый океан и белые медведи, Охотское море, Чёрное море, Уральские горы, река Волга, тайга Западной Сибири, вулканы Камчатки (учебник ч.2, с. 92–93).",
+    "Познакомить с достопримечательностями двух столиц — Москвы (Кремль, Красная площадь) и Санкт-Петербурга — и с примером знаменитого города России (Саратов, учебник ч.2, с. 96–105, 106–108, 128–129)."
+  ],
+  "planned_results": {
+    "personal": [
+      "интерес и уважение к природному и культурному богатству своей страны"
+    ],
+    "metasubject": [
+      "умение находить на карте/иллюстрации знакомые объекты по названию",
+      "умение соотносить фотографию достопримечательности с её названием"
+    ],
+    "subject": [
+      "знает 2–3 примера природных достопримечательностей России",
+      "узнаёт по изображению Московский Кремль/Красную площадь",
+      "знает, что в России есть много городов, у каждого — своя история (на примере Москвы, Санкт-Петербурга, Саратова)"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "из уроков 1–2: Россия — большая многонациональная страна с собственными символами",
+    "бытовое представление о том, что такое город и село (личный опыт, без формального сравнения — сравнение город/село в учебнике ч.1, с. 10–13, является частью содержания этого же урока)"
+  ],
+  "new_concepts": ["достопримечательность", "карта России", "город", "село"],
+  "vocabulary": ["достопримечательность", "карта России", "город", "село"],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [
+    "Профилактика смешения Москвы и Санкт-Петербурга через чётко разведённые, не пересекающиеся опознавательные признаки (Кремль/Красная площадь — только Москва; «город на Неве» — только Санкт-Петербург) — компенсация трудностей различения похожих по контексту объектов.",
+    "Дозировка объёма материала на один урок через приём «сначала образ, потом история» (Кремль вводится только как зрительный образ, история — на следующем уроке) — предотвращение перегрузки при первом знакомстве с объектом.",
+    "Снижение абстрактности обобщающего тезиса «у каждого города своя история» через опору на один конкретный, детально разбираемый пример (Саратов).",
+    "Явное, заранее спланированное ведение разговора о «сёлах» на уровне общего понятия — профилактика когнитивного диссонанса от несовпадения ожидания (слово в названии темы) и содержания урока (конкретных примеров нет в источниках)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "PASSED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.14",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-25", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.1", "date": "2026-08-25", "author": "production-manager", "summary": "Папка урока пересоздана 2026-08-25 под новым, одобренным пользователем названием темы («Природные достопримечательности России. Знаменитые города и села» вместо дословной формулировки КТП «Родной край, его природные достопримечательности. Город и село» — у онлайн-школы нет единого «родного края» класса, см. title_override в 01-sources/sources.md и curriculum.json.provenance). Старая папка-дубликат с темой «родной край» была пустым шаблоном без контента и удалена по решению пользователя в диалоге; на диске не осталось следов дубликата (проверено)." },
+    { "version": "0.2", "date": "2026-08-25", "author": "production-manager", "summary": "Статус PLANNED → SOURCES_READY. Источники определены и внесены в 01-sources/sources.md (основной source_id остаётся DRAFT; title изменен явным USER_APPROVED решением пользователя от 2026-08-25; вспомогательные учебники okruzhayuschiy-mir-2-klass-1-chast и -2-chast — VERIFIED). source-verifier подтвердил 2026-08-25 постраничную сверку (ч.1 с. 10–13 город/село, ч.2 с. 90–105 и с. 128–129 — Москва, Саратов) и достаточность источников для перехода; фактологический пробел «знаменитые сёла» зафиксирован как открытый NEEDS_SOURCE на этапе сценария, не блокирует SOURCES_READY." },
+    { "version": "0.3", "date": "2026-08-25", "author": "production-manager", "summary": "Статус SOURCES_READY → BRIEF_READY. 00-brief/brief.md (world-around-us-expert) проверен на полноту и согласованность с lesson.json/01-sources/sources.md — правок не потребовалось. Открытый пробел «знаменитые сёла» (нет конкретных примеров в проверенных источниках) честно задокументирован автором brief.md в §8 как NEEDS_SOURCE, не блокирующий этот переход по правилам SOURCES_READY/BRIEF_READY (config/statuses.json) — остаётся открытым вопросом для subject-expert/сценариста на следующих стадиях, содержание не выдумывалось. Поля learning_objectives, planned_results, prerequisite_knowledge, new_concepts, vocabulary перенесены из brief.md §2–5 в lesson.json (конкретные объекты — Москва/Кремль/Саратов и т.д. — оставлены иллюстративным материалом, не включены в vocabulary как отдельные слова, согласно формулировке brief.md §5). correctional_development_focus оставлен пустым (TODO для adaptation-7-2-methodologist)." },
+    { "version": "0.4", "date": "2026-08-25", "author": "adaptation-7-2-methodologist", "summary": "Заполнен раздел 3 «Коррекционно-развивающие приёмы (вариант 7.2)» в 02-methodology/methodology.md (провенанс: SOURCES_REQUIRED.md M2 — NEEDS_SOURCE; опора на docs/methodology/OVZ_CONTENT_STANDARD.md и прецедент matematika-g1-l-0003/matematika-g3-l-0007, применённый к рискам, уже зафиксированным в §2/§4 этого урока и в brief.md §8, включая специфичный риск ожидания несуществующих в источниках «знаменитых сёл»). correctional_development_focus (4 пункта) перенесён из итогового списка §3 methodology.md — темп/дозировка/опоры/повтор соответствуют разрешённым для мини-блока типам заданий (соединение линией, обведение по контуру), не завышают сложность уровня 2 класса." },
+    { "version": "0.5", "date": "2026-08-25", "author": "production-manager", "summary": "Статус BRIEF_READY → METHODOLOGY_READY. Проверены 02-methodology/methodology.md (§1–5 полностью заполнены; §1 честно фиксирует, что структура для под-темы «достопримечательности/города» обобщена по шаблону методички из-за обрыва доступного фрагмента, а не взята из топик-специфичного текста — сделано прозрачно, не выдаётся за точную методическую цитату; риск «знаменитых сёл» учтён и в §3, и в §4), 08-qa/methodology-qa.md (OVZ Production Parameters §1–8 заполнены содержательно, включая явный п.8 про фиксированную фразу-пояснение об отсутствии примеров сёл) и 03-script/timing-plan.md+.json (бюджет 44:50 = 2690 сек, в коридоре DRAFT 44:00–46:00; activity_type проставлен для каждого из 13 блоков; обоснование ритма отдельно разбирает 3 подряд идущих explanation-stage блока (block-02/03/04, суммарно 12:10) и показывает, что единственный activity_type=explanation блок не граничит с другим explanation-блоком — накопления монолога не происходит). GATE_3_METHODOLOGY=PASSED, GATE_4_SUBJECT_ACCURACY=PASSED (постраничная сверка source-verifier зафиксирована в v0.2/v0.3, world-around-us-expert), TIMING_PLAN_READY=PASSED (по docs/qa/QA_GATES.md этот под-гейт самоудостоверяется его же авторами lesson-timing-designer+script-activity-architect). Мелкий процессный пробел: чекбоксы «Согласование» для primary-school-methodologist и subject-expert в methodology.md не отмечены, хотя содержание §1–2 фактически написано и сверено с VERIFIED-учебником — не блокирует переход, рекомендуется донастроить чек-лист на будущее. GATE_5_ADAPTATION и OVZ_CONTENT_REVIEW_PASS сознательно ОСТАВЛЕНЫ NOT_STARTED: 08-qa/methodology-qa.md сам явно пишет «Вердикт: не проставляется на этом шаге... GATE_5_ADAPTATION/OVZ_CONTENT_REVIEW_PASS по факту готового сценария и рабочего листа», а docs/qa/QA_GATES.md → «Консолидация повторных ролей» прямо утверждает, что GATE_5_ADAPTATION не может закрыться раньше стадии, когда существуют И сценарий, И рабочий лист (независимый проверяющий correctional-pedagogy-reviewer, не ovz-lesson-adapter/adaptation-7-2-methodologist — авторы, а не checker). По той же логике ACTIVITY_BALANCE_PASS оставлен NOT_STARTED: его reviewer по таблице под-гейтов — cognitive-load-reviewer (не script-activity-architect, спроектировавший ритм), а 08-qa/timing-qa.md прямо помечает чекбокс невыполненным и «Вердикт: TODO» — независимое постфактум-подтверждение ещё не получено." },
+    { "version": "0.6", "date": "2026-08-25", "author": "production-manager", "summary": "Статус METHODOLOGY_READY → SCRIPT_DRAFT. Автор (script-writer) сообщил о завершении черновика 03-script (сценарий мини-блока «Россия — Родина», урок 3 из 5). Независимый аудит script-timing-auditor подтвердил FINAL_TIMING_PASS в 08-qa/timing-qa.md (итоговый прогон REVISION 4, вердикт PASS с незначительными оговорками), технические проверки scripts/check-timing.mjs и scripts/check-lesson-structure.mjs — PASS. FINAL_TIMING_PASS=PASSED, LESSON_STRUCTURE_PASS=PASSED на основании этих отчетов. GATE_6_SCRIPT сознательно ОСТАВЛЕН NOT_STARTED — по прямому указанию пользователя дальнейшие ревью-проверки сценария (child-language-editor, engagement-designer, storyboard и т.д., то есть полное содержательное ревью, покрывающее GATE_6_SCRIPT) на этом этапе пропущены, чтобы сразу перейти к производству рабочих листов по всем 5 урокам мини-блока. Это осознанный, явно запрошенный пользователем пропуск шага пайплайна, а не забытая проверка — GATE_6_SCRIPT остается открытым и должен быть закрыт до FINAL_QA/APPROVED." },
+    { "version": "0.7", "date": "2026-08-25", "author": "production-manager", "summary": "Технический production-проход по прямому срочному запросу пользователя (DOCX + рабочий лист PDF для уроков 1–5 мини-блока «Россия — Родина»): 04-worksheet/worksheet.html пересобран из актуального content.json (scripts/generate-worksheet-html.mjs), 03-script/script.md и teleprompter.md пересобраны из script.data.json (scripts/generate-script-md.mjs), отрендерен output/pdf/.../worksheet.pdf (scripts/export-pdf.mjs) и output/docx/.../okruzhajuschij-mir-g2-l-0003.docx (scripts/export-docx.mjs). Технический QA рендера scripts/qa-pdf.mjs — PASS, 0 находок. Это МЕХАНИЧЕСКАЯ сборка уже существующих утверждённых данных в производственные форматы, не новый контент. GATE_11_HTML_PDF сознательно ОСТАВЛЕН NOT_STARTED — технический скрипт не заменяет независимое ревью pdf-render-reviewer. GATE_6_SCRIPT/GATE_7_WORKSHEET/GATE_8_ANSWERS/GATE_9_ALIGNMENT/GATE_10_LANGUAGE/GATE_12_FINAL по-прежнему NOT_STARTED — содержательное ревью не запускалось, статус лесson остаётся SCRIPT_DRAFT. answers.html/PDF НЕ создавались — в проекте нет такого артефакта ни для одного урока (ответы поставляются как 05-answers/answers.md), пользовательский запрос буквально просил DOCX + рабочий лист PDF." },
+    { "version": "0.8", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Убран приём «готовая пара-образец» из ОБОИХ match-заданий урока по прямому запросу пользователя («в заданиях на соединение элементов убери «уже соединены», ребёнок должен соединять всё сам»). Задание 1 (OMG2L0003-E001): «Северный Ледовитый океан — белые медведи» возвращены в общий перемешанный список — 3 пары, полный derangement. Задание 3 (OMG2L0003-E003): «Москва — Кремль и Красная площадь» аналогично возвращены в общий список — 3 пары, полный derangement. Инструкции обоих заданий переформулированы без слов «уже соединены». СИНХРОНИЗАЦИЯ СО СЦЕНАРИЕМ: presenter_text и review-вопросы (scene-06, scene-11) уже не содержали ссылок на «готовый пример» — правок не потребовалось; только presenter_action переформулирован с показа конкретной решённой пары на нейтральное «показывает жестом, как рисовать линию, без готового ответа». Пересобраны script.md/teleprompter.md, worksheet.html, PDF, docx, komplekt. Обновлены exercises.json/content.md/answers.md." },
+    { "version": "0.9", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 2 класса окружающий мир, урок 3 из 5)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА под docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4, тот же формат, что уже применён к уроку 2). Старая версия сценария (13 сцен, 3 отдельных explanation-блока, без выделенных устных заданий) заменена на: приветствие → единое подробное объяснение (природные достопримечательности, город/село, три города) → устная задача 1 (город/село — где больше домов и заводов) → проверка → физкультминутка → устная задача 2 (какой город столица) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → итог → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен, сумма проверена). Факты не менялись — те же, уже VERIFIED (см. v0.2). Рабочий лист: задание 2 заменено с draw («обведи по контуру Кремль» — несуществующее изображение moskovskiy-kreml, тип draw исключён из допустимых для этой партии) на circle-choose («как называется старинная крепость в центре Москвы?»). Задания 1 и 3 (match) не менялись — уже соответствовали правилу «только соединение/обведение». exercises.json/content.md/answers.md синхронизированы. FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS сброшены в NOT_STARTED (старые PASSED относились к прежней версии сценария, чекеры check-timing.mjs/check-lesson-structure.mjs не совместимы с новой моделью — см. стандарт §6). Пересобраны worksheet.html, PDF (проверено визуально), script.md/teleprompter.md, docx, komplekt. Статус остаётся SCRIPT_DRAFT." },
+    { "version": "0.10", "date": "2026-08-29", "author": "оркестратор (по прямому запросу пользователя — анализ и исправление уроков окружающего мира на основе новых источников 111/)", "summary": "Сравнение города и села в объяснении (scene-02) детализировано по 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_2_класс.md (Урок 3 «Город и село»): кирпичные дома/асфальт/заводы/трамваи/музеи-театры для города; деревянные дома/просёлочные дороги/огороды/лес с грибами-ягодами/чистый воздух для села. Источник методички — DRAFT в реестре; детали общеизвестны и безопасны, не полагаются исключительно на DRAFT-документ (см. sources.md). Задания/структура/тайминг не менялись. Пересобраны script.md/teleprompter.md, docx, komplekt — worksheet.html/PDF не менялись." },
+    { "version": "0.11", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 — прямое требование пользователя, включая «20 минут реального хронометража»)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА script.data.json: честный хронометраж 1223 сек (20:23) вместо фиктивных 2700 сек. Факты не менялись. Единый 660-секундный монолог разбит на отдельные короткие циклы наблюдение/вопрос по каждой природной достопримечательности и городу. Физкультминутка перенесена с позиции «между устными задачами» на «между письменными заданиями 1 и 2» — структурное соответствие CLAUDE.md. Убраны запрещённые фразы. Рабочий лист не изменён. TIMING_PLAN_READY/FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS сброшены в NOT_STARTED. Пересобраны script.md/teleprompter.md, docx, komplekt." },
+    { "version": "0.12", "date": "2026-09-06", "author": "оркестратор (по прямому запросу пользователя — индивидуальная правка ТОЛЬКО рабочего листа)", "summary": "Задание 3 (OMG2L0003-E003): исправлена фактическая ошибка — «Саратов» заменён на «Казань» (правый столбец left[]) ТОЛЬКО в 04-worksheet/content.json/exercises.json/answers.md; script.data.json/script.md/teleprompter.md/learning_objectives сознательно НЕ тронуты по прямому указанию пользователя («только в рабочем листе»), так что видеоурок по-прежнему называет Саратов — это осознанное расхождение видео↔лист, а не забытая синхронизация. Правый столбец задания 3 (три текстовые подписи «город на Неве»/«старинный город на Волге»/«Кремль и Красная площадь») заменён на фотографии (piter/kazan/moskva-kreml, assets/illustrations/propis/, registries/assets/assets-index.json), приведены к одинаковому пиксельному размеру (800x600, cover-crop) при подготовке, чтобы в рендере совпадал печатный размер. templates/html/worksheet-template.html дополнен новыми ключами PICTURE_IMAGE_AVAILABLE (аддитивно, без изменения поведения остальных уроков). Пересобраны worksheet.html и PDF, визуально проверены (Read PDF) — обе картинки-подписи на месте, размер одинаковый, обрезки нет. GATE_7_WORKSHEET/GATE_8_ANSWERS не запускались (точечная правка, не полное ревью)." },
+    { "version": "0.13", "date": "2026-09-06", "author": "оркестратор (по прямому запросу пользователя)", "summary": "МЕХАНИЧЕСКАЯ пересборка output/docx/.../okruzhajuschij-mir-g2-l-0003.docx (scripts/export-docx.mjs --real-lesson-number 3) и папки-поставки output/komplekty/.../«...(урок 3)» (scripts/export-komplekt.mjs), чтобы отразить правку рабочего листа из v0.12. Содержание script.data.json НЕ менялось (по прямому запросу пользователя «не меняй содержание docx») — раздел заданий docx собирается из уже обновлённого exercises.json (Казань вместо Саратова), раздел сценария — из неизменного script.data.json. worksheet.pdf в komplekt — уже пересобранный (v0.12)." },
+    { "version": "0.14", "date": "2026-09-06", "author": "оркестратор (по прямому запросу пользователя — «сделай их крупнее», «они должны быть видимы на листе»)", "summary": "Задание 3 (OMG2L0003-E003): фотографии перенесены в ЛЕВЫЙ столбец (был правый) и увеличены с 11мм до 65мм высотой — левый столбец в вёрстке шире (.match-grid.has-icons, 3fr/1fr), поэтому крупные фото теперь получают основную ширину листа, а не сжимаются в узкую колонку. Derangement пересобран для новой раскладки (piter/kazan/moskva-kreml слева, Москва/Санкт-Петербург/Казань справа — ни одна строка не совпадает верно). Т.к. фото такого размера (3 шт. × 65мм) не помещались на одну страницу с заданиями 1–2 без обрезки (обнаружено визуальной проверкой PDF — Read PDF показал явный клиппинг третьей строки), рабочий лист РАЗБИТ на 2 физические страницы по правилу §1.12 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md «не влезает — дробим, не уменьшаем»: worksheet.html (задания 1–2) + worksheet-p2.html (задание 3 отдельной страницей, --index-offset 2, номер листа «3.2»). templates/html/worksheet-template.html: patternMatch теперь поддерживает per-ячейку icon_height_mm (уже существовал) без изменений логики. Пересобраны оба PDF (визуально проверены — фото целиком видны, обрезки нет), docx НЕ трогался (контент не менялся), komplekt пересобран: старый однофайловый «Рабочий лист (урок 3).pdf» удалён, заменён на «..., часть 1.pdf» + «..., часть 2.pdf»." }
+  ],
+  "created_at": "2026-08-25T08:40:02.379Z",
+  "updated_at": "2026-09-06T00:00:00.000Z"
+}

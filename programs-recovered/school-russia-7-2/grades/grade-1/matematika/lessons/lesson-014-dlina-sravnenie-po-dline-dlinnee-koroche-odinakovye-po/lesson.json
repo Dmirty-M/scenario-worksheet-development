@@ -1,0 +1,125 @@
+{
+  "lesson_id": "matematika-g1-l-0014",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 14,
+  "title": "Длина. Сравнение по длине: длиннее, короче, одинаковые по длине",
+  "slug": "dlina-sravnenie-po-dline-dlinnee-koroche-odinakovye-po",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2660,
+    "calculated_duration_seconds": 2660,
+    "teacher_speech_seconds": 1770,
+    "student_activity_seconds": 275,
+    "worksheet_seconds": 350,
+    "pause_seconds": 155,
+    "transition_seconds": 195,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить сравнивать длину предметов способом наложения — с обязательным выравниванием одного конца перед сравнением второго.",
+    "Научить сравнивать длину «на глаз», когда разница очевидна без наложения.",
+    "Ввести словарь сравнения: длиннее, короче, одинаковые по длине."
+  ],
+  "planned_results": {
+    "personal": ["Готовность сравнивать предметы вокруг себя по длине, не боясь ошибиться."],
+    "metasubject": ["Умение выбирать способ сравнения (наложение или «на глаз») в зависимости от ситуации."],
+    "subject": ["Ребёнок сравнивает два и более предмета по длине, использует слова длиннее/короче/одинаковые по длине корректно."]
+  },
+  "prerequisite_knowledge": ["Числа и цифры 1-4, счёт предметов (уроки 8-13/20-21)."],
+  "new_concepts": ["Длина как сравниваемая величина.", "Способ сравнения наложением (совмещение одного конца)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Сравнение длины наложением.", "Сравнение длины «на глаз».", "Использование слов длиннее/короче/одинаковые по длине."],
+  "correctional_development_focus": [
+    "Все отрезки для сравнения печатаются с ВЫРОВНЕННЫМ началом — снимает с ребёнка задачу самому решать, откуда начинать сравнение, фокус остаётся только на длине.",
+    "Три формата задания на одну тему (выбор большего / поиск равных среди трёх / запись слова) — постепенное усложнение через смену формата, не однотипный повтор.",
+    "Отдельная строка обводки косых линий (наклон вправо) для тренировки моторики письма — запрос пользователя 2026-09-07."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 350,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — все отрезки печатаются с выровненным началом, три РАЗНЫХ формата задания на одну тему, конкретные наглядные примеры вместо абстрактных величин.",
+    "supports": ["выровненное начало отрезков во всех заданиях", "устный образец наложением перед заданиями", "постепенное усложнение формата ответа: обвести → найти пару → написать слово"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема/номер по рабочей программе (позиция 14 по списку) — sources/curriculum/Программы онлайн школа математика 1-4 класс.docx. Реальный номер урока в проекте — 22 (первое из двух прохождений темы; второе — реальный 23, matematika-g1-l-9023, НЕ реестровый — тот же паттерн, что уже применён к теме 11/12/13). Используется --real-lesson-number 22 --ktp-number 14 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (быстрый пилотный режим, по образцу matematika-g1-l-0013/9021, реальные источники: 111/Учебники/Математика_1_класс_1_часть.md + 111/Поурочные разработки/…математика_1_класс.md «Урок 14. Длиннее, короче»)", "summary": "Полное производство: 02-methodology/methodology.md, 03-script/timing-plan.json (11 блоков, 2660 сек = 44:20), 03-script/script.data.json (11 сцен: сравнение лент наложением, поиск равных полосок среди трёх, дополнение предложения словом + строка обводки косых линий вправо), 04-worksheet/exercises.json+content.json (3 задания на клетчатом фоне через новый generic kind:'polygon'-совместимый example-figures/kind:'segment', все отрезки с выровненным началом), 05-answers/answers.md. lesson.json заполнен (learning_objectives/timing/exercises/adaptation/provenance с двойной нумерацией список14/реальный22). НАХОДКА+ПРАВКА общего шаблона: добавлена поддержка tc.sentence в patternExampleFigures (templates/html/worksheet-template.html) — инлайн-предложение с пропуском ПОД фигурами-образцом (нужно для задания 3 «Дополни предложение словом»), переиспользуемо для будущих уроков. Технические проверки (реальные прогоны): check-timing.mjs → PASS (44:20, дельта -00:40); check-lesson-structure.mjs → PASS; check-duplicates.mjs --global → 1 кластер MECHANICAL+SEMANTIC_DUPLICATE, полностью объяснён justified_repetition (три разных операции: выбор большего / поиск равных / запись слова). worksheet.html сгенерирован с --display-lesson-number 22 (лист печатается как «Лист 22», хотя lesson_number реестра = 14 — двойная нумерация, см. dual-numbering rule), PDF и docx (--real-lesson-number 22 --ktp-number 14) визуально проверены — 1 страница A4, все 4 задания корректны, без обрезки. На основании технических прогонов честно проставлены PASSED: FINAL_TIMING_PASS, LESSON_STRUCTURE_PASS, EXERCISE_COUNT_LIMIT_PASS, VOCABULARY_BLOCK_PASS, WORKSHEET_TIMING_PASS, EXERCISE_DIVERSITY_PASS, EXERCISE_NOVELTY_PASS, SCRIPT_WORKSHEET_ALIGNMENT_PASS (прямая сверка worksheet_link↔exercise_id). Честно оставлены NOT_STARTED: формальные multi-agent QA-гейты (GATE 1/3-12, OVZ_CONTENT_REVIEW_PASS, EXERCISE_CONTENT_PASS, ANSWER_KEY_PASS, ACTIVITY_BALANCE_PASS). status: PLANNED → WORKSHEET_DRAFT." }
+  ],
+  "created_at": "2026-08-19T09:16:50.933Z",
+  "updated_at": "2026-09-07T00:00:00.000Z"
+}

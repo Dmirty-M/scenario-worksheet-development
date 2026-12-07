@@ -1,0 +1,127 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9002",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 2,
+  "title": "Наша страна – Россия, Российская Федерация. Что такое Родина?",
+  "slug": "ktp1-2-nasha-strana-rossiya-rossiyskaya-federatsiya-chto-takoe-rodina",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1138,
+    "calculated_duration_seconds": 1138,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 — честный хронометраж 1138 сек (18:58) вместо фиктивных 2700 сек (45:00)."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить понятие «россияне» как название жителей России (второе прохождение темы урока okruzhajuschij-mir-g1-l-0002).",
+    "Углубить понимание понятия «Родина» через образ «семья → дом → город → Россия»."
+  ],
+  "planned_results": {
+    "personal": ["чувство принадлежности к своей стране, семье и городу"],
+    "metasubject": ["умение соотносить слово с его значением (Россияне/Семья/Город)"],
+    "subject": ["знает слово «россияне»", "знает, что Россия — самая большая страна в мире", "понимает, что Родина начинается с семьи"]
+  },
+  "prerequisite_knowledge": ["понятия «Россия»/«Родина»/«столица Москва» из okruzhajuschij-mir-g1-l-0002 (реальный урок 1)"],
+  "new_concepts": ["россияне"],
+  "vocabulary": ["Россия", "Родина", "россияне", "семья"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades)." },
+  "skills": [],
+  "correctional_development_focus": [
+    "Повторное прохождение той же темы другими примерами — закрепление через новизну материала, а не механическое повторение.",
+    "Задания рабочего листа только в форматах обведения/соединения — без самостоятельного письма (вариант 7.2, 1 класс)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "КТП1 (второе прохождение — первое: okruzhajuschij-mir-g1-l-0002, реальный урок 1), тема сама по себе в реестре curriculum.json как отдельная позиция не заведена (аналогично прецеденту КТП9/9-2 в russkiy-yazyk). Источник — curriculum.json okruzhajuschij-mir-g1-l-0002, source_ids programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-24", "author": "production-manager (scaffoldLesson, по аналогии с russkiy-yazyk-g1-l-9016/9017)", "summary": "Папка урока создана вручную — КТП1, второе прохождение (первое: okruzhajuschij-mir-g1-l-0002, реальный урок 1). Реальный номер в проекте — 2." },
+    { "version": "0.2", "date": "2026-08-24", "author": "production-manager (комплект 2 из 5, реальный урок 2)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+answers.md — 3 НОВЫХ задания (кто такие россияне, Да/Нет-закрепление, узнавание образа семьи), все БЕЗ самостоятельного письма, единственный лист урока. script.md/teleprompter.md/worksheet.html/PDF/docx/komplekt сгенерированы." },
+    { "version": "0.3", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 1 класса окружающий мир, урок 2 из 5)", "summary": "ЗАМЕНЕНА старая версия (2026-08-24, старая модель task_attempt/task_review без выделенных устных заданий) на docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4): приветствие → единое подробное объяснение (россияне/размер России/Родина=семья→дом→город→страна) → устная задача 1 (большая/маленькая страна) → проверка → физкультминутка → устная задача 2 (да/нет: Родина=чужие люди?) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → итог → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен, сумма проверена). Рабочий лист: задание 2 заменено с true-false на match («только соединение/обведение» — прямой запрос пользователя для этой партии из 5 уроков: Россияне/Семья/Город ↔ значения), задания 1 и 3 (circle-choose) оставлены — уже соответствовали правилу. lesson.json заполнены learning_objectives/planned_results/prerequisite_knowledge/new_concepts/vocabulary/correctional_development_focus (ранее пустые). sources.md обновлён. Пересобраны worksheet.html (--display-lesson-number 2), PDF, script.md/teleprompter.md, docx (--real-lesson-number 2), komplekt (--real-lesson-number 2). Статус PLANNED → SCRIPT_DRAFT. QA-гейты не проходились — независимая проверка не проводилась." },
+    { "version": "0.4", "date": "2026-08-29", "author": "оркестратор (по прямому запросу пользователя — анализ и исправление уроков окружающего мира на основе новых источников 111/)", "summary": "Объяснение (scene-02) дополнено географическими фактами из 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md (Урок 2 «Что такое Родина?»), намеренно НЕ повторяющими урок 1 (там — размер страны и Кремль): Спасская башня Москвы, Медный всадник Санкт-Петербурга, река Волга, озеро Байкал, белый медведь Арктики. Задания/структура/тайминг не менялись (2700 сек, 15 сцен). 01-sources/sources.md дополнен (добавлена методичка VERIFIED, статус программы КТП скорректирован на DRAFT — соответствует реальному статусу в sources-index.json). Пересобраны script.md/teleprompter.md, docx, komplekt — worksheet.html/PDF не менялись." },
+    { "version": "0.5", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 — прямое требование пользователя, включая «20 минут реального хронометража»)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА script.data.json: честный хронометраж 1138 сек (18:58) вместо фиктивных 2700 сек. Каждый из 5 фактов (россияне/Спасская башня/Медный всадник/Волга/Байкал/белый медведь) подан отдельным коротким циклом наблюдение→вопрос вместо одного длинного монолога. Формулировка семьи сделана инклюзивной («близкие люди, которые заботятся друг о друге»). Убраны запрещённые фразы. Физкультминутка перенесена между письменными заданиями 1 и 2. Добавлены личные безопасные вопросы и устная проверка памяти перед письменными заданиями. Рабочий лист (circle-choose/match/circle-choose) не изменён. Пересобраны script.md/teleprompter.md, docx, komplekt." }
+  ],
+  "created_at": "2026-08-24T00:00:00.000Z",
+  "updated_at": "2026-08-30T00:00:00.000Z"
+}

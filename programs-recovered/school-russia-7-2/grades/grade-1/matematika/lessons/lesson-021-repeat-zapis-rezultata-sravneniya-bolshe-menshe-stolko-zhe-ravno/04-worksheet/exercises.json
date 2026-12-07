@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-9037",
+  "description": "Задания урока (task_attempt/task_review) — лист 37.1. Строка обводки знаков (L9037-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L9037-E001",
+      "lesson_id": "matematika-g1-l-9037",
+      "objective_id": "obj-1-znak-mezhdu-gruppami",
+      "skill_id": "compare-two-sets-with-sign",
+      "pedagogical_role": "practice",
+      "exercise_type": "compare-sign",
+      "difficulty": "intro",
+      "cognitive_operation": "сравнение двух множеств и запись результата знаком без промежуточной записи чисел",
+      "instruction": "Поставь в клетку знак между двумя группами предметов.",
+      "task_content": { "items": ["🐰 🐰 🐰 🐰 ⬜ 🥕 🥕", "🦋 🦋 🦋 ⬜ 🌸 🌸 🌸", "🐌 ⬜ 🍄 🍄 🍄", "🚗 🚗 🚗 🚗 🚗 ⬜ 🚲 🚲 🚲 🚲"] },
+      "answer_model": { "зайцы 4 : морковки 2": ">", "бабочки 3 : цветы 3": "=", "улитка 1 : грибы 3": "<", "машины 5 : велосипеды 4": ">" },
+      "expected_error": "Ставит знаки чередованием, не пересчитав группы; во второй строке не ставит «равно», потому что предметы разные.",
+      "hint": "Сосчитай левую группу, сосчитай правую, поверни клювик к бóльшей. Поровну — это про количество, а не про вид предметов.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L9037-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Постановка знака сразу между двумя множествами («Каких мячей больше? — Составьте соответствующую запись») — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 21. Порядок знаков (>, =, <, >) намеренно нерегулярный."
+    },
+    {
+      "exercise_id": "L9037-E002",
+      "lesson_id": "matematika-g1-l-9037",
+      "objective_id": "obj-2-poisk-nevernoy-zapisi",
+      "skill_id": "verify-comparison-record",
+      "pedagogical_role": "check",
+      "exercise_type": "cross-out-odd",
+      "difficulty": "core",
+      "cognitive_operation": "проверка готовой символической записи и поиск ошибки",
+      "instruction": "Зачеркни неверную запись.",
+      "task_content": { "items": ["4 > 2", "3 < 1", "5 = 5", "2 < 4"], "no_check_mark": true },
+      "answer_model": { "зачеркнуть": "3 < 1" },
+      "expected_error": "Зачёркивает первую попавшуюся карточку; принимает верную запись «5 = 5» за ошибку, потому что знак равно встречается реже.",
+      "hint": "Проверяй каждую запись в три шага: куда открыт клювик — правда ли это число больше — верно или нет.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L9037-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9037-E001",
+        "reason": "Тот же материал (знак между двумя величинами), но противоположная роль ребёнка: в задании 1 он САМ ставит знак, здесь проверяет уже поставленный кем-то. Форма ответа другая — зачёркивание, а не письмо.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Работа с готовой записью («Прочитайте запись», «Измените запись так, чтобы стоял знак больше») — та же поурочная разработка, урок 21. Ошибка ровно одна: 4 > 2 верно, 3 < 1 НЕВЕРНО (3 больше 1), 5 = 5 верно, 2 < 4 верно. Неверная карточка стоит второй из четырёх."
+    },
+    {
+      "exercise_id": "L9037-E003",
+      "lesson_id": "matematika-g1-l-9037",
+      "objective_id": "obj-3-znak-v-slovo",
+      "skill_id": "translate-sign-to-word",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "match",
+      "difficulty": "challenge",
+      "cognitive_operation": "перевод символической записи обратно в словесную формулировку",
+      "instruction": "Соедини линией запись и подходящее слово.",
+      "task_content": { "left": ["2 < 5", "4 = 4", "5 > 1"], "right": ["поровну", "больше", "меньше"] },
+      "answer_model": { "2 < 5": "меньше", "4 = 4": "поровну", "5 > 1": "больше" },
+      "expected_error": "Соединяет по порядку сверху вниз, не глядя на знак; ориентируется на числа, а не на значок.",
+      "hint": "Смотри не на числа, а на знак: клювик вправо — «меньше», влево — «больше», две палочки — «поровну».",
+      "estimated_time_seconds": 150,
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L9037-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9037-E002",
+        "reason": "Та же готовая запись как материал, но операция обратная переводу «слово → знак» урока 36: здесь знак переводится в слово. Форма ответа — линия соединения, ни письма, ни зачёркивания.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Слова на листе напечатаны для взрослого — ребёнок 1 класса на этой позиции ещё не читает, их зачитывает ведущая (тот же приём, что в russkiy-yazyk-g1-l-9013). Порядок слов справа НЕ совпадает с порядком записей слева. Число 5 встречается в двух записях с разными словами — намеренная ловушка против решения по числам."
+    }
+  ]
+}

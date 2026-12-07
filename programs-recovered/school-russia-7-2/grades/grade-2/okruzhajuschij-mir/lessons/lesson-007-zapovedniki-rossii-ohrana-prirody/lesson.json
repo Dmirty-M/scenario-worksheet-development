@@ -1,0 +1,136 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0007",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 7,
+  "title": "Заповедники России. Охрана природы",
+  "slug": "zapovedniki-rossii-ohrana-prirody",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2025,
+    "student_activity_seconds": 395,
+    "worksheet_seconds": 175,
+    "pause_seconds": 40,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT",
+    "note": "46:50 (2810 сек), 19 сцен — тот же скелет длительностей, что у реального урока 6 этого класса. 45 минут — минимум, не потолок. Проверено scripts/check-timing.mjs → PASS (DELTA +00:00) и scripts/check-lesson-structure.mjs → PASS."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Назвать три причины, по которым природа страдает: лесов становится меньше, воздух и вода загрязняются, редкие растения и животные страдают от людей и браконьеров.",
+    "Показать, что на каждую беду у людей есть ответ: очистка на заводах, посадка новых лесов саженцами, запреты на сбор редких растений и охоту на редких животных.",
+    "Ввести понятие памятника природы родного края (вековое дерево, водопад, пещера, высокая гора) и отличить его от рукотворного памятника.",
+    "Перевести тему в посильное действие самого ребёнка: не наносить маленьких ран — не ломать, не рвать, не сорить, не шуметь, беречь бумагу."
+  ],
+  "planned_results": {
+    "personal": ["Готовность не наносить природе «маленьких ран» и называть конкретные свои действия, а не общее «надо беречь природу»."],
+    "metasubject": [
+      "Восстанавливает причинно-следственный порядок «было — рана — ответ людей — результат».",
+      "Различает беду природы и ответ человека по признаку «ранит или лечит».",
+      "Переносит правило урока на ситуацию, которая в уроке не разбиралась (новый завод у реки)."
+    ],
+    "subject": [
+      "Называет причины, по которым на Земле становится меньше лесов, и что делают на месте вырубки.",
+      "Объясняет, кто такой браконьер, через признак «нарушает запрет».",
+      "Приводит примеры памятников природы и объясняет, чем они отличаются от памятника на площади."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Из реального урока 5: что такое заповедник и национальный парк, Красная книга.",
+    "Из реального урока 6: заповедник даёт зверю дом, еду и покой; в охраняемых местах действуют правила.",
+    "Из реального урока 4: памятник в значении рукотворного сооружения на городской площади — опора для различения с памятником природы."
+  ],
+  "new_concepts": ["маленькая рана природы", "вырубка леса", "загрязнение", "браконьер", "саженец", "памятник природы", "вековое дерево"],
+  "vocabulary": ["рана природы", "вырубка", "загрязнение", "очистка", "браконьер", "саженец", "памятник природы", "вековое дерево"],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 175,
+    "diversity_status": "DRAFT",
+    "novelty_status": "DRAFT",
+    "answers_status": "DRAFT",
+    "note": "Три разные механики (нумерация по порядку, «да/нет», зачёркивание) и три уровня v5: узнать → объяснить признак → применить. Ни одна механика не повторяет лист 6 (соединение, обведение, группировка). Письменная нагрузка — только цифры и отметки."
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-27", "author": "claude-code", "summary": "Произведён сценарий (19 сцен, 46:50) по стандарту окружающего мира v5 — третий заход темы охраны природы на уровне применения: причины беды природы, ответ человека, памятники природы родного края, посильные действия ребёнка. Рабочий лист (3 задания, 3 уровня, механики нумерация/да-нет/зачёркивание — ни одна не повторяет лист 6), ответы, источники. Сгенерированы script.md/teleprompter, worksheet.html, PDF, docx и папка-поставка. check-lesson-structure и check-timing — PASS." }
+  ],
+  "created_at": "2026-08-19T09:17:16.749Z",
+  "updated_at": "2026-08-19T09:17:16.749Z"
+}

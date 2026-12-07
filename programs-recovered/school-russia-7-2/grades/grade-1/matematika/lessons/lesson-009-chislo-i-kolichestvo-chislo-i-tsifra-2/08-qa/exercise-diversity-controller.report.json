@@ -1,0 +1,30 @@
+{
+  "gate": "EXERCISE_DIVERSITY_PASS",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "exercise-diversity-controller",
+  "author_agent": "exercise-content-designer",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "Детерминированный precheck (scripts/check-duplicates.mjs, lesson-only срез извлечен из существующего qa/reports/duplicates-matematika-g1-l-0009.json, --global, 2026-08-14): ни одна пара заданий ВНУТРИ matematika-g1-l-0009 не совпадает по text_signature, structure_signature или semantic_signature. Обе найденные MECHANICAL_DUPLICATE-группы содержат только по одному заданию из этого урока (M1L9-E001, M1L9-E002 соответственно), остальные участники — из чужих уроков (matematika-g1-l-0003/0007/0008/0010), это зона exercise-novelty-auditor, уже разобрана как false positive в 08-qa/exercise-novelty-qa.md.",
+      "severity": "note",
+      "location": "qa/reports/duplicates-matematika-g1-l-0009.json; 04-worksheet/exercises.json"
+    },
+    {
+      "summary": "Инструмент выполнения shell-команд недоступен агенту в этой сессии — node scripts/check-duplicates.mjs и node scripts/check-lesson-structure.mjs не были запущены заново напрямую. Вместо этого использован существующий precheck-отчет (актуальность подтверждена: правки exercises.json после его генерации не затрагивают полей сигнатур) и ручная реконструкция обеих проверок по первичным файлам (exercises.json, config/lesson-structure.json, script.data.json).",
+      "severity": "minor",
+      "location": "n/a — методологическая оговорка"
+    },
+    {
+      "summary": "Содержательный анализ: три задания различаются попарно по механике (пересчет+обвести группу из 2 / пересчет+обвести готовую цифру по пунктиру / дорисовать недостающий предмет+найти непарный), когнитивной операции (recognition / application / synthesis), форме ответа (circle-choose / trace-rows / draw) и педагогической функции (introduce / practice / check). Прогрессия сложности 1→2→3 соответствует methodology.md §5. ACCIDENTAL_DUPLICATION не обнаружена.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json M1L9-E001, M1L9-E002, M1L9-E003"
+    },
+    {
+      "summary": "M1L9-E003 содержит явное поле justified_repetition, ссылающееся на M1L9-E001 (частичное пересечение механики «дострой/найди по количеству», но иная когнитивная операция — synthesis vs recognition, намеренное финальное задание прогрессии). Обоснование содержит reason и approved_by — повтор зафиксирован явно, не пропущен молча, соответствует принципу REPETITION IS NOT AUTOMATICALLY AN ERROR (docs/methodology/OVZ_CONTENT_STANDARD.md).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json M1L9-E003.justified_repetition"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

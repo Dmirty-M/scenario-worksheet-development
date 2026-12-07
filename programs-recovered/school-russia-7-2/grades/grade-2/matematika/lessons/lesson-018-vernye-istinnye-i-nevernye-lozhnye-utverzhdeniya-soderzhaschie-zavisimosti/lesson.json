@@ -1,0 +1,152 @@
+{
+  "lesson_id": "matematika-g2-l-0018",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 18,
+  "title": "Верные (истинные) и неверные (ложные) утверждения, содержащие зависимости между числами/величинами",
+  "slug": "vernye-istinnye-i-nevernye-lozhnye-utverzhdeniya-soderzhaschie-zavisimosti",
+
+  "duration": 61,
+  "target_duration_minutes": 61,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 3640,
+    "calculated_duration_seconds": 3640,
+    "teacher_speech_seconds": 2420,
+    "student_activity_seconds": 360,
+    "worksheet_seconds": 455,
+    "pause_seconds": 200,
+    "transition_seconds": 205,
+    "timing_status": "DRAFT_EXTENDED_MERGED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить проверять истинность утверждений о числах/величинах вычислением, а не «на слово».",
+    "Показать, что одну задачу можно представить текстом, схемой и выражением.",
+    "Научить выбирать выражение, соответствующее смыслу задачи, а не просто содержащее нужные числа."
+  ],
+  "planned_results": {
+    "personal": ["Привычка проверять утверждения, а не соглашаться автоматически."],
+    "metasubject": ["Умение видеть одну и ту же задачу в разных представлениях и выбирать подходящее."],
+    "subject": ["Ребёнок проверяет истинность утверждений вычислением, выбирает/сопоставляет выражение, соответствующее смыслу задачи."]
+  },
+  "prerequisite_knowledge": ["Сложение/вычитание в пределах 100.", "Соотношения единиц длины (matematika-g2-l-0015, реальный урок 14).", "Выбор действия по смыслу задачи (matematika-g2-l-0016, реальный урок 15)."],
+  "new_concepts": ["Проверка истинности утверждения вычислением.", "Соответствие выражения смыслу задачи (не только числам)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Проверка истинности утверждения о числах/величинах.", "Выбор выражения по смыслу задачи.", "Сопоставление задачи и выражения."],
+  "correctional_development_focus": [
+    "Правило «не верь на слово — проверяй вычислением» повторяется явно на каждом задании.",
+    "ОБНОВЛЕНО 2026-09-09 (прямой запрос пользователя): рабочий лист полностью переписан — задание 1 (раскрась круг истина/ложь про величины), задание 2 (ленточки + утверждения на зачёркивание), задание 3 (равенства на проверку + самостоятельная запись исправленных в клетку на весь остаток листа). Задание 4 прежней версии убрано — лист снова в пределах лимита 3 заданий для 2 класса."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 455,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, §7-режим — явное правило «проверяй вычислением» на каждом задании, синтез тем через задание 4, 4 задания вместо 3 по разрешению пользователя.",
+    "supports": ["устный образец проверки на 3 утверждениях перед листом", "единое правило проверки вычислением повторяется", "явное объяснение «не любое выражение подходит, даже если числа те же»"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "merged_lesson_anchor",
+      "note": "§7-режим (ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.2) — анкер укрупнённого урока, объединяющего темы КТП 18 (этот урок) и 19 (донор matematika-g2-l-0019 → MERGED)."
+    },
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 16.2 обычный / 16.3 средний / 16.4 повышенный. Обычный — одно прямое утверждение + явная подсказка действия словом; средний — утверждение с двухшаговой проверкой + сопоставление без слов-подсказок; повышенный — поиск ошибки в чужом решении + нестандартная логическая задача (банк §7.7)."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0018", "ktp_number": 18, "title": "Верные (истинные) и неверные (ложные) утверждения, содержащие зависимости между числами/величинами" },
+    { "lesson_id": "matematika-g2-l-0019", "ktp_number": 19, "title": "Представление текста задачи разными способами" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0018, точное совпадение названия с позицией 18 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил укрупнение: реальный урок 16 объединяет темы списка 18 и 19 (§7.2), донор matematika-g2-l-0019 → MERGED. Используется --real-lesson-number 16 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков. check-timing.mjs не запускается как блокирующая проверка (§1 п.17) — технически даёт FAIL (60:40 превышает мягкий WARNING_RANGE.max=55:00 инструмента), ожидаемо для §7-урока. Итоговая длительность — 60:40 (3640 сек, было 57:00/3420 сек до правки 2026-09-08 на расширение объяснения)."
+      },
+      {
+        "gate": "EXERCISE_COUNT_LIMIT_PASS",
+        "status": "SUPERSEDED",
+        "note": "ОБНОВЛЕНО 2026-09-09 (прямой запрос пользователя): рабочий лист сокращён до 3 заданий (задание 4 убрано, задания 1-3 переписаны) — урок больше не превышает лимит 3 заданий для 2 класса, этот waiver больше не нужен. Прежнее обоснование (4 задания для полноценного закрепления обеих тем КТП 18+19) сохранено для истории, но более не применяется к текущему листу."
+      }
+    ]
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.5", "date": "2026-09-09", "author": "оркестратор (прямой запрос пользователя)", "summary": "Рабочий лист полностью переписан (сценарий видео НЕ тронут — по указанию пользователя, тот же принцип, что и для matematika-g2-l-0016). content.json.title: убран суффикс «(уроки КТП 18+19)». Задание 1 (L018-E001): новый тип true-false-color-circle — 4 утверждения о величинах (3дм=30см и т.д.), ребёнок раскрашивает пустой круг зелёным/красным. Задание 2 (L018-E002): новый тип ribbons-true-false — 3 нарисованные ленточки (зелёная длинная/синяя средняя/красная короткая) + 4 утверждения на зачёркивание. Задание 3 (L018-E003): новый тип equations-fix-and-write — 4 равенства на проверку + клетка для записи исправленных, растянутая на весь остаток страницы (ex.fill_remaining=true, новая CSS/JS-возможность в templates/html/worksheet-template.html). Задание 4 прежней версии (true-false про груши) убрано — лист снова в пределах лимита 3 заданий для 2 класса, waiver EXERCISE_COUNT_LIMIT_PASS помечен SUPERSEDED. exercises.json и answers.md пересмотрены под новое содержание. worksheet.html перегенерирован (generate-worksheet-html.mjs), PDF визуально проверен — все 3 задания на 1 странице A4 без обрезки. komplekt урока 16 переэкспортирован, старый дублирующийся PDF без суффикса удалён." },
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (§7-режим, реальные источники: 111/Поурочные разработки/…математика_2_класс.md)", "summary": "Урок объединяет темы КТП 18+19 (реальный урок 16) — донор matematika-g2-l-0019 → MERGED, merged_ktp_lessons заполнен. Полное производство: methodology.md, timing-plan.json (13 блоков, 3420 сек = 57:00), script.data.json (13 сцен: проверка 3 утверждений + задача в трёх представлениях в объяснении, 4 цикла задание-проверка, единственная физкультминутка), exercises.json+content.json (4 задания: true-false/circle-choose/match/true-false — синтез в задании 4), answers.md. Технические проверки: check-lesson-structure.mjs → FAIL (EXERCISE_COUNT_OVER_LIMIT, ОЖИДАЕМО, см. waiver); check-duplicates.mjs --global → PASS (кластер обоснован). check-timing.mjs НЕ запускался (§1 п.17). worksheet.html/PDF/docx (--real-lesson-number 16, merged_ktp_lessons напечатан автоматически) визуально проверены — 1 страница, без обрезки. status: PLANNED → WORKSHEET_DRAFT." },
+    { "version": "0.3", "date": "2026-09-07", "author": "production-manager (§7.3 — пользователь напомнил про 3 уровневых листа)", "summary": "Добавлены 3 дополнительных рабочих листа со звёздами сложности: content-obychny.json/content-sredny.json/content-povyshenny.json (2 задания на уровень). worksheet-obychny/-sredny/-povyshenny.html+PDF сгенерированы (--display-lesson-number 16 --sheet-suffix .2/.3/.4 --difficulty-stars 1/2/3), визуально проверены. answers.md дополнен. additional_products.differentiated_worksheets добавлен." },
+    { "version": "0.4", "date": "2026-09-08", "author": "production-manager (запрос пользователя: физкультминутки должны быть сидячими + объяснения слишком сжаты)", "summary": "Два исправления сценария (задания рабочего листа НЕ менялись). (1) scene-04-fizminutka переписана на строго сидячую (было: «Встань, пожалуйста», топанье ногой, потягивание — исправлено на хлопки/покачивание головой и подъём-опускание рук сидя, игра «правда/неправда» сохранена). (2) scene-02-ponyatie (объяснение) расширена с 1100 до 1320 сек (+220): добавлен 4-й пример проверки утверждения (коварный случай с похожими на верные цифрами: «40 меньше 50 на 5» — неверно, разница 10) и вторая задача-иллюстрация трёх записей текст/схема/выражение (значки, действие сложение — контраст с примером про наклейки на вычитание). Все таймкоды сцен 03a-09 и итоговая длительность сдвинуты на +220 сек: 57:00 → 60:40. lesson.json.timing пересчитан вручную по сумме timing_breakdown всех сцен (teacher_speech 2240→2420, student_activity 330→360, worksheet/transition без изменений, pause 190→200). check-lesson-structure.mjs перепроверен → по-прежнему честно FAIL (EXERCISE_COUNT_OVER_LIMIT, ожидаемо и waived), физкультминутка по-прежнему ровно одна между заданием 1 и 2. check-timing.mjs НЕ запускается как блокирующая проверка (обновлённый waiver FINAL_TIMING_PASS). script.md/teleprompter.md и docx перегенерированы (--real-lesson-number 16 --ktp-number 18,19), komplekt переэкспортирован. worksheet.html/PDF/content.json (основной и 3 уровневых) не затронуты." }
+  ],
+  "created_at": "2026-08-19T09:17:05.362Z",
+  "updated_at": "2026-09-08T00:00:00.000Z"
+}

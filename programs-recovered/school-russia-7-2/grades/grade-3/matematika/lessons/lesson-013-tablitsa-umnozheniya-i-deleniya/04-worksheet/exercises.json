@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0013",
+  "description": "Задания урока (task_attempt/task_review). Постеры (L013-E005/E006, Лист 12.2) — только в content.json, НЕ разбираются устно, не считаются в лимит заданий (аналогично ПРОПИСИ).",
+  "exercises": [
+    {
+      "exercise_id": "L013-E001", "lesson_id": "matematika-g3-l-0013", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "На пересечении строки 6 и столбца 7 в таблице умножения стоит число. Обведи его.",
+      "task_content": { "options": ["35", "42", "48"] },
+      "answer_model": "42",
+      "worksheet_location": "L013-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L013-E002", "lesson_id": "matematika-g3-l-0013", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "В строке 8 есть число 56. В каком столбце оно стоит?",
+      "task_content": { "options": ["6", "7", "8"] },
+      "answer_model": "7",
+      "worksheet_location": "L013-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E001",
+        "reason": "Тот же exercise_type (circle-choose), но обратное направление чтения таблицы — от произведения к множителю (столбцу), а не от строки/столбца к произведению.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L013-E003", "lesson_id": "matematika-g3-l-0013", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Вычисли самостоятельно три примера из строки 5: 5×3, 5×6, 5×9.",
+      "task_content": { "structure": ["5×3=?", "5×6=?", "5×9=?"] },
+      "answer_model": { "5×3": 15, "5×6": 30, "5×9": 45 },
+      "worksheet_location": "L013-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E001",
+        "reason": "Общая тема (чтение/применение таблицы умножения), но операция другая — самостоятельное вычисление факта БЕЗ подглядывания в таблицу (recall), а не выбор готового ответа по пересечению строки/столбца (lookup).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L013-E004", "lesson_id": "matematika-g3-l-0013", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Текстовая задача: 7 карандашей в коробке, 6 коробок — сколько всего карандашей?",
+      "task_content": { "structure": ["7×6=?"] },
+      "answer_model": { "7×6": 42 },
+      "worksheet_location": "L013-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E003",
+        "reason": "Тот же exercise_type, но применение табличного факта в текстовой задаче, а не изолированное вычисление трёх примеров одной строки.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

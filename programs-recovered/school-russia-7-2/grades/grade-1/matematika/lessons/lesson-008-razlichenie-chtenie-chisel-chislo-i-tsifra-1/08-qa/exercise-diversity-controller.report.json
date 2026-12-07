@@ -1,0 +1,54 @@
+[
+  {
+    "gate": "EXERCISE_DIVERSITY_PASS",
+    "lesson_id": "matematika-g1-l-0008",
+    "reviewer_agent": "exercise-diversity-controller",
+    "author_agent": "exercise-content-designer/worksheet-author (04-worksheet/exercises.json, content.json — не эта роль, maker-checker соблюден)",
+    "verdict": "PASS",
+    "findings": [
+      {
+        "summary": "Детерминированный precheck `scripts/check-duplicates.mjs <lesson-dir>` (lesson-only scope) уже был выполнен ранее (см. 08-qa/exercise-novelty-qa.md, precheck от 2026-08-14): 'Кандидатов в дубли не найдено'. Shell-инструмент недоступен в этой сессии, поэтому скрипт не был перезапущен напрямую — вместо этого сигнатуры (text_signature/structure_signature/semantic_signature) пересчитаны вручную по актуальному scripts/lib/duplication.mjs, читая текущий 04-worksheet/exercises.json (после правок 2026-08-17 по Заданию 3, не затронувших инструкцию/классификацию). Для всех 3 заданий (L0008-E001/E002/E003) все три сигнатуры (exercise_type|cognitive_operation; skill_id|objective_id|pedagogical_role; нормализованный instruction+task_content) попарно различны — ни одной группы EXACT_DUPLICATE/MECHANICAL_DUPLICATE/SEMANTIC_DUPLICATE не образуется. Независимо подтверждает precheck 2026-08-14.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json#L0008-E001,E002,E003; scripts/lib/duplication.mjs"
+      },
+      {
+        "summary": "Содержательный анализ по 5 измерениям (механика/формулировка/когнитивная операция/форма ответа/образовательная функция) для всех 3 пар заданий: E001 (circle-choose, classification, сравнение количества картинок 'один/много') vs E002 (circle-choose, recognition, поиск графемы цифры 1 среди букв) — общий exercise_type, но полностью разная механика, объект сравнения, когнитивная операция и учебная цель (skill_id/objective_id разные) — не дубликат ни одного типа, включая MECHANICAL_DUPLICATE. E001 vs E003 (draw, application, обводка) и E002 vs E003 — разные exercise_type, cognitive_operation, форма ответа. Явного 'та же механика, заменены числа/слова' случая не найдено: E001 работает с количествами предметов (1/4/5/6), E002 — с графемой '1' среди букв, E003 — с письмом графемы; совпадение по теме 'единица' оправдано темой урока, не механической подменой шаблона.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json#L0008-E001,E002,E003; 04-worksheet/content.json"
+      },
+      {
+        "summary": "Единственный найденный повтор — внутризадачный (не между разными exercise_id): Задание 3 (L0008-E003) требует 3 обводки цифры 1 подряд плюс 4-ю финальную обводку рядом с картинкой цветка. Это PEDAGOGICALLY_JUSTIFIED_REPETITION — тренировочное закрепление моторного навыка письма, стандартный прием для 1 класса/ОВЗ, явно зафиксирован в самом material (task_content.matching.note в exercises.json, correctional_note в content.json), не молча пропущен. Между заданиями E001/E002/E003 никакого повтора механики/формулировки/когнитивной операции нет.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json#L0008-E003.task_content; 04-worksheet/content.json#l0008-e003-napishi-tsifru-1"
+      }
+    ],
+    "checked_at": "2026-08-17T00:00:00Z",
+    "notes": "Честная оговорка: в этой сессии инструмент выполнения shell-команд недоступен, поэтому node scripts/check-duplicates.mjs <lesson-dir> не был перезапущен напрямую этим проходом. Использован ранее зафиксированный результат этого скрипта (08-qa/exercise-novelty-qa.md, precheck 2026-08-14, lesson-only scope, 'Кандидатов в дубли не найдено') плюс независимый ручной пересчет сигнатур по scripts/lib/duplication.mjs и полный содержательный анализ (см. 08-qa/worksheet-qa.md, раздел EXERCISE_DIVERSITY_PASS). Рекомендуется формальный повторный прогон скрипта при наличии shell-доступа для протокола; по прочитанным файлам расхождений не ожидается. Проверка ограничена внутриурочным разнообразием — сверка с другими уроками раздела/реестра НЕ проводилась (зона exercise-novelty-auditor, см. 08-qa/exercise-novelty-qa.md)."
+  },
+  {
+    "gate": "EXERCISE_COUNT_LIMIT_PASS",
+    "lesson_id": "matematika-g1-l-0008",
+    "reviewer_agent": "exercise-diversity-controller",
+    "author_agent": "exercise-content-designer/worksheet-author (04-worksheet/exercises.json, content.json); script-writer (03-script/script.data.json)",
+    "verdict": "PASS",
+    "findings": [
+      {
+        "summary": "Лимит заданий для 1 класса (config/lesson-structure.json → max_exercises_by_grade.1) = 3. 04-worksheet/exercises.json содержит ровно 3 задания (L0008-E001, L0008-E002, L0008-E003). 04-worksheet/content.json содержит ровно 3 задания, каждое с exercise_ref, однозначно сопоставленным с exercises.json. Лимит соблюден и число заданий совпадает между exercises.json и content.json.",
+        "severity": "note",
+        "location": "config/lesson-structure.json#max_exercises_by_grade.1; 04-worksheet/exercises.json; 04-worksheet/content.json"
+      },
+      {
+        "summary": "03-script/script.data.json проверен прямым чтением поля lesson_stage всех 14 сцен: ровно 3 сцены task_attempt и ровно 3 сцены task_review, чередующиеся 1:1 в правильном порядке (task_attempt задания N → task_review задания N), физкультминутка строго между task_review задания 1 и task_attempt задания 2. Число пар task_attempt/task_review (3) совпадает с числом заданий рабочего листа (3) и с лимитом класса (3).",
+        "severity": "note",
+        "location": "03-script/script.data.json (все сцены, lesson_stage)"
+      },
+      {
+        "summary": "node scripts/check-lesson-structure.mjs <lesson-dir> не был перезапущен напрямую в этой сессии (инструмент выполнения shell-команд недоступен) — проверка выполнена прямым чтением полей exercises.json/content.json/script.data.json вместо запуска скрипта. lesson.json.qa.gates.LESSON_STRUCTURE_PASS и EXERCISE_COUNT_LIMIT_PASS уже отмечены PASSED — согласуется с данной ручной проверкой, расхождений не найдено.",
+        "severity": "minor",
+        "location": "lesson.json#qa.gates"
+      }
+    ],
+    "checked_at": "2026-08-17T00:00:00Z",
+    "notes": "Честная оговорка: shell-инструмент недоступен в этой сессии, formal script re-run не выполнен; проверка проведена эквивалентным прямым чтением исходных JSON-полей (exercises.json, content.json, script.data.json, config/lesson-structure.json), что по содержанию воспроизводит логику scripts/check-lesson-structure.mjs. Рекомендуется формальный прогон скрипта при наличии shell-доступа для протокола."
+  }
+]

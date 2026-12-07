@@ -1,0 +1,161 @@
+{
+  "lesson_id": "matematika-g1-l-9083",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 45,
+  "title": "Столько же, да ещё",
+  "slug": "tekstovaya-syuzhetnaya-zadacha-v-odno-deystvie-zapis-resheniya",
+  "duration": 43,
+  "target_duration_minutes": 43,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2560,
+    "calculated_duration_seconds": 2560,
+    "teacher_speech_seconds": 1644,
+    "student_activity_seconds": 421,
+    "worksheet_seconds": 365,
+    "pause_seconds": 90,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить узнавать задачу на увеличение под тремя разными формулировками («на N больше», «столько же да ещё N», «увеличить на N»); научить строить второй ряд рисунком; закрепить краткую запись с пометкой и решение задачи без модели.",
+    "Развивающие: узнавание одного и того же действия за разными словами; самостоятельный выбор опоры.",
+    "Коррекционные (вариант 7.2): три формулировки сведены в одну сцену и соединены одной стрелкой к знаку «плюс»; второй ряд рисуется строго под первым, поэтому «столько же» проверяется глазами по длине рядов; в задании 2 добавка больше первого числа, чтобы сломать механическое правило «меньшее число — добавка».",
+    "Воспитательные: право нарисовать себе помощника, когда задача кажется трудной."
+  ],
+  "planned_results": {
+    "personal": [
+      "Не пугается незнакомой формулировки, если действие знакомо."
+    ],
+    "metasubject": [
+      "Узнаёт одно и то же действие за разными словами."
+    ],
+    "subject": [
+      "Ребёнок дорисовывает второй ряд по правилу «столько же, да ещё»; заполняет краткую запись задачи на увеличение; решает такую задачу без готовой модели; записывает решение и ответ."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Правило «столько же, да ещё» (реальный урок 82).",
+    "Краткая запись с пометкой «на N больше» (реальный урок 82).",
+    "Выражение «увеличить на…» (реальный урок 73).",
+    "Сложение в пределах десяти (реальные уроки 70–75)."
+  ],
+  "new_concepts": [
+    "«На N больше», «столько же да ещё N» и «увеличить на N» — одно и то же действие.",
+    "Второй ряд рисуют по порядку: сначала столько же, потом ещё.",
+    "Добавка может быть больше первого числа.",
+    "Модель можно построить себе самому, если её нет на листе."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": null
+  },
+  "skills": [
+    "draw-increased-row",
+    "build-brief-record-for-increase",
+    "solve-increase-by-n-unaided"
+  ],
+  "correctional_development_focus": [
+    "Три формулировки сопоставлены в ОДНОЙ сцене и соединены одной стрелкой к знаку «плюс». Разнесённые по урокам, они для ребёнка с ЗПР остаются тремя разными правилами.",
+    "Пустая рамочка второго ряда стоит ровно под первым рядом: «столько же» проверяется глазами по длине, без пересчёта.",
+    "Рисовать разрешено палочками и кружочками — задание про количество, а не про качество рисунка; это снимает отказ «я не умею рисовать морковку».",
+    "В задании 2 добавка (5) больше первого числа (4). Ребёнок, расставляющий числа по величине, ошибётся — и ошибка разбирается вслух как ожидаемая.",
+    "Задание 3 даётся без опор, и ведущая голосом разрешает нарисовать модель на полях. Разрешение звучит в речи, а не печатается в инструкции, — инструкция остаётся одношаговой.",
+    "Физкультминутка выполняет слово «увеличить» телом: три приседания, затем на два больше наклонов.",
+    "Все суммы в пределах десяти."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 365,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе из двух прохождений темы КТП 45. Заданий ровно 3 — лимит 1 класса. Лист 83 одностраничный.",
+    "supports": [
+      "три формулировки в одной сцене",
+      "пустая рамочка строго под первым рядом",
+      "разрешение рисовать палочками",
+      "разбор ожидаемой ошибки вслух",
+      "разрешение построить модель на полях",
+      "все суммы в пределах десяти"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-02",
+    "note": "Запрос пользователя 2026-12-02: «Урок 83 Текстовая сюжетная задача в одно действие: запись решения, ответа задачи. Задачи на увеличение числа на несколько единиц» — та же формулировка, что и у урока 82. ВТОРОЕ из двух прохождений реестровой темы КТП 45: у темы одна позиция, реальных уроков два, второму присвоен lesson_id matematika-g1-l-9083 в блоке 9000+. Реальный номер урока — 83, печатный номер листа — 83. Угол занятия отличается от урока 82 и зафиксирован таблицей в 01-sources/sources.md §1. Методическая основа — урок 66 поурочных разработок математики 1 класса плюс урок 32 «Увеличить на… Уменьшить на…» того же источника."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-02",
+      "author": "production-manager (запрос пользователя 2026-12-02: комплекты 1 класса, математика уроки 80-87 и русский язык 77-80)",
+      "summary": "Урок создан и произведён как второе прохождение темы КТП 45 (реальный номер 83, lesson_id в блоке 9000+): sources.md, script.data.json (12 сцен, 42:40), лист 83 с тремя заданиями (дорисовать второй ряд; краткая запись с добавкой больше первого числа; задача без модели), exercises.json, answers.md. Имён на листе нет, сюжеты (морковки, цыплята, гусята, клубнички) в корпусе математики 1 класса отсутствуют. Для пустого ряда, который ребёнок дорисовывает, в templates/html/worksheet-template.html добавлен флаг picture_rows[].draw — включается только данными задания и выпущенных листов не меняет. Папка урока создана как второе прохождение существующей реестровой записи — новой записи в curriculum.json не добавлялось."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:52.588Z",
+  "updated_at": "2026-12-02T00:00:00.000Z"
+}

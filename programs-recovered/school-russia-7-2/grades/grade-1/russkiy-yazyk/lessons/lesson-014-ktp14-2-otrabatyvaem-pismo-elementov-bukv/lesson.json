@@ -1,0 +1,169 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9014",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 14,
+  "title": "Отрабатываем письмо элементов букв",
+  "slug": "ktp14-2-otrabatyvaem-pismo-elementov-bukv",
+  "duration": 48,
+  "target_duration_minutes": 48,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2870,
+    "calculated_duration_seconds": 2870,
+    "teacher_speech_seconds": 1920,
+    "student_activity_seconds": 345,
+    "worksheet_seconds": 375,
+    "pause_seconds": 0,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: отработать непрерывное движение при письме — длинная линия и отдельный элемент ведутся без отрыва карандаша; закрепить разницу плавного и углового поворота; ввести самооценку результата.",
+    "Развивающие: развитие плавности движения руки и умения оценить собственную работу.",
+    "Коррекционные (вариант 7.2): образ «карандаш приклеен к листу»; явное разрешение остановиться без отрыва; самопроверка через поиск ЛУЧШЕГО, а не худшего; только знакомые элементы.",
+    "Воспитательные: уверенность перед началом письма букв — ребёнок видит собственные удачи, отмеченные кружками."
+  ],
+  "planned_results": {
+    "personal": [
+      "Может назвать, что у него получается хорошо, опираясь на собственные отметки на листе."
+    ],
+    "metasubject": [
+      "Оценивает свою работу по заданному признаку и выбирает лучший образец среди своих."
+    ],
+    "subject": [
+      "Ребёнок ведёт длинную линию (волну, зигзаг) без отрыва карандаша, различает плавный и угловой поворот, пишет замкнутый овал и открытый полуовал одним движением, обводит длинный контур рисунка."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Пять элементов письма (реальные уроки 29-30), волна и зигзаг (реальные уроки 23-26).",
+    "Ритм письма и равные промежутки (реальный урок 33)."
+  ],
+  "new_concepts": [
+    "Непрерывное движение: карандаш не отрывается от листа.",
+    "Остановиться можно, поднимать карандаш — нет.",
+    "Овал замыкается, полуовал остаётся открытым.",
+    "Самооценка: найти и отметить свой лучший элемент."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "draw-continuous-line",
+    "distinguish-smooth-and-angular-turn",
+    "write-oval-and-half-oval-in-one-stroke",
+    "self-assess-best-element",
+    "trace-picture-outline"
+  ],
+  "correctional_development_focus": [
+    "Правило непрерывности задано телесным образом — «карандаш приклеен к листу».",
+    "Остановка без отрыва разрешена прямо: это снимает панику на длинной линии.",
+    "Самопроверка идёт через поиск ЛУЧШЕГО результата, а не ошибок — ребёнок заканчивает блок с опорой на успех.",
+    "Новых элементов нет: весь урок — качество движения на знакомом материале.",
+    "Физкультминутка построена на плавных непрерывных движениях (круги руками, «волна» двумя руками).",
+    "В итогах подводится результат всего блока подготовки руки и прямо говорится: рука готова к буквам."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода, второе прохождение темы КТП №14 и последний урок блока подготовки руки. Самостоятельного письма букв нет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "образ «карандаш приклеен к листу»",
+      "разрешённая остановка без отрыва",
+      "самопроверка через поиск лучшего элемента",
+      "только знакомые элементы",
+      "итог всего блока с прямой формулировкой «рука готова»"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы КТП №14 «Отрабатываем письмо элементов букв». НЕ реестровый урок (§1 п.13/14 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): реестровая запись одна — russkiy-yazyk-g1-l-0014 (реальный урок 33). Реальный номер урока в проекте — 34, рабочий лист 34.1, по запросу пользователя 2026-09-19. Методическая основа — Тест №1 и Тест №5 в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md, см. 01-sources/sources.md. Последний урок блока подготовки руки: следующая тема программы (реестровая позиция 15) — письмо букв А, а."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-09-19",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 29-34»)",
+      "summary": "Урок создан и произведён целиком: sources.md/methodology.md/script.data.json (12 сцен, 45:00)/exercises.json/content.json (лист 34.1, 3 задания)/answers.md. НЕ реестровый урок — второе прохождение темы КТП №14, пара к реальному уроку 33; последний урок блока подготовки руки."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-10-04",
+      "author": "production-manager",
+      "summary": "Задания пересобраны на элементах присланных пользователем страниц прописи: в задание 1 добавлены ГОРКИ (аркады) и ЧАШЕЧКИ (фестоны) — четыре непрерывные линии от самого лёгкого поворота к самому трудному; в задание 2 добавлены СТУПЕНЬКИ (меандр) — третий тип поворота, прямым углом. Сцены 01, 02, 04, 05, 07, 08, 11 сценария переписаны под новые задания, длительность 45:00 → 47:50. Из методички убрано упоминание мерки мизинцем (приём исключён по запросу пользователя 2026-10-04)."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-10-27",
+      "author": "worksheet-author",
+      "summary": "Лист 34.1: каждый элемент посажен на строки (волна, горки, чашечки, зигзаг, овалы, полуовалы, ступеньки — во всю высоту строки); формулировка задания 2 сокращена до «Обведи овалы, полуовалы и ступеньки»; подписи над строками убраны."
+    }
+  ],
+  "created_at": "2026-09-19T00:00:00.000Z",
+  "updated_at": "2026-10-27T00:00:00.000Z"
+}

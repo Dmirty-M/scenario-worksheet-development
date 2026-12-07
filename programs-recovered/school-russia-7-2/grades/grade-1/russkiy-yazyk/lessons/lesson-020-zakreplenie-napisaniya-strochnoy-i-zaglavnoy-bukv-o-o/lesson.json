@@ -1,0 +1,174 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0020",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 20,
+  "title": "Буква о и буква а",
+  "slug": "zakreplenie-napisaniya-strochnoy-i-zaglavnoy-bukv-o-o",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2535,
+    "calculated_duration_seconds": 2535,
+    "teacher_speech_seconds": 1585,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 335,
+    "pause_seconds": 90,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить выделять первый звук слова и выбирать по нему одну из двух изученных букв; закрепить правило заглавной буквы в имени.",
+    "Развивающие: развитие слухового различения близких гласных [о] и [а] с опорой на артикуляцию.",
+    "Коррекционные (вариант 7.2): выбор ограничен ДВУМЯ буквами, обе уже уверенно пишутся; опора на положение губ даёт проверяемый телесный признак вместо чисто слухового решения.",
+    "Воспитательные: имя человека — важное слово, его отмечают большой буквой."
+  ],
+  "planned_results": {
+    "personal": [
+      "Соотносит правило большой буквы с именами людей из своей семьи."
+    ],
+    "metasubject": [
+      "Находит в своей работе не отдельную ошибку, а их общий признак (все ошибки на один звук)."
+    ],
+    "subject": [
+      "Ребёнок определяет первый звук слова, выбирает букву о или а и ставит заглавную букву в начале имени."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной и заглавной «о» (реальные уроки 41-42).",
+    "Письмо строчной и заглавной «а» (реальные уроки 37-40).",
+    "Правило «имя человека — с большой буквы» (реальные уроки 38-40).",
+    "Звук [о] и положение губ колечком (реальный урок 41)."
+  ],
+  "new_concepts": [
+    "Первый звук слова определяет, какую букву писать.",
+    "Губы — подсказка: колечко — о, рот широко — а.",
+    "В одном задании может быть два решения сразу: какая буква и какого она роста."
+  ],
+  "vocabulary": [
+    "первый звук",
+    "имя",
+    "большая буква",
+    "маленькая буква"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "choose-letter-by-first-sound",
+    "alternate-within-one-line",
+    "link-capital-letter-to-name"
+  ],
+  "correctional_development_focus": [
+    "Письмо букв на этом уроке уже не является новой задачей — вся новизна в выборе буквы, поэтому моторная нагрузка снижена.",
+    "Выбор ограничен двумя буквами: ребёнок не перебирает алфавит, а принимает бинарное решение.",
+    "Слуховое решение подкреплено телесным признаком (положение губ) — его можно проверить рукой, не полагаясь только на слух.",
+    "Диктовка идёт в КЛЕТКИ: одна клетка на одно слово, ребёнок не теряет место и после проверки видит, в каком именно слове ошибся.",
+    "В задании 3 объём снижен с шести до четырёх элементов, потому что решений на каждый элемент вдвое больше.",
+    "Слова отобраны по ударению: у слов на [о] первый гласный ударный, иначе ребёнок слышал бы [а] и задание содержало бы ловушку.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения построены на чередовании, как и задание 1."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 335,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, закрепление букв О/о с переносом нагрузки на слух. Один лист 43.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "выбор только из двух знакомых букв",
+      "артикуляционная подсказка (губы) как проверяемый признак",
+      "устная тренировка жестами до работы карандашом",
+      "клетки вместо сплошной строки в диктовке",
+      "сниженный объём там, где решений два"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Тема №20 рабочей программы — «Закрепление написания строчной и заглавной букв О, о»; в title дан короткий детский вариант, из которого строится имя папки-поставки и docx. Реальный номер урока в проекте — 43, рабочий лист 43.1 (запрос пользователя 2026-10-10). ПЕРВОЕ прохождение темы, пара к реальному уроку 44. Методическая основа — 111/Учебники/Азбука_1_класс_1_часть.md, стр. 26 (звук [о], слова осы, окуни, овощи) и 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md, стр. 24, 26; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.3.0",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-10-10",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 41-46»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен, 42:15), exercises.json, content.json (лист 43.1, 3 задания), answers.md, sources.md. Реальный урок 43, первое прохождение темы 20. Нагрузка перенесена с руки на слух: впервые в курсе ребёнок выбирает между двумя изученными буквами по первому звуку слова. При подборе слов отдельно проверено ударение — слово ОКНО заменено на ОКУНИ, потому что безударный первый звук слышится как [а] и создавал бы ловушку."
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-10-10",
+      "author": "script-writer",
+      "change": "Домашнее задание упрощено до ОДНОГО задания (поиск изучаемой буквы в имени или в названии предмета, найденного дома). Убраны нумерованные этапы «Первая/Вторая/Третья» и две лишние части — запрос пользователя: «ДЗ должны быть простыми... Оставь 1 с поиском буквы в имени/слове». Сцена homework: 220s -> 78s, итог урока 41:18."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.154Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

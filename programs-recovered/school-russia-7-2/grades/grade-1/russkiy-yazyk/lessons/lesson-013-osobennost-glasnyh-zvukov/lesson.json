@@ -1,0 +1,183 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0013",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 13,
+  "title": "Особенность гласных звуков",
+  "slug": "osobennost-glasnyh-zvukov",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1825,
+    "student_activity_seconds": 345,
+    "worksheet_seconds": 315,
+    "pause_seconds": 0,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести признаки гласного звука — звук поётся, воздух при его произнесении проходит свободно; ввести термин «гласный звук» и перечень из шести гласных звуков; показать связь «сколько в слове гласных — столько частей».",
+    "Развивающие: развитие фонематического слуха и самоконтроля через действие (спеть звук, хлопнуть на гласный).",
+    "Коррекционные (вариант 7.2): проверка звука действием («попробуй спеть») вместо запоминания признака; наблюдение за собственным ртом в зеркале или ладонью у рта; телесная опора-хлопок для счёта гласных; буквы на уроке не вводятся — весь материал на слух и в картинках.",
+    "Воспитательные: интерес к собственной речи — ребёнок исследует, как устроены звуки, которые он произносит каждый день."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет утверждение о звуке собственным действием, а не ждёт ответа взрослого."
+    ],
+    "metasubject": [
+      "Пользуется одним надёжным тестом («спой звук») для решения разных задач урока."
+    ],
+    "subject": [
+      "Ребёнок отличает гласный звук от негласного по пению и свободному проходу воздуха, находит гласный в начале слова, называет шесть гласных звуков, считает гласные в коротком слове и связывает их число с числом частей слова."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Выделение отдельного звука в слове, первый звук слова (реальные уроки 14-22).",
+    "Элементы письма: овал и крючок (реальный урок 29) — нужны для листа-прописи."
+  ],
+  "new_concepts": [
+    "Гласный звук — звук, который поётся.",
+    "При гласном звуке воздух проходит свободно, рот открыт, преграды нет.",
+    "Гласных звуков шесть: [а], [о], [у], [ы], [и], [э].",
+    "Тянуть и петь — разное (звук [м] тянется, но не поётся).",
+    "Сколько в слове гласных, на столько частей оно делится."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "test-sound-by-singing",
+    "find-vowel-at-word-start",
+    "count-vowels-in-word",
+    "name-six-vowel-sounds",
+    "observe-articulation-in-mirror",
+    "trace-picture-outline"
+  ],
+  "correctional_development_focus": [
+    "Признак гласного проверяется действием — ребёнок поёт звук, а не вспоминает определение.",
+    "Артикуляция наблюдается в зеркале (или ладонью у рта) — приём из локального источника.",
+    "Ловушка «тянуть ≠ петь» разбирается отдельно, на звуке [м], потому что это главная ошибка темы.",
+    "Счёт гласных опирается на хлопок — телесную опору вместо удержания в уме.",
+    "Буквы на уроке не вводятся вовсе: строки задания 2 помечены цифрами, звуки называет ведущая.",
+    "Физкультминутка построена на пропевании гласных с движением — отдых совмещён с материалом урока.",
+    "Отдельный лист-пропись тренирует руку знакомыми элементами, о нём напоминают в итогах и домашнем задании."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, фонетический урок добукварного периода. Работа только на слух и с картинками, букв нет. Лист 31.1 — три задания урока, лист 31.2 — пропись (выполняется после урока). Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "тест действием «попробуй спеть»",
+      "зеркало или ладонь у рта",
+      "хлопок как счётная опора",
+      "только шесть непротиворечивых гласных звуков",
+      "отдельная страница-пропись со знакомыми элементами"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [
+    {
+      "type": "propis_page",
+      "note": "Лист 31.2 — страница-пропись (задания E004-E005 в content.json, в exercises.json не входят)."
+    }
+  ],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Первое прохождение темы КТП №13 «Особенность гласных звуков». Реальный номер урока в проекте — 31, листы 31.1 и 31.2 (пропись), по запросу пользователя 2026-09-19. Второе прохождение этой же темы — реальный урок 32 (russkiy-yazyk-g1-l-9013). Методическая основа — приём «работа с зеркалом» и наблюдение [а]/[у]/[м] из 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md, см. 01-sources/sources.md. Буквы не вводятся: письмо букв начинается с реестровой позиции 15."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.4",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-09-19",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 29-34»)",
+      "summary": "Полное производство урока: sources.md/methodology.md (работа с зеркалом из 111/Поурочные разработки)/script.data.json (12 сцен, 45:00)/exercises.json/content.json (лист 31.1 — 3 задания + лист 31.2 — пропись)/answers.md."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-10-27",
+      "author": "worksheet-author",
+      "summary": "Лист 31.1: задание 2 переработано — вместо трёх отметок «да/нет» на слух шесть звуков в квадратных скобках, ребёнок обводит три поющихся ([а], [о], [у]). Лист 31.2: овалы посажены на строки, крючки на частой косой линейке, подписи убраны."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-11-18",
+      "author": "production-manager (правки пользователя по записанному уроку)",
+      "summary": "Лист 31.1 возвращён к версии, по которой урок УЖЕ ЗАПИСАН на видео. Задание 1 — четыре картинки (утка, мяч, арбуз, кот), добавленные 2026-10-28 ОКНО и ШАР убраны, верных ответов два. Задание 2 — три звука на слух с отметкой «Да»/«Нет» (звуки [а], [м], [у] называет ведущая); вариант 2026-10-27 с шестью напечатанными звуками в скобках отменён, знаки звуков на листе снова не печатаются. Задание 3 — одно слово УТКА и один ряд цифр, добавленный 2026-10-28 ряд КИТ убран. Формулировки всех трёх заданий заданы пользователем дословно. Синхронно переписаны сцены 4, 5, 7, 8, 9, 10 сценария, answers.md и exercises.json. Лист 31.2 (пропись) не менялся."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:56.858Z",
+  "updated_at": "2026-11-18T00:00:00.000Z"
+}

@@ -1,0 +1,111 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9048",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 32,
+  "title": "Пишем большую букву И",
+  "slug": "ktp32-2-pismo-strochnoy-i-zaglavnoy-bukv-i-i",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 390,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "propisi-1kl-1ch-shkola-rossii"],
+
+  "learning_objectives": [
+    "Образовательные: научить самостоятельно писать заглавную букву И и удерживать её рост; ввести приём мерки после каждой буквы.",
+    "Развивающие: переключение размаха движения между строками большого и маленького начертания.",
+    "Коррекционные (вариант 7.2): мерка делается после КАЖДОЙ буквы — ошибка роста ловится сразу, а не в конце строки; рост разведён по разным строкам, чередование отложено.",
+    "Воспитательные: ошибка в строке помечается, а не переписывается."
+  ],
+  "planned_results": {
+    "personal": ["Помечает неудачное место вместо того, чтобы переписывать всю работу."],
+    "metasubject": ["Пользуется меркой как инструментом самоконтроля."],
+    "subject": ["Ребёнок самостоятельно пишет заглавную И на косой линейке, удерживает её рост и переключается на строчную и."]
+  },
+  "prerequisite_knowledge": [
+    "Строчная буква и и её ритм «раз-и, два-и» (реальный урок 47).",
+    "Разница в росте большой и маленькой буквы (реальный урок 47, задание 3).",
+    "Приём мерки «пол — потолок» на заглавной О (реальный урок 42).",
+    "Письмо на частой косой линейке (реальные уроки 37-47)."
+  ],
+  "new_concepts": [
+    "Заглавная И пишется самостоятельно: заход, раз-и, два-и.",
+    "Мерка делается после каждой буквы, а не в конце строки.",
+    "При переходе на строчную строку рост надо переключить сознательно."
+  ],
+  "vocabulary": ["заглавная буква", "заход", "мерка", "пол строки", "потолок строки"],
+  "spelling_vocabulary": { "status": "SUSPENDED", "entry_id": null, "words": [], "note": "Словарные слова в 1 классе приостановлены. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["trace-letter-i-upper", "write-letter-i-upper", "switch-letter-height"],
+  "correctional_development_focus": [
+    "Одно новое действие на урок: форма буквы уже известна с урока 47, новым является только самостоятельное письмо и удержание роста.",
+    "Мерка после каждой буквы — внешний инструмент самоконтроля вместо внутреннего, которого у ребёнка с ЗПР ещё нет.",
+    "Строка маленьких букв стоит сразу под большими: разница видна только при сопоставлении.",
+    "В задании 3 рост разведён по разным строкам; чередование внутри строки отложено на реальный урок 49.",
+    "Физкультминутка тренирует ровно ту же оппозицию «высокое — низкое» телом, причём команда «маленькая» намеренно повторяется дважды подряд, чтобы ребёнок слушал, а не угадывал.",
+    "Домашнее задание — ОДНО простое задание: поиск буквы И в слове, которое пишет взрослый."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 410, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второй урок комплекта реальных уроков 47-54. Один лист 48.1, три задания, слов ребёнок не пишет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["мерка после каждой буквы", "строка сравнения под строкой образца", "проговаривание «теперь маленькие» при переключении", "пометка вместо переписывания"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "propisi-1kl-1ch-shkola-rossii"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №32. НЕ реестровый урок: реестровая запись одна — russkiy-yazyk-g1-l-0032 (реальный урок 47). Реальный номер урока в проекте — 48, рабочий лист 48.1 (запрос пользователя 2026-10-17). Методическая основа — 111/Поурочные разработки/Описание написания букв.docx; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 47-54»)", "summary": "Урок создан и произведён целиком: script.data.json (12 сцен, 41:45), exercises.json, content.json (лист 48.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 32, пара к реальному уроку 47. Главное содержание: самостоятельное письмо заглавной И и приём мерки после каждой буквы." }
+  ],
+  "created_at": "2026-10-17T00:00:00.000Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

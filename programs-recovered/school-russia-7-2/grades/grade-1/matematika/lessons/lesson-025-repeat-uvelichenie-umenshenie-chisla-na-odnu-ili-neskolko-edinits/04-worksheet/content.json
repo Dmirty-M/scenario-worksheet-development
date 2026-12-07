@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g1-l-9045",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Уменьшаем на один",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 45.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 45 --sheet-number \"45.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9045-E001",
+      "exercise_ref": "L9045-E001",
+      "type": "trace-rows",
+      "instruction": "Задание 1. Напиши цифру 7. Считай: раз — крыша, два — ножка, три — перекладина.",
+      "difficulty": "intro",
+      "rows": [
+        { "caption": "Одна с точками — дальше сам.", "cells": [ { "cell": "digit", "value": "7" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "А эта строчка — по памяти.", "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Опора убывает дальше, чем на реальном уроке 44: там было две пунктирные цифры и одна, здесь одна и ни одной. Критерий проверки прежний — перекладина, и он проверяется двумя счётами."
+    },
+    {
+      "exercise_id": "L9045-E002",
+      "exercise_ref": "L9045-E002",
+      "type": "digit-trace-row",
+      "instruction": "Задание 2. Я назову число — напиши число на один меньше.",
+      "difficulty": "core",
+      "caption": "Пять чисел. Пиши то, которое стоит перед названным.",
+      "cells": [
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+      ],
+      "correctional_note": "Все пять чисел уменьшаются — направление одно на всё задание. Смешивание двух команд даётся только устно (сцена 3) и в домашнем задании: на листе ребёнок удерживает одно правило."
+    },
+    {
+      "exercise_id": "L9045-E003",
+      "exercise_ref": "L9045-E003",
+      "type": "trace-rows",
+      "instruction": "Задание 3. Зачеркни один предмет и напиши, сколько осталось.",
+      "difficulty": "challenge",
+      "rows": [
+        { "caption": "Зачеркни одну звёздочку.", "cells": [ { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "empty" } ] },
+        { "caption": "А здесь — один листочек.", "cells": [ { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "То же действие, что в задании 2, но выполненное РУКАМИ: ребёнок видит, что «уменьшить на один» и «зачеркнуть один» дают одинаковый результат. Связь между предметным действием и числом проговаривается в проверке прямо."
+    }
+  ]
+}

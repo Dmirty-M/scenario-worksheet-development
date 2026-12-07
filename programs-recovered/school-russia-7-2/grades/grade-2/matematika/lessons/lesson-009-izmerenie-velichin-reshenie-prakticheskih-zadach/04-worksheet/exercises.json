@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g2-l-0009",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L009-E001", "lesson_id": "matematika-g2-l-0009", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Практическая задача: ёлочка 20 см выросла на 4 см — какова высота теперь?",
+      "task_content": { "structure": ["20+4=? см"] },
+      "answer_model": { "20+4": 24 },
+      "worksheet_location": "L009-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L009-E002", "lesson_id": "matematika-g2-l-0009", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Практическая задача: лента 5 дм, отрезали 2 дм — какая длина теперь?",
+      "task_content": { "structure": ["5−2=? дм"] },
+      "answer_model": { "5−2": 3 },
+      "worksheet_location": "L009-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L009-E001",
+        "reason": "Тот же тип и общая тема (практическая задача на величины), но другое действие (вычитание вместо сложения) и другая единица (дм вместо см).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L009-E003", "lesson_id": "matematika-g2-l-0009", "exercise_type": "compare-sign", "difficulty": "core",
+      "instruction": "Сравни величины в разных единицах: 1дм⬜8см, 2дм⬜25см, 3дм⬜30см.",
+      "task_content": { "items": ["1 дм ⬜ 8 см", "2 дм ⬜ 25 см", "3 дм ⬜ 30 см"] },
+      "answer_model": { "1 дм ⬜ 8 см": ">", "2 дм ⬜ 25 см": "<", "3 дм ⬜ 30 см": "=" },
+      "worksheet_location": "L009-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L009-E001",
+        "reason": "Третья операция — сравнение величин в разных единицах, а не решение текстовой задачи сложением/вычитанием.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

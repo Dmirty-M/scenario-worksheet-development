@@ -1,0 +1,145 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9012",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 8,
+  "title": "Путь вещи: от природы к столу",
+  "slug": "ktp7-2-chto-takoe-okruzhayuschiy-mir-chto-priroda-daet-cheloveku",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1865,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 320,
+    "pause_seconds": 0,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT",
+    "note": "РОВНО 45:00 (2700 сек). Требование пользователя 2026-09-26 + прежнее правило «45:00 — пол» (scripts/lib/timing.mjs DRAFT_RANGE.min = 2700). 18 сцен. Сумма timing_breakdown сходится без остатка: речь 1865 + активность ребёнка 380 + лист 320 + переходы 135 = 2700."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Показать ПУТЬ вещи от природного материала до готового предмета на четырёх новых примерах.",
+    "Закрепить, что в начале любого пути стоит природа, а дальше работают люди, и нужны оба.",
+    "Дать пять конкретных посильных дел, которыми первоклассник может помочь природе.",
+    "Научить оценивать поступок по признаку «хорошо ли это для природы»."
+  ],
+  "planned_results": {
+    "personal": ["выбор одного конкретного дела для природы и готовность начать его выполнять"],
+    "metasubject": ["прослеживание цепочки назад, до первого звена", "оценка поступка по последствию, а не по запрету"],
+    "subject": [
+      "называет путь вещи от природного материала до предмета",
+      "определяет, с чего начался путь знакомой вещи",
+      "оценивает поведение в природе и предлагает, как надо было поступить"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "природа и рукотворный мир, живая и неживая природа, природные материалы — okruzhajuschij-mir-g1-l-0008 (реальный урок 11, первое прохождение той же темы КТП)",
+    "пары «книга — дерево», «свитер — шерсть», «тарелка — глина» из урока 11: здесь они НЕ повторяются, а служат опорой"
+  ],
+  "new_concepts": ["хлопок", "ткань", "стекло", "мука"],
+  "vocabulary": ["путь вещи", "тесто", "нитка", "колосок"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades); словарный блок разрешён только на русском языке." },
+  "skills": [
+    "прослеживание пути вещи назад до природного материала",
+    "оценка поступка по признаку пользы для природы",
+    "рисование как форма ответа вместо письма"
+  ],
+  "correctional_development_focus": [
+    "Четыре новых слова — ниже нормы 1 класса (5-7): урок построен на ОДНОЙ повторяющейся схеме из четырёх шагов, а не на перечне сведений.",
+    "Все четыре пути имеют одинаковую структуру (природа → обработка → материал → вещь), поэтому четвёртый путь ребёнок уже предугадывает сам.",
+    "Каждый путь проговаривается хором, а пятый раз проходится телом в физкультминутке.",
+    "Экологическая часть дана не запретами, а пятью конкретными делами, и ребёнку предложено выбрать ОДНО, а не все сразу.",
+    "Задания листа только соединение, обведение и рисование; ошибка в рисунке исправляется дорисовыванием.",
+    "Правило безопасности про нагревание песка проговорено прямо: такое бывает только на заводе, дома пробовать нельзя."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 320,
+    "diversity_status": "AUTHORED",
+    "novelty_status": "AUTHORED",
+    "answers_status": "AUTHORED"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — одна повторяющаяся схема вместо перечня, экология через посильные дела, ответ рисунком вместо письма.",
+    "supports": [
+      "урок открывается наглядным противоречием (дерево и книга не похожи) и объясняет его в первой же сцене",
+      "сквозная схема «в начале природа, дальше люди» повторяется в каждом эпизоде и в итоге",
+      "пятое дело для природы ребёнок выбирает сам — задание посильно и проверяемо",
+      "перед каждым заданием ведущий показывает, куда смотреть на листе"
+    ],
+    "review_status": "AUTHORED"
+  },
+  "script_worksheet_alignment": {
+    "status": "AUTHORED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "ВТОРОЕ прохождение темы КТП №8 «Что такое окружающий мир? Что природа даёт человеку?» (первое — okruzhajuschij-mir-g1-l-0008, реальный урок 11). Тема как отдельная позиция в реестре не заведена — это прецедент, уже применявшийся в этом предмете для уроков 2, 4, 6, 8 и 10 первого класса (id серии 9xxx). Источник темы — запись curriculum.json для okruzhajuschij-mir-g1-l-0008. Фактическое содержание — 111/Учебники/Окружающий_мир_1_класс_1_часть.md, 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md (урок 5) и 111/Учебники/Окружающий_мир_3_класс_1_часть.md (раздел «Ценность природы для людей») — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-26", "author": "оркестратор (прямой запрос пользователя — уроки 11-16 окружающего мира 1 класса)", "summary": "Урок создан: КТП №8, ВТОРОЕ прохождение темы (первое — okruzhajuschij-mir-g1-l-0008, реальный урок 11). Реальный номер в проекте — 12, печатный лист — 12. По §2 стандарта предмета материал полностью новый: вместо узнавания понятий (урок 11) здесь наблюдение ПУТИ вещи на четырёх других материалах (хлопок, песок, зерно, дерево в развёрнутом виде) и применение — пять посильных дел для природы. Ни одна пара «вещь — материал» из листа 11 не повторяется. Сценарий 18 сцен ровно на 45:00, лист 12 из трёх заданий (соединение, обведение, рисунок в круге), ключ ответов. В папку-поставку по новому правилу кладётся файл только с текстом для суфлёра." }
+  ],
+  "created_at": "2026-09-26T00:00:00.000Z",
+  "updated_at": "2026-09-26T00:00:00.000Z"
+}

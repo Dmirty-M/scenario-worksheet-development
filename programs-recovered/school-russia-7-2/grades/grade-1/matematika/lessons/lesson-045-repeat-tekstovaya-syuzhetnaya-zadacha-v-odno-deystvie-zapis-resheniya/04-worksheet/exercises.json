@@ -1,0 +1,75 @@
+{
+  "lesson_id": "matematika-g1-l-9083",
+  "description": "Задания листа 83 (реальный урок 83). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L9083-E001",
+      "lesson_id": "matematika-g1-l-9083",
+      "objective_id": "obj-1-dostroit-ryad",
+      "skill_id": "draw-increased-row",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "intro",
+      "cognitive_operation": "построение модели рукой по правилу «столько же, да ещё»",
+      "duplication_signature": "draw-second-row-increase",
+      "instruction": "Задание 1. Прочитай задачу. Дорисуй вторую грядку, запиши решение и ответ.",
+      "answer_model": {
+        "нижний ряд": "8 значков",
+        "решение": "5 + 3 = 8 (м.)",
+        "ответ": "8 морковок"
+      },
+      "expected_error": "Во втором ряду рисуются только три значка — добавка без «столько же».",
+      "hint": "Сначала нарисуй столько же, сколько вверху, и только потом ещё три.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9083-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Прямое перенесение приёма урока 66 поурочных разработок («выложите столько же, а потом добавьте ещё») из работы с разрезным материалом в рисование на листе."
+    },
+    {
+      "exercise_id": "L9083-E002",
+      "lesson_id": "matematika-g1-l-9083",
+      "objective_id": "obj-2-dobavka-bolshe-pervogo",
+      "skill_id": "build-brief-record-for-increase",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "core",
+      "cognitive_operation": "заполнение краткой записи, когда добавка больше первого числа",
+      "duplication_signature": "increase-by-n-empty-brief-large-addend",
+      "instruction": "Задание 2. Прочитай задачу. Заполни краткую запись, запиши решение и ответ.",
+      "answer_model": {
+        "Цыплята": "4",
+        "на больше": "5",
+        "решение": "4 + 5 = 9 (г.)",
+        "ответ": "9 гусят"
+      },
+      "expected_error": "В пометку записывается 4, а в первую строчку 5 — числа ставятся по величине, а не по смыслу.",
+      "hint": "Первая строчка — про цыплят, про них в задаче сказано первым.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9083-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Случай «добавка больше первого числа» выбран автором намеренно: на уроке 82 добавка всегда была меньше, и механическое правило «меньшее число — добавка» здесь ломается."
+    },
+    {
+      "exercise_id": "L9083-E003",
+      "lesson_id": "matematika-g1-l-9083",
+      "objective_id": "obj-3-bez-opory",
+      "skill_id": "solve-increase-by-n-unaided",
+      "pedagogical_role": "assessment",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "challenge",
+      "cognitive_operation": "решение задачи на увеличение без готовой модели",
+      "duplication_signature": "increase-by-n-no-model",
+      "instruction": "Задание 3. Прочитай задачу. Запиши решение и ответ.",
+      "answer_model": {
+        "решение": "6 + 2 = 8 (к.)",
+        "ответ": "8 клубничек"
+      },
+      "expected_error": "В ответе пишется 2 — число из условия вместо результата.",
+      "hint": "Если трудно, построй себе опору в рамочке «Моя модель».",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9083-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Завершение прогрессии опор: рисунок (задание 1) → краткая запись (задание 2) → своя модель (задание 3). Пустая рамочка «Моя модель» — приём автора: источник предлагает выкладывать предметы, но на печатном листе место под собственную опору надо отвести явно, иначе ребёнок им не воспользуется."
+    }
+  ]
+}

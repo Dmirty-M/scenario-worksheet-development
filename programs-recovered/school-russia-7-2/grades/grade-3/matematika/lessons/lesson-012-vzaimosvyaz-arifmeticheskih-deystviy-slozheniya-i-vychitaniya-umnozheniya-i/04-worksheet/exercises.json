@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0012",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L012-E001", "lesson_id": "matematika-g3-l-0012", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Из примера на сложение выведи 2 примера на вычитание: 6+4=10 и 7+5=12.",
+      "task_content": { "structure": ["6+4=10, значит 10−6=? и 10−4=?", "7+5=12, значит 12−7=? и 12−5=?"] },
+      "answer_model": { "10−6": 4, "10−4": 6, "12−7": 5, "12−5": 7 },
+      "worksheet_location": "L012-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L012-E002", "lesson_id": "matematika-g3-l-0012", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Из примера на умножение выведи 2 примера на деление: 3×5=15 и 4×6=24.",
+      "task_content": { "structure": ["3×5=15, значит 15÷3=? и 15÷5=?", "4×6=24, значит 24÷4=? и 24÷6=?"] },
+      "answer_model": { "15÷3": 5, "15÷5": 3, "24÷4": 6, "24÷6": 4 },
+      "worksheet_location": "L012-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Та же операция (перенос чисел), другая пара действий (умножение/деление).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L012-E003", "lesson_id": "matematika-g3-l-0012", "exercise_type": "true-false", "difficulty": "core",
+      "instruction": "Оцени верность проверки обратным действием: 12−7=5/5+7=12 (Да); 18÷3=6/6×3=18 (Да); 14−8=6/6+8=15 (Нет — арифметически неверно).",
+      "task_content": { "items": ["12−7=5. Проверка: 5+7=12", "18÷3=6. Проверка: 6×3=18", "14−8=6. Проверка: 6+8=15"] },
+      "answer_model": { "12−7=5. Проверка: 5+7=12": true, "18÷3=6. Проверка: 6×3=18": true, "14−8=6. Проверка: 6+8=15": false },
+      "worksheet_location": "L012-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Третья операция — оценка истинности готовой проверки (включая арифметически неверную), а не вывод новых примеров.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L012-E004", "lesson_id": "matematika-g3-l-0012", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Реши примеры (45−28 и 6×7) и проверь себя обратным действием.",
+      "task_content": { "structure": ["45−28=?. Проверка: ?+28=45", "6×7=?. Проверка: ?÷6=7"] },
+      "answer_model": { "45−28": 17, "6×7": 42 },
+      "worksheet_location": "L012-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Тот же тип, но самостоятельное вычисление с нуля (запрос пользователя 2026-08-20), а не перенос уже данных чисел.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

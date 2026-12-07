@@ -1,0 +1,40 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "typography-reviewer",
+  "author_agent": "worksheet-html-engineer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "05-answers/answers.html не существует (есть только answers.html.placeholder + текстовый answers.md) — типографику учительской версии листа с ответами проверить невозможно. Идентичный факт уже зафиксирован pdf-render-reviewer (finding 2, major) в этом же 08-qa/worksheet-qa.md; здесь подтверждается с точки зрения типографики. Блокирует полное закрытие GATE_11_HTML_PDF/типографического прохода по answers-версии. Требуется worksheet-html-engineer: сверстать answers.html по тому же макету, что и worksheet.html.",
+      "severity": "major",
+      "location": "05-answers/answers.html (missing), 05-answers/answers.html.placeholder"
+    },
+    {
+      "summary": "Проверена и закрыта гипотеза (по чистой CSS-арифметике, без просмотра рендера) о возможном визуальном переполнении .grid-cell (17x17мм) в M1L9-E002 row 2 (icon: '✏️✏️', font-size:32px x 2 emoji-глифа). Прямой просмотр qa/screenshots/.../worksheet.png опровергает риск — оба карандаша полностью помещаются в клетке без обрезки/наложения на соседнюю клетку с цифрой. Не блокер, оставлено в отчёте как документально закрытая находка.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html, .grid-cell/.cell-icon (M1L9-E002 rows[1].cells[0]); qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-009-chislo-i-kolichestvo-chislo-i-tsifra-2/worksheet.png"
+    },
+    {
+      "summary": ".pic-item .lbl задан font-size:15px в живом CSS шаблона, тогда как templates/html/components/design-system.md §Типографика документирует 'Подписи и метки (.label, .lbl)' как 18px/600. Для этого урока расхождение не проявляется визуально: все items M1L9-E001 и бонуса M1L9-E003 — чистые emoji-строки без текстовой подписи, .lbl не рендерится вовсе (подтверждено по коду и по скриншоту). Задокументировано как расхождение эталона и реализации общего шаблона на будущее.",
+      "severity": "note",
+      "location": "templates/html/worksheet-template.html (.pic-item .lbl); templates/html/components/design-system.md §Типографика"
+    },
+    {
+      "summary": ".text-card line-height:1.22 и .opts line-height:1.55 в живом CSS шаблона отклоняются от диапазона 1.3/1.35, задокументированного в design-system.md для 'текста в карточках / вариантов ответа' (line-height text-card намеренно уплотнён при production-тестировании, задокументировано в самом файле). Ни один из 3 exercise_id этого урока (circle-choose/trace-rows) не использует .text-card/.opts — расхождение не проявляется в фактическом рендере matematika-g1-l-0009, фиксируется только для трассировки состояния общего шаблона.",
+      "severity": "note",
+      "location": "templates/html/worksheet-template.html (.text-card, .opts)"
+    },
+    {
+      "summary": "Font-stack 'Segoe UI','Arial',sans-serif опирается на системные/OS-шрифты, не на встроенные локальные файлы из assets/fonts/ (каталог assets/fonts/ в репозитории отсутствует — 0 файлов). Не является внешней CDN-зависимостью (офлайн-рендер Playwright не нарушается), но формально отклоняется от буквального требования WORKSHEET_STANDARD.md 'только локальные шрифты (assets/fonts/)'. Уже задокументированный и явно принятый проектный риск (SOURCES_REQUIRED.md D3, 'не блокирует production сейчас'). Идентичен для всех 5 уроков партии на этом шаблоне — рекомендуется закрыть на уровне проекта (лицензионный шрифт в assets/fonts/ либо подтверждение Windows-среды рендера) до масштабирования на сотни уроков.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html (html,body{font-family}); SOURCES_REQUIRED.md D3"
+    },
+    {
+      "summary": "M1L9-E001: 4 items в сетке .pics (grid-template-columns:repeat(3,1fr), single_row не выставлен) переносятся 3+1 — второй ряд содержит один элемент ('морковка'), выровненный по левому краю первой колонки, а не по центру (видно на скриншоте). Небольшая асимметрия визуального ритма второй строки, не влияет на читаемость/понятность, эффект унаследован от общего шаблона.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html (.pics grid, M1L9-E001)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

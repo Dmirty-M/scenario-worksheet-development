@@ -1,0 +1,159 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-9009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 8,
+  "title": "Родной край, населённый пункт",
+  "slug": "ktp8-2-rodnoy-kray-naselennyy-punkt",
+
+  "duration": 47,
+  "target_duration_minutes": 47,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2025,
+    "student_activity_seconds": 395,
+    "worksheet_seconds": 175,
+    "pause_seconds": 40,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT",
+    "note": "46:50 (2810 сек), 19 сцен — скелет длительностей скопирован с эталонного реального урока 6 этого класса. 45 минут — минимум, не потолок. Проверено scripts/check-timing.mjs → PASS (DELTA +00:00) и scripts/check-lesson-structure.mjs → PASS."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести понятие «населённый пункт» и показать, что город и село — два его вида, различающиеся размером.",
+    "Дать ребёнку инструмент сравнения — пять названных признаков: размер, дома, транспорт, работа людей, что находится рядом с домом.",
+    "Объяснить причинную связь: именно из размера населённого пункта вытекают остальные различия, поэтому образ жизни горожанина и сельского жителя устроен по-разному.",
+    "Ввести понятия «родной край» и «малая родина» в инклюзивной формулировке (§10 стандарта), без сравнения «Родина одна, как мама».",
+    "Разобрать правило о личных данных и безопасном поведении при потере, не запрашивая при этом никаких личных данных ребёнка (§11 стандарта)."
+  ],
+  "planned_results": {
+    "personal": [
+      "Уважительное отношение и к городу, и к селу: ребёнок не оценивает, где жить лучше, а видит, что жизнь устроена по-разному.",
+      "Понимание, что адрес, телефон и состав семьи — личные данные, которые обсуждают только с близкими взрослыми."
+    ],
+    "metasubject": [
+      "Сравнивает два объекта по нескольким явно названным признакам, а не «вообще».",
+      "Называет не только вывод, но и признак, по которому вывод сделан.",
+      "Применяет пять признаков к ситуации, которой в уроке не было (растущий населённый пункт)."
+    ],
+    "subject": [
+      "Называет город крупным населённым пунктом, а село (деревню) — небольшим.",
+      "Перечисляет не менее двух признаков, по которым различают город и село.",
+      "Объясняет, почему в городе много транспорта, а в селе его мало.",
+      "Говорит, что малая родина — это город, село, район, дом, места, которые человеку дороги.",
+      "Называет взрослых, к которым обращаются в опасной ситуации: сотрудник полиции, охранник, работник магазина."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Из реального урока 3: слова «город» и «село» встречались в обзорной сцене про знаменитые города и сёла — на уровне первого узнавания, без системы признаков.",
+    "Из реального урока 1: Россия — родная страна; слово «малая родина» прозвучало один раз вскользь и как термин не вводилось.",
+    "Бытовой опыт: ребёнок видел улицу, дом, магазин, автобус."
+  ],
+  "new_concepts": [
+    "населённый пункт",
+    "город — крупный населённый пункт",
+    "село (деревня) — небольшой населённый пункт",
+    "признак сравнения",
+    "родной край",
+    "малая родина",
+    "личные данные"
+  ],
+  "vocabulary": ["населённый пункт", "город", "село", "деревня", "признак", "троллейбус", "родной край", "малая родина", "личные данные"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова — только для уроков русского языка." },
+  "skills": [
+    "sort-settlement-features-into-city-and-village",
+    "explain-settlement-feature-by-its-cause",
+    "apply-settlement-features-to-new-statements"
+  ],
+  "correctional_development_focus": [
+    "Снятие письменной нагрузки: в задании 1 ответ вписывается только цифрами, в задании 3 — обведением готового слова.",
+    "Опора на явно названный и пронумерованный признак вместо интуитивного сравнения «вообще».",
+    "Каждое понятие вводится через один конкретный зримый пример, а не через список определений.",
+    "Самопроверка по количеству: в каждом столбике задания 1 ровно три номера."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 175,
+    "diversity_status": "DRAFT",
+    "novelty_status": "DRAFT",
+    "answers_status": "DRAFT",
+    "note": "Три разные механики (группировка по столбикам, соединение причины и следствия, выбор «Да/Нет») и три уровня v5: узнать → объяснить признак → применить. Порядок механик отличается от листа 6; механика true-false в предмете «Окружающий мир» 2 класса используется впервые."
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Урок создан как ВТОРАЯ ЧАСТЬ реестровой записи okruzhajuschij-mir-g2-l-0008 «Народы Поволжья и других территорий РФ: традиции, обычаи, праздники. Родной край, населенный пункт». Пользователь подтвердил 2026-09-27, что реестровые уроки 6–9 разворачиваются в пять реальных уроков 6–10; раздваивается именно запись 8, у которой двойное название. Первая часть (народы Поволжья) остаётся в lesson-008-narody-povolzhya-..., вторая часть (родной край, населённый пункт) вынесена сюда. Соглашение об именовании скопировано с 1 класса, где такие уроки уже существуют: директория с суффиксом -ktpN-2-, lesson_id из серии 9xxx, где последние цифры — реальный номер урока. Записи в registries/curriculum/curriculum.json для этого урока НЕТ (как и для восьми аналогичных уроков 1 класса) — реестр менять самостоятельно нельзя, это работа curriculum-architect по отдельному решению пользователя. Содержание урока (2026-09-27) опирается на 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_2_класс.md «Урок 3. Город и село» и 111/Учебники/Окружающий_мир_2_класс_1_часть.md раздел «Город и село» — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-27", "author": "claude-code", "summary": "Папка урока создана вручную по соглашению 1 класса (-ktpN-2-, lesson_id 9xxx) как вторая часть реестровой записи 8. Скрипт create-lessons.mjs использовать было нельзя: записи в curriculum.json для этого урока не существует." },
+    { "version": "0.2", "date": "2026-09-27", "author": "claude-code", "summary": "Произведён сценарий (19 сцен, 46:50) по стандарту окружающего мира v5, рабочий лист (3 задания, 3 механики, 3 уровня), ответы, источники. Ниша урока — сравнение города и села по пяти названным признакам плюс понятия «родной край» и «малая родина». Применены §10 (инклюзивный язык, без «Родина одна, как мама») и §11 (личные данные нигде не запрашиваются, разобрано правило безопасности). Сгенерированы script.md/teleprompter, worksheet.html, PDF, docx и папка-поставка. check-lesson-structure и check-timing — PASS." }
+  ],
+  "created_at": "2026-09-27T00:00:00.000Z",
+  "updated_at": "2026-09-27T00:00:00.000Z"
+}

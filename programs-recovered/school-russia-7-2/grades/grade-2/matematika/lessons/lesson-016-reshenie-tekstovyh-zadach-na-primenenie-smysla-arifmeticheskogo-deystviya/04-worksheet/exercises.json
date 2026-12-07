@@ -1,0 +1,43 @@
+{
+  "lesson_id": "matematika-g2-l-0016",
+  "description": "Задания урока (task_attempt/task_review), реальный урок 15 (§7-режим, укрупнённый — темы КТП 16+17). ОБНОВЛЕНО 2026-09-09 (прямой запрос пользователя): задание 4 (match) убрано — на рабочем листе только задания 1-3 (в пределах лимита 3 заданий для 2 класса, waiver EXERCISE_COUNT_LIMIT_PASS больше не нужен). На печатном листе задания 1-3 теперь показывают только пустые клетки — condition этих задач ниже описывает педагогическую задумку, не то, что печатается на бумаге.",
+  "exercises": [
+    {
+      "exercise_id": "L016-E001", "lesson_id": "matematika-g2-l-0016", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "Прочитай задачи. Обведи нужный знак — плюс или минус.",
+      "task_content": { "items": ["На поляне росло 7 грибов, нашли ещё 5. Сколько стало?", "В корзине было 12 груш, 6 груш отдали соседям. Сколько осталось?"] },
+      "answer_model": { "1": "+", "2": "−" },
+      "worksheet_location": "L016-E001", "status": "CONTENT_READY",
+      "estimated_time_seconds": 110,
+      "correctional_note": "КТП тема 16 (выбор действия по смыслу). Первая задача — прибавление (нашли), вторая — убавление (отдали)."
+    },
+    {
+      "exercise_id": "L016-E002", "lesson_id": "matematika-g2-l-0016", "exercise_type": "given-find", "difficulty": "core",
+      "instruction": "Заполни схему по задаче: У Серёжи было 9 марок. Ему подарили ещё 6 марок. Сколько марок стало?",
+      "task_content": { "given_values": ["9", "6"], "given_separator": "+" },
+      "answer_model": "15",
+      "worksheet_location": "L016-E002", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "КТП тема 17 (модель задачи — схема «Дано/Надо узнать»). Прямая реализация темы урока.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L016-E001",
+        "reason": "Общая содержательная область (текстовая задача) одна на все 4 задания, но exercise_type и операция другие — заполнение структурированной схемы, а не выбор знака в готовой задаче.",
+        "approved_by": "production-manager (§7-режим, по запросу пользователя)"
+      }
+    },
+    {
+      "exercise_id": "L016-E003", "lesson_id": "matematika-g2-l-0016", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши задачу целиком: В саду росло 14 кустов смородины. Осенью посадили ещё 6 кустов. Сколько кустов стало?",
+      "task_content": { "problem": "Было 14 кустов смородины. Посадили ещё 6 кустов. Сколько кустов стало?", "structure": ["Действие: 14 + 6 = ______", "Ответ: ______ кустов"] },
+      "answer_model": "14 + 6 = 20 кустов.",
+      "worksheet_location": "L016-E003", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "Обе темы вместе: выбор действия по смыслу («посадили» → +) И полное самостоятельное решение с ответом.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L016-E002",
+        "reason": "Общая содержательная область одна на все 4 задания, но здесь — полное самостоятельное решение задачи (действие+ответ) без готовой структуры схемы, а не заполнение уже заданной схемы.",
+        "approved_by": "production-manager (§7-режим, по запросу пользователя)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "lesson_id": "matematika-g2-l-0016",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Смысл задачи и схема — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L016-OB-E001",
+      "exercise_ref": "L016-OB-E001",
+      "type": "circle-choose",
+      "instruction": "На поляне было 4 бабочки. Прилетело ещё 2. Обведи нужный знак.",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": ["+", "−"],
+      "answer_ref": "L016-OB-E001",
+      "correctional_note": "Обычный уровень — одна короткая задача, явное ключевое слово «прилетело», меньше шагов, чем на основном листе."
+    },
+    {
+      "exercise_id": "L016-OB-E002",
+      "exercise_ref": "L016-OB-E002",
+      "type": "given-find",
+      "instruction": "У Ани было 6 карандашей. 2 карандаша она отдала. Заполни схему.",
+      "difficulty": "intro",
+      "given_label": "Дано",
+      "given_values": ["6", "2"],
+      "given_separator": "−",
+      "find_label": "Надо узнать",
+      "answer_ref": "L016-OB-E002",
+      "correctional_note": "Обычный уровень — знак действия уже подсказан условием («отдала»), схема уже частично знакома по основному листу."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Дополнительный лист (§7.3) — обычный уровень (★☆☆)."
+}

@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0019",
+  "description": "Массив педагогических записей заданий. Автор: production-manager, быстрый пилотный режим. Три РАЗНЫХ exercise_type — не требуют justified_repetition.",
+  "exercises": [
+    {
+      "exercise_id": "L019-E001", "lesson_id": "russkiy-yazyk-g2-l-0019", "exercise_type": "true-false", "difficulty": "intro",
+      "instruction": "Отметь, предложение это или просто набор слов.",
+      "task_content": { "options": ["Ярко светит весеннее солнце.", "стол, книга, окно, ручка", "Дети играют во дворе."] },
+      "answer_model": { "Ярко светит весеннее солнце.": true, "стол, книга, окно, ручка": false, "Дети играют во дворе.": true },
+      "worksheet_location": "L019-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L019-E002", "lesson_id": "russkiy-yazyk-g2-l-0019", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Собери из слов предложение и запиши его.",
+      "task_content": { "options": ["играют, во, дети, дворе", "светит, солнце, ярко", "книгу, читает, Катя"] },
+      "answer_model": { "играют, во, дети, дворе": "Дети играют во дворе.", "светит, солнце, ярко": "Ярко светит солнце.", "книгу, читает, Катя": "Катя читает книгу." },
+      "worksheet_location": "L019-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L019-E001",
+        "reason": "Общая тема урока (понятие «предложение») одна на все 3 задания — ожидаемо для урока с одним новым понятием. Но exercise_type РАЗНЫЙ (true-false vs fill-in) и когнитивная операция РАЗНАЯ: E001 — узнавание готового примера, E002 — самостоятельное конструирование предложения из слов. Не механический дубль.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L019-E003", "lesson_id": "russkiy-yazyk-g2-l-0019", "exercise_type": "fill-in-box", "difficulty": "core",
+      "instruction": "Прочитай текст и посчитай, сколько в нём предложений.",
+      "task_content": { "options": ["Сколько предложений в этом тексте? ⬜"] },
+      "answer_model": "3",
+      "worksheet_location": "L019-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L019-E001",
+        "reason": "Третий РАЗНЫЙ exercise_type (fill-in-box) и когнитивная операция (подсчёт единиц в готовом тексте, не узнавание и не конструирование) — завершает тройку разных аспектов одного понятия (узнать → составить → посчитать).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

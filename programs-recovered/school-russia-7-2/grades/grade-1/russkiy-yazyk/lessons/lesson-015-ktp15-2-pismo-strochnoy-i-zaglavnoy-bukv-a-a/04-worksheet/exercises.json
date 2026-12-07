@@ -1,0 +1,116 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9038",
+  "description": "Задания урока (task_attempt/task_review) — лист 38.1. Один лист на урок: все три задания графомоторные, страницы-прописи с картинкой нет (указание пользователя 2026-10-05).",
+  "exercises": [
+    {
+      "exercise_id": "L9038-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9038",
+      "objective_id": "obj-1-uznavanie-pechatnoy-bukvy",
+      "skill_id": "recognize-print-letter-a",
+      "pedagogical_role": "intro",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "узнавание печатного знака и обводка по пунктиру",
+      "instruction": "Задание 1. Это печатная буква А. Обведи её.",
+      "task_content": {
+        "rows": [
+          {
+            "shape": "print-letter-a-upper",
+            "repetitions": 3,
+            "compact": true,
+            "sample_shape": "print-letter-a-upper"
+          }
+        ]
+      },
+      "answer_model": {
+        "критерий": "обведены все три печатные буквы; вершина над серединой основания, перекладина посередине"
+      },
+      "expected_error": "Перекладина уезжает к вершине — буква читается как крыша домика.",
+      "hint": "Сравни свою букву с образцом слева: перекладина должна делить букву пополам.",
+      "estimated_time_seconds": 60,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9038-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Перестроено 2026-10-27 по прямой правке пользователя: печатная буква + пошаговый блок письма из пяти строк, разнесённый на два задания листа."
+    },
+    {
+      "exercise_id": "L9038-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9038",
+      "objective_id": "obj-2-elementy-zaglavnoy-po-shagam",
+      "skill_id": "write-uppercase-letter-a",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "обводка и самостоятельное письмо отдельных элементов буквы по образцу с точкой старта",
+      "instruction": "Задание 2. Учимся писать большую письменную А по шагам. Обведи первый элемент, напиши его сам, потом обведи второй.",
+      "task_content": {
+        "rows": [
+          {
+            "shape": "letter-a-upper-el1",
+            "repetitions": 6,
+            "kosaya_ruling": true,
+            "sample_shape": "letter-a-upper-el1-start"
+          },
+          {
+            "shape": "write-kosaya",
+            "lead_shape": "letter-a-upper-el1-start",
+            "lead_arrow": true
+          },
+          {
+            "shape": "letter-a-upper-el2",
+            "repetitions": 6,
+            "kosaya_ruling": true,
+            "sample_shape": "letter-a-upper-el2-start"
+          }
+        ]
+      },
+      "answer_model": {
+        "критерий": "у первого элемента внизу плавное закругление, наклонная доходит до верхней линии; петля второго элемента пересекает написанное"
+      },
+      "expected_error": "Петля не пересекает наклонную — получается закорючка сбоку.",
+      "hint": "Заводи петлю дальше влево, тогда она пересечёт линию.",
+      "estimated_time_seconds": 110,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9038-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Перестроено 2026-10-27 по прямой правке пользователя: печатная буква + пошаговый блок письма из пяти строк, разнесённый на два задания листа."
+    },
+    {
+      "exercise_id": "L9038-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9038",
+      "objective_id": "obj-3-bukva-celikom-i-chередование",
+      "skill_id": "write-uppercase-letter-a",
+      "pedagogical_role": "check",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "письмо буквы целиком в заданном порядке штрихов и чередование заглавной со строчной",
+      "instruction": "Задание 3. Обведи букву А целиком, а потом пиши пары: большая А и маленькая а.",
+      "task_content": {
+        "rows": [
+          {
+            "shape": "letter-a-upper",
+            "repetitions": 6,
+            "kosaya_ruling": true,
+            "sample_shape": "letter-a-upper-steps"
+          },
+          {
+            "shape": "write-kosaya",
+            "lead_shape": "letter-pair-aa",
+            "lead_count": 2,
+            "lead_arrow": true
+          }
+        ]
+      },
+      "answer_model": {
+        "критерий": "буквы обведены в порядке 1-2-3, у каждой есть перекладина; на последней строке пары «Аа» чередуются, разница в росте видна"
+      },
+      "expected_error": "Две одинаковые буквы подряд ближе к концу строки — рука идёт по привычке.",
+      "hint": "Перед каждой буквой говори вслух, какая она: большая или маленькая.",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9038-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Перестроено 2026-10-27 по прямой правке пользователя: печатная буква + пошаговый блок письма из пяти строк, разнесённый на два задания листа."
+    }
+  ]
+}

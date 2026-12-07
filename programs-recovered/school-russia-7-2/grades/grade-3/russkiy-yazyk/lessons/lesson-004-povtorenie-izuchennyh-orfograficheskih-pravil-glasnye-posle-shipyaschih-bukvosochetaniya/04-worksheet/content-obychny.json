@@ -1,0 +1,14 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0004",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: корень слова — шипящие и непроизносимые согласные",
+  "student_instructions_header": "Рабочий лист 12.2 — обычный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    { "exercise_id": "L0004-OB-E001", "exercise_ref": "L0004-OB-E001", "type": "fill-in", "instruction": "Впиши буквосочетание без мягкого знака.", "difficulty": "easy", "items": ["но_ка", "то_ка", "све_ка"], "answer_ref": "L0004-OB-E001", "correctional_note": "3 знакомых слова вместо 5 — облегчённый объём." },
+    { "exercise_id": "L0004-OB-E002", "exercise_ref": "L0004-OB-E002", "type": "fill-in", "instruction": "Вставь гласную после шипящей.", "difficulty": "easy", "items": ["ч_шка", "щ_вель"], "answer_ref": "L0004-OB-E002", "correctional_note": "2 слова вместо 5." },
+    { "exercise_id": "L0004-OB-E003", "exercise_ref": "L0004-OB-E003", "type": "fill-in", "instruction": "Проверочное слово дано в скобках — впиши согласную.", "difficulty": "easy", "items": ["со_нце (солнышко)", "грус_ный (грусть)", "поз_ний (опоздать)"], "answer_ref": "L0004-OB-E003", "correctional_note": "Проверочное слово дано — снижена нагрузка. Правка 2026-09-18: «гру_ный» → «грус_ный» — тот же дефект, что найден пользователем на листе 12.1 (в пропуске стояли две буквы «ст», одной буквой слово не достраивалось); ответ («грустный — т») не менялся." },
+    { "exercise_id": "L0004-OB-E004", "exercise_ref": "L0004-OB-E004", "type": "open-question", "instruction": "Есть ли непроизносимая согласная в слове «прекрасный»? Проверь словом «прекрасен» и объясни ответ.", "difficulty": "easy", "items": [], "answer_ref": "L0004-OB-E004", "correctional_note": "Один пример ловушки с прямой подсказкой проверочного слова." },
+    { "exercise_id": "L0004-OB-E005", "exercise_ref": "L0004-OB-E005", "type": "fill-in", "instruction": "Подбери проверочное слово и вставь согласную.", "difficulty": "easy", "items": ["звёз_ный (звезда)", "чес_ный (честь)"], "answer_ref": "L0004-OB-E005", "correctional_note": "2 слова с подсказкой вместо 5 самостоятельных на основном листе." }
+  ],
+  "assets_used": []
+}

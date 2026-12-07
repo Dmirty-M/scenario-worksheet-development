@@ -1,0 +1,188 @@
+{
+  "lesson_id": "matematika-g1-l-0009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Число и количество. Число и цифра 2",
+  "slug": "chislo-i-kolichestvo-chislo-i-tsifra-2",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2670,
+    "teacher_speech_seconds": 1080,
+    "student_activity_seconds": 670,
+    "worksheet_seconds": 410,
+    "pause_seconds": 260,
+    "transition_seconds": 250,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Познакомить ребенка с числом и цифрой 2 через практическую деятельность и наблюдение",
+    "Научить получать число 2 способом «один и ещё один» (состав числа 2)",
+    "Научить соотносить количество из двух предметов с числом и цифрой 2",
+    "Научить различать группы из одного и из двух предметов"
+  ],
+  "planned_results": {
+    "personal": [
+      "Интерес к учебному материалу через игровые и наглядные приёмы",
+      "Аккуратность при выполнении задания (обводка/запись цифры)"
+    ],
+    "metasubject": [
+      "Выполняет операции сравнения и классификации (один/два, один/много) под руководством взрослого",
+      "Оценивает свою работу по доступному сигналу «получилось / нужна помощь»",
+      "Работает по рабочему листу по инструкции"
+    ],
+    "subject": [
+      "Узнаёт и правильно называет цифру 2",
+      "Соотносит количество предметов (1 и 2) с соответствующей цифрой",
+      "Воспроизводит состав числа 2 («2 — это 1 и ещё 1»)",
+      "Различает группы из одного и двух предметов",
+      "Понимает слово «пара» как обозначение двух одинаковых предметов"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Число и цифра 1 (урок matematika-g1-l-0008): единица как обозначение одного предмета, начертание цифры 1",
+    "Различение «один» и «много»",
+    "Элементарный счёт предметов в известном диапазоне"
+  ],
+  "new_concepts": [
+    "число 2",
+    "цифра 2",
+    "состав числа 2 — «1 и ещё 1»",
+    "пара — два одинаковых предмета"
+  ],
+  "vocabulary": [
+    "два",
+    "цифра 2",
+    "пара"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Не применяется — предмет «математика», блок словарных слов создается только для уроков русского языка (docs/production/LESSON_STRUCTURE_STANDARD.md §3)."
+  },
+  "skills": [
+    "считать предметы в пределах 2",
+    "соотносить количество предметов с цифрой",
+    "писать цифру 2 по образцу",
+    "сравнивать группы предметов приложением/наложением",
+    "моделировать состав числа 2 (дорисовать недостающий предмет пары)"
+  ],
+  "correctional_development_focus": [
+    "Обязательная явная актуализация материала предыдущего урока (число/цифра 1) перед введением числа 2 — компенсация сниженного объема и прочности произвольного запоминания при ЗПР",
+    "Обязательный пересчёт предметов с указательным жестом вместо оценки количества «на глаз» — компенсация глобального (нерасчлененного) восприятия небольших количеств при ЗПР",
+    "Повтор состава числа 2 («1 и ещё 1») не менее 3 раз за урок в разных формах (хором, самостоятельно, в домашнем задании)"
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 90,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "variant-7.2-zpr-grade1-matematika",
+    "supports": [
+      "явная актуализация числа/цифры 1 перед введением числа 2",
+      "одновременная видимость карточек цифр 1 и 2 при сравнении",
+      "обязательный пересчёт вслух с указательным жестом (запрет ответа «на глаз»)",
+      "приём наложения/приложения предмет к предмету при сравнении количества",
+      "не более 1-2 действий в одной инструкции",
+      "замедленный темп, паузы на переключение внимания между шагами объяснения",
+      "повтор состава числа 2 не менее 3 раз за урок в разных формах"
+    ],
+    "review_status": "IN_PROGRESS"
+  },
+  "script_worksheet_alignment": {
+    "status": "IN_PROGRESS",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass",
+      "pourochnye-razrabotki-matematika-1-klass",
+      "matematika-1-klass-1-chast"
+    ],
+    "status": "DRAFT",
+    "note": "Место урока в программе (раздел/номер/часы) — programmy-onlayn-shkola-matematika-1-4-klass (USER_APPROVED, через registries/curriculum/curriculum.json; .docx-содержимое не читалось инструментарием напрямую). Предметное содержание темы «Число 2. Цифра 2» проверено subject-expert по matematika-1-klass-1-chast (VERIFIED, учебник, с. 24-25). Методическая проработка (приёмы, дозировка для варианта 7.2) опирается на pourochnye-razrabotki-matematika-1-klass (DRAFT — не подтвержден source-verifier). Итоговый статус — DRAFT, не VERIFIED/USER_APPROVED, до подтверждения методички source-verifier. См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+  "version": "0.4",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-14",
+      "author": "production-orchestrator (matematika-g1-l-0009)",
+      "summary": "01-sources/sources.md, 00-brief/brief.md, 02-methodology/methodology.md (§1/§2/§3/§4/§5) и 08-qa/methodology-qa.md → OVZ Production Parameters заполнены (primary-school-methodologist, adaptation-7-2-methodologist, mathematics-expert, ovz-lesson-adapter). Исправлена ошибка провенанса источника методички (VERIFIED → DRAFT в трёх местах). lesson.json синхронизирован с содержанием: learning_objectives/planned_results/prerequisite_knowledge/new_concepts/vocabulary/skills/correctional_development_focus/adaptation/provenance заполнены. Статус → METHODOLOGY_READY (methodology.md и OVZ-параметры готовы; timing-plan и ритм активности — следующий шаг)."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-14",
+      "author": "production-orchestrator (быстрый пилотный режим, по аналогии с russkiy-yazyk-g4-l-0001 v0.2 — далее без отдельных subagent-проходов по ролям)",
+      "summary": "lesson-timing-designer и script-activity-architect (subagent) завершили 03-script/timing-plan.md/.json (17 блоков, 2670с, коридор 44:00-46:00 соблюден). lesson-script-architect и script-writer (subagent) завершили 03-script/script.data.json (17 сцен, полный текст ведущих Пик/Тиша, 3 задания привязаны через worksheet_link). Далее оркестрацией напрямую (без отдельных subagent-вызовов): 04-worksheet/exercise-plan.md + exercises.json (3 задания: M1L9-E001 различение групп 1/2, M1L9-E002 соотнесение количества с цифрой, M1L9-E003 состав числа 2 с бонусным заданием на пары), 04-worksheet/content.md (детская формулировка, content.json не создан — templates/html/ пуст, как и в пилоте), 05-answers/answers.md (черновые ответы, независимая проверка answer-key-reviewer/math-verifier НЕ проводилась), 03-script/worksheet-mapping.md (самопроверка соответствия сценарий↔лист). Технические проверки пройдены реально: check-timing.mjs (PASS, 44:30, delta -00:30), check-lesson-structure.mjs (PASS, все этапы на месте, 3 задания = лимит класса 1, vocabulary корректно отсутствует для математики), check-duplicates.mjs локально и --global (0 кандидатов в дубли). scripts/export-docx.mjs выполнен успешно → output/docx/matematika-g1-l-0009.docx. lesson.json.timing и exercises синхронизированы с реальными результатами скриптов. Статус → WORKSHEET_DRAFT. Формальный многоагентный QA (GATE_3..GATE_10, ACTIVITY_BALANCE_PASS, OVZ_CONTENT_REVIEW_PASS, EXERCISE_CONTENT_PASS, ANSWER_KEY_PASS, SCRIPT_WORKSHEET_ALIGNMENT_PASS, GATE_11, GATE_12) НЕ проводился — честно оставлен NOT_STARTED, не выдан задним числом. Реестры registries/exercises/ и registries/sources/ НЕ трогались (параллельная работа по 5 урокам раздела matematika-g1-sec-001 — запись в общие реестры делает оркестратор одним проходом после всех 5)."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T04:02:48.815Z",
+  "updated_at": "2026-08-16T22:47:36.081Z"
+}

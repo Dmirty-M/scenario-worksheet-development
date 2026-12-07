@@ -1,0 +1,111 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9052",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 31,
+  "title": "Буква ы на конце слова",
+  "slug": "ktp31-2-pismo-strochnoy-bukvy-y",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 390,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "azbuka-1-klass-1-chast", "propisi-1kl-1ch-shkola-rossii"],
+
+  "learning_objectives": [
+    "Образовательные: закрепить письмо буквы ы и показать её работу — в конце слова она часто говорит, что предметов много; закрепить поиск звука [ы] в середине и в конце.",
+    "Развивающие: слушание КОНЦА слова, а не начала; удержание того, что правило работает часто, но не всегда.",
+    "Коррекционные (вариант 7.2): строка обводки оставлена как напоминание; в диктовке две пары из шести намеренно нарушают ожидание, чтобы задание нельзя было выполнить не слушая.",
+    "Воспитательные: дослушивать слово до конца."
+  ],
+  "planned_results": {
+    "personal": ["Дослушивает слово до конца, прежде чем писать."],
+    "metasubject": ["Понимает, что правило может работать часто, но не всегда."],
+    "subject": ["Ребёнок пишет букву ы по памяти, определяет последнюю букву слова про «много» и находит звук [ы] в любой позиции внутри слова."]
+  },
+  "prerequisite_knowledge": [
+    "Буква ы и её три части (реальный урок 51).",
+    "Правило «ы не бывает в начале слова» (реальный урок 51).",
+    "Выделение звука в слове на слух (реальные уроки 47-51).",
+    "Буква а (реальные уроки 37-40) — нужна как второй возможный ответ."
+  ],
+  "new_concepts": [
+    "В конце слова буква ы часто говорит, что предметов много: гриб — грибы.",
+    "Но не всегда: окно — окна, облако — облака.",
+    "Звук [ы] может стоять и в середине слова, и в конце — его позиция не постоянна."
+  ],
+  "vocabulary": ["один — много", "последняя буква", "конец слова", "середина слова"],
+  "spelling_vocabulary": { "status": "SUSPENDED", "entry_id": null, "words": [], "note": "Словарные слова в 1 классе приостановлены. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["write-letter-y", "hear-word-ending", "find-sound-inside-word"],
+  "correctional_development_focus": [
+    "Строка обводки оставлена и стоит первой: буква из трёх элементов за один урок не закрепляется.",
+    "Переход от первого звука к ПОСЛЕДНЕМУ назван прямо — это новая задача для слуха, а не вариант прежней.",
+    "Две пары из шести дают не ы: задание нельзя выполнить, не слушая; именно они разбираются в проверке отдельно.",
+    "В задании 3 позиция звука меняется от слова к слову, поэтому стратегия «искать в одном месте» не работает.",
+    "Физкультминутка повторяет ту же оппозицию «один — много» движением.",
+    "Домашнее задание — ОДНО задание; ребёнок сам строит пару «один — много» и сам решает, есть ли в ней [ы]."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 410, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, шестой урок комплекта реальных уроков 47-54. Один лист 52.1, три задания, слов ребёнок не пишет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["строка-напоминание перед письмом по памяти", "контроль по числу букв ы", "медленное произнесение слова в проверке", "чередование Да и Нет"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "azbuka-1-klass-1-chast", "propisi-1kl-1ch-shkola-rossii"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №31. НЕ реестровый урок: реестровая запись одна — russkiy-yazyk-g1-l-0031 (реальный урок 51). Реальный номер урока в проекте — 52, рабочий лист 52.1 (запрос пользователя 2026-10-17). Методическая основа — 111/Учебники/Азбука_1_класс_1_часть.md, стр. 35 (пара «кукла — куклы»); см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 47-54»)", "summary": "Урок создан и произведён целиком: script.data.json (12 сцен, 41:45), exercises.json, content.json (лист 52.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 31, пара к реальному уроку 51. Главное содержание: буква ы в конце слова как признак «много» и поиск звука в любой позиции." }
+  ],
+  "created_at": "2026-10-17T00:00:00.000Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

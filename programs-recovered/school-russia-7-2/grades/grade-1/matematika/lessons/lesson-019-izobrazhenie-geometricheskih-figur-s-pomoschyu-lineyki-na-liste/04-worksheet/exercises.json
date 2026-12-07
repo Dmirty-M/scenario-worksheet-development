@@ -1,0 +1,79 @@
+{
+  "lesson_id": "matematika-g1-l-0019",
+  "description": "Задания урока (task_attempt/task_review) — лист 32.1. Строка обводки цифр (L0019-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L0019-E001",
+      "lesson_id": "matematika-g1-l-0019",
+      "objective_id": "obj-1-kvadrat-po-kletkam",
+      "skill_id": "draw-square-by-cells",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw",
+      "difficulty": "intro",
+      "cognitive_operation": "построение фигуры по клеткам с равными сторонами",
+      "instruction": "Начерти от точки А квадрат по линейке. Каждая сторона — три клетки.",
+      "task_content": { "start_point": { "label": "А" }, "side_cells": 3, "order": ["вправо", "вниз", "влево", "вверх"] },
+      "answer_model": { "критерий": "четыре стороны, каждая по 3 клетки; линии ровные, начерчены по линейке; последняя линия возвращается в точку А" },
+      "expected_error": "Отсчитывает разное число клеток на разных сторонах, из-за чего фигура не замыкается.",
+      "hint": "Считай клетки вслух на каждой стороне: одна, две, три.",
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L0019-E001",
+      "status": "CONTENT_READY",
+      "source_note": "«Как начертить прямую линию? Провести по линейке линию» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 18. Квадрат как фигура знаком с реальных уроков 20-21."
+    },
+    {
+      "exercise_id": "L0019-E002",
+      "lesson_id": "matematika-g1-l-0019",
+      "objective_id": "obj-2-soedinenie-tochek",
+      "skill_id": "connect-points-in-order",
+      "pedagogical_role": "check",
+      "exercise_type": "example-figures",
+      "difficulty": "core",
+      "cognitive_operation": "построение фигуры соединением заданных точек в заданном порядке",
+      "instruction": "Соедини точки по линейке по порядку: сначала А с Б, потом Б с В.",
+      "task_content": { "points": ["А", "Б", "В"], "expected_segments": 2 },
+      "answer_model": { "критерий": "проведены два отрезка — А—Б (4 клетки) и Б—В (3 клетки); линии по линейке; получился уголок" },
+      "expected_error": "Соединяет А с В напрямую или соединяет точки в произвольном порядке.",
+      "hint": "Сначала А — Б, потом Б — В. Порядок меняет фигуру.",
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L0019-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0019-E001",
+        "reason": "Оба задания — черчение по линейке, но операция разная: в задании 1 ребёнок САМ размечает точки по клеткам, здесь точки уже стоят, и важен ПОРЯДОК соединения. Получается незамкнутая фигура вместо замкнутой.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Механика «Соедини точки по линейке» — 111/Рабочие тетради- задания/Математика_рабочая_тетрадь_1_класс_1_часть.md. Термин «ломаная» намеренно не используется: по программе это отдельная тема."
+    },
+    {
+      "exercise_id": "L0019-E003",
+      "lesson_id": "matematika-g1-l-0019",
+      "objective_id": "obj-3-pravila-lineyki",
+      "skill_id": "follow-ruler-rules",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "true-false",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка утверждений о технике черчения",
+      "instruction": "Послушай правила работы с линейкой. Отметь Да, если верно, и Нет, если неверно.",
+      "task_content": {
+        "items": [
+          "Линейку нужно крепко прижать рукой.",
+          "Карандаш ведём вдоль края линейки.",
+          "Линейку можно двигать, пока чертишь линию."
+        ]
+      },
+      "answer_model": { "1": "Да", "2": "Да", "3": "Нет — линия получится со ступенькой" },
+      "expected_error": "Отмечает «Да» в третьем утверждении: двигать линейку физически можно, но линия ломается.",
+      "hint": "Вспомни, что случилось с линией, когда линейка поехала.",
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L0019-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0019-E001",
+        "reason": "Та же тема (черчение по линейке), но работа не с чертежом, а со словесным правилом: техника выносится наружу и проверяется отдельно, чтобы ошибка в приёме не пряталась внутри рисунка.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Три правила сформулированы на основе описания практической работы в источнике (урок 18: черчение по линейке) и проверены на реальном рендере: неверное утверждение — третье."
+    }
+  ]
+}

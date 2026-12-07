@@ -1,0 +1,30 @@
+{
+  "lesson_id": "matematika-g2-l-0020",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Закономерность — средний уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно, без подсказок.",
+  "exercises": [
+    {
+      "exercise_id": "L020-SR-E001",
+      "exercise_ref": "L020-SR-E001",
+      "type": "fill-in-box",
+      "instruction": "Найди закономерность. Допиши два числа.",
+      "difficulty": "core",
+      "items": ["5, 10, 15, 20, ⬜, ⬜"],
+      "answer_ref": "L020-SR-E001",
+      "correctional_note": "Средний уровень — шаг закономерности крупнее (+5 вместо +1/+2), требует более внимательного счёта."
+    },
+    {
+      "exercise_id": "L020-SR-E002",
+      "exercise_ref": "L020-SR-E002",
+      "type": "true-false",
+      "instruction": "Проверь продолжение ряда.",
+      "difficulty": "core",
+      "items": ["Ряд 3, 6, 9, 12 продолжили числом 16. Это верно?"],
+      "answer_ref": "L020-SR-E002",
+      "correctional_note": "Средний уровень — нужно самому найти правильное продолжение (15), чтобы понять, что предложенное (16) неверно."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Дополнительный лист (§7.3) — средний уровень (★★☆)."
+}

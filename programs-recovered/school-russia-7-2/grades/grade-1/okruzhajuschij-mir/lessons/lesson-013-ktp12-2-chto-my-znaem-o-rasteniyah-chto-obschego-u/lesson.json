@@ -1,0 +1,117 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9022",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 13,
+  "title": "Находим части растения",
+  "slug": "ktp12-2-chto-my-znaem-o-rasteniyah-chto-obschego-u",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2520,
+    "calculated_duration_seconds": 2520,
+    "teacher_speech_seconds": 1565,
+    "student_activity_seconds": 445,
+    "worksheet_seconds": 380,
+    "pause_seconds": 0,
+    "transition_seconds": 130,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: показать, что одна и та же часть у разных растений выглядит по-разному (стебель ромашки, ствол дуба, тело кактуса; лист клёна, травинки, иголка ели); ввести правило узнавания части по РАБОТЕ, а не по виду; показать, что корень есть у каждого растения, хотя его не видно; отделить части растения от чужих частей и от случайных гостей.",
+    "Развивающие: узнавание объекта по функции при изменившемся виде; вывод о существовании невидимого по его проявлениям; изображение невидимой части на схеме.",
+    "Коррекционные (вариант 7.2): правило урока одно и повторяется в каждом задании («узнаём по работе»); самый трудный случай (невидимый корень) получает отдельную сцену с двумя способами проверки; в задании 3 дан готовый приём изображения корня — земля чертой.",
+    "Воспитательные: внимательное отношение к гостям растения (гусеница не вредитель, которого надо убрать, а гость)."
+  ],
+  "planned_results": {
+    "personal": ["Смотрит на знакомое растение внимательнее и находит в нём то, чего раньше не замечал."],
+    "metasubject": ["Делает вывод о том, чего не видит, по тому, что видит (корень — по работе растения)."],
+    "subject": ["Ребёнок узнаёт одну и ту же часть у непохожих растений, называет ствол стеблем и иголку листом, знает, что корень есть у каждого растения, и отличает часть от гостя."]
+  },
+  "prerequisite_knowledge": [
+    "Части растения и работа каждой части (реальный урок 21).",
+    "Ствол дерева как стебель — названо на уроке 21.",
+    "Выполненное домашнее задание урока 21: ребёнок уже сравнивал части у двух разных растений.",
+    "Приём «узнать невидимое по его действию» — вводился на ветре (реальный урок 18)."
+  ],
+  "new_concepts": [
+    "Одна и та же часть у разных растений выглядит по-разному.",
+    "Часть узнают не по виду, а по РАБОТЕ.",
+    "Иголки ели и колючки кактуса — это листья: они ловят свет.",
+    "Корень есть у каждого растения, хотя его не видно; его работу можно проверить (растение держится, пьёт воду).",
+    "Часть растёт вместе с растением, а гость (гусеница) приходит и уходит.",
+    "Жёлудь — это плод дуба."
+  ],
+  "vocabulary": ["ствол", "иголки", "плод", "гость", "часть растения"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["distinguish-part-from-guest", "recognise-part-by-function", "draw-plant-with-all-parts"],
+  "correctional_development_focus": [
+    "Правило урока одно («узнаём по работе») и работает во всех трёх заданиях — ребёнок удерживает один признак, а не список исключений.",
+    "Невидимый корень — самый трудный случай урока, поэтому ему отдана отдельная сцена с двумя ПРОВЕРЯЕМЫМИ способами (покачать, полить), а не словесное утверждение «он есть».",
+    "В задании 1 ряды выстроены по возрастанию трудности: чужая часть, случайный сосед, гость.",
+    "Три картинки третьего ряда, которые легко принять за «не части» (ствол, иголки, жёлудь), разобраны вслух в устном задании 2 ДО письменной работы.",
+    "В задании 3 дан готовый приём изображения невидимого (земля чертой, корень под чертой): без него ребёнок корень просто не рисует.",
+    "Цветок в задании 3 оставлен необязательным — требовать его значило бы противоречить содержанию урока (у ели цветов нет).",
+    "Физкультминутка повторяет содержание телом сидя: ромашка качается легко, дуб стоит крепко, у ели растопырены пальцы-иголки, кактус круглый.",
+    "Домашнее задание без письма, с заранее названной заменой (овощи и зелень), если растений в доме нет.",
+    "Объём речи ведущей удержан в пределах 4 страниц Word (требование пользователя 2026-10-17)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 380, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, шестой и завершающий урок комплекта реальных уроков 17-22. Один лист 22, три задания без самостоятельного письма: зачёркивание, да/нет, рисование. Два устных задания. Одна физкультминутка строго между проверкой задания 1 и заданием 2.",
+    "supports": ["одно правило на весь урок", "два проверяемых способа убедиться в существовании корня", "ряды по возрастанию трудности", "готовый приём изображения невидимой части"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы КТП №13 «Что мы знаем о растениях? Что общего у разных растений?», её вторая половина — сравнение разных растений по одним и тем же частям. НЕ реестровый урок: реестровая запись одна — okruzhajuschij-mir-g1-l-0013 (реальный урок 21). Реальный номер урока в проекте — 22, рабочий лист 22 (запрос пользователя 2026-10-17). Опирается на выполненное домашнее задание урока 21. См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, окружающий мир, реальные уроки 17-22»)", "summary": "Урок создан и произведён целиком: script.data.json (17 сцен, 41:40), exercises.json, content.json (лист 22, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 13, пара к реальному уроку 21, завершает комплект. Главное содержание: одна часть у разных растений выглядит по-разному, узнавание по работе, невидимый корень, часть против гостя." }
+  ],
+  "created_at": "2026-10-17T00:00:00.000Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0011",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L011-E001", "lesson_id": "matematika-g3-l-0011", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Примени переместительное свойство умножения: 2×8=16, значит 8×2=?; 3×5=15, значит 5×3=?; 4×6=24, значит 6×4=?",
+      "task_content": { "structure": ["2×8=16, значит 8×2=?", "3×5=15, значит 5×3=?", "4×6=24, значит 6×4=?"] },
+      "answer_model": { "8×2": 16, "5×3": 15, "6×4": 24 },
+      "worksheet_location": "L011-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L011-E002", "lesson_id": "matematika-g3-l-0011", "exercise_type": "match", "difficulty": "core",
+      "instruction": "Соедини линией примеры с одинаковым ответом: 4×9/3×8/5×6 слева, 6×5/9×4/8×3 справа (перемешаны).",
+      "task_content": { "left": ["4×9", "3×8", "5×6"], "right": ["6×5", "9×4", "8×3"] },
+      "answer_model": { "4×9": "9×4", "3×8": "8×3", "5×6": "6×5" },
+      "worksheet_location": "L011-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Общая тема (переместительное свойство), но операция другая — поиск пары среди перемешанных вариантов, а не заполнение пропуска в готовой строке.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L011-E003", "lesson_id": "matematika-g3-l-0011", "exercise_type": "true-false", "difficulty": "core",
+      "instruction": "Оцени истинность: 6×7=7×6 (Да); 9×2=2×9 (Да); 8×4=4×9 (Нет — множители не совпадают).",
+      "task_content": { "items": ["6×7 = 7×6", "9×2 = 2×9", "8×4 = 4×9"] },
+      "answer_model": { "6×7 = 7×6": true, "9×2 = 2×9": true, "8×4 = 4×9": false },
+      "worksheet_location": "L011-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Третья операция — оценка истинности готового утверждения (включая ложное), а не применение правила или поиск пары.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L011-E004", "lesson_id": "matematika-g3-l-0011", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Придумай свои два множителя (2-9). Запиши равенство и равенство с переставленными множителями.",
+      "task_content": { "structure": ["Моё равенство: __×__=__", "Множители местами: __×__=__"] },
+      "answer_model": "Открытый ответ — оба равенства должны иметь одинаковое произведение (пример: 4×7=28 и 7×4=28).",
+      "worksheet_location": "L011-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Тот же exercise_type, но открытое самостоятельное составление примера (запрос пользователя 2026-08-20) вместо применения правила к готовым числам.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

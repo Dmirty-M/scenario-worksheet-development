@@ -1,0 +1,203 @@
+{
+  "lesson_id": "matematika-g1-l-0010",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 10,
+  "title": "Сравнение чисел, упорядочение чисел. Число и цифра 3",
+  "slug": "sravnenie-chisel-uporyadochenie-chisel-chislo-i-tsifra-3",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2730,
+    "calculated_duration_seconds": 2730,
+    "teacher_speech_seconds": 1115,
+    "student_activity_seconds": 670,
+    "worksheet_seconds": 350,
+    "pause_seconds": 310,
+    "transition_seconds": 275,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass",
+    "pourochnye-razrabotki-matematika-1-klass",
+    "matematika-1-klass-1-chast"
+  ],
+  "learning_objectives": [
+    "Познакомить с числом и цифрой 3 через практическое действие «2 и ещё 1»",
+    "Научить соотносить количество предметов (в пределах 1-3) с соответствующей цифрой",
+    "Сформировать умение сравнивать две группы предметов способом составления пар и словами «больше», «меньше», «столько же» (без знаков >, <, =)",
+    "Сформировать умение располагать числа 1, 2, 3 по порядку возрастания"
+  ],
+  "planned_results": {
+    "personal": [
+      "Проявляет интерес к учебному материалу через практическое действие с предметами и знакомый сюжет (сказка «Три медведя»)",
+      "Аккуратность при написании цифры 3"
+    ],
+    "metasubject": [
+      "Выполняет мыслительные операции сравнения при работе с числовым рядом 1-3 под руководством взрослого",
+      "Оценивает свою работу по образцу (доступный ребёнку сигнал «получилось / нужна помощь»)",
+      "Работает по рабочему листу по устной инструкции"
+    ],
+    "subject": [
+      "Узнаёт и правильно называет цифру 3",
+      "Соотносит количество предметов (1, 2, 3) с соответствующей цифрой",
+      "Воспроизводит состав числа 3 («3 — это 2 и ещё 1»)",
+      "Сравнивает две группы предметов способом составления пар, определяет словами «больше»/«меньше»/«столько же»",
+      "Называет число, следующее и предыдущее в ряду 1-2-3",
+      "Располагает числа/группы 1, 2, 3 по порядку возрастания"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Число и цифра 1 (matematika-g1-l-0008): единица как обозначение одного предмета, начертание цифры 1",
+    "Число и цифра 2, состав числа 2 «2 — это 1 и ещё 1» (matematika-g1-l-0009)",
+    "Элементарный счёт предметов в пределах уже известного диапазона (1-2)",
+    "Различение групп по количеству «один»/«много» (matematika-g1-l-0003/l-0007)"
+  ],
+  "new_concepts": [
+    "число 3, цифра 3",
+    "состав числа 3 — «2 и ещё 1»",
+    "сравнение без знаков: «больше», «меньше», «столько же» (приём составления пар — новое значение слова «пара» относительно matematika-g1-l-0009: там «пара» = два одинаковых предмета, здесь — один предмет из каждой из двух сравниваемых групп, поставленные друг напротив друга; разница проговаривается явно в scene-02d1, правка 2026-08-17 после находки terminology-controller)",
+    "порядок чисел 1, 2, 3 (предыдущее/следующее число, расположение по возрастанию)"
+  ],
+  "vocabulary": [
+    "число 3",
+    "цифра 3",
+    "состав числа 3",
+    "больше",
+    "меньше",
+    "столько же",
+    "порядок чисел"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Предмет «математика» — блок словарных слов (spelling_vocabulary) предусмотрен config/lesson-structure.json §3 только для русского языка, для этого урока не создаётся."
+  },
+  "skills": [
+    "Узнавание и написание цифры 3",
+    "Счёт предметов в пределах 3",
+    "Сравнение количества предметов способом составления пар",
+    "Упорядочение чисел 1-2-3 по возрастанию"
+  ],
+  "correctional_development_focus": [
+    "Дозирование одновременного предъявления новых элементов урока (число/цифра 3, приём сравнения парами, действие упорядочения) с проверкой понимания между шагами, без одновременного введения всех трёх",
+    "Снижение нагрузки на удержание в памяти сразу трёх опорных чисел (1, 2, 3) через постоянную материализованную опору — карточки 1, 2 и 3 остаются в кадре одновременно на протяжении всего урока, включая задания 2 и 3",
+    "Обязательная материализованная опора (физическое/визуальное составление пар) при сравнении количества вместо оценки «на глаз»",
+    "Упорядочение чисел строится как опора на уже выполненное парное сравнение (1<2, 2<3), а не как отдельная операция одновременного удержания всех трёх чисел",
+    "Увеличенное по сравнению с массовой программой число повторов состава числа 3 (не менее 3 раз за урок в разных формах) и правила направления сравнения «кому не хватило пары — тех меньше» (не менее 2 раз за урок), с неизменной словесной формулировкой правила",
+    "Ограничение объёма упорядочения только возрастанием (без убывания) на этом уроке — снижение количества одновременно вводимых новых элементов до методически посильного для варианта 7.2 объёма",
+    "Дифференциация по объёму помощи при упорядочении: от материализованной опоры на уже прочерченные пары (базовый уровень) до устного называния соседей числа без опоры на карточки (дополнительный уровень)"
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 350,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: карточки 1/2/3 остаются в кадре одновременно весь урок, дозирование новых элементов (цифра 3, приём пар, упорядочение) с точками обратной связи, обязательная материализованная опора при сравнении (без оценки «на глаз»), инструкции ≤6-7 слов на фразу, паузы 30 сек на задания + доп. паузы 2-5 сек между подшагами (см. 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "визуальные опоры на экране (карточки чисел 1-2-3 одновременно)",
+      "короткие инструкции по одному действию",
+      "материализованное составление пар вместо оценки на глаз",
+      "повтор состава числа 3 не менее 3 раз, правила сравнения не менее 2 раз",
+      "пример перед каждым самостоятельным заданием"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass",
+      "pourochnye-razrabotki-matematika-1-klass",
+      "matematika-1-klass-1-chast"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Смешанный provenance по полям (детально — 01-sources/sources.md → «Провенанс полей lesson.json»). Тема/часы/место в программе (title, lesson_number, section, curriculum_hours) — programmy-onlayn-shkola-matematika-1-4-klass, статус USER_APPROVED (пользователь Aschool, явное решение в диалоге 2026-08-14). Конкретные методические приёмы, формулировки целей/планируемых результатов/новых понятий — вспомогательно опираются на pourochnye-razrabotki-matematika-1-klass, статус источника в проекте DRAFT (обложка и выходные данные PDF отсутствуют, издательство/год не подтверждены — см. sources-index.json → notes), требует проверки source-verifier перед production. Иллюстративное соответствие учебнику — matematika-1-klass-1-chast, статус VERIFIED. Общий provenance.status урока поднят до USER_APPROVED только по программной части (тема/часы); поля, зависящие от DRAFT-методички, НЕ считаются VERIFIED/USER_APPROVED по существу до отдельного подтверждения source-verifier — не понижать общую честность за счёт агрегированного поля."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+  "version": "0.5",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-14",
+      "author": "lesson-timing-designer",
+      "summary": "Создан 03-script/timing-plan.md + .json (14 блоков, 2730 сек / 45:30, коридор DRAFT 44:00-46:00). Обновлены lesson.json.timing (planned_duration_seconds=2730, разбивка teacher/student/worksheet/pause/transition, timing_status=DRAFT_IN_RANGE) и qa.gates.TIMING_PLAN_READY=PASSED. Бюджет учитывает утроенную нагрузку темы (методика §3.1): 4 подшага explanation (920 сек) и увеличенное время задания 3 (упорядочение, 550 сек) относительно заданий 1-2 (350/430 сек)."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-14",
+      "author": "script-activity-architect",
+      "summary": "Присвоен и детализирован activity_type в 03-script/timing-plan.json/.md: подшаги (б) «получение числа 3» и (г) «сравнение парами» этапа explanation раздроблены каждый на 3 под-блока (explanation → student_action → feedback), подшаг (в) «цифра/сказка» — на 2 под-блока (visual_support → question); подшаг (а) оставлен единым question-блоком (интерактивный по природе). Итог: 14 макро-блоков → 19 блоков, бюджет времени и границы этапов НЕ менялись (только activity_type и деление внутри уже заданных 920 сек этапа explanation). Ни один activity_type не идёт в двух соседних под-блоках подряд; макс. непрерывная длительность explanation внутри этапа — 100 сек (лимит роли ~5-7 мин соблюден с большим запасом). Добавлено обоснование ритма в timing-plan.md. status -> METHODOLOGY_READY по результату /plan-lesson (методология §1-3 и OVZ Production Parameters заполнены, timing-plan и ритм активности готовы) — ЧЕСТНАЯ ОГОВОРКА: чек-лист «Согласование» в 02-methodology/methodology.md по-прежнему не отмечает подпись subject-expert (matematika) (следов предметной проверки методики нет ни в одном файле урока) и формально не отмечает галочку adaptation-7-2-methodologist, хотя содержание §3 фактически заполнено и датировано этой ролью (2026-08-14) и уже использовано ovz-lesson-adapter как вход. qa.gates.GATE_3_METHODOLOGY оставлен NOT_STARTED (не трогался этой ролью) — рекомендация production-manager: закрыть подпись subject-expert и синхронизировать чек-лист методики до перевода GATE_3_METHODOLOGY в PASSED."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-14",
+      "author": "оркестратор (быстрый пилотный режим, по аналогии с russkiy-yazyk-g4-l-0001 v0.2 — БЕЗ отдельных subagent-проходов по script-writer/presenter-speech-editor/teleprompter-editor/screen-content-designer/storyboard-designer/worksheet-instructional-designer/exercise-content-designer/worksheet-author/answer-key-reviewer/math-verifier; предыдущие этапы plan-lesson выполнялись отдельными агентами — см. changelog v0.2/v0.3)",
+      "summary": "Написаны напрямую: 03-script/script.data.json (19 сцен по 19 блокам timing-plan.json, lesson_stage/activity_type/exercise_number по стандарту), script.md/teleprompter.md/screen-content.md/storyboard.md/worksheet-mapping.md (производные), 04-worksheet/exercise-plan.md + exercises.json (3 задания: L010-E001 узнавание/письмо цифры 3 на вишенках, L010-E002 сравнение через пары зайцы/морковки, L010-E003 упорядочение 1-2-3 на конфетах — предметы намеренно НЕ повторяют l-0008/l-0009 и материал объяснения в сценарии), content.md (детская формулировка), 05-answers/answers.md (с самостоятельной перепроверкой вычислений, БЕЗ отдельного независимого прохода answer-key-reviewer/math-verifier — честно отражено в ANSWER_KEY_PASS=NOT_STARTED). Технические проверки пройдены реально: node scripts/check-timing.mjs -> RESULT=PASS (45:30/2730 сек, коридор 44:00-46:00; WORKSHEET exercises estimate 05:50 == script worksheet_seconds 05:50 -> PASS, после правки timing_breakdown блока задания 3 с 100 до 150 сек worksheet_seconds); node scripts/check-lesson-structure.mjs -> RESULT=PASS (этапы найдены: greeting=1, explanation=9, task_attempt=3, task_review=3, physical_break=1, vocabulary=0 [корректно для математики], summary=1, homework=1; заданий 3 = лимит класса 1); node scripts/check-duplicates.mjs (локально и --global) -> 0 кандидатов в дубли. lesson.json: qa.gates.FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS/EXERCISE_COUNT_LIMIT_PASS/VOCABULARY_BLOCK_PASS/EXERCISE_PLAN_READY/EXERCISE_DIVERSITY_PASS/EXERCISE_NOVELTY_PASS/WORKSHEET_TIMING_PASS = PASSED (реально пройдены скриптами). GATE_3..GATE_10, ACTIVITY_BALANCE_PASS, OVZ_CONTENT_REVIEW_PASS, EXERCISE_CONTENT_PASS, ANSWER_KEY_PASS, SCRIPT_WORKSHEET_ALIGNMENT_PASS, GATE_11_HTML_PDF, GATE_12_FINAL честно оставлены NOT_STARTED — формальный многоагентный content-QA (независимые review-роли) НЕ проводился на этом шаге. HTML/PDF не создавались (templates/html/ пуст). status -> WORKSHEET_DRAFT. Не редактировались registries/lessons/lessons-index.json, registries/exercises/exercises-index.json, registries/sources/sources-index.json, templates/html/*, файлы других уроков (l-0003/l-0007/l-0008/l-0009)."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T04:02:48.847Z",
+  "updated_at": "2026-08-16T22:47:36.082Z"
+}

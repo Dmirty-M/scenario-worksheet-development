@@ -1,0 +1,126 @@
+{
+  "lesson_id": "matematika-g2-l-0013",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 13,
+  "title": "Работа с величинами: измерение длины (единицы длины — метр, дециметр, сантиметр, миллиметр)",
+  "slug": "rabota-s-velichinami-izmerenie-dliny-edinitsy-dliny-metr",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1735,
+    "student_activity_seconds": 305,
+    "worksheet_seconds": 290,
+    "pause_seconds": 195,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Объединить все четыре единицы длины (мм, см, дм, м) в единую систему («лестницу»).",
+    "Тренировать перевод между любыми (не только соседними) единицами.",
+    "Тренировать сравнение величин в разных единицах и применение в практической задаче."
+  ],
+  "planned_results": {
+    "personal": ["Уверенность в работе с системой единиц как целым, а не отдельными несвязанными фактами."],
+    "metasubject": ["Обобщение — сборка ранее изученных по частям фактов в единую систему."],
+    "subject": ["Ребёнок переводит между единицами длины, сравнивает величины в разных единицах, решает практическую задачу."]
+  },
+  "prerequisite_knowledge": ["Дециметр, сантиметр, миллиметр (matematika-g2-l-0009, реальный урок 8).", "Метр (matematika-g2-l-0011, реальный урок 10)."],
+  "new_concepts": ["Полная лестница единиц длины 1м=10дм=100см=1000мм (впервые целиком)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Перевод между единицами длины.", "Сравнение величин в разных единицах.", "Решение практической задачи."],
+  "correctional_development_focus": [
+    "Синтез — объединение уже отдельно изученных частей (real8, real10) в одну систему, не новая тема с нуля.",
+    "Задание 1 — 3 отдельных факта, каждый по своей паре единиц, без смешения.",
+    "Задание 2 подобрано так, чтобы получить все три знака (>, =, <) — все 4 единицы задействованы.",
+    "Задание 3 — самостоятельное письмо (запрос пользователя 2026-08-20), практическая жизненная задача."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 290,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс — синтез уже знакомых частей в систему, а не новая тема; алгоритм «сначала перевести, потом сравнить» явно проговаривается.",
+    "supports": ["полное повторение лестницы единиц целиком перед заданиями", "1 устный пример-задание перед листом", "словесный маркер смены типа перед каждым заданием", "физкультминутка строго сидячая, тематически связана с ростом от мм до м", "явный алгоритм «перевести → сравнить» для задания 2"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0013, точное совпадение названия с позицией 13 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил двойную нумерацию: по списку 13, реальный номер урока в проекте — 12 (--real-lesson-number 12 при экспорте docx/komplekt)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 4 из 5, реальный урок 12)", "summary": "Полное производство: methodology/timing-plan/script.data.json (1 устный пример перед листом, физкультминутка строго сидячая, Пик/Тиша — немые визуальные спутники, полная лестница единиц целиком)/content.json+exercises.json (3 задания: переводы между единицами, сравнение в разных единицах, практическая задача — все БЕЗ умножения/деления)/answers.md. exercises.total=3 (лимит 2 класса), provenance с двойной нумерацией (список 13 / реальный 12)." }
+  ],
+  "created_at": "2026-08-19T09:17:05.011Z",
+  "updated_at": "2026-08-20T10:20:00.000Z"
+}

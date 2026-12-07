@@ -1,0 +1,13 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0009",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Различение однокоренных слов и слов с омонимичными корнями",
+  "student_instructions_header": "Проверь дважды. Выполни задание карандашом.",
+  "exercises": [
+    { "exercise_id": "L009-E001", "exercise_ref": "L009-E001", "type": "circle-choice-two-options", "instruction": "Задание 1. Слова: кот, котёнок. Обведи верный ответ.", "difficulty": "intro", "items": [ { "role": "pair", "label": "кот — котёнок" }, { "role": "option", "label": "родственные" }, { "role": "option", "label": "только похожи" } ], "answer_ref": "L009-E001" },
+    { "exercise_id": "L009-E002", "exercise_ref": "L009-E002", "type": "cross-out-odd", "instruction": "Задание 2. Слова: сок, сочный, соковыжималка, сокол. Зачеркни лишнее.", "difficulty": "core", "items": [ { "role": "word", "label": "сок" }, { "role": "word", "label": "сочный" }, { "role": "word", "label": "соковыжималка" }, { "role": "word", "label": "сокол" } ], "answer_ref": "L009-E002" },
+    { "exercise_id": "L009-E003", "exercise_ref": "L009-E003", "type": "sort-into-frames-with-checkbox", "instruction": "Задание 3. Собери слова: пять, пятно, пятый, пятёрка в две рамки.", "difficulty": "challenge", "items": [ { "role": "frame", "label": "Родственники" }, { "role": "frame", "label": "Только похожи" } ], "answer_ref": "L009-E003" },
+    { "exercise_id": "L009-E004", "exercise_ref": "L009-E004", "type": "sort-into-two-labeled-groups", "instruction": "Задание 4. Раздели слова: нос, носик, переносица, носатый, носить, поднос, носильщик на две группы.", "difficulty": "challenge", "items": [ { "role": "group", "label": "НОС" }, { "role": "group", "label": "НОСИТЬ" } ], "answer_ref": "L009-E004" }
+  ],
+  "assets_used": []
+}

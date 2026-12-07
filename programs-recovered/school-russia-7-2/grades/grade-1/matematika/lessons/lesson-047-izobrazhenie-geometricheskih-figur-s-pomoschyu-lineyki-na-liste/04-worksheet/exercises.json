@@ -1,0 +1,71 @@
+{
+  "lesson_id": "matematika-g1-l-0047",
+  "description": "Задания листа 86 (реальный урок 86). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0047-E001",
+      "lesson_id": "matematika-g1-l-0047",
+      "objective_id": "obj-1-otrezok-zadannoy-dliny",
+      "skill_id": "draw-segment-of-given-cell-length",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw",
+      "difficulty": "intro",
+      "cognitive_operation": "построение отрезка заданной длины по клеткам",
+      "duplication_signature": "draw-segment-cells-from-point",
+      "instruction": "Задание 1. Начерти по линейке от точки А отрезок длиной 6 клеток вправо.",
+      "answer_model": {
+        "отрезок": "от точки А вправо, 6 клеток"
+      },
+      "expected_error": "Длина считается по точкам, а не по клеткам, и отрезок выходит на клетку длиннее.",
+      "hint": "Сначала отсчитай шесть клеток и поставь вторую точку, потом прикладывай линейку.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0047-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Урок 18 поурочных разработок математики 1 класса: «Как начертить отрезок? — Поставить две точки и соединить их». Порядок «сначала вторая точка, потом линия» взят оттуда."
+    },
+    {
+      "exercise_id": "L0047-E002",
+      "lesson_id": "matematika-g1-l-0047",
+      "objective_id": "obj-2-pryamougolnik-po-shagam",
+      "skill_id": "draw-rectangle-by-steps",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw",
+      "difficulty": "core",
+      "cognitive_operation": "построение замкнутой фигуры по шагам",
+      "duplication_signature": "draw-rectangle-5x3-by-steps",
+      "instruction": "Задание 2. Начерти по линейке от точки Б прямоугольник: 5 клеток вправо, 3 вниз, 5 влево, 3 вверх.",
+      "answer_model": {
+        "фигура": "прямоугольник 5 на 3 клетки, замкнутый в точке Б"
+      },
+      "expected_error": "Последняя сторона не доведена до точки Б — фигура не замыкается.",
+      "hint": "Карандаш должен вернуться туда, откуда начал.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0047-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Прямоугольник со РАЗНЫМИ сторонами выбран автором: в реальных уроках 32 и 33 чертился квадрат с одинаковыми сторонами, и ребёнок мог вести все четыре «на глаз одинаково»."
+    },
+    {
+      "exercise_id": "L0047-E003",
+      "lesson_id": "matematika-g1-l-0047",
+      "objective_id": "obj-3-schyot-storon",
+      "skill_id": "count-sides-of-own-figure",
+      "pedagogical_role": "assessment",
+      "exercise_type": "fill-in-box",
+      "difficulty": "challenge",
+      "cognitive_operation": "счёт сторон и клеток по собственному чертежу",
+      "duplication_signature": "count-sides-own-rectangle",
+      "instruction": "Задание 3. Посмотри на свой прямоугольник. Вставь числа.",
+      "answer_model": {
+        "сторон": "4",
+        "длинные": "5",
+        "короткие": "3"
+      },
+      "expected_error": "Называются две стороны — сосчитаны только длинные.",
+      "hint": "Веди пальцем по контуру и считай вслух.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0047-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Счёт по СОБСТВЕННОМУ чертежу, а не по готовому рисунку: приём перенесён из реального урока 33, где так же считались отрезки своей фигуры."
+    }
+  ]
+}

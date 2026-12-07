@@ -1,0 +1,78 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0001",
+  "description": "Массив педагогических записей заданий по схеме schemas/exercise.schema.json. Source of truth для СОДЕРЖАНИЯ задания. 04-worksheet/content.json ссылается сюда через exercise_ref для верстки. Автор: exercise-content-designer. Новые/уникальные записи регистрируются exercise-novelty-auditor в registries/exercises/exercises-index.json.",
+  "exercises": [
+    {
+      "exercise_id": "OMG2L0001-E001",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0001",
+      "objective_id": "obj-state-symbols-gerb-flag-gimn",
+      "skill_id": "flag-color-order-recognition",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-and-color-picture",
+      "cognitive_operation": "application",
+      "difficulty": "intro",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Раскрась флаг России. Вспомни последовательность цветов.",
+      "task_content": {
+        "object": "флаг России — реальная картинка волнистого контура (предоставлена пользователем 2026-08-27, assets/illustrations/propis/russia-flag.jpg), без подписей цветов",
+        "stripes_order_top_to_bottom": ["белый", "синий", "красный"],
+        "format": "закрашивание контура флага по памяти (образец с цветами — только на экране во время паузы, не печатается на листе)"
+      },
+      "answer_model": { "stripe_1_top": "белый", "stripe_2_middle": "синий", "stripe_3_bottom": "красный" },
+      "estimated_time_seconds": 70,
+      "expected_error": "Ребёнок путает порядок цветов (например, закрашивает красный сверху вместо белого) или меняет местами синий и красный.",
+      "hint": "Вспомни стихотворение: «Белый цвет — берёзка, синий — неба цвет, красная полоска — солнечный рассвет» — и посмотри на образец на экране.",
+      "script_reference": "scene-04-task-attempt-1",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "OMG2L0001-E002",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0001",
+      "objective_id": "obj-state-symbols-gerb-flag-gimn",
+      "skill_id": "state-symbol-element-recognition",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "match",
+      "cognitive_operation": "recognition",
+      "difficulty": "core",
+      "support_level": "independent",
+      "visual_support": true,
+      "instruction": "Соедини линией названия с элементами герба: орёл, короны, скипетр, держава, всадник.",
+      "task_content": {
+        "image": "реальное цветное изображение герба России (предоставлено пользователем 2026-08-27, assets/illustrations/propis/gerb-color.png) — короны, скипетр, держава, всадник и орёл видны на картинке",
+        "items_to_match": ["орёл", "короны", "скипетр", "держава", "всадник"],
+        "format": "линия от названия (список) к описанию места на картинке; картинка герба показана целиком над списком. Правка 2026-08-27 (запрос пользователя): убран приём «готовая пара-образец» — ребёнок соединяет ВСЕ 5 названий сам, включая орла."
+      },
+      "answer_model": { "орёл": "показан целиком — самая крупная часть герба", "короны": "над орлом", "скипетр": "в одной лапе орла", "держава": "в другой лапе орла", "всадник": "в центре, на груди орла" },
+      "estimated_time_seconds": 65,
+      "expected_error": "Путает герб и флаг между собой или соединяет название не с той частью изображения (например, скипетр с державой).",
+      "hint": "Корона — сверху, над орлом. Скипетр и держава — в лапах орла. Всадник — в центре, на груди орла. Сам орёл — самая большая фигура на всей картинке.",
+      "script_reference": "scene-07-task-attempt-2",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "OMG2L0001-E003",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0001",
+      "objective_id": "obj-state-symbols-gerb-flag-gimn",
+      "skill_id": "state-symbol-differentiation",
+      "pedagogical_role": "check",
+      "exercise_type": "match",
+      "cognitive_operation": "comparison",
+      "difficulty": "core",
+      "support_level": "independent",
+      "visual_support": true,
+      "instruction": "Соедини линией картинку и слово: герб, флаг, гимн.",
+      "task_content": {
+        "words": ["герб", "флаг", "гимн"],
+        "pictures": ["реальное изображение герба (assets/illustrations/propis/gerb-color.png)", "реальное изображение флага (assets/illustrations/propis/flag-color.png)", "реальный плакат с текстом гимна (assets/illustrations/propis/gimn-poster.png)"],
+        "note": "Правка 2026-08-27 (запрос пользователя): раньше правый столбец описывал картинку текстом («картинка с тремя полосами» и т.п.), теперь показаны настоящие изображения — задание переформулировано как «картинка ↔ слово» вместо «слово ↔ описание картинки». Приём «готовая пара-образец» убран — ребёнок соединяет все 3 картинки сам, включая флаг."
+      },
+      "answer_model": { "герб": "картинка с орлом", "флаг": "картинка с тремя полосами", "гимн": "картинка-плакат с текстом гимна" },
+      "estimated_time_seconds": 65,
+      "expected_error": "Путает герб и флаг между собой при выборе подходящей картинки.",
+      "hint": "Герб — сложная картинка с орлом. Флаг — три цветные полосы. Гимн — картинка-плакат с текстом песни (нот и людей на ней нет, только текст).",
+      "script_reference": "scene-09-task-attempt-3",
+      "status": "DRAFT"
+    }
+  ]
+}

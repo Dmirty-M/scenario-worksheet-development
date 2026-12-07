@@ -1,0 +1,78 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0012",
+  "description": "Задания урока (task_attempt/task_review) — лист 29.1. Один лист на урок: все три задания графомоторные, отдельная страница-пропись не нужна (§3.1 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, тот же случай, что реальный урок 27).",
+  "exercises": [
+    {
+      "exercise_id": "L0012-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0012",
+      "objective_id": "obj-1-naklonnaya-palochka",
+      "skill_id": "write-slanted-stroke",
+      "pedagogical_role": "introduce",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение движения по образцу с удержанием наклона",
+      "instruction": "Обведи наклонные палочки. Все палочки наклоняются в одну сторону.",
+      "task_content": { "style": "right", "row_count": 2 },
+      "answer_model": { "критерий": "все палочки наклонены вправо в одну сторону, начинаются у верхней линии строки и доходят до нижней; наклон в конце строки такой же, как в начале" },
+      "expected_error": "К концу строки наклон «разъезжается» — рука устала, отдых в середине строки пропущен.",
+      "hint": "Отодвинь лист и посмотри на всю строчку целиком, а не на каждую палочку отдельно.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0012-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Продолжи штриховку» — раздел «Подготовка руки к письму», Тест №1 в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md. Критерий урока — одинаковый наклон по всей строке (в реальных уроках 23-26 отрабатывался сам наклон, в уроках 27-28 — границы строки)."
+    },
+    {
+      "exercise_id": "L0012-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0012",
+      "objective_id": "obj-2-kryuchok-i-oval",
+      "skill_id": "write-hook-and-oval",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "воспроизведение двух разных письменных элементов с разным типом движения",
+      "instruction": "Обведи крючки и овалы. У крючка внизу плавный поворот, овал ведём не отрывая карандаш.",
+      "task_content": {
+        "rows": [
+          { "shape": "hook-bottom", "repetitions": 8, "caption": "Крючок: вниз — поворот — вверх." },
+          { "shape": "oval", "repetitions": 6, "caption": "Овал: ведём по кругу, не отрывая карандаш." }
+        ]
+      },
+      "answer_model": { "критерий": "у крючка внизу плавное закругление, а не острый угол; овал замкнут — линия вернулась в точку начала" },
+      "expected_error": "Крючок заканчивается острым углом (рука спешит внизу); овал остаётся незамкнутым.",
+      "hint": "Проговаривай про себя три слова: вниз — поворот — вверх. Внизу замедляйся.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0012-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0012-E001",
+        "reason": "Тот же вид работы (обводка по пунктиру в строке), но другое движение: в задании 1 линия прямая и обрывается внизу, здесь она поворачивает (крючок) и замыкается (овал). Критерий проверки тоже другой — плавность поворота и замкнутость, а не наклон.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Состав элементов — Тест №5 «Письмо элементов букв» того же файла. Ключи hook-bottom и oval проверены по SHAPE_DRAWERS в templates/html/worksheet-template.html (hook-bottom добавлен 2026-09-19 специально под эту тему)."
+    },
+    {
+      "exercise_id": "L0012-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0012",
+      "objective_id": "obj-3-perenos-na-risunok",
+      "skill_id": "trace-picture-outline",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "trace-and-color-picture",
+      "difficulty": "intro",
+      "cognitive_operation": "перенос отработанного движения на крупный свободный контур",
+      "instruction": "Обведи кота по контуру и раскрась его.",
+      "task_content": { "picture": "cat" },
+      "answer_model": { "критерий": "контур обведён по линии без значительных отклонений; рисунок раскрашен" },
+      "expected_error": "Карандаш уходит в сторону на закруглениях — ожидаемо, невыполнением не считается.",
+      "hint": "Хвост обводи так же, как поворот у крючка: не спеша, плавно.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0012-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0012-E002",
+        "reason": "Те же криволинейные движения, но вне строки и в крупном масштабе; в проверке ребёнок сам находит в рисунке овал и плавный поворот, то есть связывает работу в строке со свободным рисунком.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Формулировка «Обведи рисунок» — Тест №1 того же файла. Картинка cat не использовалась в уроках 19-28 (последний раз — реальный урок 14), ключ проверен по PICTURE_IMAGE_AVAILABLE."
+    }
+  ]
+}

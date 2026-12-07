@@ -1,0 +1,191 @@
+{
+  "lesson_id": "matematika-g2-l-0054",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-002",
+  "module": null,
+  "lesson_number": 54,
+  "title": "Неизвестный компонент сложения и вычитания (1 часть)",
+  "slug": "vzaimosvyaz-komponentov-i-rezultata-deystviya-slozheniya",
+
+  "duration": 54,
+  "target_duration_minutes": 54,
+  "curriculum_hours": 4,
+
+  "timing": {
+    "planned_duration_seconds": 3000,
+    "calculated_duration_seconds": 3000,
+    "teacher_speech_seconds": 1700,
+    "student_activity_seconds": 475,
+    "worksheet_seconds": 470,
+    "pause_seconds": 95,
+    "transition_seconds": 260,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести названия компонентов сложения и вычитания; показать взаимосвязь компонентов и результата; научить находить неизвестное слагаемое, уменьшаемое и вычитаемое.",
+    "Развивающие: выбор правила по признаку (знак действия и место неизвестного), а не по внешнему виду чисел; проверка подстановкой.",
+    "Коррекционные (вариант 7.2): шесть новых терминов разведены по двум отдельным сценам; выбор правила сведён к двум наблюдаемым признакам; проверка подстановкой введена как обязательный шаг, а не как пожелание.",
+    "Воспитательные: привычка подставлять найденное число обратно и убеждаться в ответе самому."
+  ],
+
+  "planned_results": {
+    "personal": ["Проверяет найденное число подстановкой, не дожидаясь проверки взрослым."],
+    "metasubject": ["Выбирает способ действия по признакам условия, а не по сходству чисел."],
+    "subject": [
+      "Ребёнок называет компоненты сложения и вычитания; находит неизвестное слагаемое, уменьшаемое и вычитаемое; решает задачу на поиск начального количества."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Проверка вычисления обратным действием (реальный урок 24).",
+    "Сложение и вычитание с переходом через разряд, устно и столбиком (реальные уроки 25–27).",
+    "Запись решения задачи с условием, действием и ответом (реальные уроки 24–27)."
+  ],
+
+  "new_concepts": [
+    "Слагаемое, слагаемое, сумма.",
+    "Уменьшаемое, вычитаемое, разность.",
+    "Неизвестное слагаемое = сумма − известное слагаемое.",
+    "Неизвестное уменьшаемое = разность + вычитаемое.",
+    "Неизвестное вычитаемое = уменьшаемое − разность.",
+    "Проверка подстановкой."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов создаётся только для уроков русского языка (§3 LESSON_STRUCTURE_STANDARD.md). Для математики его наличие считается нарушением структуры."
+  },
+
+  "skills": [
+    "name-components-of-addition",
+    "name-components-of-subtraction",
+    "find-unknown-addend",
+    "find-unknown-minuend-subtrahend",
+    "choose-rule-for-unknown-component",
+    "solve-word-problem-with-full-record"
+  ],
+
+  "correctional_development_focus": [
+    "Шесть новых терминов не даются подряд: названия сложения — сцена 2, названия вычитания — сцена 5, между ними практика и пауза.",
+    "Каждое название объяснено через само слово: слагаемые — которые слагают, уменьшаемое — которое уменьшают, вычитаемое — которое вычитают.",
+    "Правило сложения выведено из предметной ситуации (две корзины яблок), а не дано готовым.",
+    "Выбор правила сведён к двум наблюдаемым признакам — знак действия и место неизвестного числа; формулировка-подсказка: «клетка первая — складываем, в серединке — вычитаем».",
+    "Задание 2 листа устроено на одних и тех же числах (16 и 40) во всех трёх записях — выбрать правило по числам невозможно.",
+    "Проверка подстановкой проговаривается после КАЖДОГО найденного числа в разборе задания 1."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 470,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — первая часть блока «Неизвестный компонент»; объединены 4 реестровые записи (l-0054 анкер + l-0055, l-0056, l-0057 доноры). Официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2 листа 28), между названиями сложения и вычитания — дополнительная короткая сидячая пауза вне машинной схемы.",
+    "supports": [
+      "две корзины яблок как предметная модель неизвестного слагаемого",
+      "подписанные карточки компонентов",
+      "подсказка «клетка первая — складываем, в серединке — вычитаем»",
+      "проверка подстановкой после каждого ответа",
+      "задание на выбор правила без вычислений",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 28.2 обычный / 28.3 средний / 28.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0054", "ktp_number": 54, "title": "Взаимосвязь компонентов и результата действия сложения" },
+    { "lesson_id": "matematika-g2-l-0055", "ktp_number": 55, "title": "Неизвестный компонент действия сложения, его нахождение" },
+    { "lesson_id": "matematika-g2-l-0056", "ktp_number": 56, "title": "Взаимосвязь компонентов и результата действия вычитания" },
+    { "lesson_id": "matematika-g2-l-0057", "ktp_number": 57, "title": "Неизвестный компонент действия вычитания, его нахождение" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 28 БЛОК „Неизвестный компонент\" (1/2): Взаимосвязь компонентов сложения/вычитания + Неизвестный компонент (+ листы)». Объединяет 4 реестровые записи: l-0054 (анкер) + l-0055, l-0056, l-0057 (доноры, переведены в MERGED). Все четыре идут в КТП подряд и попарно описывают одно умение: сначала взаимосвязь, потом её применение. Реальный номер урока в проекте — 28, печатный номер основного листа — 28, уровневые листы — 28.2 / 28.3 / 28.4. Методическая основа — поурочные разработки по математике 2 класса: уроки о названиях компонентов и о нахождении неизвестного слагаемого, уменьшаемого, вычитаемого."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 2 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «2 класс, реальные уроки 24-30», запрос пользователя 2026-10-20)", "summary": "Урок произведён как первая часть блока «Неизвестный компонент» (реальный номер 28, анкер l-0054 + доноры l-0055/l-0056/l-0057): sources.md, methodology.md, script.data.json (18 сцен), основной лист 28 (неизвестное слагаемое, соединение записи с правилом, задача на поиск начала), листы уровней 28.2/28.3/28.4, answers.md. Задачи оформлены по правилу 2026-10-20: условие + поле в клетку 5×5 мм до футера. Числовой и сюжетный материал сверен на неповторяемость с уроками 7–27 математики 2 класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:06.314Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

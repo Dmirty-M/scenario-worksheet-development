@@ -1,0 +1,153 @@
+{
+  "lesson_id": "matematika-g2-l-0016",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 16,
+  "title": "Решение текстовых задач на применение смысла арифметического действия (сложение, вычитание)",
+  "slug": "reshenie-tekstovyh-zadach-na-primenenie-smysla-arifmeticheskogo-deystviya",
+
+  "duration": 63,
+  "target_duration_minutes": 63,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 3760,
+    "calculated_duration_seconds": 3760,
+    "teacher_speech_seconds": 2485,
+    "student_activity_seconds": 405,
+    "worksheet_seconds": 455,
+    "pause_seconds": 210,
+    "transition_seconds": 205,
+    "timing_status": "DRAFT_EXTENDED_MERGED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить определять действие (+/−) по смыслу задачи, а не по отдельным словам.",
+    "Научить представлять задачу схемой «Дано/Надо узнать».",
+    "Использовать схему как инструмент проверки выбранного действия."
+  ],
+  "planned_results": {
+    "personal": ["Уверенность при разборе новой текстовой задачи — умение рассуждать, а не угадывать действие."],
+    "metasubject": ["Умение выбирать способ представления задачи (схема) для проверки собственного решения."],
+    "subject": ["Ребёнок определяет действие по смыслу задачи, заполняет схему «Дано/Надо узнать», решает задачу целиком, сопоставляет историю с подходящей моделью."]
+  },
+  "prerequisite_knowledge": ["Сложение/вычитание в пределах 100.", "Схема «Дано/Надо узнать» на материале других величин (matematika-g2-l-9017/9019, реальные уроки 17/19)."],
+  "new_concepts": ["Определение действия по смыслу задачи (прибавился/убавился), а не по ключевым словам.", "Схема «Дано/Надо узнать» как модель текстовой задачи."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Выбор действия (+/−) по смыслу задачи.", "Заполнение схемы «Дано/Надо узнать».", "Полное самостоятельное решение текстовой задачи.", "Сопоставление истории с моделью-схемой."],
+  "correctional_development_focus": [
+    "Правило «прибавился→плюс, убавился→минус» формулируется явно и повторяется на каждом задании — не полагается на интуитивное усвоение с одного предъявления.",
+    "Схема «Дано/Надо узнать» — уже знакомый ребёнку формат, перенесён на новый тип содержания, не изобретён заново.",
+    "ОБНОВЛЕНО 2026-09-09 (прямой запрос пользователя): рабочий лист сокращён до 3 заданий (в пределах лимита 2 класса) — 4-е задание (match) убрано с листа. Физкультминутка не сдвинута и не продублирована — одна на весь урок."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 455,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, §7-режим — явное проговаривание правила «прибавился/убавился» на каждом задании, уже знакомый формат схемы перенесён на новую содержательную область, 4 задания вместо 3 по разрешению пользователя.",
+    "supports": ["устный образец на 3+2 примерах перед листом", "единое правило смысла действия повторяется на каждом задании", "схема «Дано/Надо узнать» — уже знакомый формат"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "merged_lesson_anchor",
+      "note": "§7-режим (ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.2) — анкер укрупнённого урока, объединяющего темы КТП 16 (этот урок) и 17 (донор matematika-g2-l-0017 → MERGED)."
+    },
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 15.2 обычный / 15.3 средний / 15.4 повышенный. Обычный — одна короткая задача с явным словом-подсказкой + схема со знаком, уже данным условием; средний — задача без готовой схемы + сопоставление без ключевых слов; повышенный — обратная задача (найти начальное количество) + задача в два действия."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0016", "ktp_number": 16, "title": "Решение текстовых задач на применение смысла арифметического действия (сложение, вычитание)" },
+    { "lesson_id": "matematika-g2-l-0017", "ktp_number": 17, "title": "Чтение, представление текста задачи в виде рисунка, схемы или другой модели" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0016, точное совпадение названия с позицией 16 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил укрупнение: реальный урок 15 объединяет темы списка 16 и 17 (§7.2), донор matematika-g2-l-0017 → MERGED. Используется --real-lesson-number 15 --ktp-number 16,17 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков (объединяющих несколько тем КТП). check-timing.mjs не запускается как блокирующая проверка на этом уроке (§1 п.17) — технически даёт FAIL, т.к. 62:40 превышает мягкий WARNING_RANGE.max=55:00 инструмента, но это ожидаемо для §7-урока, не блокирует production. Итоговая длительность — 62:40 (3760 сек, было 59:00/3540 сек до правки 2026-09-08 на расширение объяснения)."
+      },
+      {
+        "gate": "EXERCISE_COUNT_LIMIT_PASS",
+        "status": "SUPERSEDED",
+        "note": "ОБНОВЛЕНО 2026-09-09 (прямой запрос пользователя): рабочий лист сокращён до 3 заданий (задание 4 match убрано) — урок больше не превышает лимит 3 заданий для 2 класса, этот waiver больше не нужен. check-lesson-structure.mjs следует перезапустить, ожидается RESULT: PASS по EXERCISE_COUNT_OVER_LIMIT. Прежнее обоснование (4 задания вместо 3 для полноценного закрепления обеих тем КТП 16+17) сохранено ниже для истории, но более не применяется к текущему листу."
+      }
+    ]
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.5", "date": "2026-09-09", "author": "оркестратор (прямой запрос пользователя)", "summary": "Три правки рабочего листа (сценарий видео НЕ тронут — по указанию пользователя переписан вне проекта другим человеком, игнорируется). (1) content.json.title: убран суффикс «(уроки КТП 16+17)» — правило «здесь и везде, по всем классам никогда не писать, какие уроки объединены по КТП» (применено также к lesson-018/020 и к scripts/export-docx.mjs — блок-перечисление merged_ktp_lessons убран из докс-генератора). (2) Задания 1-3 (L016-E001..E003): вместо печатного условия задачи — новый exercise_type «blank-grid» (добавлен в templates/html/worksheet-template.html и в per-lesson worksheet.html), печатает 16 строк пустой математической клетки 5×5мм на всю ширину листа; номер задания остаётся, условие ребёнок слышит устно и записывает сам. (3) Задание 4 (match) убрано с рабочего листа целиком (content.json/exercises.json) — лист снова в пределах лимита 3 заданий для 2 класса, EXERCISE_COUNT_LIMIT_PASS waiver помечен SUPERSEDED. answers.md обновлён (снят Задание 4, снята построчная сверка со script.data.json — неактуальна). worksheet.html перегенерирован через generate-worksheet-html.mjs, PDF провизуально проверен — все 3 задания умещаются на 1 странице A4 без разбиения. komplekt-папка урока 15 переэкспортирована (export-komplekt.mjs)." },
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (§7-режим, по образцу russkiy-yazyk-g3-l-0026/0028 «пятое применение §7», реальные источники: 111/Поурочные разработки/…математика_2_класс.md)", "summary": "Урок объединяет темы КТП 16+17 (реальный урок 15) — донор matematika-g2-l-0017 → MERGED, merged_ktp_lessons заполнен. Полное производство: methodology.md (явное объяснение логической связи объединённых тем, §7.2), timing-plan.json (13 блоков, 3540 сек = 59:00, хронометраж не ограничен), script.data.json (13 сцен: выбор действия по смыслу на 3 примерах + схема «Дано/Надо узнать» на 2 примерах в объяснении, 4 цикла задание-проверка, единственная физкультминутка между заданием 1 и 2), exercises.json+content.json (4 задания: выбор знака по смыслу / заполнение схемы / полное решение задачи / сопоставление истории со схемой — типы circle-choose/given-find/write-answer-structured/match, ВСЕ РАЗНЫЕ), answers.md. Технические проверки: check-lesson-structure.mjs → FAIL (EXERCISE_COUNT_OVER_LIMIT, ОЖИДАЕМО, см. waiver); check-duplicates.mjs --global → 1 кластер SEMANTIC_DUPLICATE, полностью объяснён justified_repetition (4 разных exercise_type/операции). check-timing.mjs НЕ запускался (§1 п.17, правило для укрупнённых уроков). worksheet.html (--display-lesson-number 15), PDF (1 страница A4, без обрезки — компактный профиль объёма не потребовал дробления листа, в отличие от «5×5»-профиля 3 класса) и docx (--real-lesson-number 15, merged_ktp_lessons напечатан автоматически под заголовком) визуально проверены. status: PLANNED → WORKSHEET_DRAFT." },
+    { "version": "0.3", "date": "2026-09-07", "author": "production-manager (§7.3 — пользователь напомнил про 3 уровневых листа)", "summary": "Добавлены 3 дополнительных рабочих листа со звёздами сложности: content-obychny.json/content-sredny.json/content-povyshenny.json (2 задания на уровень, содержательно разные между собой и с основным листом). worksheet-obychny/-sredny/-povyshenny.html+PDF сгенерированы (--display-lesson-number 15 --sheet-suffix .2/.3/.4 --difficulty-stars 1/2/3), визуально проверены (звёзды/содержание корректны, 1 страница каждый). answers.md дополнен. additional_products.differentiated_worksheets добавлен." },
+    { "version": "0.4", "date": "2026-09-08", "author": "production-manager (запрос пользователя: физкультминутки должны быть сидячими + объяснения слишком сжаты)", "summary": "Два исправления сценария (задания рабочего листа НЕ менялись). (1) scene-04-fizminutka переписана на строго сидячую (было: «Встань, пожалуйста», шаги вперёд/назад — исправлено на хлопки/пропуск хлопков сидя, тема «прибавили/убавили» сохранена). (2) scene-02-ponyatie (объяснение) расширена с 1200 до 1420 сек (+220): добавлен 4-й пример на выбор действия — обратная задача на вычитание про тетради Тани («сколько отдали», симметричная контр-примеру №3 про машинки/подарок) и её же схема «Дано/Надо узнать» — усиливает связь двух объединённых тем урока. Все таймкоды сцен 03a-09 и итоговая длительность урока сдвинуты на +220 сек: 59:00 → 62:40. lesson.json.timing пересчитан вручную по сумме timing_breakdown всех сцен (teacher_speech 2305→2485, student_activity 375→405, worksheet/transition без изменений, pause 200→210). check-lesson-structure.mjs перепроверен → по-прежнему честно FAIL (EXERCISE_COUNT_OVER_LIMIT, ожидаемо и waived — см. существующий waiver), физкультминутка по-прежнему ровно одна между заданием 1 и 2. check-timing.mjs НЕ запускается как блокирующая проверка (см. обновлённый waiver FINAL_TIMING_PASS). script.md/teleprompter.md и docx перегенерированы (--real-lesson-number 15 --ktp-number 16,17), komplekt переэкспортирован. worksheet.html/PDF/content.json (основной и 3 уровневых) не затронуты." }
+  ],
+  "created_at": "2026-08-19T09:17:05.276Z",
+  "updated_at": "2026-09-08T00:00:00.000Z"
+}

@@ -1,0 +1,126 @@
+{
+  "lesson_id": "matematika-g1-l-0011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Увеличение числа на одну или несколько единиц",
+  "slug": "uvelichenie-chisla-na-odnu-ili-neskolko-edinits",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1830,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 310,
+    "pause_seconds": 150,
+    "transition_seconds": 150,
+    "timing_status": "DRAFT"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить ребёнка понимать, что добавление предметов к уже имеющимся увеличивает их количество.",
+    "Сформировать умение считать по формуле «было-добавили-стало» и определять итоговое количество.",
+    "Тренировать применение правила к разным исходным числам и разным величинам добавления (1 или несколько)."
+  ],
+  "planned_results": {
+    "personal": ["Интерес к счёту, готовность внимательно слушать и считать вслух."],
+    "metasubject": ["Умение удерживать последовательность действий «было-добавили-стало» без пропуска шагов."],
+    "subject": ["Ребёнок определяет итоговое количество предметов после увеличения на 1 или несколько единиц (в пределах 3)."]
+  },
+  "prerequisite_knowledge": ["Числа и цифры 1, 2, 3 (уроки 8-10)."],
+  "new_concepts": ["Увеличение числа (было-добавили-стало)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Счёт предметов после увеличения количества.", "Применение правила «было-добавили-стало» к разным исходным числам."],
+  "correctional_development_focus": [
+    "Все вычисления в пределах уже введённых чисел (≤ 3) — не создаётся разрыв с ещё не изученным материалом.",
+    "Единая формулировка «было-добавили-стало» на весь урок — не меняется от задания к заданию.",
+    "Опора на пересчёт предметов вслух, а не на абстрактные цифры/знаки.",
+    "Отдельная строка обводки цифры 1 (уже знакомой) для тренировки моторики письма — запрос пользователя 2026-08-20, не входит в устный сценарий с 30-сек паузой."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 780,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — устный счёт с опорой на картинки, результаты ограничены уже известными числами.",
+    "supports": ["картинки-предметы вместо абстрактных цифр", "единая формулировка на весь урок", "постепенное усложнение — новое число добавления, затем новое исходное число"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема/номер по рабочей программе (позиция 11 по списку) — sources/curriculum/Программы онлайн школа математика 1-4 класс.docx. Реальный номер урока в проекте — 16 (первое из двух прохождений темы по программе 2-летнего 1 класса варианта 7.2, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14) — используется --real-lesson-number 16 --ktp-number 11 при экспорте docx/komplekt, не меняет lesson_number/lesson_id."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 1 из 5, реальный урок 16)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+exercises.json (3 задания урока + строка обводки цифры 1)/answers.md. exercises.total=3, provenance с двойной нумерацией (список 11 / реальный 16)." }
+  ],
+  "created_at": "2026-08-19T09:16:50.801Z",
+  "updated_at": "2026-08-20T03:00:00.000Z"
+}

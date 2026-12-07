@@ -1,0 +1,56 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9010",
+  "description": "Задания урока (task_attempt/task_review) — лист 26.1. Один лист на урок, задания выполняются по ходу урока вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L9010-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9010",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "instruction": "Прямые палочки. Обведи каждую сверху вниз, держи одинаковое расстояние.",
+      "task_content": { "style": "straight", "row_count": 2 },
+      "answer_model": { "критерий": "палочки ровные, промежутки примерно равные; две соседние палочки с перекладиной образуют «П» или «Н»" },
+      "worksheet_location": "L9010-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Продолжи штриховку» — раздел «Подготовка руки к письму» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md."
+    },
+    {
+      "exercise_id": "L9010-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9010",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "instruction": "Полуовалы. Обводи плавно, по дуге.",
+      "task_content": {
+        "rows": [
+          { "shape": "half-oval-missing-right", "repetitions": 8, "caption": "Дуга выгнута в одну сторону." },
+          { "shape": "half-oval-missing-left", "repetitions": 8, "caption": "А здесь — в другую." }
+        ]
+      },
+      "answer_model": { "критерий": "дуга плавная, без острых углов; направление выгиба соответствует строке" },
+      "worksheet_location": "L9010-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9010-E001",
+        "reason": "Криволинейное движение вместо прямолинейного — принципиально другая моторная задача: рука ведёт дугу с плавным поворотом, а не прямой штрих.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Фигуры half-oval-missing-right / half-oval-missing-left взяты из SHAPE_DRAWERS шаблона (templates/html/worksheet-template.html) — наличие ключей проверено по коду до использования."
+    },
+    {
+      "exercise_id": "L9010-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9010",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "instruction": "Зигзаг. Веди не отрывая карандаш, углы делай острыми.",
+      "task_content": { "rows": [ { "shape": "zigzag", "caption": "Вниз — вверх — вниз — вверх. Резко, с уголками." }, { "shape": "zigzag", "caption": "Ещё раз — и постарайся, чтобы все уголки были одинаковой высоты." } ] },
+      "answer_model": { "критерий": "линия непрерывна; углы острые, не скруглённые" },
+      "worksheet_location": "L9010-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9010-E002",
+        "reason": "Прямая противоположность заданию 2 по характеру движения: там плавный поворот, здесь резкий излом. Контраст является содержанием урока, а не побочным эффектом.",
+        "approved_by": "production-manager"
+      }
+    }
+  ]
+}

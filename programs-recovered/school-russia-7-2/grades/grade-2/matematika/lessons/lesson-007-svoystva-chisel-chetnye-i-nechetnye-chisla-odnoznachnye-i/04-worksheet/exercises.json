@@ -1,0 +1,10 @@
+{
+  "lesson_id": "matematika-g2-l-0007",
+  "description": "Массив педагогических записей заданий по схеме schemas/exercise.schema.json. Source of truth для СОДЕРЖАНИЯ задания. 04-worksheet/content.json ссылается сюда через exercise_ref для верстки. Автор: exercise-content-designer. Новые/уникальные записи регистрируются exercise-novelty-auditor в registries/exercises/exercises-index.json. Правка 2026-08-18: заполнено 4 записями (было пусто) — задание 1 добавлено, задания 2-4 перенумерованы из бывших 1-3 (см. content.json production_note).",
+  "exercises": [
+    { "exercise_id": "MG2L0007-E001", "lesson_id": "matematika-g2-l-0007", "exercise_type": "digit-trace-row", "difficulty": "intro", "instruction": "Напиши все однозначные числа.", "answer_model": "1,2,3,4,5,6,7,8,9", "worksheet_location": "MG2L0007-E001", "status": "CONTENT_READY" },
+    { "exercise_id": "MG2L0007-E002", "lesson_id": "matematika-g2-l-0007", "exercise_type": "sort-classify", "difficulty": "intro", "instruction": "Найди однозначные и двузначные числа. Разложи их по корзинкам.", "answer_model": { "0-9": [5, 8, 7, 1], "10-99": [12, 34, 99, 45] }, "worksheet_location": "MG2L0007-E002", "status": "CONTENT_READY" },
+    { "exercise_id": "MG2L0007-E003", "lesson_id": "matematika-g2-l-0007", "exercise_type": "digit-trace-row", "difficulty": "core", "instruction": "Запиши числа от 5 до 15 по порядку — по одному числу в клетке (у двузначных чисел — по одной цифре в клетке).", "answer_model": "5,6,7,8,9,1,0,1,1,1,2,1,3,1,4,1,5", "worksheet_location": "MG2L0007-E003", "status": "CONTENT_READY" },
+    { "exercise_id": "MG2L0007-E004", "lesson_id": "matematika-g2-l-0007", "exercise_type": "fill-in-box", "difficulty": "core", "instruction": "Сравни числа. Поставь знак «>», «<» или «=».", "answer_model": { "3_52": "<", "6_19": "<", "57_9": ">", "2_12": "<", "10_5": ">", "4_38": "<" }, "worksheet_location": "MG2L0007-E004", "status": "CONTENT_READY" }
+  ]
+}

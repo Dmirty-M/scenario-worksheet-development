@@ -1,0 +1,166 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0023",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 23,
+  "title": "Пишем букву у",
+  "slug": "pismo-strochnoy-i-zaglavnoy-bukv-u-u",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 450,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: познакомить со звуком [у] и научить писать строчную букву у; ввести обводку заглавной У.",
+    "Развивающие: развитие слухового различения позиции звука в слове (начало, середина, конец).",
+    "Коррекционные (вариант 7.2): петля отрабатывается отдельно — сначала рукой в воздухе, потом по пунктиру, и только потом по памяти.",
+    "Воспитательные: место сбоя отмечают точкой, строку не переписывают."
+  ],
+  "planned_results": {
+    "personal": [
+      "Отмечает собственную неточность без переписывания всей строки."
+    ],
+    "metasubject": [
+      "Сравнивает свою букву с образцом по названным признакам."
+    ],
+    "subject": [
+      "Ребёнок пишет строчную букву у с петлёй под строкой и обводит заглавную У до пунктира высоты."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Гласные звуки и буквы а, о, и, ы (реальные уроки 37-54).",
+    "Письмо элементов, в том числе петли (реальные уроки 33, 34).",
+    "Работа на частой косой линейке (реальные уроки 41-54)."
+  ],
+  "new_concepts": [
+    "Звук [у] — гласный, губы вытянуты трубочкой.",
+    "Буква у состоит из двух частей, вторая уходит ниже строки петлёй.",
+    "Заглавная У выше строки и петли не имеет."
+  ],
+  "vocabulary": [
+    "звук [у]",
+    "петля",
+    "строчная",
+    "заглавная",
+    "наклон"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "trace-letter-u-lower",
+    "write-letter-u-lower",
+    "trace-letter-u-upper"
+  ],
+  "correctional_development_focus": [
+    "Петля — главная трудность буквы — отрабатывается в три шага: рукой в воздухе, по пунктиру, по памяти.",
+    "Строки обводки имеют запас по вертикали: петля нарисована целиком, а не ужата внутрь строки.",
+    "Опорная точка стоит у каждой буквы ряда, а не только у образца слева.",
+    "Образец с точкой стоит в начале каждой строки самостоятельного письма.",
+    "Отличие заглавной от строчной сформулировано двумя признаками: рост и наличие петли.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движение повторяет траекторию буквы."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, введение буквы У. Один лист 55.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "частая косая линейка",
+      "опорная точка у каждой буквы",
+      "пунктир высоты над строками заглавной",
+      "образец в начале каждой строки письма"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ПЕРВОЕ прохождение темы №23 реестра. Реальный номер урока в проекте — 55, рабочий лист 55.1 (запрос пользователя 2026-11-02). Методическая основа — 111/Поурочные разработки/Описание написания букв.docx и 111/Учебники/Азбука_1_класс_1_часть.md, стр. 38-40; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-02",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 55-60»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 55.1, 3 задания), answers.md, sources.md. Первое прохождение темы 23. В шаблон добавлены глифы letter-u-lower-dot (с петлёй ниже строки) и letter-u-upper-tall-dot."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-18",
+      "author": "production-manager (правки пользователя по листу 55.1)",
+      "summary": "Лист переработан по прямому заданию пользователя. Задание 1: четыре строчки обводки по пунктиру — крючок, петля вниз, строчная у, заглавная У (было: четыре строчки одной строчной у). Задание 2: диктовка шести слов (улитка, утюг, удав, удочка, улей, узор), ребёнок пишет первую букву слова в клетку (было: самостоятельное письмо строчной у). Задание 3: шесть картинок без подписей (жук, кот, луна, шар, арбуз, дом), обвести те, в названии которых есть звук [у] — ответ: жук, луна, арбуз (было: обводка заглавной У). Синхронно переписаны сцены 3-11 сценария, answers.md, exercises.json, sources.md §4. В физкультминутке слова УЛИТКА и ДОМ заменены на УХО и СЫР, чтобы разминка не называла материал заданий 2 и 3. В templates/html/worksheet-template.html фигуре loop-bottom-on-line-start задан viewBox '0 0 60 104' — без него петля обрезалась в образце перед строкой (ключ используется только этим листом)."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.300Z",
+  "updated_at": "2026-11-18T00:00:00.000Z"
+}

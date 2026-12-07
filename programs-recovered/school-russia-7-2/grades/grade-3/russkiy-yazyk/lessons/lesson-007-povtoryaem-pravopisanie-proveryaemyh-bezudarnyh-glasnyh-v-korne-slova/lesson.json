@@ -1,0 +1,186 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0007",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-004",
+  "module": null,
+  "lesson_number": 7,
+  "title": "Повторяем правописание проверяемых безударных гласных в корне слова",
+  "slug": "povtoryaem-pravopisanie-proveryaemyh-bezudarnyh-glasnyh-v-korne-slova",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1400,
+    "student_activity_seconds": 445,
+    "worksheet_seconds": 390,
+    "pause_seconds": 165,
+    "transition_seconds": 145,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Повторить и закрепить способ проверки написания буквы безударного гласного звука в корне слова: подобрать однокоренное слово или изменить форму слова так, чтобы проверяемый гласный оказался под ударением.",
+    "Тренировать применение способа проверки на новом лексическом материале, с опорой на закреплённое в russkiy-yazyk-g3-l-0006 умение находить корень/однокоренные слова.",
+    "Закрепить, что проверочным может быть только однокоренное слово или другая форма того же слова, не любое похожее по звучанию слово."
+  ],
+  "planned_results": {
+    "personal": [
+      "Аккуратность и внимательность при письме, установка на самопроверку написанного слова, а не угадывание буквы."
+    ],
+    "metasubject": [
+      "Применять известный алгоритм проверки как общий способ решения орфографической задачи; контролировать и оценивать свой ответ по образцу."
+    ],
+    "subject": [
+      "Подбирают проверочное слово для безударного гласного в корне; правильно пишут слова с проверяемой безударной гласной в корне на изученном материале."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "russkiy-yazyk-g1-l-0120 — ударные/безударные гласные, ударение в слове.",
+    "russkiy-yazyk-g2-l-0038 — способы проверки написания буквы безударного гласного в корне слова.",
+    "russkiy-yazyk-g2-l-0041, russkiy-yazyk-g2-l-0042 — правописание слов с безударным гласным в корне, закрепление.",
+    "russkiy-yazyk-g2-l-0045 — правописание слов с проверяемыми и непроверяемыми безударными гласными в корне.",
+    "russkiy-yazyk-g3-l-0006 — что такое однокоренные слова и как найти корень."
+  ],
+  "new_concepts": [
+    "безударный гласный звук",
+    "проверочное слово"
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": [
+      "желать",
+      "животное",
+      "завтрак"
+    ],
+    "letter_focus": [
+      { "index": 1, "type": "vowel" },
+      { "index": 6, "type": "vowel" },
+      { "index": 5, "type": "vowel" }
+    ],
+    "note": "3 слова по алгоритму lesson_number=7 → индекс 18 в russkiy-yazyk-g3-slova (101 слов всего), см. docs/production/LESSON_STRUCTURE_STANDARD.md §3. letter_focus добавлен 2026-08-23 (запрос пользователя): желать — безударная «е» (индекс 1); животное — безударная «о» перед «е» (индекс 6, «жи» пишется через «и» по отдельному правилу, не размечено); завтрак — безударная «а» второго слога (индекс 5)."
+  },
+  "skills": [
+    "checking-unstressed-vowel-in-root",
+    "distinguishing-valid-check-word"
+  ],
+  "correctional_development_focus": [
+    "Коррекция операций контроля и самопроверки при решении орфографической задачи — формирование устойчивой привычки не пропускать третий, контрольный шаг алгоритма проверки безударного гласного (услышать → подобрать проверочное слово → убедиться, что гласный в проверочном слове действительно под ударением).",
+    "Развитие слухового восприятия и фонематического анализа — тренировка различения ударного и безударного гласного звука не только «на слух», но и с опорой на телесно-двигательный маркер (хлопок на ударном слоге) и устойчивый графический значок ударения.",
+    "Предупреждение смешения близких, но различных языковых опор — закрепление того, что проверочным может быть только однокоренное слово или форма того же слова (понятие, отработанное в russkiy-yazyk-g3-l-0006), а не любое слово со случайно похожим звучанием начала."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 390,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: неотменяемый трёхшаговый алгоритм «Спроси слово трижды» (услышать → подобрать → проверить ударение), хлопок-опора на ударный слог, устойчивый значок ударения vs значок пропуска у безударной гласной, карточка-стоп-сигнал «Проверь ударение!» перед записью буквы, единая цветовая маркировка корня из l-0006 (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "фиксированный неизменный трёхшаговый алгоритм «Спроси слово трижды»",
+      "хлопок/протяжное произношение на ударном слоге",
+      "устойчивый графический значок ударения",
+      "карточка-стоп-сигнал «Проверь ударение!»",
+      "не более одной ловушки на весь урок (только задание 3)",
+      "единая цветовая маркировка корня, перенесённая из l-0006"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "MAPPED_NOT_REVIEWED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник USER_APPROVED на уровне registries/sources/sources-index.json (2026-08-13), покрывает урок по названию раздела/предмета (аналогично прецеденту matematika-g1-l-0003 и russkiy-yazyk-g3-l-0006). Правило проверки безударных гласных — общепринятая школьная орфография УМК «Школа России», подтверждена реальным Agent-tool проходом russian-language-expert."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.6",
+  "changelog": [
+    { "version": "0.6", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для 3 слов (желать/животное/завтрак), worksheet.html/PDF пересобраны." },
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "russian-language-expert + adaptation-7-2-methodologist+ovz-lesson-adapter (реальные Agent-tool проходы, параллельно) + прямая оркестрация для остального (быстрый пилотный режим по решению координатора)",
+      "summary": "БЫСТРЫЙ РЕЖИМ: brief.md/methodology.md §1,2,4,5 (общая структура — 4 задания на трёхшаговом алгоритме проверки безударных гласных) написаны напрямую оркестрацией. Реальные Agent-tool проходы: russian-language-expert заполнил methodology.md §1a (точное правило проверки, 5 пар слово/проверочное слово на нешаблонной лексике, 3 пары-ловушки весна/гроза/тропа); adaptation-7-2-methodologist+ovz-lesson-adapter (объединённая роль) заполнили methodology.md §3 + brief.md §6 + 08-qa/methodology-qa.md → OVZ Production Parameters (алгоритм «Спроси слово трижды», хлопок-опора, значки шагов, карточка-стоп-сигнал). Далее напрямую: 03-script/timing-plan.json/.md (13 блоков, 2700 сек), 03-script/script.data.json (13 сцен, полный presenter_text, block-02 — диалогичный текст без формального script-activity-architect разбора на подсцены, честно отмечено как ограничение быстрого режима), 04-worksheet/exercises.json (4 задания: L007-E001 площадка/далеко без ловушек; L007-E002 письмо с готовым проверочным словом «письма»; L007-E003 гроза с ловушкой «грозой» vs верное «грозы»; L007-E004 цветы/листок самостоятельно), content.json/content.md, 05-answers/answers.md, 03-script/worksheet-mapping.md, 01-sources/sources.md. Технические проверки: node scripts/check-timing.mjs → PASS (45:00 точно; WORKSHEET exercises estimate 06:30 → PASS); node scripts/check-lesson-structure.mjs → FAIL с единственной честно ожидаемой ошибкой VOCABULARY_MISSING (spelling_vocabulary.status=NOT_AVAILABLE, VOCABULARY_BLOCK_PASS=FAILED; остальная структура без ошибок, LESSON_STRUCTURE_PASS=PASSED); node scripts/check-duplicates.mjs (local и --global, 19 записей реестра) → 0 кандидатов, EXERCISE_DIVERSITY_PASS/EXERCISE_NOVELTY_PASS=PASSED без отдельного exercise-diversity-controller прохода. registries/exercises/exercises-index.json НЕ редактировался (единый проход оркестратора позже). ANSWER_KEY_PASS и большинство GATE_1..12 честно NOT_STARTED. status: PLANNED → WORKSHEET_DRAFT."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-16",
+      "author": "scripts/add-vocabulary-to-lesson.mjs (детерминированный, по прямому запросу пользователя добавить словарные слова во все уроки русского языка кроме 1 класса)",
+      "summary": "Добавлен блок словарных слов: желать, животное, завтрак (индекс 18/101 в russkiy-yazyk-g3-slova, lesson_number=7). Вставлена сцена \"scene-vocab-slovarnye-slova\" (lesson_stage=vocabulary, 45с) между последним task_review и summary в 03-script/script.data.json, все последующие сцены сдвинуты на 45с. lesson.json.spelling_vocabulary.status: NOT_AVAILABLE → AVAILABLE. 04-worksheet/content.json не менялся — слова передаются в worksheet.html через generate-worksheet-html.mjs (meta.spelling_vocabulary_words), рендерятся ВСЕГДА отдельным блоком (.vocab-block), не заданием."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.730Z",
+  "updated_at": "2026-08-16T22:47:36.088Z"
+}

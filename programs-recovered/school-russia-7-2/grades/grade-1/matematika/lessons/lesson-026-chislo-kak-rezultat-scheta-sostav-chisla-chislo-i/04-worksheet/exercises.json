@@ -1,0 +1,86 @@
+{
+  "lesson_id": "matematika-g1-l-0026",
+  "description": "Задания урока (task_attempt/task_review) — лист 46.1. Новое число 8 и первое задание на состав числа.",
+  "exercises": [
+    {
+      "exercise_id": "L0026-E001",
+      "lesson_id": "matematika-g1-l-0026",
+      "objective_id": "obj-1-pismo-tsifry-8",
+      "skill_id": "write-digit-8",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение непрерывной траектории с перекрестом",
+      "instruction": "Обведи цифру 8, а потом пиши сам. Руку не отрывай.",
+      "task_content": {
+        "rows": [
+          { "caption": "Обведи две первые, дальше пиши сам.", "cells": [ { "cell": "digit", "value": "8" }, { "cell": "digit", "value": "8" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+          { "caption": "Здесь с точками только одна.", "cells": [ { "cell": "digit", "value": "8" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "критерий": "линия непрерывная, колечки соединены; верхнее колечко меньше нижнего" },
+      "expected_error": "Рука отрывается — получаются два отдельных кружочка; верхнее колечко больше нижнего, и цифра выглядит перевёрнутой.",
+      "hint": "Пиши медленно и не отрывай руку: сверху влево, перекрест, вниз и обратно.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0026-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Письмо цифры 8 — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 26 «Числа 8 и 9. Письмо цифры 8» (цель дословно: «познакомить с образованием чисел 8 и 9; научить писать цифру 8»). Траектория добавлена в DIGIT_PATHS шаблона 2026-10-10: один непрерывный путь из двух петель с перекрестом посередине."
+    },
+    {
+      "exercise_id": "L0026-E002",
+      "lesson_id": "matematika-g1-l-0026",
+      "objective_id": "obj-2-schet-do-vosmi",
+      "skill_id": "count-objects-write-digit",
+      "pedagogical_role": "check",
+      "exercise_type": "trace-rows",
+      "difficulty": "core",
+      "cognitive_operation": "пересчёт ряда до восьми и сопоставление двух рядов",
+      "instruction": "Сосчитай предметы и напиши цифру в пустой клетке.",
+      "task_content": {
+        "rows": [
+          { "caption": "Сколько грибов?", "cells": [ { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "empty" } ] },
+          { "caption": "А сколько морковок?", "cells": [ { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "ответ": [8, 7], "критерий": "цифра написана в клетке своего ряда; грибов на один больше" },
+      "expected_error": "Пропускает картинку при счёте; сбивается на счёте после шести.",
+      "hint": "Считай пальцем, касаясь каждой картинки, и вслух.",
+      "estimated_time_seconds": 90,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0026-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0025-E002",
+        "reason": "Формат узнаваемый и это сознательно: при введении каждого нового числа ребёнок получает один и тот же способ (два ряда, отличающиеся на один). Освободившееся внимание уходит на новое содержание — состав числа в задании 3.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Образование числа 8 из 7 — там же, урок 26. Значки проверены на однозначность: 🌰 (жёлудь/орех) из набора исключён, потому что его называют двумя разными словами."
+    },
+    {
+      "exercise_id": "L0026-E003",
+      "lesson_id": "matematika-g1-l-0026",
+      "objective_id": "obj-3-sostav-chisla-8",
+      "skill_id": "compose-number-from-parts",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "trace-rows",
+      "difficulty": "challenge",
+      "cognitive_operation": "пересчёт двух частей и вывод о целом",
+      "instruction": "Сосчитай синие кружки и красные. Напиши обе цифры.",
+      "task_content": {
+        "rows": [
+          { "caption": "Сколько синих?", "cells": [ { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "empty" } ] },
+          { "caption": "А сколько красных?", "cells": [ { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "ответ": [5, 3], "устно": "всего 8", "критерий": "в клетках числа частей; целое называется устно в проверке" },
+      "expected_error": "Записывает общее число (8) в клетку части; пересчитывает все кружки с единицы вместо продолжения счёта от пяти.",
+      "hint": "Считай дальше от пяти: шесть, семь, восемь.",
+      "estimated_time_seconds": 90,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0026-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Состав числа — тема №26 рабочей программы и урок 26 поурочных разработок. Запись равенства (5 + 3 = 8) НЕ используется: сложение вводится позже, поэтому целое остаётся устным выводом, а на листе ребёнок записывает только части."
+    }
+  ]
+}

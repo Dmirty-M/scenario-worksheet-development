@@ -1,0 +1,79 @@
+{
+  "lesson_id": "matematika-g1-l-0031",
+  "description": "Задания урока (task_attempt/task_review) — лист 56.1. Состав числа десять: счёт частей, поиск второй части, выбор пары.",
+  "exercises": [
+    {
+      "exercise_id": "L0031-E001",
+      "lesson_id": "matematika-g1-l-0031",
+      "objective_id": "obj-1-schitaem-chasti",
+      "skill_id": "count-parts-of-ten",
+      "pedagogical_role": "practice",
+      "exercise_type": "fill-in-box",
+      "difficulty": "intro",
+      "cognitive_operation": "раздельный счёт двух частей одного целого и запись состава парой чисел",
+      "instruction": "Сосчитай синие и красные кружки. Напиши два числа.",
+      "task_content": {
+        "numeric_blanks": true,
+        "blank_cells": 1,
+        "rows": [
+          { "blue": 6, "red": 4 },
+          { "blue": 7, "red": 3 },
+          { "blue": 4, "red": 6 },
+          { "blue": 8, "red": 2 }
+        ]
+      },
+      "answer_model": { "ответ": ["6 и 4", "7 и 3", "4 и 6", "8 и 2"], "вывод": "целое во всех строках одно — десять" },
+      "expected_error": "Считает весь ряд подряд и пишет 10 в первую клетку.",
+      "hint": "Веди пальцем и остановись там, где меняется цвет.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0031-E001",
+      "status": "CONTENT_READY",
+      "source_note": "111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 16: приём сдвига кружков и запись состава парами."
+    },
+    {
+      "exercise_id": "L0031-E002",
+      "lesson_id": "matematika-g1-l-0031",
+      "objective_id": "obj-2-vtoraya-chast",
+      "skill_id": "find-complement-to-ten",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "cognitive_operation": "нахождение второй части по известной первой без опоры на картинку",
+      "instruction": "Впиши число, которого не хватает до десяти.",
+      "task_content": {
+        "numeric_blanks": true,
+        "blank_cells": 1,
+        "items": ["7 и ⬜", "4 и ⬜", "6 и ⬜", "9 и ⬜", "2 и ⬜"]
+      },
+      "answer_model": { "ответ": [3, 6, 4, 1, 8], "приём": "поднять столько пальцев, сколько написано; опущенные пальцы — ответ" },
+      "expected_error": "Пишет следующее по счёту число вместо дополнения до десяти.",
+      "hint": "В двух руках ровно десять пальцев.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0031-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Тот же источник, уроки 77-78 («Состав чисел в пределах 10. Закрепление»)."
+    },
+    {
+      "exercise_id": "L0031-E003",
+      "lesson_id": "matematika-g1-l-0031",
+      "objective_id": "obj-3-vybor-pary",
+      "skill_id": "match-number-pairs",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "match",
+      "difficulty": "challenge",
+      "cognitive_operation": "выбор пары по отношению «вместе дают десять» из нескольких кандидатов",
+      "instruction": "Соедини линией числа, которые вместе дают десять.",
+      "task_content": { "left": [1, 3, 8, 5], "right": [2, 7, 5, 9] },
+      "answer_model": { "пары": ["1 и 9", "3 и 7", "8 и 2", "5 и 5"], "самопроверка": "свободных чисел не остаётся" },
+      "expected_error": "Не находит пару пятёрке — ищет для неё другое число, и одно число остаётся свободным.",
+      "hint": "Начни с того числа, пару которому знаешь точно, и вычёркивай использованные.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0031-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Состав десятка — тот же источник, уроки 77-78."
+    }
+  ]
+}

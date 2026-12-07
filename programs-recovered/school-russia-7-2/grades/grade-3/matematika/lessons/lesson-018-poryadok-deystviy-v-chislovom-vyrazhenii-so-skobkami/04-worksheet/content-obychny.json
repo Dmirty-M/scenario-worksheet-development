@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0018",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Порядок действий и закономерности — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Смотри на образец и продолжай так же.",
+  "exercises": [
+    {
+      "exercise_id": "L018-OB-E001",
+      "exercise_ref": "L018-OB-E001",
+      "type": "write-answer-structured",
+      "instruction": "Реши по образцу: сравни пример со скобками и без.",
+      "difficulty": "support",
+      "structure": [
+        "Образец: 9 − 2 × 3 = 9 − 6 = 3. (9 − 2) × 3 = 7 × 3 = 21",
+        "12 − 2 × 3 = [[2]]",
+        "(12 − 2) × 3 = [[2]]"
+      ],
+      "answer_ref": "L018-OB-E001",
+      "correctional_note": "Обычный уровень (§7.4) — задан наглядный образец решённой контраст-пары того же типа."
+    },
+    {
+      "exercise_id": "L018-OB-E002",
+      "exercise_ref": "L018-OB-E002",
+      "type": "write-answer-structured",
+      "instruction": "Продолжи ряд по образцу.",
+      "difficulty": "support",
+      "structure": [
+        "Образец: ряд умножения на 3: 3, 6, 9 — каждое число больше предыдущего на 3.",
+        "4, 8, 12, 16, [[2]], [[2]]"
+      ],
+      "answer_ref": "L018-OB-E002",
+      "correctional_note": "Тот же принцип закономерности (ряд умножения), с образцом-подсказкой."
+    },
+    {
+      "exercise_id": "L018-OB-E003",
+      "exercise_ref": "L018-OB-E003",
+      "type": "write-answer-structured",
+      "instruction": "Сравни по образцу.",
+      "difficulty": "support",
+      "structure": [
+        "Образец: 2 × 5 = 10 и 5 × 2 = 10 — одинаково!",
+        "6 × 3 = [[2]] и 3 × 6 = [[2]] — одинаково?"
+      ],
+      "answer_ref": "L018-OB-E003",
+      "correctional_note": "Переместительное свойство умножения с готовым образцом сравнения."
+    }
+  ],
+  "assets_used": []
+}

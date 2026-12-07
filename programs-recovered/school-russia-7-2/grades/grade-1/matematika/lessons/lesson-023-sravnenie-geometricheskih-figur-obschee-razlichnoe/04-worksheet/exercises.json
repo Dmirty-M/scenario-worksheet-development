@@ -1,0 +1,93 @@
+{
+  "lesson_id": "matematika-g1-l-0023",
+  "description": "Задания урока (task_attempt/task_review) — лист 40.1. Один лист на урок.",
+  "exercises": [
+    {
+      "exercise_id": "L0023-E001",
+      "lesson_id": "matematika-g1-l-0023",
+      "objective_id": "obj-1-obvodka-i-schet-uglov",
+      "skill_id": "trace-figure-and-count-corners",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "обводка замкнутого контура с одновременным счётом углов вслух",
+      "instruction": "Обведи фигуры и считай углы вслух.",
+      "task_content": {
+        "rows": [
+          { "shape": "square", "repetitions": 6, "caption": "Квадраты. У каждого четыре угла." },
+          { "shape": "triangle", "repetitions": 6, "caption": "Треугольники. У каждого три угла." },
+          { "shape": "circle", "repetitions": 6, "caption": "Круги. Здесь углов нет совсем — веди руку не останавливаясь." },
+          { "shape": "rhombus", "repetitions": 6, "caption": "Ромбы. Углов тоже четыре, а стоит фигура иначе." }
+        ]
+      },
+      "answer_model": { "критерий": "контур каждой фигуры замкнут; углы квадрата не скруглены; общее у всех фигур — замкнутая линия, различаются числом углов (4, 3, нет)" },
+      "expected_error": "Контур остаётся незамкнутым; у квадрата скругляются углы, и он становится похож на овал.",
+      "hint": "Считай углы вслух, пока обводишь: раз, два, три, четыре.",
+      "estimated_time_seconds": 115,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0023-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Фигуры (квадрат, треугольник, круг) — знакомы ребёнку по реальным урокам распознавания и изображения фигур. Методическая опора на разбор признаков многоугольника (число углов и сторон) — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 23 «Многоугольник»: «Какую фигуру называют треугольником? (У которой 3 угла и 3 стороны.)»"
+    },
+    {
+      "exercise_id": "L0023-E002",
+      "lesson_id": "matematika-g1-l-0023",
+      "objective_id": "obj-2-priznak-est-ugly",
+      "skill_id": "classify-by-corners",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "отбор фигур по одному признаку с физической проверкой пальцем",
+      "instruction": "Обведи те фигуры, у которых ЕСТЬ углы.",
+      "task_content": {
+        "items": ["🔺 треугольник", "⚪ круг", "🟥 квадрат", "🔶 ромб"]
+      },
+      "answer_model": { "ответ": ["треугольник", "квадрат", "ромб"], "критерий": "обведены ровно три фигуры; круг не обведён" },
+      "expected_error": "Обводит круг заодно со всеми — действует по привычке «обвести всё», не проверив признак пальцем.",
+      "hint": "Веди пальцем по контуру. Палец повернул — угол есть. Едет без поворота — углов нет.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0023-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0023-E001",
+        "reason": "В задании 1 признак (число углов) только наблюдается во время обводки; здесь он впервые становится КРИТЕРИЕМ ОТБОРА, причём в наборе есть фигуры обоих видов и ловушка (овал).",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Разделение фигур на имеющие и не имеющие углы — базовое для темы «многоугольник» (там же, урок 23)."
+    },
+    {
+      "exercise_id": "L0023-E003",
+      "lesson_id": "matematika-g1-l-0023",
+      "objective_id": "obj-3-chislo-uglov-tsifroy",
+      "skill_id": "count-corners-write-digit",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "точный счёт углов и запись результата цифрой",
+      "instruction": "Сосчитай углы и напиши цифру в клетку рядом.",
+      "task_content": {
+        "caption": "Фигура — и клетка для цифры.",
+        "cells": [
+          { "cell": "icon", "icon": "🔺" }, { "cell": "empty" },
+          { "cell": "icon", "icon": "🟥" }, { "cell": "empty" },
+          { "cell": "icon", "icon": "⬟" }, { "cell": "empty" },
+          { "cell": "icon", "icon": "🔶" }, { "cell": "empty" }
+        ]
+      },
+      "answer_model": { "ответ": [3, 4, 5, 4], "критерий": "цифра стоит в клетке справа от своей фигуры" },
+      "expected_error": "Считает один угол дважды: обход фигуры не возвращается в точку старта.",
+      "hint": "Поставь палец на первый угол и обойди фигуру по кругу, вернувшись туда же.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0023-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0023-E002",
+        "reason": "Там признак был качественный (есть углы или нет), здесь — количественный: сколько именно. Квадрат и ромб дают одинаковый ответ, и это даёт вывод урока: по числу углов их не различить, нужен другой признак.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Связь названия фигуры с числом углов (ТРЕугольник, ПЯТИугольник) — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 23. Цифры 3, 4, 5 ребёнок уже пишет (реальные уроки с числами 3-5)."
+    }
+  ]
+}

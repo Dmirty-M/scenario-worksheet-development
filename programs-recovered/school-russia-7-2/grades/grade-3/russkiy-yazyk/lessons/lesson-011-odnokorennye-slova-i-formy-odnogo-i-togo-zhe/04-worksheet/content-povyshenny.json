@@ -1,0 +1,14 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0011",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: корень слова — однокоренные слова и безударные гласные",
+  "student_instructions_header": "Рабочий лист 11.4 — повышенный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    { "exercise_id": "L0011-PV-E001", "exercise_ref": "L0011-PV-E001", "type": "open-question", "instruction": "Петя сказал, что «лесной» и «леса» — однокоренные слова. Прав ли он? Объясни свой ответ.", "difficulty": "hard", "items": [], "answer_ref": "L0011-PV-E001", "correctional_note": "Анализ чужой ошибки — требует объяснения, не только правильного ответа." },
+    { "exercise_id": "L0011-PV-E002", "exercise_ref": "L0011-PV-E002", "type": "open-question", "instruction": "Подбери 3 однокоренных слова к слову «зима» и укажи, какой частью речи является каждое (существительное/прилагательное/глагол).", "difficulty": "hard", "items": [], "answer_ref": "L0011-PV-E002", "correctional_note": "Перенос + связь с частями речи (межтемная синтез-задача)." },
+    { "exercise_id": "L0011-PV-E003", "exercise_ref": "L0011-PV-E003", "type": "open-question", "instruction": "Являются ли однокоренными слова «гора» и «горе»? Объясни, почему да или почему нет.", "difficulty": "hard", "items": [], "answer_ref": "L0011-PV-E003", "correctional_note": "Слова с омонимичными (похожими по звучанию, но НЕ родственными по смыслу) корнями — тонкое различение, типичная ошибка-ловушка." },
+    { "exercise_id": "L0011-PV-E004", "exercise_ref": "L0011-PV-E004", "type": "open-question", "instruction": "Слово «винегрет» выглядит так, будто в нём есть проверяемая гласная. Есть ли у него проверочное слово на самом деле? Объясни.", "difficulty": "hard", "items": [], "answer_ref": "L0011-PV-E004", "correctional_note": "Слово-ловушка (нет проверки, хотя кажется, что должна быть) — профилактика типичной ошибки «придумывания» проверки." },
+    { "exercise_id": "L0011-PV-E005", "exercise_ref": "L0011-PV-E005", "type": "open-question", "instruction": "Собери «семью слов» — напиши 4 однокоренных слова с корнем -школ- (школа).", "difficulty": "hard", "items": [], "answer_ref": "L0011-PV-E005", "correctional_note": "Творческое конструирование словообразовательной цепочки — максимальный перенос навыка." }
+  ],
+  "assets_used": []
+}

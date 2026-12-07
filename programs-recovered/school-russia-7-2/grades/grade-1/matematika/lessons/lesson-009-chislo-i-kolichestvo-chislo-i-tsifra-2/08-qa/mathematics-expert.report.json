@@ -1,0 +1,25 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "mathematics-expert",
+  "author_agent": "worksheet-author / exercise-content-designer / lesson-script-architect (script.data.json, content.json, exercises.json — оркестрация production-manager); правки после FAIL внесены оркестратором (production-manager), не reviewer'ом (maker-checker)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Независимая повторная проверка 2026-08-17: исходный БЛОКЕР (M1L9-E002 требовал самостоятельного письма цифры «с нуля» без обводки — приём, не преподанный на уроке) устранён. Актуальный 04-worksheet/content.json меняет тип задания на trace-rows: ребёнок обводит по пунктиру уже нанесённую верную цифру (icon+digit построчно на каждую группу: мяч=1→'1', карандаши=2→'2', звёздочка=1→'1'). templates/html/worksheet-template.html DIGIT_PATHS содержит полноценные path-траектории для '1' и '2' (не fallback на шрифтовой контур). Сгенерированный 04-worksheet/worksheet.html содержит идентичный встроенный content.json и идентичную логику рендера — расхождений между источником и версткой не найдено. content.md/answers.md синхронно описывают новую механику.",
+      "severity": "note",
+      "location": "04-worksheet/content.json M1L9-E002; templates/html/worksheet-template.html DIGIT_PATHS/renderDashedDigit; 04-worksheet/worksheet.html; 04-worksheet/content.md; 05-answers/answers.md"
+    },
+    {
+      "summary": "Независимая повторная проверка 2026-08-17: исходная major-находка (рассинхронизация бонус-варежек между exercises.json/content.md/answers.md 2026-08-14 [5 иконок, unpaired_index 4] и content.json 2026-08-17 [3 ячейки 2+2+1]) устранена. Все четыре файла (content.json, exercises.json, content.md, answers.md) теперь согласованно описывают одну раскладку — 3 ячейки {count:2},{count:2},{count:1}, unpaired_cell_index 2. Шаблонная функция patternPicsCircle/renderCountIcon рендерит {icon,count} как кластер count иконок в ОДНОЙ ячейке — пара визуально отличима от одиночной варежки, задание физически решаемо.",
+      "severity": "note",
+      "location": "04-worksheet/content.json M1L9-E003.bonus; 04-worksheet/exercises.json M1L9-E003.task_content.bonus_item; 04-worksheet/content.md; 05-answers/answers.md; templates/html/worksheet-template.html patternPicsCircle"
+    },
+    {
+      "summary": "Новое остаточное наблюдение (не воспроизводит исходный блокер, не поднимается до severity выше minor): 04-worksheet/exercises.json для M1L9-E002 НЕ обновлён и по-прежнему описывает старый нереализованный дизайн (exercise_type: circle-choose, instruction «Обведи под каждой группой правильную цифру — 1 или 2», digit_choices:[1,2], correct_digit по группе, answer_model {a:1,b:2,c:1}), расходящийся с фактическим trace-rows в content.json/worksheet.html. Сам content.json прозрачно документирует это как известное ограничение в своём correctional_note. Ребёнок никогда не видит exercises.json напрямую (не влияет на то, что реально делает ребёнок на листе), но файл, объявленный «source of truth для содержания задания», перестал быть источником истины для этого конкретного задания — риск для будущих проверяющих (answer-key-reviewer/math-verifier), которые могут свериться со старой механикой. Рекомендация: актуализировать exercises.json (exercise_type/instruction/task_content) под trace-rows при следующей ревизии — ответственность exercise-content-designer, не эта роль (maker-checker).",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json M1L9-E002 (cf. 04-worksheet/content.json M1L9-E002 correctional_note)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

@@ -1,0 +1,51 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0009",
+  "description": "Задания урока (task_attempt/task_review) — лист 23.1 (косая разлиновка). Лист 23.2 (пропись: крупная картинка для обводки и раскрашивания, L009-E004 в content.json) сюда НЕ входит: он не имеет собственной сцены task_attempt, а анонсируется в итоге урока как отдельная самостоятельная работа — см. lesson.json.additional_products и content.json.production_note.",
+  "exercises": [
+    {
+      "exercise_id": "L009-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0009",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "instruction": "Прямая линия. Обведи каждый штрих сверху вниз, ровно, не отрывая карандаш.",
+      "task_content": { "style": "straight", "row_count": 2 },
+      "answer_model": { "критерий": "штрих обведён сверху вниз одним движением; линия вертикальна, не заваливается вбок; обведены все штрихи обеих строчек" },
+      "worksheet_location": "L009-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Первый вид линии урока — вертикаль без наклона. Тип oblique-line-practice и параметры косой разлиновки (высота строки 8 мм, наклон 65°, расстояние между линиями 3,7 мм) заданы пользователем 2026-08-24 и реализованы в templates/html/worksheet-template.html."
+    },
+    {
+      "exercise_id": "L009-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0009",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "core",
+      "instruction": "Линия с наклоном вправо. Обведи каждый штрих вдоль косой направляющей, не отрывая карандаш.",
+      "task_content": { "style": "right", "row_count": 2 },
+      "answer_model": { "критерий": "наклон штриха совпадает с направлением косой направляющей; все штрихи смотрят в одну сторону" },
+      "worksheet_location": "L009-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L009-E001",
+        "reason": "Тот же тип строки, но другая моторная задача: движение не строго вниз, а вниз-в-сторону с удержанием единого угла вдоль направляющей. Для 1 класса это отдельный навык, а не повтор.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Наклон соответствует стандартному наклону письма (65° от горизонтали)."
+    },
+    {
+      "exercise_id": "L009-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0009",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "core",
+      "instruction": "Линия с наклоном влево. Обведи каждый штрих, не отрывая карандаш.",
+      "task_content": { "style": "left", "row_count": 2 },
+      "answer_model": { "критерий": "наклон зеркален заданию 2; направление выдержано на большинстве штрихов" },
+      "worksheet_location": "L009-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L009-E002",
+        "reason": "Зеркальное направление движения — для правой руки ведение «от себя» вместо «на себя». Самый трудный из трёх видов линии урока, не механический повтор задания 2.",
+        "approved_by": "production-manager"
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0034",
+  "description": "Задания урока (task_attempt/task_review) — лист 63.1. Самостоятельное письмо изученных гласных, смешанная строка, запись буквы по услышанному звуку.",
+  "exercises": [
+    {
+      "exercise_id": "L0034-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0034",
+      "objective_id": "obj-1-obvodka-i-svoya-stroka",
+      "skill_id": "write-vowel-independently",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "перенос движения из строки обводки в собственное письмо без пунктира",
+      "instruction": "Обведи букву, потом напиши её сам до конца строки.",
+      "task_content": {
+        "rows": [
+          "обводка а",
+          "своя строка а",
+          "обводка о",
+          "своя строка о"
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "буквы своей строки того же роста и формы, что в обводке"
+        ]
+      },
+      "expected_error": "Пишет свои буквы заметно мельче образца.",
+      "hint": "Сравни свою строку с обводкой сверху.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0034-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Пара «обводка — своя строка» стоит соседними строками: движение не успевает забыться."
+    },
+    {
+      "exercise_id": "L0034-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0034",
+      "objective_id": "obj-2-kryuchkovye-sami",
+      "skill_id": "write-mixed-vowel-row",
+      "pedagogical_role": "check",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "самостоятельное письмо трёх букв и удержание порядка в смешанной строке",
+      "instruction": "Напиши буквы сам.",
+      "task_content": {
+        "rows": [
+          "и",
+          "ы",
+          "у",
+          "смешанная: и, ы, у"
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "у ы есть животик",
+          "петля у уходит под строку",
+          "в смешанной строке порядок не сбит"
+        ]
+      },
+      "expected_error": "В смешанной строке теряет порядок и пишет две одинаковые буквы подряд.",
+      "hint": "Считай про себя: и — раз, ы — два, у — три.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0034-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Буквы и, ы, у отработаны на реальных уроках 47-58; строка обводки здесь не нужна."
+    },
+    {
+      "exercise_id": "L0034-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0034",
+      "objective_id": "obj-3-zvuk-v-bukvu",
+      "skill_id": "write-letter-by-sound",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "прямое соотнесение услышанного гласного звука с буквой, без выделения звука из слова",
+      "instruction": "Послушай звук. Запиши в клетку букву, которая его обозначает.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "[а]",
+          "[о]",
+          "[у]",
+          "[ы]",
+          "[и]",
+          "[а]"
+        ],
+        "answer": "а о у ы и а"
+      },
+      "answer_model": {
+        "клетки": [
+          "а",
+          "о",
+          "у",
+          "ы",
+          "и",
+          "а"
+        ],
+        "критерий": [
+          "все буквы строчные"
+        ]
+      },
+      "expected_error": "Путает буквы и и ы, когда звук произнесён коротко.",
+      "hint": "Послушай, как звук тянется.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0034-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Диктуется звук, а не слово: шаг выделения первого звука снят, остаётся чистое соотнесение «звук — буква»."
+    }
+  ]
+}

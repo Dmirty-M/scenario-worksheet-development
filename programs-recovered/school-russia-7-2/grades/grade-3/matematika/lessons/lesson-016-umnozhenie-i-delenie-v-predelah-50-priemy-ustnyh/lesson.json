@@ -1,0 +1,146 @@
+{
+  "lesson_id": "matematika-g3-l-0016",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "matematika",
+  "section": "matematika-g3-sec-001",
+  "module": null,
+  "lesson_number": 16,
+  "title": "Умножение и деление в пределах 50: приемы устных вычислений",
+  "slug": "umnozhenie-i-delenie-v-predelah-50-priemy-ustnyh",
+
+  "duration": 61,
+  "target_duration_minutes": 61,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 3680,
+    "calculated_duration_seconds": 3680,
+    "teacher_speech_seconds": 2455,
+    "student_activity_seconds": 40,
+    "worksheet_seconds": 420,
+    "pause_seconds": 255,
+    "transition_seconds": 200,
+    "timing_status": "DRAFT_EXTENDED_MERGED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить приёму умножения/деления круглых чисел (оканчивающихся нулём) в пределах 50.",
+    "Научить приёму умножения/деления суммы на число как обобщению способа разложения — для примеров, доходящих до 100.",
+    "Явно ввести условие применимости деления суммы по слагаемым (оба слагаемых должны делиться на делитель без остатка)."
+  ],
+  "planned_results": {
+    "personal": ["Уверенность при встрече с примером покрупнее — есть понятный алгоритм, а не пугающая новизна."],
+    "metasubject": ["Перенос уже освоенного способа действия (разложение) на новый диапазон чисел и новую формулировку («сумма на число»)."],
+    "subject": ["Ребёнок умножает/делит круглые числа через десятки, раскладывает двузначное число на сумму разрядных слагаемых для умножения/деления, понимает и проговаривает условие применимости приёма деления суммы."]
+  },
+  "prerequisite_knowledge": ["Внетабличное умножение/деление способом разложения (matematika-g3-l-0015, реальный урок 14).", "Таблица умножения и деления (matematika-g3-l-0013, реальный урок 12).", "Разрядный состав числа, переместительное свойство умножения (2 класс)."],
+  "new_concepts": ["Приём умножения/деления круглых чисел (через десятки).", "Умножение/деление суммы на число как способ, сводящий вычисление к уже известным фактам.", "Условие применимости деления суммы по слагаемым."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Умножение/деление круглых чисел.", "Разложение двузначного числа на сумму разрядных слагаемых для умножения/деления.", "Определение, когда деление суммы по слагаемым применимо, а когда нет.", "Применение приёма в текстовой задаче."],
+  "correctional_development_focus": [
+    "Приём А (круглые числа) вводится ПЕРЕД приёмом Б — от простого к сложному.",
+    "Приём Б явно связан с уже знакомым способом «разложения» из предыдущего урока — не преподносится как что-то абсолютно новое.",
+    "Условие применимости деления суммы введено ЯВНО, на конкретном контрпримере (23+19):6 — предотвращает типичную ошибку переобобщения правила.",
+    "Основной лист — 4 задания (лимит 3 класса, без превышения) — дополнительная глубина/объём вынесены в 3 уровневых листа (§7.3)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 420,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс, §7-режим — новый приём (сумма на число) вводится через уже знакомую операцию (разложение), явное проговаривание условия применимости на контрпримере, основной лист строго в лимите 4 заданий, вся дополнительная нагрузка — в уровневых листах.",
+    "supports": ["устный образец на 5+5 примерах перед листом, с явным контрпримером-предостережением", "подробная схема разложения в заданиях 3-4 (все промежуточные шаги подписаны)", "физкультминутка строго сидячая, тематически связана со счётом десятками"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "merged_lesson_anchor",
+      "note": "§7-режим (ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.2) — анкер укрупнённого урока, объединяющего темы КТП 16 (этот урок) и 17 (донор matematika-g3-l-0017 → MERGED)."
+    },
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 15.2 обычный / 15.3 средний / 15.4 повышенный. Обычный — продолжи по образцу (круглые числа умножение/деление) + заполни только последний шаг схемы; средний — найди неизвестный множитель + примеры без готовой схемы + самостоятельная текстовая задача; повышенный — обратная задача, поиск ошибки в чужом решении (Витя), закономерность в цепочке примеров (банк §7.7)."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g3-l-0016", "ktp_number": 16, "title": "Умножение и деление в пределах 50: приемы устных вычислений" },
+    { "lesson_id": "matematika-g3-l-0017", "ktp_number": 17, "title": "Устные вычисления, сводимые к действиям в пределах 100" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g3-l-0016, точное совпадение названия с позицией 16 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь запросил укрупнение: реальный урок 15 объединяет темы списка 16 и 17 (§7.2), донор matematika-g3-l-0017 → MERGED. Методика — 111/Поурочные разработки/Поурочные_разработки_математика_3_класс.md, Урок 65-73 (см. 02-methodology/methodology.md за точными ссылками и честной оговоркой о несовпадении нумерации изданий). Используется --real-lesson-number 15 --ktp-number 16,17 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASSED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков. check-timing.mjs не запускается как блокирующая проверка (§1 п.17) — технически даёт FAIL (61:20 превышает мягкий WARNING_RANGE.max=55:00 инструмента), ожидаемо для §7-урока с 10 устными примерами (5+5) и исчерпывающим раскрытием тем по прямому запросу пользователя. Итоговая длительность — 61:20 (3680 сек)."
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-08", "author": "production-manager (§7-режим, реальный источник: 111/Поурочные разработки/Поурочные_разработки_математика_3_класс.md, Урок 65-73)", "summary": "Урок объединяет темы КТП 16+17 (реальный урок 15) — донор matematika-g3-l-0017 → MERGED, merged_ktp_lessons заполнен. Полное производство: methodology.md (честная роспись источников по каждой теме, включая явную оговорку об отсутствии точного совпадения для «анализа таблицы умножения» — см. real16), timing-plan.json (14 блоков, 3680 сек = 61:20, хронометраж не ограничен, рассчитан от объёма 10 устных примеров по прямому запросу пользователя), script.data.json (14 сцен: тема А — круглые числа, 5 устных примеров 10×4/3×10/20×2/40:2/40:20; тема Б — сумма на число, 5 устных примеров 24×3/4×23/96:3/68:2/предостережение(23+19):6; 4 цикла задание-проверка, физкультминутка строго сидя между заданием 1 и 2), exercises.json+content.json (4 задания: умножение/деление круглых чисел, умножение/деление суммы на число — все различны, justified_repetition проставлен для всего кластера write-answer-structured). Технические проверки: check-lesson-structure.mjs → PASS (4 задания = точный лимит 3 класса, без превышения и без waiver); check-duplicates.mjs → PASS с объяснением (△ MECHANICAL/SEMANTIC_DUPLICATE, все 3 повтора обоснованы justified_repetition). check-timing.mjs НЕ запускается как блокирующая проверка (§1 п.17, см. waiver). worksheet.html (--display-lesson-number 15 --sheet-suffix .1)/PDF/docx (--real-lesson-number 15 --ktp-number 16,17) визуально проверены — 1 страница, без обрезки, footer-дублирование («Молодец!» дважды) исправлено на «Молодец!»+«Aschool». Добавлены 3 дополнительных рабочих листа (§7.3): content-obychny/-sredny/-povyshenny.json + соответствующие worksheet-*.html/PDF (--sheet-suffix .2/.3/.4 --difficulty-stars 1/2/3), звёзды корректны. answers.md написан и сверен со сценарием. status: PLANNED → WORKSHEET_DRAFT." }
+  ],
+  "created_at": "2026-08-19T09:17:19.731Z",
+  "updated_at": "2026-09-08T00:00:00.000Z"
+}

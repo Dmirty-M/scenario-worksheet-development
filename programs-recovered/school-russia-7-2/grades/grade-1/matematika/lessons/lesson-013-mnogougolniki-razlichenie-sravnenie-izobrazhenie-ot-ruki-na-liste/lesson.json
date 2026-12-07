@@ -1,0 +1,127 @@
+{
+  "lesson_id": "matematika-g1-l-0013",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 13,
+  "title": "Многоугольники: различение, сравнение, изображение от руки на листе в клетку. Число и цифра 4",
+  "slug": "mnogougolniki-razlichenie-sravnenie-izobrazhenie-ot-ruki-na-liste",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1830,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 310,
+    "pause_seconds": 150,
+    "transition_seconds": 150,
+    "timing_status": "DRAFT"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить ребёнка отличать многоугольник (фигуру с углами и прямыми сторонами) от фигур без углов (круг).",
+    "Ввести число и цифру 4 — количественный образ и начертание.",
+    "Сформировать начальное умение чертить простую фигуру (квадрат) от руки на клетчатом поле."
+  ],
+  "planned_results": {
+    "personal": ["Интерес к геометрическим формам, готовность внимательно рассматривать фигуры."],
+    "metasubject": ["Умение применять единый признак (наличие углов) для классификации фигур."],
+    "subject": ["Ребёнок различает многоугольники и не-многоугольники, чертит квадрат от точки на клетчатом поле, считает и называет число 4."]
+  },
+  "prerequisite_knowledge": ["Числа и цифры 1, 2, 3 (уроки 8-10).", "Увеличение/уменьшение числа (уроки 16-19)."],
+  "new_concepts": ["Многоугольник (фигура с углами и прямыми сторонами).", "Число и цифра 4."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Различение многоугольников и фигур без углов.", "Черчение простой фигуры от руки на клетчатом поле.", "Счёт и запись числа 4."],
+  "correctional_development_focus": [
+    "Признак «есть углы / нет углов» — единственный и однозначный критерий классификации, без исключений и оговорок.",
+    "Черчение квадрата — с явной точкой-ориентиром и коротким шагом (3 клетки), координаты кратны 5мм.",
+    "Число 4 вводится по той же схеме, что числа 1-3 (счёт предметов → начертание).",
+    "Отдельная строка обводки цифры 4 (введённой впервые на этом уроке) для тренировки моторики письма — запрос пользователя 2026-08-20."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 780,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — однозначный визуальный признак классификации, короткий шаг черчения, опора на уже введённые числа.",
+    "supports": ["чёткое противопоставление многоугольник/круг", "точка-ориентир для черчения", "счёт вслух для введения нового числа"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема/номер по рабочей программе (позиция 13 по списку) — sources/curriculum/Программы онлайн школа математика 1-4 класс.docx. Реальный номер урока в проекте — 20 (единственное прохождение темы — в отличие от тем 11/12, для этой темы запланирован только один реальный урок). Используется --real-lesson-number 20 --ktp-number 13 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.3",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 5 из 5, реальный урок 20)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+exercises.json (3 задания урока: многоугольники vs круг, черчение квадрата, счёт углов + строка обводки цифры 4)/answers.md. exercises.total=3, provenance с двойной нумерацией (список 13 / реальный 20)." },
+    { "version": "0.3", "date": "2026-08-20", "author": "production-manager (правки только к рабочему листу, сценарий НЕ трогался)", "summary": "Задание 1: убрано поле-отметка после каждой фигуры (cross-out-odd теперь no_check_mark:true — ребёнок физически зачёркивает фигуру, отдельная отметка была лишней). Задание 2: поле черчения квадрата увеличено (height_mm 30→60) — больше клеток видно под точкой А. Задание 4: начертание обводимой цифры 4 в DIGIT_PATHS приведено к реальному образцу пользователя (два штриха: диагональ+горизонталь «флажком», отдельная вертикаль — вместо придуманного одним росчерком варианта). content.json синхронизирован, worksheet.html/PDF перегенерированы." }
+  ],
+  "created_at": "2026-08-19T09:16:50.801Z",
+  "updated_at": "2026-08-20T06:00:00.000Z"
+}

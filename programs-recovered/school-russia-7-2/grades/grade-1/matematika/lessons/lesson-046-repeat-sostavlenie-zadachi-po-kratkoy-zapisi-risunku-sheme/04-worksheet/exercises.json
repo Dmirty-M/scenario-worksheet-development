@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-9085",
+  "description": "Задания листа 85 (реальный урок 85). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L9085-E001",
+      "lesson_id": "matematika-g1-l-9085",
+      "objective_id": "obj-1-razogrev-po-sheme",
+      "skill_id": "compose-problem-from-scheme",
+      "pedagogical_role": "practice",
+      "exercise_type": "part-whole-bar",
+      "difficulty": "intro",
+      "cognitive_operation": "составление задачи по схеме",
+      "duplication_signature": "compose-problem-numbers-from-scheme-warmup",
+      "instruction": "Задание 1. Составь задачу по схеме. Запиши решение и ответ.",
+      "answer_model": {
+        "первое число": "4",
+        "второе число": "3",
+        "решение": "4 + 3 = 7 (з.)",
+        "ответ": "7 зайчат"
+      },
+      "expected_error": "Числа вписываются в обратном порядке.",
+      "hint": "Левая часть схемы — первое число задачи.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9085-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Разогрев на приёме урока 84, чтобы к главному заданию листа ребёнок подошёл с уже включённым способом."
+    },
+    {
+      "exercise_id": "L9085-E002",
+      "lesson_id": "matematika-g1-l-9085",
+      "objective_id": "obj-2-odna-model-dve-zadachi",
+      "skill_id": "see-one-model-many-problems",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "core",
+      "cognitive_operation": "узнавание одной модели в двух разных сюжетах",
+      "duplication_signature": "one-brief-two-problems",
+      "instruction": "Задание 2. Вставь числа в обе задачи. Запиши решение и ответ.",
+      "answer_model": {
+        "обе задачи": "4 и 2",
+        "решение": "4 + 2 = 6",
+        "ответ": "6 котят и 6 книжек"
+      },
+      "expected_error": "Во вторую задачу вписываются другие числа — раз задача другая, значит, и числа другие.",
+      "hint": "Числа берутся из одной и той же записи, значит, они одинаковые.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9085-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Главное задание листа. Приём «одна модель — разные задачи» прямо следует из урока 43 поурочных разработок, где по одному рисунку предлагается придумать несколько задач; здесь он доведён до печатной формы с двумя готовыми сюжетами."
+    },
+    {
+      "exercise_id": "L9085-E003",
+      "lesson_id": "matematika-g1-l-9085",
+      "objective_id": "obj-3-svoya-zadacha-risunkom",
+      "skill_id": "compose-own-problem-with-drawing",
+      "pedagogical_role": "assessment",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "challenge",
+      "cognitive_operation": "построение собственной задачи и её рисунка-модели",
+      "duplication_signature": "compose-own-problem-draw-rows",
+      "instruction": "Задание 3. Придумай свою задачу про ложки. Числа меньше пяти.",
+      "answer_model": {
+        "рисунок": "два ряда палочек",
+        "решение": "совпадает с числом палочек",
+        "ответ": "их сумма"
+      },
+      "expected_error": "Нарисовано одно количество, а в решение записано другое.",
+      "hint": "Посчитай палочки в рамочке — это и есть число для решения.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9085-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Краткой записи здесь намеренно нет: она отработана в задании 2, а новым остаётся собственный замысел и его сверка с решением."
+    }
+  ]
+}

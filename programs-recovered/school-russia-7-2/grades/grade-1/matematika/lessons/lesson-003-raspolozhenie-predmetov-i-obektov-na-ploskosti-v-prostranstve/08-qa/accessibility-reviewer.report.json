@@ -1,0 +1,35 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "accessibility-reviewer",
+  "author_agent": "worksheet-author + worksheet-html-engineer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Целевая проверка: L003-E002 (задание 2) недавно перестроено на вертикальную раскладку (content.json.exercises[1].single_column=true; patternPicsCircle() в worksheet.html рендерит .pics{grid-template-columns:1fr;max-width:55mm;margin-left:auto;margin-right:auto}). На актуальном скриншоте qa/screenshots/.../worksheet.png три карточки (книга, чашка, кот-игрушка) расположены строго друг под другом в порядке top_object->anchor_object->bottom_object, той же высоты/шрифта/размера иконки, что и горизонтальные задания 1 и 3 (.pic-item .icon:50px, .pic-item .lbl:15px не переопределены). Физическое положение книги выше чашки и кот-игрушки ниже чашки напрямую и однозначно передаёт понятие 'сверху/снизу' без необходимости в дополнительном абстрактном маркере (стрелке). Раскладка не выходит за пределы .inner{height:297mm;overflow:hidden}, не пересекается с соседними заданиями. Раскладка читаема и функционально доступна для ребёнка 1 класса АООП 7.2. Это визуально устраняет ранее найденный instruction-consistency-reviewer blocker №1 (08-qa/instruction-consistency-reviewer.report.json) — независимо подтверждено также pdf-render-reviewer. Формальная смена вердикта instruction-consistency-reviewer остаётся вне мандата этой роли (требуется её собственный повторный проход).",
+      "severity": "note",
+      "location": "04-worksheet/content.json exercises[1] (L003-E002, single_column); 04-worksheet/worksheet.html patternPicsCircle() ~строка 713-731; qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-003-raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve/worksheet.png (задание 2)"
+    },
+    {
+      "summary": "L003-E003 (задание 3): content.json.exercises[2].items для landmark_object_1 (ёлка) и landmark_object_2 (заяц) теперь содержит highlight:'red-ring'. На скриншоте видно чёткое красное кольцо (.pic-item--red-ring .icon{border:3px solid var(--red)}) вокруг обеих иконок-ориентиров, визуально отличающее их от гриба и пенька. Толщина кольца (3px) заметно больше толщины обычной рамки карточки (~1.5px) — различие сохраняется по контуру даже при чёрно-белой печати/копировании, не только по цвету. Это визуально устраняет ранее найденный instruction-consistency-reviewer major №2 и answer-key-reviewer finding 4 — независимо подтверждено также pdf-render-reviewer.",
+      "severity": "note",
+      "location": "04-worksheet/content.json exercises[2].items (L003-E003, roles landmark_object_1/landmark_object_2, highlight:red-ring); 04-worksheet/worksheet.html .pic-item--red-ring ~строка 233; qa/screenshots/.../worksheet.png (задание 3)"
+    },
+    {
+      "summary": "Иконка гриба (эмодзи 🍄 в items[1].label='🍄 гриб', L003-E003) визуально совпадает со стандартным мухомором (ярко-красная пятнистая шляпка), а не обычным съедобным грибом с коричневой шляпкой. В самом worksheet.html уже существует специально созданная альтернатива ICON_SVG.mushroom с явным комментарием разработчика 'обычный гриб с коричневой шляпкой, НЕ мухомор', то есть неоднозначность этого конкретного эмодзи уже была ранее опознана и устранена как паттерн проекта (аналогично заменам wardrobe/table для matematika-g1-l-0007). В content.json этого урока гриб задан прямой текстовой меткой '🍄 гриб' (через splitIconLabel), а не как {icon:'mushroom', label:'гриб'}, поэтому используется стандартный emoji, а не уже подготовленная SVG-альтернатива. Задание остаётся однозначно решаемым (рядом есть текстовая подпись 'гриб'), поэтому не блокирует выполнение, но пиктограмма сама по себе не идеально однозначна — есть риск, что ребёнок, знакомый по окружающему миру с 'мухомором' как опасным грибом с красной шляпкой, посчитает изображение мухомором, а не нейтральным 'грибом' из задачи. Рекомендация: заменить '🍄 гриб' на {icon:'mushroom', label:'гриб'} при следующей правке content.json для консистентности с уже принятым в проекте паттерном.",
+      "severity": "minor",
+      "location": "04-worksheet/content.json exercises[2].items[1] (middle_candidate, label='🍄 гриб'); 04-worksheet/worksheet.html ICON_SVG.mushroom ~строка 661, splitIconLabel ~строка 647"
+    },
+    {
+      "summary": "Контраст декоративного текста футера 'Молодец!' (color:var(--red)=#EC3B4F, font-size:18px bold, .footer-txt strong) на очень светлом фоне футера (rgba(blue,.08)/rgba(cyan,.08) поверх белого) расчётно составляет приблизительно 3.6-3.8:1 — ниже порога WCAG AA 4.5:1 для обычного текста, но соответствует порогу AA для крупного/полужирного текста (>=3:1, применимо при размере/начертании этого текста). Текст декоративный (похвала, не учебная инструкция), поэтому пограничный контраст не мешает выполнению заданий и не блокирует функциональную доступность листа. Точная пиксельная типографика вне мандата этой роли (typography-reviewer). Рекомендация на будущее: если этот цвет/фон когда-либо будет использован для критичного инструктирующего текста — увеличить контраст.",
+      "severity": "minor",
+      "location": "04-worksheet/worksheet.html .footer-txt strong ~строка 382 (color:var(--red) на фоне .footer ~строка 373-378)"
+    },
+    {
+      "summary": "Инструкции самодостаточны для ребёнка без дополнительного устного объяснения учителя о механике ответа: все три instruction короткие, по одной команде за раз ('Посмотри на X. Найди Y. Обведи его карандашом.'), используют единый глагол действия 'Обведи', совпадающий с типом всех трёх заданий (circle-choose). Общий student_instructions_header из content.json действительно не рендерится в worksheet.html (независимо от находки instruction-consistency-reviewer note 3) — но это не снижает понятность, т.к. каждая инструкция уже содержит явную формулировку действия. Перегруженности страницы не обнаружено: 3 задания (лимит класса 1 не превышен), равномерные отступы, единый визуальный язык, свободное пространство до футера, каждая карточка задания — самостоятельный блок без наложений. Остальные пиктограммы (кубик, мяч, мишка, книга, чашка, кот-игрушка, ёлка, заяц, пенёк) стандартны и легко узнаваемы, каждая сопровождается текстовой подписью, что снимает остаточную неоднозначность.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html (все три .task блока); 04-worksheet/content.json (instruction каждого exercise, student_instructions_header)"
+    }
+  ],
+  "checked_at": "2026-08-17T12:00:00.000Z"
+}

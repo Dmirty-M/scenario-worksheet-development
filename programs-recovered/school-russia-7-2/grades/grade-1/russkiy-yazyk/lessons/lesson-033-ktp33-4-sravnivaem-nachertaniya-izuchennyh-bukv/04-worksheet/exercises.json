@@ -1,0 +1,117 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9062",
+  "description": "Задания урока (task_attempt/task_review) — лист 62.1. Сравнение заглавных и строчных гласных по росту, чередование в строке, первая буква имени.",
+  "exercises": [
+    {
+      "exercise_id": "L9062-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9062",
+      "objective_id": "obj-1-zaglavnye-glasnye",
+      "skill_id": "trace-capital-vowels",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение заглавной буквы с доведением до пунктира высоты",
+      "instruction": "Обведи большие буквы до пунктира.",
+      "task_content": {
+        "rows": [
+          "А",
+          "А",
+          "О",
+          "У",
+          "И"
+        ],
+        "cap_guide": true,
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "вершина буквы достаёт до пунктира",
+          "заглавная О — высокий овал, а не круг"
+        ]
+      },
+      "expected_error": "Пишет заглавную О как круг внутри строки — не хватает высоты.",
+      "hint": "Веди букву до пунктира и не останавливайся раньше.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9062-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Заглавные А, О, У, И вводились порознь на реальных уроках 38, 42, 48, 56; здесь они собраны вместе для сравнения роста."
+    },
+    {
+      "exercise_id": "L9062-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9062",
+      "objective_id": "obj-2-cheredovanie-rosta",
+      "skill_id": "alternate-capital-and-lowercase",
+      "pedagogical_role": "check",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "удержание разницы в росте при чередовании заглавной и строчной буквы",
+      "instruction": "Напиши сам: сначала большую букву, потом маленькую.",
+      "task_content": {
+        "rows": [
+          "Аа",
+          "Оо",
+          "Уу",
+          "Ии"
+        ],
+        "cap_guide": true,
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "в строке видно чередование высокой и низкой буквы"
+        ]
+      },
+      "expected_error": "К концу строки все буквы становятся одного роста.",
+      "hint": "Проговаривай: большая — маленькая.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9062-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Пара «заглавная + строчная» стоит образцом в начале строки (§3.2 п.5 журнала)."
+    },
+    {
+      "exercise_id": "L9062-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9062",
+      "objective_id": "obj-3-pervaya-bukva-imeni",
+      "skill_id": "write-first-letter-of-name",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "запись первой буквы имени заглавной буквой на слух",
+      "instruction": "Послушай имена. Запиши в каждую клетку первую букву имени.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "Оля",
+          "Ира",
+          "Арина",
+          "Ульяна",
+          "Игорь",
+          "Олег"
+        ],
+        "answer": "О И А У И О"
+      },
+      "answer_model": {
+        "клетки": [
+          "О",
+          "И",
+          "А",
+          "У",
+          "И",
+          "О"
+        ],
+        "критерий": [
+          "все шесть букв заглавные: все слова — имена"
+        ]
+      },
+      "expected_error": "Пишет первую букву имени маленькой по привычке от диктовки обычных слов.",
+      "hint": "Это имя — значит, буква высокая.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9062-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Правило «имя пишется с большой буквы» отрабатывалось на реальных уроках 39 и 49; имена подобраны новые."
+    }
+  ]
+}

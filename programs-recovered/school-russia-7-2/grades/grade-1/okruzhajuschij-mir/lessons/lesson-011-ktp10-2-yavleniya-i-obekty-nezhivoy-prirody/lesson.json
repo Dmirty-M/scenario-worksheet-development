@@ -1,0 +1,113 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9018",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Явления природы",
+  "slug": "ktp10-2-yavleniya-i-obekty-nezhivoy-prirody",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2375,
+    "calculated_duration_seconds": 2375,
+    "teacher_speech_seconds": 1545,
+    "student_activity_seconds": 495,
+    "worksheet_seconds": 320,
+    "pause_seconds": 0,
+    "transition_seconds": 115,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: ввести понятие «явление природы» и отделить его от предмета; назвать основные явления и показать, что у некоторых есть своё время года; научить описывать погоду тремя вопросами.",
+    "Развивающие: узнавание объекта по его действию (ветер — по качающимся веткам); перенос трёх вопросов на собственное наблюдение.",
+    "Коррекционные (вариант 7.2): различение даётся через противопоставление «есть / происходит», а не через определение; трудный случай в каждом задании ровно один.",
+    "Воспитательные: правило безопасности в грозу."
+  ],
+  "planned_results": {
+    "personal": ["Рисует то, что наблюдает, а не то, что красивее."],
+    "metasubject": ["Узнаёт объект по его действию, когда сам объект не виден."],
+    "subject": ["Ребёнок отличает явление от предмета, называет явления природы, связывает их с временем года и описывает погоду тремя вопросами."]
+  },
+  "prerequisite_knowledge": [
+    "Объекты неживой природы и четыре вопроса для проверки (реальный урок 17).",
+    "Деление на живое и неживое (реальные уроки 13, 14).",
+    "Времена года на бытовом уровне (личный опыт ребёнка)."
+  ],
+  "new_concepts": [
+    "Явление природы — то, что происходит; предмет — то, что есть.",
+    "Явления: дождь, снегопад, ветер, гроза, радуга, туман.",
+    "Ветер узнаётся по действию: он качает ветки.",
+    "Погода — несколько явлений сразу; описывается тремя вопросами.",
+    "У некоторых явлений есть своё время года, у дождя и ветра — нет."
+  ],
+  "vocabulary": ["явление", "погода", "осадки", "снегопад", "листопад"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["recognise-phenomenon", "link-phenomenon-to-season", "describe-weather"],
+  "correctional_development_focus": [
+    "Различение даётся противопоставлением «камень просто есть — дождь идёт и кончается», а не определением.",
+    "Ветер введён отдельно, потому что он единственный невидимый: ребёнок учится узнавать объект по его действию.",
+    "Трудный случай каждого задания один и назван заранее: солнце в задании 1, отсутствие весны в задании 2.",
+    "В задании 2 времена года подписаны словами без картинок: иначе задание решалось бы по значку, а не по знанию.",
+    "В задании 3 прямо сказано, что ясная тихая погода — такой же верный ответ, как дождь.",
+    "Физкультминутка показывает явления руками сидя — дождь пальцами по столу, радуга дугой над головой.",
+    "Объём речи ведущей удержан в пределах 4 страниц Word (требование пользователя 2026-10-17)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 320, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второй урок комплекта реальных уроков 17-22. Один лист 18, три задания без самостоятельного письма: обведение, соединение, рисование. Два устных задания. Одна физкультминутка строго между проверкой задания 1 и заданием 2.",
+    "supports": ["противопоставление есть/происходит", "узнавание ветра по действию", "один трудный случай на задание", "разрешение нарисовать «скучную» погоду"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №11 «Явления и объекты неживой природы». НЕ реестровый урок: реестровая запись одна — okruzhajuschij-mir-g1-l-0011 (реальный урок 17). Тема разделена по смыслу: урок 17 — объекты, урок 18 — явления. Реальный номер урока в проекте — 18, рабочий лист 18 (запрос пользователя 2026-10-17). См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, окружающий мир, реальные уроки 17-22»)", "summary": "Урок создан и произведён целиком: script.data.json (17 сцен, 39:35), exercises.json, content.json (лист 18, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 11, пара к реальному уроку 17. Главное содержание: явление природы против предмета, сезонность явлений, описание погоды тремя вопросами." }
+  ],
+  "created_at": "2026-10-17T00:00:00.000Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

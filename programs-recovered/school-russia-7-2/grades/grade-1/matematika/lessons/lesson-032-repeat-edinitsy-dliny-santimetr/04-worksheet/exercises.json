@@ -1,0 +1,96 @@
+{
+  "lesson_id": "matematika-g1-l-9059",
+  "description": "Задания урока (task_attempt/task_review) — лист 59.1. Измерение предметов, построение коротких и длинных отрезков, упорядочение трёх длин.",
+  "exercises": [
+    {
+      "exercise_id": "L9059-E001",
+      "lesson_id": "matematika-g1-l-9059",
+      "objective_id": "obj-1-izmerit-predmety",
+      "skill_id": "measure-object-cm",
+      "pedagogical_role": "practice",
+      "exercise_type": "measure-line-objects",
+      "difficulty": "intro",
+      "cognitive_operation": "перенос измерения с абстрактного отрезка на изображение предмета",
+      "instruction": "Измерь каждый предмет линейкой и напиши его длину.",
+      "task_content": {
+        "unit": "см",
+        "blank_cells": 1,
+        "items": [
+          { "icon": "✏️", "label": "Карандаш", "length_mm": 90 },
+          { "icon": "🔑", "label": "Ключ", "length_mm": 40 },
+          { "icon": "🥄", "label": "Ложка", "length_mm": 60 }
+        ]
+      },
+      "answer_model": { "ответ": ["9 см", "4 см", "6 см"], "устно": "ключ короче ложки" },
+      "expected_error": "На длинном предмете останавливается раньше конца и пишет 8 вместо 9.",
+      "hint": "Доведи взгляд до самого кончика линии.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9059-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0032-E001",
+        "reason": "Действие то же, но измеряется ПРЕДМЕТ, а не отрезок: у линии появляются картинка и название, и ребёнок переносит умение с листа на вещи. Все длины отличаются от длин листа 58.1.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "111/Учебники/Математика_1_класс_1_часть.md, стр. 69: «Измерь длины предметов в сантиметрах»."
+    },
+    {
+      "exercise_id": "L9059-E002",
+      "lesson_id": "matematika-g1-l-9059",
+      "objective_id": "obj-2-korotkiy-i-dlinnyy",
+      "skill_id": "draw-segment-cm",
+      "pedagogical_role": "check",
+      "exercise_type": "draw-segments-list",
+      "difficulty": "core",
+      "cognitive_operation": "построение отрезков разной трудности: короткого (точность) и длинного (удержание линейки)",
+      "instruction": "Начерти отрезок такой же длины, как написано.",
+      "task_content": { "items": [{ "label": "3 см", "height_mm": 15 }, { "label": "8 см", "height_mm": 15 }] },
+      "answer_model": { "ответ": ["3 см", "8 см"], "проверка": "измерить собственное построение" },
+      "expected_error": "На коротком отрезке ведёт линию до четвёрки.",
+      "hint": "Прижми линейку пальцами и веди карандаш медленно.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9059-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0032-E002",
+        "reason": "Построение повторяется осознанно: это основное практическое умение темы, которое за один урок не закрепляется. Длины подобраны по разной трудности (3 и 8 вместо средних 4 и 6), и проверка идёт измерением собственного построения.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Чертить отрезки заданной длины» — тот же учебник, стр. 66."
+    },
+    {
+      "exercise_id": "L9059-E003",
+      "lesson_id": "matematika-g1-l-9059",
+      "objective_id": "obj-3-uporyadochit-tri-dliny",
+      "skill_id": "order-three-lengths",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "measure-line-objects",
+      "difficulty": "challenge",
+      "cognitive_operation": "упорядочение трёх измеренных длин приёмом «сначала крайние, потом середина»",
+      "instruction": "Измерь три ленты. Напиши длины и поставь рядом номера: 1 — самая короткая, 3 — самая длинная.",
+      "task_content": {
+        "unit": "см",
+        "blank_cells": 1,
+        "items": [
+          { "label": "Лента с бантиком", "length_mm": 70 },
+          { "label": "Лента с узелком", "length_mm": 20 },
+          { "label": "Лента с бахромой", "length_mm": 50 }
+        ]
+      },
+      "answer_model": {
+        "длины": ["7 см", "2 см", "5 см"],
+        "номера": [3, 1, 2],
+        "самопроверка": "номера 1, 2, 3 встречаются ровно по одному разу"
+      },
+      "expected_error": "Проставляет номера сверху вниз, в порядке расположения лент.",
+      "hint": "Сначала найди самую короткую и самую длинную, середина останется сама.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9059-E003",
+      "status": "CONTENT_READY",
+      "source_note": "«Покажите самую длинную полоску. Покажите самую короткую полоску» — 111/Поурочные разработки, урок 31."
+    }
+  ]
+}

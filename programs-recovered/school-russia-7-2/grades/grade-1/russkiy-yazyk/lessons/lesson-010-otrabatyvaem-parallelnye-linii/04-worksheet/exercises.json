@@ -1,0 +1,51 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0010",
+  "description": "Задания урока (task_attempt/task_review) — лист 25.1. Один лист на урок, задания выполняются по ходу урока вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L0010-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0010",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "instruction": "Обведи штрихи сверху вниз. При этом шепотом произноси: «Вправо, вправо».",
+      "task_content": { "style": "right", "row_count": 2 },
+      "answer_model": { "критерий": "наклон совпадает с направляющей; штрихи параллельны друг другу" },
+      "worksheet_location": "L0010-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Продолжи штриховку» — раздел «Подготовка руки к письму» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md."
+    },
+    {
+      "exercise_id": "L0010-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0010",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "core",
+      "instruction": "Обведи штрихи сверху вниз. При этом шепотом произноси: «Влево, влево».",
+      "task_content": { "style": "left", "row_count": 2 },
+      "answer_model": { "критерий": "направление выдержано на большинстве штрихов" },
+      "worksheet_location": "L0010-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0010-E001",
+        "reason": "Зеркальное направление движения. Для кисти это не повтор, а противоположная моторная задача: ведение «от себя» вместо «на себя». В проверке оба задания сравниваются между собой — трудность различия является содержанием урока.",
+        "approved_by": "production-manager"
+      }
+    },
+    {
+      "exercise_id": "L0010-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0010",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "instruction": "Обведи волну одним движением, не отрывая карандаш до конца строки.",
+      "task_content": { "rows": [ { "shape": "wave" }, { "shape": "wave" } ] },
+      "answer_model": { "критерий": "линия непрерывна по всей строке; переходы плавные, без острых углов; точное попадание в пунктир не требуется" },
+      "worksheet_location": "L0010-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0010-E001",
+        "reason": "Другой тип линии и другой критерий оценки: непрерывное плавное движение через всю строку вместо серии коротких отрывных штрихов. Проверяется непрерывность, а не наклон.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Тип shape-trace-row с shape=wave отрисовывает одну непрерывную линию на всю ширину строки (режим 'line' в SHAPE_DRAWERS, templates/html/worksheet-template.html) — проверено по коду шаблона до использования."
+    }
+  ]
+}

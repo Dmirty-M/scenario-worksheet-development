@@ -1,0 +1,15 @@
+{
+  "gate": "EXERCISE_COUNT_LIMIT_PASS",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "exercise-diversity-controller",
+  "author_agent": "оркестратор (v0.4 changelog, 03-script/script.data.json, 04-worksheet/exercises.json)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Не удалось выполнить node scripts/check-lesson-structure.mjs напрямую в этой сессии (нет Bash/shell execution в доступном инструментарии). Подсчет выполнен вручную через Grep по 03-script/script.data.json 'lesson_stage': найдено ровно 3 сцены task_attempt и ровно 3 сцены task_review (в чередующемся порядке attempt->review x3, physical_break строго между review-1 и attempt-2), 04-worksheet/exercises.json содержит ровно 3 задания. config/lesson-structure.json.max_exercises_by_grade['1']=3. Число заданий (3) = лимит класса 1 (3) = число пар task_attempt/task_review (3).",
+      "severity": "note",
+      "location": "03-script/script.data.json (lesson_stage), 04-worksheet/exercises.json, config/lesson-structure.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

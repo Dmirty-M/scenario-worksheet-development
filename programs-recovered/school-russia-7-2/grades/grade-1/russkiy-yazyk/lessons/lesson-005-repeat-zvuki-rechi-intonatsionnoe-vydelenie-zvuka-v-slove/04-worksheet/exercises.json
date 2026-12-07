@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9015",
+  "description": "Задания урока (task_attempt/task_review). Пропись-задания — только в content.json (L9015-E004/E005), см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §3.1.",
+  "exercises": [
+    {
+      "exercise_id": "L9015-E001", "lesson_id": "russkiy-yazyk-g1-l-9015", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "Обведи картинки, в названии которых слышится звук [М].",
+      "task_content": { "options": ["мак", "шар", "мышь", "кот"] },
+      "answer_model": { "мак": true, "шар": false, "мышь": true, "кот": false },
+      "worksheet_location": "L9015-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L9015-E002", "lesson_id": "russkiy-yazyk-g1-l-9015", "exercise_type": "true-false", "difficulty": "core",
+      "instruction": "Послушай слово. Отметь Да, если слышишь звук [М], и Нет — если не слышишь.",
+      "task_content": { "options": ["мама", "рыба", "дом"] },
+      "answer_model": { "мама": true, "рыба": false, "дом": true },
+      "worksheet_location": "L9015-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9015-E001",
+        "reason": "Общая тема урока (звук [М]) одна на все 3 задания — ожидаемо. exercise_type РАЗНЫЙ (circle-choose vs true-false), звук проверяется в РАЗНЫХ позициях слова (начало/середина/конец).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L9015-E003", "lesson_id": "russkiy-yazyk-g1-l-9015", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Сколько раз слышится звук [М] в слове «мама»? Обведи число.",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "2",
+      "worksheet_location": "L9015-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9015-E001",
+        "reason": "Количественный анализ (сколько раз звук встречается) — принципиально другая когнитивная операция, чем узнавание (E001) и да/нет (E002).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

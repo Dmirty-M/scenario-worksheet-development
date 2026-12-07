@@ -1,0 +1,189 @@
+{
+  "lesson_id": "matematika-g2-l-0060",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-002",
+  "module": null,
+  "lesson_number": 60,
+  "title": "Таблицы, группы и геометрические фигуры",
+  "slug": "rabota-s-tablitsami-izvlechenie-i-ispolzovanie-dlya-otveta",
+
+  "duration": 52,
+  "target_duration_minutes": 52,
+  "curriculum_hours": 4,
+
+  "timing": {
+    "planned_duration_seconds": 2940,
+    "calculated_duration_seconds": 2940,
+    "teacher_speech_seconds": 1660,
+    "student_activity_seconds": 475,
+    "worksheet_seconds": 450,
+    "pause_seconds": 95,
+    "transition_seconds": 260,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить читать таблицу по строке и столбцу и вносить в неё данные; делить объекты на группы по заданному признаку; сравнивать геометрические фигуры по числу углов и сторон.",
+    "Развивающие: различение вопроса, ответ на который лежит в таблице, и вопроса, требующего вычисления; понимание, что деление на группы зависит от выбранного признака.",
+    "Коррекционные (вариант 7.2): чтение таблицы с ведением пальцем закреплено как рабочий приём; проверка классификации — обязательный пересчёт; сравнение фигур ограничено двумя признаками (углы и стороны), цвет и размер прямо исключены.",
+    "Воспитательные: привычка проверять себя пересчётом, а не доверять первому впечатлению."
+  ],
+
+  "planned_results": {
+    "personal": ["Проверяет работу пересчётом, не полагаясь на «кажется, всё»."],
+    "metasubject": ["Извлекает данные из таблицы и использует их для вычисления; выбирает признак классификации и держится его."],
+    "subject": [
+      "Ребёнок читает таблицу и вносит в неё данные; делит объекты на группы по признаку; сравнивает геометрические фигуры по числу углов и сторон."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Сложение и вычитание в пределах 100, в том числе с переходом через разряд (реальные уроки 24–27).",
+    "Разностное сравнение «на сколько больше» (реальные уроки 24, 26).",
+    "Названия геометрических фигур и работа на клетчатом поле (реальные уроки 23, 28 корпуса)."
+  ],
+
+  "new_concepts": [
+    "Строка и столбец таблицы, заголовки столбцов.",
+    "Чтение таблицы: найти строку — вести до нужного столбца.",
+    "Внесение данных в таблицу по столбцам.",
+    "Признак классификации; каждый объект попадает ровно в одну группу.",
+    "Деление на группы зависит от выбранного признака.",
+    "Сравнение фигур по числу углов и сторон (не по цвету и размеру)."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов создаётся только для уроков русского языка (§3 LESSON_STRUCTURE_STANDARD.md). Для математики его наличие считается нарушением структуры."
+  },
+
+  "skills": [
+    "read-data-table",
+    "fill-data-table",
+    "classify-by-attribute",
+    "compare-geometric-shapes"
+  ],
+
+  "correctional_development_focus": [
+    "Нужда в таблице показана до самой таблицы: ведущая называет четыре числа на слух, и ребёнок убеждается, что их не удержать.",
+    "Ведение пальцем по строке названо рабочим приёмом взрослых, а не детской привычкой.",
+    "Разведены два вида вопросов к таблице: ответ лежит в ней / ответ надо вычислить.",
+    "Классификация проверяется пересчётом — требование вынесено прямо в инструкцию задания.",
+    "Показано, что те же шесть фигур делятся и по другому признаку: группы зависят от признака, а не от фигур.",
+    "Сравнение фигур ограничено двумя признаками, цвет и размер прямо названы НЕ признаками фигуры."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 450,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — блок «Таблицы и классификация»; объединены 4 реестровые записи (l-0060 анкер + l-0061, l-0062, l-0063 доноры). Официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2 листа 30), между классификацией и сравнением фигур — дополнительная короткая сидячая пауза вне машинной схемы.",
+    "supports": [
+      "длинный ряд чисел против таблицы — наглядное обоснование",
+      "ведение пальцем по строке",
+      "карточки фигур, раскладываемые в две корзины",
+      "пересчёт как обязательная проверка",
+      "подсветка одинаковых и разных признаков при сравнении фигур",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 30.2 обычный / 30.3 средний / 30.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0060", "ktp_number": 60, "title": "Работа с таблицами: извлечение и использование информации, внесение данных в таблицу" },
+    { "lesson_id": "matematika-g2-l-0061", "ktp_number": 61, "title": "Работа с таблицами: извлечение и использование информации (вторая запись темы)" },
+    { "lesson_id": "matematika-g2-l-0062", "ktp_number": 62, "title": "Классификация объектов по заданному и самостоятельно установленному основанию" },
+    { "lesson_id": "matematika-g2-l-0063", "ktp_number": 63, "title": "Сравнение геометрических фигур" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 30 БЛОК „Таблицы и классификация\": Работа с таблицами + Классификация объектов + Сравнение геометрических фигур (+ листы)». Объединяет 4 реестровые записи: l-0060 (анкер) + l-0061, l-0062, l-0063 (доноры, переведены в MERGED). Все четыре идут в КТП подряд; записи 60 и 61 — одна и та же тема в двух часах. Реальный номер урока в проекте — 30, печатный номер основного листа — 30, уровневые листы — 30.2 / 30.3 / 30.4. Методическая основа — поурочные разработки по математике 2 класса: уроки о работе с таблицей и о геометрических фигурах."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 2 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «2 класс, реальные уроки 24-30», запрос пользователя 2026-10-20)", "summary": "Урок произведён как блок «Таблицы и классификация» (реальный номер 30, анкер l-0060 + доноры l-0061/l-0062/l-0063): sources.md, methodology.md, script.data.json (18 сцен), основной лист 30 (чтение таблицы, деление фигур на группы, проверка утверждений о фигурах), листы уровней 30.2/30.3/30.4, answers.md. Числовой и сюжетный материал сверен на неповторяемость с уроками 7–29 математики 2 класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:06.314Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

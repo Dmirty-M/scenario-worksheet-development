@@ -1,0 +1,172 @@
+{
+  "lesson_id": "russkiy-yazyk-g4-l-0002",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 4,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g4-sec-002",
+  "module": null,
+  "lesson_number": 2,
+  "title": "Характеристика звуков русского языка. Звуко-буквенный разбор слова",
+  "slug": "harakteristika-zvukov-russkogo-yazyka-zvuko-bukvennyy-razbor-slova",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1140,
+    "student_activity_seconds": 470,
+    "worksheet_seconds": 650,
+    "pause_seconds": 180,
+    "transition_seconds": 60,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [],
+  "planned_results": {
+    "personal": [],
+    "metasubject": [],
+    "subject": []
+  },
+  "prerequisite_knowledge": [],
+  "new_concepts": [],
+  "vocabulary": [],
+  "skills": [],
+  "correctional_development_focus": [],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 650,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: замедленный темп, визуальные опоры, короткие инструкции по одному действию, обязательный пример перед самостоятельным заданием (см. 02-methodology/methodology.md → OVZ Production Parameters)",
+    "supports": [
+      "визуальные опоры на экране",
+      "короткие инструкции",
+      "повтор ключевой мысли",
+      "пример перед самостоятельным заданием"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Все 3 источника закрыты (2026-08-13): учебник VERIFIED (веб-поиск, ФПУ №1.1.1.1.1.1.5); рабочая программа и поурочные разработки — USER_APPROVED по явному решению пользователя Aschool (программа — несмотря на незаполненный блок утверждения документа; поурочные разработки — без независимой проверки издания). GATE_2_SOURCES закрыт.",
+    "verified_by": "source-verifier + пользователь Aschool, 2026-08-13",
+    "verified_at": "2026-08-13"
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.7",
+  "changelog": [
+    { "version": "0.7", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для 3 слов (аккуратный/аллея/аннотация — двойные согласные), worksheet.html/PDF пересобраны." },
+    {
+      "version": "0.1",
+      "date": "2026-08-13",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-13",
+      "author": "pilot (claude, оркестрация без отдельных subagent-проходов)",
+      "summary": "Пилот: brief, sources, methodology, timing-plan, script.data.json (8 сцен), exercise-plan, exercises.json (3 задания), content.md, answers.md. Автоматические проверки check-timing.mjs (PASS, 45:00 точно) и check-duplicates.mjs (0 кандидатов, включая --global) пройдены. Формальный многоагентный QA (независимые review-роли по GATE 2-12) НЕ проводился — статус отражает это честно (NOT_STARTED). HTML/PDF не создавались: templates/html/ пуст, макет не утверждён."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-14",
+      "author": "lesson-script-architect (миграция под LESSON_STRUCTURE_STANDARD v1.0, оркестрация без отдельного subagent-прохода)",
+      "summary": "Мигрирован под новый обязательный стандарт структуры урока (docs/production/LESSON_STRUCTURE_STANDARD.md): script.data.json перестроен на 13 сцен с lesson_stage (greeting → explanation×3 → [task_attempt+task_review]×3 с физкультминуткой строго между заданием 1 и 2 → summary → homework), каждый task_attempt получил обязательную паузу 30 сек. Добавлено домашнее задание (новый обязательный этап, ранее отсутствовал). Блок словарных слов НЕ добавлен — registries/vocabulary/ пуст (нет OCR учебника в этой среде), lesson.json.spelling_vocabulary.status=NOT_AVAILABLE, VOCABULARY_BLOCK_PASS честно помечен FAILED, не пропущен молча. timing-plan.json синхронизирован с новыми сценами. Суммарная длительность сохранена точно 45:00 (check-timing.mjs PASS), содержание заданий/ответов (exercises.json) не менялось."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-15",
+      "author": "script-writer (уточнение содержания домашнего задания под LESSON_STRUCTURE_STANDARD.md §8, v1.1)",
+      "summary": "Домашнее задание приведено в соответствие с уточнённым стандартом (docs/production/LESSON_STRUCTURE_STANDARD.md §8): on_screen_text сцены homework теперь точно \"Домашнее задание\"; формулировка содержит конкретное количество элементов (слов/предложений) или номер материала, без расплывчатых фраз. scripts/check-lesson-structure.mjs подтверждает отсутствие HOMEWORK_MISSING_TITLE/HOMEWORK_VAGUE_PHRASE/HOMEWORK_MISSING_QUANTITY. Остальная структура и длительность (45:00) не менялись."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-16",
+      "author": "оркестратор (построено из уже готового exercises.json, см. DECISIONS.md D36)",
+      "summary": "04-worksheet/content.json создан впервые (ранее отсутствовал — урок был на стадии content.md/exercises.json, до появления templates/html/worksheet-template.html). Содержание НЕ придумано заново — перенос task_content.* полей exercises.json на верхний уровень объекта задания, та же форма данных, что и в остальных content.json проекта. worksheet.html/PDF собраны впервые через scripts/generate-worksheet-html.mjs."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-16",
+      "author": "scripts/add-vocabulary-to-lesson.mjs (детерминированный, по прямому запросу пользователя добавить словарные слова во все уроки русского языка кроме 1 класса)",
+      "summary": "Добавлен блок словарных слов: аккуратный, аллея, аннотация (индекс 3/106 в russkiy-yazyk-g4-slova, lesson_number=2). Вставлена сцена \"scene-vocab-slovarnye-slova\" (lesson_stage=vocabulary, 45с) между последним task_review и summary в 03-script/script.data.json, все последующие сцены сдвинуты на 45с. lesson.json.spelling_vocabulary.status: NOT_AVAILABLE → AVAILABLE. 04-worksheet/content.json не менялся — слова передаются в worksheet.html через generate-worksheet-html.mjs (meta.spelling_vocabulary_words), рендерятся ВСЕГДА отдельным блоком (.vocab-block), не заданием."
+    },
+    {
+      "version": "0.6",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-13T11:25:43.304Z",
+  "updated_at": "2026-08-16T22:47:36.095Z",
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g4-slova",
+    "words": [
+      "аккуратный",
+      "аллея",
+      "аннотация"
+    ],
+    "letter_focus": [
+      { "index": 1, "type": "consonant" },
+      { "index": 1, "type": "consonant" },
+      { "index": 1, "type": "consonant" }
+    ],
+    "note": "3 слова по алгоритму lesson_number=2 → индекс 3 в russkiy-yazyk-g4-slova (106 слов всего), см. docs/production/LESSON_STRUCTURE_STANDARD.md §3. letter_focus добавлен 2026-08-23 (запрос пользователя): аккуратный/аллея/аннотация — двойная согласная (кк/лл/нн, индекс 1 у каждого)."
+  }
+}

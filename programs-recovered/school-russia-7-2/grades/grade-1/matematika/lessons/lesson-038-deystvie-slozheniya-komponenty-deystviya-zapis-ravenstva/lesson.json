@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-0038",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 38,
+  "title": "Знак плюс",
+  "slug": "deystvie-slozheniya-komponenty-deystviya-zapis-ravenstva",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: познакомить с действием сложения, знаками + и = и записью равенства.",
+    "Развивающие: развитие умения переводить рисунок в запись и обратно.",
+    "Коррекционные (вариант 7.2): обе группы предметов нарисованы целиком, ответ находится пересчётом, а не вычислением по памяти.",
+    "Воспитательные: запись — короткий способ рассказать то же самое."
+  ],
+  "planned_results": {
+    "personal": [
+      "Принимает новый знак спокойно: за ним стоит знакомое действие."
+    ],
+    "metasubject": [
+      "Переводит увиденное в короткую запись."
+    ],
+    "subject": [
+      "Ребёнок понимает, что знак + означает «соединили вместе», записывает равенство по рисунку и проверяет готовую запись."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Счёт предметов в пределах 10 (реальные уроки 13-53, 67).",
+    "Знак равно при сравнении чисел (реальные уроки 36, 37, 61, 66).",
+    "Увеличение числа на несколько единиц (реальные уроки 16, 17)."
+  ],
+  "new_concepts": [
+    "Знак + означает, что две группы соединили вместе.",
+    "Знак = ставится перед ответом и читается «получится».",
+    "Вся запись целиком называется равенством."
+  ],
+  "vocabulary": [
+    "сложение",
+    "плюс",
+    "равно",
+    "равенство"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "read-plus-sign",
+    "match-picture-and-equality",
+    "check-equality"
+  ],
+  "correctional_development_focus": [
+    "Обе группы предметов нарисованы целиком: ответ находится пересчётом, запоминать ничего не нужно.",
+    "Знак + вводится один, без знака − : два новых знака за урок ребёнок не удержит.",
+    "Суммы не выходят за пределы 10 и ни одна не повторяется.",
+    "В задании 3 верных и неверных записей поровну: ни «все плюс», ни «все минус» не срабатывает.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое из двух занятий темы КТП 38. Один лист 68, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "каждая запись сопровождается рисунком",
+      "ответ — одна цифра или один знак",
+      "суммы в пределах 10",
+      "вводится только знак +, без знака −"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Действие сложения. Компоненты действия, запись равенства» (КТП 38). ПЕРВОЕ из двух занятий темы, реестровый урок. Реальный номер урока в проекте — 68, рабочий лист 68. Тема делится надвое: на этом занятии вводятся САМО ДЕЙСТВИЕ и ЗАПИСЬ (знаки + и =, равенство), на следующем (реальный урок 69) — НАЗВАНИЯ КОМПОНЕНТОВ (первое слагаемое, второе слагаемое, сумма). Деление сделано сознательно: новый знак и новый термин в один урок для ребёнка с ЗПР не помещаются. Знак − здесь не вводится — он появится в своей теме по КТП."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 66-71»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 68, 3 задания), answers.md, sources.md. Введение действия сложения: знаки + и =, запись равенства по рисунку, проверка готовой записи."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 68: новые формулировки заданий 1 и 2, в левом столбце задания 2 союз «и» заменён крупным знаком + (флаг big_plus), задание 3 переведено с отметок «Да/Нет» на «зачеркни неверный ответ и напиши верный в окошке». Сцены 7-10 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

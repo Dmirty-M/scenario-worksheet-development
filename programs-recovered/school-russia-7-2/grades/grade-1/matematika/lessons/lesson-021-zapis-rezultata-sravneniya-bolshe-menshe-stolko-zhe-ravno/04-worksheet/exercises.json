@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-0021",
+  "description": "Задания урока (task_attempt/task_review) — лист 36.1. Строка обводки знаков (L021-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L021-E001",
+      "lesson_id": "matematika-g1-l-0021",
+      "objective_id": "obj-1-schet-i-zapis-chisla",
+      "skill_id": "count-objects-and-write-number",
+      "pedagogical_role": "warm-up",
+      "exercise_type": "fill-in-box",
+      "difficulty": "intro",
+      "cognitive_operation": "пересчёт предметов и запись результата цифрой",
+      "instruction": "Сосчитай предметы в каждой строке и впиши число в клетку.",
+      "task_content": { "items": ["🐞 🐞 🐞 — ⬜", "🌼 🌼 — ⬜", "🐝 🐝 🐝 🐝 🐝 — ⬜", "🍏 🍏 🍏 🍏 — ⬜"] },
+      "answer_model": { "1": "3", "2": "2", "3": "5", "4": "4" },
+      "expected_error": "Считает «на глаз»: пропускает предмет или считает один дважды.",
+      "hint": "Считай, дотрагиваясь пальцем до каждого предмета.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L021-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Порядок «сначала получаем числа, потом записываем знак» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 21 (сравнение групп предметов предшествует введению знака)."
+    },
+    {
+      "exercise_id": "L021-E002",
+      "lesson_id": "matematika-g1-l-0021",
+      "objective_id": "obj-2-zapis-rezultata-znakom",
+      "skill_id": "write-comparison-sign",
+      "pedagogical_role": "practice",
+      "exercise_type": "compare-sign",
+      "difficulty": "core",
+      "cognitive_operation": "сравнение двух чисел и запись результата знаком",
+      "instruction": "Поставь в клетку знак: больше, меньше или равно.",
+      "task_content": { "items": ["3 ⬜ 2", "2 ⬜ 5", "4 ⬜ 4", "5 ⬜ 1"] },
+      "answer_model": { "3 ? 2": ">", "2 ? 5": "<", "4 ? 4": "=", "5 ? 1": ">" },
+      "expected_error": "Ставит знак зеркально — клювик открыт к меньшему числу; в строке с одинаковыми числами пытается поставить «больше» или «меньше».",
+      "hint": "Клювик всегда открыт к бóльшему числу. Если числа одинаковые — ставь равно.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L021-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L021-E001",
+        "reason": "Тот же числовой материал (3 и 2 из первой строки задания 1), но принципиально другая операция: не пересчёт, а сравнение и запись знаком. Связка намеренная — ребёнок видит, откуда взялись числа.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Четыре строки закрывают все три знака темы; четвёртая строка снова «больше», но с другой парой чисел, чтобы ребёнок не решал по чередованию значков. Формулировка чтения записи («три больше двух») — из поурочной разработки, урок 21."
+    },
+    {
+      "exercise_id": "L021-E003",
+      "lesson_id": "matematika-g1-l-0021",
+      "objective_id": "obj-3-podbor-chisla-po-znaku",
+      "skill_id": "find-number-matching-sign",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "difficulty": "challenge",
+      "cognitive_operation": "обратная операция: по данному знаку подобрать недостающее число",
+      "instruction": "Впиши в клетку число так, чтобы запись стала верной.",
+      "task_content": { "items": ["⬜ < 2", "⬜ > 4", "⬜ = 3", "2 = ⬜"] },
+      "answer_model": { "? < 2": "1", "? > 4": "5", "? = 3": "3", "2 = ?": "2" },
+      "expected_error": "Вписывает число, равное второму; при знаке «меньше» подбирает бóльшее число; в четвёртой строке не замечает, что пустая клетка стоит справа.",
+      "hint": "Посмотри, в какую сторону открыт клювик. Мы считаем только до пяти.",
+      "estimated_time_seconds": 150,
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L021-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L021-E002",
+        "reason": "Тот же материал (знак между числами), но направление обратное: в задании 2 по числам находится знак, здесь по знаку находится число. Форма ответа тоже другая — цифра, а не знак.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Ответ каждой строки ЕДИНСТВЕННЫЙ только благодаря ограничению числового ряда пятёркой (число 6 вводится темой 24): меньше двух — только 1, больше четырёх — только 5, равно трём — только 3, равно двум — только 2. Проверено перебором 1…5. В четвёртой строке пустая клетка перенесена вправо — ребёнок не должен решать по её положению."
+    }
+  ]
+}

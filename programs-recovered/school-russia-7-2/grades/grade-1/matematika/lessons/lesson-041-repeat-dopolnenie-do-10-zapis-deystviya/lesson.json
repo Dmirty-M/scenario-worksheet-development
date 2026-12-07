@@ -1,0 +1,160 @@
+{
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "module": null,
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов предусмотрен только для уроков русского языка (config/lesson-structure.json -> vocabulary_forbidden_for_other_subjects)."
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z",
+  "lesson_id": "matematika-g1-l-9075",
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "lesson_number": 41,
+  "title": "Сколько не хватает до 10",
+  "slug": "repeat-dopolnenie-do-10-zapis-deystviya",
+  "timing": {
+    "planned_duration_seconds": 2645,
+    "calculated_duration_seconds": 2645,
+    "teacher_speech_seconds": 1645,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 400,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: закрепить дополнение до 10 в записи, где пропущено ПЕРВОЕ слагаемое, и научить проверять чужую запись на равенство десяти.",
+    "Развивающие: развитие умения узнавать знакомое действие в непривычном оформлении.",
+    "Коррекционные (вариант 7.2): пропуск в начале записи вводится отдельным объяснением, а не «заодно».",
+    "Воспитательные: знакомое дело можно узнать, даже если оно выглядит по-новому."
+  ],
+  "planned_results": {
+    "personal": [
+      "Не теряется, когда привычная запись выглядит иначе."
+    ],
+    "metasubject": [
+      "Узнаёт одну и ту же задачу в разных оформлениях."
+    ],
+    "subject": [
+      "Ребёнок находит пропущенное первое слагаемое, проверяет записи на равенство десяти и находит пары чисел, дающие 10."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Дополнение до 10 и приём досчитывания (реальный урок 74).",
+    "Пары чисел до 10 (реальный урок 74).",
+    "Проверка чужого ответа пересчётом (реальный урок 73)."
+  ],
+  "new_concepts": [
+    "Пропущенным может быть и первое слагаемое — искать надо так же.",
+    "Запись со знаком равно можно проверить, посчитав её левую часть.",
+    "Не всякая запись с десяткой справа верна."
+  ],
+  "vocabulary": [
+    "дополнить",
+    "пропущенное число",
+    "проверить",
+    "пара"
+  ],
+  "skills": [
+    "fill-missing-first-addend",
+    "check-sum-equals-ten",
+    "circle-pairs-to-ten"
+  ],
+  "correctional_development_focus": [
+    "Новое место пропуска объясняется отдельно, на доске, до работы с листом.",
+    "Числа задания 1 — те же пары, что найдены вчера: меняется только оформление.",
+    "В задании 2 неверных записей ровно две, и они не стоят рядом.",
+    "Знак − не вводится.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие темы КТП 41. Один лист 75, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "новое место пропуска разобрано до работы с листом",
+      "пары чисел знакомы по вчерашнему уроку",
+      "в задании 3 считать не надо — пары уже названы",
+      "знак − не вводится"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 41 «Дополнение до 10. Запись действия». ВТОРОЕ из двух прохождений: у реестровой темы одна позиция, а реальных уроков по ней два, поэтому второму присвоен новый lesson_id в блоке 9000+. Реальный номер урока в проекте — 75, рабочий лист 75. Угол занятия: пропуск ПЕРВОГО слагаемого и проверка чужой записи на равенство десяти.",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 72-79»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 75, 3 задания), answers.md, sources.md. Пропуск первого слагаемого, проверка записей на равенство десяти, обводка пар чисел до 10."
+    }
+  ]
+}

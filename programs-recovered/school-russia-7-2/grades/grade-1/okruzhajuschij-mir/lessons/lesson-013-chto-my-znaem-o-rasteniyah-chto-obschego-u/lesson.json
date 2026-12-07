@@ -1,0 +1,117 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0013",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 13,
+  "title": "Что общего у всех растений",
+  "slug": "chto-my-znaem-o-rasteniyah-chto-obschego-u",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2325,
+    "calculated_duration_seconds": 2325,
+    "teacher_speech_seconds": 1555,
+    "student_activity_seconds": 440,
+    "worksheet_seconds": 195,
+    "pause_seconds": 0,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: ввести части растения (корень, стебель, лист, цветок, плод с семенами) и работу каждой части; показать, что корень, стебель и лист есть у всех растений, а цветок — у многих, но не у всех; назвать ствол дерева стеблем.",
+    "Развивающие: поиск общего в непохожем (дуб и травинка); соотнесение части с её назначением, а не с внешним сходством; проверка утверждения, в том числе отрицательного.",
+    "Коррекционные (вариант 7.2): у каждой части названы ровно её работы и ни одной лишней; корень и стебель различаются по направлению (внизу/вверху), а не по описанию; количество нужных картинок в задании 1 проговаривается дважды, потому что оно впервые не равно трём.",
+    "Воспитательные: интерес к обычному растению на подоконнике как к живому существу со своим устройством."
+  ],
+  "planned_results": {
+    "personal": ["Рассматривает знакомое растение внимательно и находит в нём устройство."],
+    "metasubject": ["Находит общее у объектов, которые внешне совсем не похожи."],
+    "subject": ["Ребёнок называет части растения, говорит, что делает каждая, знает, какие части есть у всех, и узнаёт в стволе дерева стебель."]
+  },
+  "prerequisite_knowledge": [
+    "Деление природы на живое и неживое; растения как живые (реальные уроки 13, 14 реестровой нумерации).",
+    "Деревья и их находки: ель, дуб, клён (реальные уроки 19, 20).",
+    "Лист ловит свет для дерева — упоминалось в правиле сбора (реальный урок 19)."
+  ],
+  "new_concepts": [
+    "Части растения: корень, стебель, лист, цветок, плод, семена.",
+    "Корень держит растение в земле и пьёт воду; морковка — это корень.",
+    "Стебель держит растение вверху и поднимает воду к листьям; у дерева стебель называется ствол.",
+    "Лист ловит свет, из света растение делает себе еду.",
+    "Корень, стебель и лист есть у всех растений; цветок — у многих, но не у всех (у ели шишки).",
+    "Из цветка получается плод, а в плоде — семена."
+  ],
+  "vocabulary": ["корень", "стебель", "лист", "цветок", "плод", "семена", "ствол"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["name-plant-parts", "link-part-to-function", "verify-statement-about-plants"],
+  "correctional_development_focus": [
+    "Урок построен на поиске общего в непохожем: сначала показано, насколько разные дуб, травинка, кактус и ромашка, и только потом найдено одинаковое — это даёт вопросу смысл, а не подаёт список частей.",
+    "У корня и у стебля названы ровно по две работы, и в устном задании 1 это проговорено вслух («у каждой части две работы») — иначе два ответа на разные вопросы читаются как ошибка.",
+    "Корень и стебель различаются по НАПРАВЛЕНИЮ (держит внизу или вверху): это единственный признак, который ребёнок с ЗПР удерживает, когда оба слова означают «держит».",
+    "В задании 1 количество нужных картинок (четыре) названо дважды: ребёнок, привыкший к трём на листах 17-20, иначе останавливается раньше.",
+    "Отрицательное утверждение в задании 3 одно на всё задание, и оно разобрано построчно в проверке.",
+    "Текст задания 3 читает ведущая и повторяет четвёртую строку: самостоятельное чтение четырёх строк для 1 класса непосильно.",
+    "Физкультминутка повторяет содержание урока телом сидя: семечко — корень вниз — стебель вверх — листья в стороны — ловим свет.",
+    "Рисования в квадрате в уроке нет намеренно: формат шёл четыре листа подряд (17-20).",
+    "Объём речи ведущей удержан в пределах 4 страниц Word (требование пользователя 2026-10-17)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 195, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, пятый урок комплекта реальных уроков 17-22. Один лист 21, три задания без самостоятельного письма: обведение, соединение, да/нет. Два устных задания. Одна физкультминутка строго между проверкой задания 1 и заданием 2.",
+    "supports": ["сначала разное, потом общее", "различение корня и стебля по направлению", "двойное проговаривание количества ответов", "чтение утверждений ведущей"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №13 — «Что мы знаем о растениях? Что общего у разных растений?» (title урока сокращён до «Что общего у всех растений», потому что из него строится имя папки-поставки и docx). Первое прохождение темы, реальный номер урока в проекте — 21, рабочий лист 21 (запрос пользователя 2026-10-17). Состав частей растения и их функции — из учебника «Окружающий мир», 1 класс, часть 1. См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, окружающий мир, реальные уроки 17-22»)", "summary": "Урок произведён целиком: script.data.json (17 сцен, 38:25), exercises.json, content.json (лист 21, 3 задания), answers.md, sources.md. Содержание: части растения и работа каждой, корень/стебель/лист у всех, цветок у многих, ствол как стебель. Title сокращён для имени папки-поставки, полная реестровая тема — в provenance.note." }
+  ],
+  "created_at": "2026-08-19T09:17:02.482Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

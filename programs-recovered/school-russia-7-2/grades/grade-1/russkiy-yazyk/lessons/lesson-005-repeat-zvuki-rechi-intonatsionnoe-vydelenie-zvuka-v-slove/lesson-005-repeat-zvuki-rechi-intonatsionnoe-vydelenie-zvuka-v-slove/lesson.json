@@ -1,0 +1,134 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9015",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 15,
+  "title": "Звуки речи. Интонационное выделение звука в слове",
+  "slug": "zvuki-rechi-intonatsionnoe-vydelenie-zvuka-v-slove-2",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1845,
+    "student_activity_seconds": 225,
+    "worksheet_seconds": 310,
+    "pause_seconds": 145,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT"
+  },
+
+  "source_ids": ["ktp-russkiy-yazyk-1-4-klass", "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить умение выделять голосом (протягивая) заданный звук в произносимом слове — на новом звуке [М].",
+    "Сформировать умение определять наличие звука [М] в слове на слух — в начале, середине и конце.",
+    "Закрепить умение считать количество повторений заданного звука в слове (не более 2 раз)."
+  ],
+  "planned_results": {
+    "personal": ["Интерес к звучанию родной речи, готовность внимательно слушать."],
+    "metasubject": ["Умение удерживать внимание на устной инструкции без опоры на текст (ребёнок ещё не читает)."],
+    "subject": ["Ребёнок находит звук [М] в словах на слух, определяет его наличие/отсутствие, считает количество повторений звука в слове."]
+  },
+  "prerequisite_knowledge": ["Умение выделять звук [С] в слове (russkiy-yazyk-g1-l-0005, реальный урок 14)."],
+  "new_concepts": [],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Убрано по прямому запросу пользователя 2026-08-19: словарные слова НЕ вводятся в 1 классе, пока пользователь явно не задаст это в отдельном промпте. См. config/lesson-structure.json → vocabulary_suspended_grades. Ранее здесь стояли «заяц/капуста/карандаш» (индекс ((15−1)×3) mod 35=7)."
+  },
+  "skills": ["Фонематический слух: выделение заданного звука в слове.", "Определение позиции/количества повторений звука в слове на слух."],
+  "correctional_development_focus": [
+    "Один целевой звук на весь урок — не распыляется внимание ребёнка с ОВЗ 7.2.",
+    "Опора на картинки, а не текст — ребёнок ещё не знает букв.",
+    "Новый звук/слова/картинки относительно первого прохождения темы (real14) — не механический повтор.",
+    "Перед завершением урока — явное напоминание поработать над листом-прописью для тренировки руки перед письмом букв (запрос пользователя 2026-08-19).",
+    "Устный разбор НЕСКОЛЬКИХ разных звуков ([Р]/[Ш]/[Л], не только [М]) перед заданием 1 — показывает ребёнку, что способ действия универсален, не привязан к одному звуку (запрос пользователя 2026-08-20). Рабочий лист сознательно НЕ расширен — остаётся только про звук [М], чтобы не перегружать урок 1 класса ОВЗ 7.2 письменными заданиями на несколько звуков сразу."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 780,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, добукварный период 1 класса — только устная/слуховая работа, письма нет.",
+    "supports": ["картинки вместо текста", "один целевой звук на урок", "утрированное протягивание звука педагогом"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["ktp-russkiy-yazyk-1-4-klass", "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "НЕ реестровый урок (registries/curriculum/curriculum.json содержит только ОДНУ позицию для темы «Звуки речи. Интонационное выделение звука в слове» — russkiy-yazyk-g1-l-0005, реестр 5 / КТП8). Это ВТОРОЕ реальное прохождение той же темы (программа 1 класса варианта 7.2 осваивается за 2 года — см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14). Реальный номер урока в проекте — 15."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.4",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "production-manager", "summary": "Папка урока создана вручную (scaffoldLesson) как НЕ-реестровый повтор темы КТП8/russkiy-yazyk-g1-l-0005 — реальный урок №15 в проекте." },
+    { "version": "0.2", "date": "2026-08-19", "author": "production-manager (комплект 2 из 5, реальный урок 15)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+exercises.json (3 задания урока, целевой звук [М] + 2 задания ПРОПИСЬ: круг/овал, собака)/answers.md. exercises.total=3, provenance." },
+    { "version": "0.3", "date": "2026-08-19", "author": "production-manager", "summary": "Правки по запросу пользователя: словарные слова убраны, в summary/homework добавлены реплики про обязательную работу с листом-прописью, тайминг блоков 08-09 пересчитан (сумма 45:00 сохранена)." },
+    { "version": "0.4", "date": "2026-08-20", "author": "production-manager", "summary": "Запрос пользователя: устный разбор расширен на НЕСКОЛЬКО разных звуков (рыба-[Р], шар-[Ш], лук-[Л], не только [М]) между объяснением и заданием 1 — блок explanation разбит на block-02 (350с)+block-02b (300с). Рабочий лист НЕ затронут (остаётся только про [М])." }
+  ],
+  "created_at": "2026-08-19T18:52:20.132Z",
+  "updated_at": "2026-08-19T20:30:00.000Z"
+}

@@ -1,0 +1,10 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0001",
+  "description": "Список ассетов, используемых в уроке (сценарий + рабочий лист). Ведет asset-manager, синхронизируется с registries/assets/assets-index.json.",
+  "assets": [
+    { "asset_id": "propis-russia-flag", "used_in": "04-worksheet/content.json OMG2L0001-E001 (picture)" },
+    { "asset_id": "propis-gerb-color", "used_in": "04-worksheet/content.json OMG2L0001-E002 (picture), OMG2L0001-E003 (icon_picture)" },
+    { "asset_id": "propis-flag-color", "used_in": "04-worksheet/content.json OMG2L0001-E003 (icon_picture)" },
+    { "asset_id": "propis-gimn-poster", "used_in": "04-worksheet/content.json OMG2L0001-E003 (icon_picture)" }
+  ]
+}

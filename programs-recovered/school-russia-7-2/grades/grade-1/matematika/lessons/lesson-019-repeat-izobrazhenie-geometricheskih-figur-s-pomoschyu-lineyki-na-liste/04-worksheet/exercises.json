@@ -1,0 +1,73 @@
+{
+  "lesson_id": "matematika-g1-l-9033",
+  "description": "Задания урока (task_attempt/task_review) — лист 33.1. Строка обводки цифр (L9033-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L9033-E001",
+      "lesson_id": "matematika-g1-l-9033",
+      "objective_id": "obj-1-zamknutaya-figura",
+      "skill_id": "close-figure-by-connecting-points",
+      "pedagogical_role": "introduce",
+      "exercise_type": "example-figures",
+      "difficulty": "intro",
+      "cognitive_operation": "построение замкнутой фигуры соединением точек по порядку",
+      "instruction": "Соедини точки по линейке по порядку: А — Б — В — Г — А.",
+      "task_content": { "points": ["А", "Б", "В", "Г"], "close": true, "expected_segments": 4 },
+      "answer_model": { "критерий": "проведены четыре отрезка, последний возвращается в точку А; получился прямоугольник со сторонами 4 и 3 клетки" },
+      "expected_error": "Забывает соединить Г с А — фигура остаётся открытой.",
+      "hint": "Последняя буква в порядке — снова А: значит, нужно вернуться в начало.",
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L9033-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Механика «Соедини точки по линейке по порядку» — 111/Рабочие тетради- задания/Математика_рабочая_тетрадь_1_класс_1_часть.md. Прямоугольник знаком с реального урока 21."
+    },
+    {
+      "exercise_id": "L9033-E002",
+      "lesson_id": "matematika-g1-l-9033",
+      "objective_id": "obj-2-otrezki-raznoy-dliny",
+      "skill_id": "draw-segments-of-different-length",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw",
+      "difficulty": "core",
+      "cognitive_operation": "построение двух отрезков разной длины по клеткам",
+      "instruction": "От точки М начерти отрезок 5 клеток вправо, затем от его конца — отрезок 2 клетки вниз.",
+      "task_content": { "start_point": { "label": "М" }, "steps": [{ "direction": "вправо", "cells": 5 }, { "direction": "вниз", "cells": 2 }] },
+      "answer_model": { "критерий": "первый отрезок 5 клеток, второй 2 клетки; оба по линейке; фигура открытая (в точку М не возвращаемся)" },
+      "expected_error": "Путает длины местами или чертит второй отрезок в сторону, а не вниз.",
+      "hint": "Считай клетки вслух на каждом шаге.",
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L9033-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9033-E001",
+        "reason": "Оба задания — черчение по линейке, но здесь ребёнок САМ размечает точки (в задании 1 они готовы), отрезки РАЗНОЙ длины, и фигура намеренно остаётся открытой — прямой контраст к замкнутой фигуре задания 1.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Поставить две точки и соединить их» — 111/Поурочные разработки, урок 18. Длины 5 и 2 клетки — в пределах программы."
+    },
+    {
+      "exercise_id": "L9033-E003",
+      "lesson_id": "matematika-g1-l-9033",
+      "objective_id": "obj-3-schet-otrezkov",
+      "skill_id": "count-segments-in-own-drawing",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "difficulty": "challenge",
+      "cognitive_operation": "счёт отрезков в собственном чертеже и запись числа",
+      "instruction": "Сосчитай отрезки в своих чертежах и запиши число в окошко.",
+      "task_content": { "items": ["В фигуре из задания 1 — ⬜ отрезка.", "В уголке из задания 2 — ⬜ отрезка."] },
+      "answer_model": { "задание 1": 4, "задание 2": 2 },
+      "expected_error": "Считает точки вместо отрезков — в уголке получается 3 вместо 2.",
+      "hint": "Отрезок — это дорожка между двумя точками. Считай дорожки.",
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L9033-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9033-E002",
+        "reason": "Работа с теми же чертежами, но операция другая — не построение, а счёт и ЗАПИСЬ числа. Ловушка задания видна только на открытой фигуре, где число точек и отрезков не совпадает.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Счёт звеньев в собственном чертеже — по аналогии с вопросом источника «Ломаная из скольких звеньев у вас получилась?» (урок 19), но без введения термина «ломаная»."
+    }
+  ]
+}

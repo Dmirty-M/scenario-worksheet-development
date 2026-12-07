@@ -1,0 +1,164 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g3-l-0018",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g3-sec-001",
+  "module": null,
+  "lesson_number": 18,
+  "title": "Значение воды. Охрана воды",
+  "slug": "znachenie-vody-dlya-zhizni-zhivyh-organizmov-i-hozyaystvennoy",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1935,
+    "student_activity_seconds": 395,
+    "worksheet_seconds": 235,
+    "pause_seconds": 0,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT",
+    "note": "РОВНО 45:00 (2700 сек) — требование пользователя 2026-09-26 + правило «45:00 — пол» (scripts/lib/timing.mjs DRAFT_RANGE.min = 2700). 18 сцен. Сумма timing_breakdown сходится без остатка: речь 1935 + активность ребёнка 395 + лист 235 + переходы 135 = 2700."
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Показать, что вода входит в состав любого организма и является домом для многих живых существ.",
+    "Развести пресную и солёную воду и показать, что пить можно только пресную, которой на Земле немного.",
+    "Назвать три источника загрязнения воды и объяснить через круговорот, почему загрязнение не остаётся локальным.",
+    "Показать способы охраны воды — от очистных сооружений до конкретных действий ребёнка дома."
+  ],
+  "planned_results": {
+    "personal": [
+      "готовность назвать и начать выполнять одно конкретное действие по экономии воды"
+    ],
+    "metasubject": [
+      "перенос знания из предыдущего урока (круговорот) на новую задачу",
+      "различение похожих по звучанию терминов по смыслу"
+    ],
+    "subject": [
+      "делит обитателей на жителей солёных и пресных вод",
+      "называет источники загрязнения и способы охраны воды",
+      "объясняет, почему пресную воду надо беречь, и почему загрязнение одной реки касается всех"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "свойства воды, растворение, фильтр и его граница — okruzhajuschij-mir-g3-l-0016 (реальный урок 16)",
+    "круговорот воды — okruzhajuschij-mir-g3-l-0017 (реальный урок 17), там же оставлен вопрос-мостик про грязь в реке",
+    "правило «не пить воду из открытого водоёма» — урок 16"
+  ],
+  "new_concepts": [
+    "пресная вода",
+    "солёная вода",
+    "сточные воды",
+    "очистные сооружения",
+    "водосчётчик"
+  ],
+  "vocabulary": [
+    "организм",
+    "прудовик",
+    "жук-плавунец",
+    "экономить"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только предмет «русский язык» (config/lesson-structure.json)."
+  },
+  "skills": [
+    "классификация обитателей по типу водоёма",
+    "различение похожих терминов по смыслу",
+    "письменное объяснение причины и формулировка собственного конкретного действия"
+  ],
+  "correctional_development_focus": [
+    "Пять новых понятий, из них два (пресная/солёная) вводятся парой и закрепляются сразу на живых примерах — это снижает нагрузку по сравнению с пятью независимыми терминами.",
+    "Пара «сточные / очистные» — единственное место урока, где слова похожи по звучанию; она разведена по смыслу и закреплена одной фразой-связкой, которую можно запомнить целиком.",
+    "Экологическая часть подана без запугивания: последствия названы конкретно и спокойно, а половина времени блока отдана тому, что УЖЕ ДЕЛАЕТСЯ для охраны воды.",
+    "Масштабные числа (20-50 литров, 1500 тонн) переведены в наглядные образы (бутылки, кусок хлеба), а не оставлены абстракцией.",
+    "Задание про собственное действие требует одного конкретного дела — формат, уже знакомый ребёнку по уроку 15 этого же комплекта, поэтому сама форма не является новой трудностью."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 235,
+    "diversity_status": "AUTHORED",
+    "novelty_status": "AUTHORED",
+    "answers_status": "AUTHORED"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс — парные понятия вместо независимых терминов, большие числа через наглядные образы, экология без запугивания.",
+    "supports": [
+      "урок открывается ответом на вопрос, оставленный в конце предыдущего",
+      "круговорот не объясняется заново, а используется как готовый инструмент рассуждения",
+      "оба устных задания построены на оценке конкретных ситуаций, а не на воспроизведении списка",
+      "в ситуации с подтекающим краном явно закреплено: сообщить взрослому, а не чинить самому"
+    ],
+    "review_status": "AUTHORED"
+  },
+  "script_worksheet_alignment": {
+    "status": "AUTHORED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"
+    ],
+    "status": "NEEDS_SOURCE",
+    "note": "Реестровая тема КТП №18: «Значение воды для жизни живых организмов и хозяйственной деятельности людей. Охрана воды». Фактическая основа — 111/Учебники/Окружающий_мир_3_класс_1_часть.md, разделы «Вода» (значение, обитатели солёных и пресных вод) и «Берегите воду!» (расход, источники загрязнения, очистные сооружения, экономия, водосчётчики) — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-09-26",
+      "author": "оркестратор (прямой запрос пользователя — следующие 5 уроков окружающего мира 3 класса)",
+      "summary": "Урок произведён полностью: сценарий 18 сцен ровно на 45:00, лист 18 из трёх заданий (группировка обитателей, ответ одним словом, письменное объяснение с собственным действием), ключ ответов. 2 устных задания + 3 письменных, без проверочной работы и листов по уровням. Урок отвечает на вопрос-мостик из урока 17 и заканчивается мостиком к уроку 19 (почва). Числовые данные учебника (20-50 литров, 1500 тонн на тонну пшеницы) переведены в наглядные образы. Источник — 111/Учебники/Окружающий_мир_3_класс_1_часть.md, разделы «Вода» и «Берегите воду!»."
+    }
+  ],
+  "created_at": "2026-08-19T09:17:02.330Z",
+  "updated_at": "2026-09-26T00:00:00.000Z"
+}

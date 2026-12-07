@@ -1,0 +1,35 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "typography-reviewer",
+  "author_agent": "worksheet-html-engineer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "font-size/font-weight/line-height всех задействованных компонентов (.topic, .task-title, .task-num, .label, .lbl, .sheet, .footer-txt, .name-f) в 04-worksheet/worksheet.html точно совпадают с templates/html/components/design-system.md (таблица 'Типографика'). Ни один из 3 exercises этого урока не использует инлайн-переопределение font-size/line-height.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html:87-393 (style), :164,171,196,212,226 vs templates/html/components/design-system.md"
+    },
+    {
+      "summary": "Таблица 'Типографика' в design-system.md документирует line-height только для 'текста в карточках' (1.3/1.35), но фактические CSS-классы шаблона используют разные значения: .opts 1.55, .day-cell .area 1.6, .inline-line 2.2, .text-card 1.22. Ни один из этих классов не задействован в фактических 3 заданиях matematika-g1-l-0010, поэтому на PDF этого урока расхождение не проявляется, но сама таблица неполна (покрывает не все ~30 текстовых классов шаблона) и не позволит полноценно проверить будущие уроки, использующие эти паттерны.",
+      "severity": "minor",
+      "location": "templates/html/components/design-system.md:36-47 vs 04-worksheet/worksheet.html:264,273,314,392"
+    },
+    {
+      "summary": "font-family: 'Segoe UI','Arial',sans-serif — не является локальным embedded-файлом из assets/fonts/ (директория физически отсутствует в проекте, Glob assets/fonts/** = 0 результатов). Нарушает букву требования WORKSHEET_STANDARD.md 'Только локальные шрифты (assets/fonts/)'. Рендер зависит от наличия системного шрифта Segoe UI в среде Playwright/Chromium; при рендере не на Windows произойдёт fallback на Arial/generic sans-serif (визуально близко, не идентично заявленным px/weight). Это уже отслеживаемый системный риск (SOURCES_REQUIRED.md D3, статус 'не блокирует production сейчас'), подтверждён здесь повторно как актуальный для конкретного файла этого урока. Не специфично для содержимого matematika-g1-l-0010 и не устранимо правкой одного worksheet.html этого урока — требует либо лицензионного шрифта в assets/fonts/ + @font-face в общем шаблоне (regression-qa по CLAUDE.md §11), либо подтверждения Windows-среды рендера.",
+      "severity": "major",
+      "location": "04-worksheet/worksheet.html:104-118 (font-family); SOURCES_REQUIRED.md раздел 6, строка D3"
+    },
+    {
+      "summary": "05-answers/answers.html физически не существует для этого урока (только answers.md и answers.html.placeholder, Glob подтверждает отсутствие answers.html). WORKSHEET_STANDARD.md требует, чтобы answers.md/answers.html верстались тем же макетом ('учительская версия'). Без этого файла типографическую проверку учительской версии выполнить невозможно, и это блокирует GATE_11_HTML_PDF/генерацию PDF ответов для данного урока.",
+      "severity": "major",
+      "location": "05-answers/ (answers.html отсутствует, только answers.html.placeholder и answers.md)"
+    },
+    {
+      "summary": "Визуальный ритм: 3 карточки заданий (.task.t1/.t2/.t3) используют идентичный общий CSS-класс без инлайн-переопределений padding/margin для контента этого урока; межблочные интервалы заданы единым .inner{gap:1.2mm}. 'Прыгающих' несогласованных отступов между заданиями не найдено. Относительные пути к ассетам (логотип, Пик, Тиша — 8 уровней '../') корректно разрешаются до реальных файлов.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html:143-147 (.inner gap), :176-184 (.task/.task.t1-4)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

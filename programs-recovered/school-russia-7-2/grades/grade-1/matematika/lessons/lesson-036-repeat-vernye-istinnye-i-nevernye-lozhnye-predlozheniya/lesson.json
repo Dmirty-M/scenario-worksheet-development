@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-9065",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 36,
+  "title": "Делаем предложение верным",
+  "slug": "repeat-vernye-istinnye-i-nevernye-lozhnye-predlozheniya",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить исправлять неверное предложение числом и подбирать набор, к которому предложение подходит.",
+    "Развивающие: развитие гибкости — одно и то же предложение бывает верным для одного набора и неверным для другого.",
+    "Коррекционные (вариант 7.2): неверное число напечатано рядом с полем ответа, ошибка видна и не переписывается вслепую.",
+    "Воспитательные: ошибку можно не только найти, но и исправить."
+  ],
+  "planned_results": {
+    "personal": [
+      "Исправляет ошибку спокойно, как обычную работу."
+    ],
+    "metasubject": [
+      "Понимает, что утверждение проверяется относительно конкретных данных."
+    ],
+    "subject": [
+      "Ребёнок оценивает предложения о числах, исправляет неверную запись числом и выбирает набор, к которому подходит данное предложение."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Верное и неверное предложение о наборе (реальный урок 64).",
+    "Сравнение чисел знаками (реальные уроки 36, 37).",
+    "Счёт предметов в пределах 10."
+  ],
+  "new_concepts": [
+    "Неверное предложение исправляют, заменив число.",
+    "Одно и то же предложение бывает верным для одного набора и неверным для другого.",
+    "Числа в наборе могут стоять не по порядку — «самое большое» надо найти."
+  ],
+  "vocabulary": [
+    "исправить",
+    "подходит",
+    "самое большое",
+    "самое маленькое"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "judge-statement-about-numbers",
+    "fix-false-statement",
+    "choose-set-for-statement"
+  ],
+  "correctional_development_focus": [
+    "Числа набора напечатаны не по порядку — «самое большое» нельзя взять как последнее.",
+    "В задании 1 верных и неверных поровну: одинаковый знак подряд не проходит.",
+    "В задании 2 исправляются ВСЕ три записи подряд — ребёнок не тратит силы на поиск, какую именно исправлять.",
+    "В задании 3 наборы отличаются ровно на один предмет: ответ нельзя взять по размеру картинки.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие о верных и неверных предложениях. Один лист 65.1, три задания. Нужен только карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "неверное число видно рядом с полем ответа",
+      "наборы напечатаны целиком",
+      "ответ числом или обводкой, без письма слов",
+      "числа в пределах 10"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Верные (истинные) и неверные (ложные) предложения, составленные относительно заданного набора математических объектов» (КТП 36). ВТОРОЕ из двух занятий, НЕ реестровый урок: реестровая запись одна (`matematika-g1-l-0036`, реальный урок 64). Реальный номер урока в проекте — 65, рабочий лист 65.1 (запрос пользователя 2026-11-20). Угол второго занятия: неверное предложение исправляют, а к данному предложению подбирают подходящий набор. Методическая основа — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 60-65»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 65.1, 3 задания), answers.md, sources.md. Второе занятие темы КТП 36: исправление неверного предложения и подбор набора под предложение."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-22",
+      "author": "worksheet-author + script-writer (правки пользователя по листам)",
+      "summary": "Правки пользователя по листу 65: задание 2 — новая формулировка «Посчитай фигуры на рисунке…», убрано слово «Набор:», рисунок печатается крупно (новый флаг intro_big), строки сокращены до «Написано: … А на рисунке: ⬜»; задание 3 — новая формулировка «Соедини линией каждую подпись с подходящей картинкой», однотипные наборы лягушек заменены на 3 грибочка / 4 флажка / 5 звёздочек / 6 мячиков, картинки справа расставлены вразнобой. Пересобраны content.json, exercises.json, answers.md, сцены 7-10 сценария, worksheet.html/PDF/PNG, docx сценария и суфлёра, папка-поставка."
+    }
+  ],
+  "created_at": "2026-11-20T00:00:00.000Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

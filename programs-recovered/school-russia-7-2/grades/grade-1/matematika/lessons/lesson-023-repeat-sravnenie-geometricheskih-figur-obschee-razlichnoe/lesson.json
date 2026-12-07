@@ -1,0 +1,122 @@
+{
+  "lesson_id": "matematika-g1-l-9041",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 23,
+  "title": "Сравниваем фигуры знаком",
+  "slug": "repeat-sravnenie-geometricheskih-figur-obschee-razlichnoe",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2490,
+    "calculated_duration_seconds": 2490,
+    "teacher_speech_seconds": 1540,
+    "student_activity_seconds": 365,
+    "worksheet_seconds": 320,
+    "pause_seconds": 90,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить сравнивать фигуры по числу углов и записывать результат знаком >, < или =.",
+    "Развивающие: развитие последовательности действий — сосчитать, потом записать, а не наоборот.",
+    "Коррекционные (вариант 7.2): соединяются две уже освоенные линии (счёт углов и знаки сравнения), новой из них нет — новым является только их сочетание.",
+    "Воспитательные: внимательность к случаю равенства, который легко пропустить."
+  ],
+  "planned_results": {
+    "personal": ["Не ставит знак наугад, а сначала считает."],
+    "metasubject": ["Удерживает порядок действий из трёх шагов."],
+    "subject": ["Ребёнок сравнивает фигуры по числу углов, записывает результат знаком и знает, что поворот фигуры не меняет числа углов."]
+  },
+  "prerequisite_knowledge": [
+    "Счёт углов фигуры, признаки сравнения (реальный урок 40).",
+    "Знаки >, <, = и запись неравенства (реальные уроки по теме «Запись результата сравнения»).",
+    "Письмо цифр 1-5."
+  ],
+  "new_concepts": [
+    "Результат сравнения фигур можно записать знаком.",
+    "Порядок: сосчитал слева — сосчитал справа — поставил знак.",
+    "Если углов поровну, ставится знак «равно».",
+    "Поворот фигуры не меняет числа её углов."
+  ],
+  "vocabulary": ["больше", "меньше", "равно", "угол"],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке математики нет."
+  },
+  "skills": ["trace-figure-and-count-corners", "classify-by-exact-corner-count", "write-comparison-sign"],
+  "correctional_development_focus": [
+    "Новым является только сочетание двух знакомых действий — счёта углов и записи знака; ни одно из них не вводится заново.",
+    "Порядок работы задан тремя шагами и проговаривается ребёнком вслух.",
+    "О паре с равенством ведущая предупреждает честно заранее — иначе ребёнок чередует знаки, а не считает.",
+    "Признак в задании 2 стал точным («ровно четыре») — прежняя стратегия реального урока 40 даёт неверный ответ, и это разбирается.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; знаки показываются корпусом.",
+    "Вывод о повороте фигуры даётся действием (ведущая поворачивает фигуру и пересчитывает углы), а не словами."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 320, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второй урок сравнения фигур. Один лист 41.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "оба действия знакомы, новое только их сочетание",
+      "порядок из трёх шагов",
+      "честное предупреждение о паре с равенством",
+      "вывод о повороте показан действием",
+      "знак пишется между фигурами, как в обычной записи"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №23. НЕ реестровый урок (§1 п.13/14 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): реестровая запись одна — matematika-g1-l-0023 (реальный урок 40). Реальный номер урока в проекте — 41, рабочий лист 41.1 (запрос пользователя 2026-10-10). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md (урок 23 «Многоугольник», уроки 21-22 «Знаки >, <, =», «Равенство. Неравенство»); см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-10", "author": "production-manager (комплект «1 класс, математика, реальные уроки 40-47»)", "summary": "Урок создан и произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 41.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 23, пара к реальному уроку 40. Главное новое: результат сравнения фигур записывается знаком >, < или =; признак отбора стал точным («ровно четыре угла»)." }
+  ],
+  "created_at": "2026-10-10T00:00:00.000Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

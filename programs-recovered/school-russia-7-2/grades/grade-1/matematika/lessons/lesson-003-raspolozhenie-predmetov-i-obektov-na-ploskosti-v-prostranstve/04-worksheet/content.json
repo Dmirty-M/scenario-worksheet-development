@@ -1,0 +1,54 @@
+{
+  "lesson_id": "matematika-g1-l-0003",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Слева, справа, сверху, снизу, между",
+  "student_instructions_header": "Рассмотри картинку. Обведи нужный предмет карандашом.",
+  "exercises": [
+    {
+      "exercise_id": "L003-E001",
+      "exercise_ref": "L003-E001",
+      "type": "circle-choose",
+      "instruction": "Задание 1. Посмотри на мяч. Найди предмет, который стоит слева от мяча. Обведи его карандашом.",
+      "difficulty": "intro",
+      "items": [
+        { "role": "left_object", "label": "🎲 кубик" },
+        { "role": "anchor_object", "label": "⚽ мяч" },
+        { "role": "right_object", "label": "🧸 мишка" }
+      ],
+      "answer_ref": "L003-E001",
+      "correctional_note": "Опора — телесный маркер (браслет на левой руке ребёнка, введён в сцене приветствия). Раскладка без разворота персонажа лицом к ребёнку — только предметные изображения (запрет зеркальности, methodology.md §1a)."
+    },
+    {
+      "exercise_id": "L003-E002",
+      "exercise_ref": "L003-E002",
+      "type": "circle-choose",
+      "instruction": "Задание 2. Посмотри на чашку. Найди предмет, который стоит сверху от чашки. Обведи его карандашом.",
+      "difficulty": "core",
+      "single_column": true,
+      "items": [
+        { "role": "top_object", "label": "📕 книга" },
+        { "role": "anchor_object", "label": "☕ чашка" },
+        { "role": "bottom_object", "label": "🐱 кот-игрушка" }
+      ],
+      "answer_ref": "L003-E002",
+      "correctional_note": "Вертикальный маркер (стрелка вверх/вниз), отдельный от горизонтального маркера задания 1 — один новый признак за раз (OVZ Production Parameters, methodology-qa.md). Правка 2026-08-17 (FAIL instruction-consistency-reviewer, `08-qa/worksheet-qa.md`): добавлен `single_column: true` — стандартная 3-в-ряд сетка `.pics` рендерила все 3 предмета в ОДНУ горизонтальную строку, из-за чего «сверху/снизу» физически не читалось на листе (та же горизонтальная раскладка, что в Задании 1). Теперь предметы стоят друг под другом (книга сверху → чашка → кот-игрушка снизу), соответствуя вопросу задания. Чашка (средний элемент) идентифицируется по позиции и подписи, без отдельного highlight — тот же паттерн, что уже одобрен для анкора Задания 1 (мяч, тоже без highlight, средний элемент ряда)."
+    },
+    {
+      "exercise_id": "L003-E003",
+      "exercise_ref": "L003-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Ёлка и заяц уже обведены цветом — это твои ориентиры. Найди предмет, который стоит МЕЖДУ ёлкой и зайцем. Обведи его карандашом.",
+      "difficulty": "challenge",
+      "single_row": true,
+      "items": [
+        { "role": "landmark_object_1", "label": "🎄 ёлка", "highlight": "red-ring" },
+        { "role": "middle_candidate", "label": "🍄 гриб" },
+        { "role": "landmark_object_2", "label": "🐰 заяц", "highlight": "red-ring" },
+        { "role": "decoy_object", "label": "🪵 пенёк" }
+      ],
+      "answer_ref": "L003-E003",
+      "correctional_note": "Строго коллинеарный ряд из 4 предметов (не треугольником — методологически некорректно для «между» в 1 классе, methodology.md §1a.1). Пенёк — обязательная обманка «рядом, но не между» (methodology.md §1a.2, §4). Правка 2026-08-17 (находка answer-key-reviewer, `08-qa/worksheet-qa.md`): добавлен `highlight: red-ring` для ёлки и зайца — инструкция утверждает «ёлка и заяц уже обведены цветом», но поле отсутствовало, и на рендере подсветки не было."
+    }
+  ],
+  "assets_used": []
+}

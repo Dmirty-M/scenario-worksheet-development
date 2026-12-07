@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g1-l-9017",
+  "description": "Задания урока (task_attempt/task_review). Строка обводки цифры — только в content.json (L9017-E004), НЕ разбирается устно.",
+  "exercises": [
+    {
+      "exercise_id": "L9017-E001", "lesson_id": "matematika-g1-l-9017", "exercise_type": "digit-trace-row", "difficulty": "intro",
+      "instruction": "Заполни пропуски прибавляя +1 к прошлому числу: 1, …, …",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "1, 2, 3",
+      "worksheet_location": "L9017-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L9017-E002", "lesson_id": "matematika-g1-l-9017", "exercise_type": "match", "difficulty": "core",
+      "instruction": "Соедини линией пример с правильным результатом: «1 и 2», «2 и 1».",
+      "task_content": { "left": ["1 и 2", "2 и 1"], "right": ["3", "3"] },
+      "answer_model": { "1 и 2": "3", "2 и 1": "3" },
+      "worksheet_location": "L9017-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9017-E001",
+        "reason": "Общая тема (увеличение числа) и те же числовые факты, что уже были на уроке 16, но exercise_type другой (match вместо circle-choose) и операция другая (соединение записи с результатом, а не выбор картинки).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L9017-E003", "lesson_id": "matematika-g1-l-9017", "exercise_type": "given-find", "difficulty": "challenge",
+      "instruction": "Было 2 кубика. Добавили ещё 1. Заполни «Дано» и «Ответ».",
+      "task_content": { "given": ["2", "1"], "given_separator": "+", "find": "?" },
+      "answer_model": "3",
+      "worksheet_location": "L9017-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9017-E001",
+        "reason": "Третий, самый структурированный формат (Дано/Надо узнать) — новая для ребёнка схема записи, не встречавшаяся ни в уроке 16, ни в заданиях 1-2 этого урока.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

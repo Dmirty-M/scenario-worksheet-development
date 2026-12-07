@@ -1,0 +1,72 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "mathematics-expert",
+  "author_agent": "script-writer/exercise-content-designer (script.data.json, content.json, exercises.json — не эта роль, maker-checker соблюден); правки от 2026-08-17 внесены оркестратором (не reviewer)",
+  "verdict": "PASS",
+  "verdict_history": [
+    {
+      "verdict": "FAIL",
+      "checked_at": "2026-08-17T00:00:00Z",
+      "note": "Первый проход — 2 major-находки по Заданию 3 (5.1 недостаточно клеток обводки, 5.2 запрещённое самостоятельное письмо «с нуля»). Полный текст сохранён в 08-qa/script-qa.md, раздел «Проверка предметной точности — mathematics-expert, 2026-08-17»."
+    },
+    {
+      "verdict": "PASS",
+      "checked_at": "2026-08-17T00:00:00Z",
+      "note": "Независимая повторная проверка после правок оркестратора — обе findings подтверждены устранёнными. Полный текст в 08-qa/script-qa.md, раздел «Независимая повторная проверка (mathematics-expert, 2026-08-17)»."
+    }
+  ],
+  "findings": [
+    {
+      "summary": "[ИСТОРИЧЕСКАЯ, УСТРАНЕНА] Задание 3: script.data.json (scene-11) и exercises.json (tracing.repetitions=3, инструкция «обведи по точкам три раза») требовали 3 обводки цифры 1, но content.json (L0008-E003.cells), реально рендерящийся в worksheet.html через patternDigitTraceRow, содержал только ОДНУ клетку типа digit. Правка 2026-08-17: content.json теперь содержит 5 клеток (4×digit + 1×icon: digit,digit,digit,icon,digit) — 4 клетки обводки, точно соответствующие сумме «1 совместно + 2 самостоятельно + 1 финальная у цветка» из presenter_text scene-11 и repetitions:3 из exercises.json. worksheet.html (встроенный JSON, строки ~471-499) синхронизирован с content.json. Независимо перепроверено прямым чтением всех 4 файлов — рассинхронизации не осталось.",
+      "severity": "major",
+      "status": "RESOLVED",
+      "location": "03-script/script.data.json#scene-11-zadanie-3-vypolnenie; 04-worksheet/content.json#L0008-E003.cells; 04-worksheet/exercises.json#L0008-E003.task_content.tracing; 04-worksheet/worksheet.html"
+    },
+    {
+      "summary": "[ИСТОРИЧЕСКАЯ, УСТРАНЕНА] Задание 3 (content.json, exercises.json, сценарий) требовало от ребёнка самостоятельно написать цифру 1 «с нуля» в пустой клетке без пунктира и точки старта (renderCell тип empty) — прямое противоречие lesson.json → adaptation.supports («без самостоятельного письма «с нуля» ни на одном уровне дифференциации»). Правка 2026-08-17: клетка empty заменена на клетку digit (обводка по пунктиру); exercises.json.matching.answer_mode изменён с answer_box на trace; script.data.json (scene-11 presenter_text/student_action) теперь требует «обведи цифру 1 по пунктиру», не «напиши». answers.md согласован (4 обводки, ни одна не самостоятельное письмо). Независимо перепроверено — во всех проверенных файлах инструкция письма «с нуля» отсутствует, нарушения adaptation.supports не найдено.",
+      "severity": "major",
+      "status": "RESOLVED",
+      "location": "lesson.json#adaptation.supports; 04-worksheet/content.json#L0008-E003 (была empty cell, теперь digit); 04-worksheet/exercises.json#L0008-E003.task_content.matching; 05-answers/answers.md#zadanie-3"
+    },
+    {
+      "summary": "Документационная неточность (minor, не блокирует): чек-лист в начале 08-qa/script-qa.md ссылается на раздел «Статус правок 2026-08-17», которого фактически нет в файле как отдельного заголовка — информация о правках восстановлена и подтверждена по correctional_note/комментариям внутри content.json/exercises.json/script.data.json/answers.md напрямую, проверка не пострадала.",
+      "severity": "minor",
+      "status": "OPEN",
+      "location": "08-qa/script-qa.md"
+    },
+    {
+      "summary": "Траектория письма цифры 1 (точка в центре клетки → правый верхний уголок → середина нижней стороны клетки), заявленная в script.data.json/content.json, сверена с независимым первоисточником — «Математика. Рабочая тетрадь. 1 класс, ч.1» (Моро/Волкова, «Школа России», разворот с обводкой цифр 1–5): точка старта и направление совпадают. Ошибки не найдено. Правками 2026-08-17 не затронуто, повторно не пересматривалось.",
+      "severity": "note",
+      "status": "CONFIRMED",
+      "location": "03-script/script.data.json#scene-11; sources/textbooks/matematika/rabochaya-tetrad/grade-1"
+    },
+    {
+      "summary": "Различение «число»↔«цифра» использовано корректно и без смешения понятий во всех сценах (scene-04, scene-12, scene-13), формула «число называем и считаем, а цифру пишем» повторена ровно 3 раза, как того требует lesson.json → adaptation.supports/correctional_development_focus. Ошибок не найдено. Правками 2026-08-17 не затронуто.",
+      "severity": "note",
+      "status": "CONFIRMED",
+      "location": "03-script/script.data.json#scene-04, scene-12, scene-13"
+    },
+    {
+      "summary": "Задание 1 (различение «один»/«много») решается чисто перцептивно: контраст «1» против заведомо большого количества (4–6), без счёта и без чисел 2/3, которые ещё не изучены по программе (lesson.json → prerequisite_knowledge). Условие однозначно, ответы в answers.md/script совпадают построчно с exercises.json.answer_model. Правками 2026-08-17 не затронуто.",
+      "severity": "note",
+      "status": "CONFIRMED",
+      "location": "04-worksheet/exercises.json#L0008-E001; 04-worksheet/content.json#l0008-e001-odin-ili-mnogo"
+    },
+    {
+      "summary": "Задание 2: позиции цифры 1 в ряду знаков (2, 4, 7 из 7) совпадают дословно между content.json, exercises.json.answer_model, script.data.json (scene-10) и answers.md. Отвлекающие знаки — буквы, не цифры 2/3. Условие однозначно и решаемо. Правками 2026-08-17 не затронуто.",
+      "severity": "note",
+      "status": "CONFIRMED",
+      "location": "04-worksheet/exercises.json#L0008-E002; 03-script/script.data.json#scene-10-zadanie-2-proverka"
+    },
+    {
+      "summary": "В инструкциях встречаются бытовые количественные слова «два»/«три» вне математического контекста (scene-11: «обведи ещё две цифры»; домашнее задание: «три предмета»), хотя урок декларирует особо строгий коррекционный запрет на любое предъявление чисел 2/3. Формально это обычная разговорная речь, а не изучение чисел как содержания, но рекомендуется явное подтверждение adaptation-7-2-methodologist/primary-school-methodologist, что это не создаёт риска путаницы. Не блокирует вердикт. Не пересматривалось в повторном проходе (вне области задачи).",
+      "severity": "minor",
+      "status": "OPEN",
+      "location": "03-script/script.data.json#scene-11, scene-14-domashnee-zadanie"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z",
+  "gate_status": "PASS",
+  "notes": "Независимая повторная проверка подтвердила устранение обеих major-находок (5.1, 5.2) из первого прохода. Правки в content.json/exercises.json/script.data.json/answers.md внесены оркестратором (не reviewer), в соответствии с maker-checker reviewer их не редактировал — только прочитал итоговое состояние всех связанных файлов и worksheet.html. Разделы 1, 3, 4, 6 исходной проверки (число/цифра, Задание 1, Задание 2, отсутствие забегания вперёд) не пересматривались — их PASS остаётся в силе. GATE_4_SUBJECT_ACCURACY = PASS."
+}

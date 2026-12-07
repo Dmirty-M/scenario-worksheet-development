@@ -1,0 +1,57 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0011",
+  "description": "Задания урока (task_attempt/task_review) — лист 27.1. Один лист на урок, задания выполняются по ходу урока вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L0011-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0011",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "instruction": "Веди палочку точно от потолка строки до пола.",
+      "task_content": { "style": "straight", "row_count": 2 },
+      "answer_model": { "критерий": "палочка начинается у верхней линии и заканчивается у нижней; не выходит за границы и не обрывается посередине" },
+      "worksheet_location": "L0011-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Продолжи штриховку» — раздел «Подготовка руки к письму» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md. Критерий изменён под тему урока: проверяется удержание границ строки, а не наклон."
+    },
+    {
+      "exercise_id": "L0011-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0011",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "instruction": "Обведи дуги. Следи, в какой половине строки ты работаешь.",
+      "task_content": {
+        "rows": [
+          { "shape": "half-circle-top", "repetitions": 8, "caption": "Горки — верхняя половина строки." },
+          { "shape": "half-circle-bottom", "repetitions": 8, "caption": "Чашечки — нижняя половина строки." }
+        ]
+      },
+      "answer_model": { "критерий": "дуги первой строки в верхней половине, второй — в нижней; обводка плавная" },
+      "worksheet_location": "L0011-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0011-E001",
+        "reason": "Другая пространственная задача: не вся высота строки, а её половина; впервые вводится деление строки серединой. Материал (дуги вместо прямых штрихов) также отличается.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Фигуры half-circle-top / half-circle-bottom взяты из SHAPE_DRAWERS шаблона — наличие ключей проверено по коду templates/html/worksheet-template.html до использования."
+    },
+    {
+      "exercise_id": "L0011-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0011",
+      "exercise_type": "trace-and-color-picture",
+      "difficulty": "intro",
+      "instruction": "Обведи сову по контуру и раскрась её.",
+      "task_content": { "picture": "owl" },
+      "answer_model": { "критерий": "контур обведён по линии без значительных отклонений; рисунок раскрашен" },
+      "worksheet_location": "L0011-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0011-E002",
+        "reason": "Те же криволинейные элементы, но вне строки и в крупном масштабе: ребёнок переносит навык из ограниченного пространства строки на свободный контур. В проверке этот перенос проговаривается — овал и уголки находятся в рисунке.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Формулировка «Обведи рисунок» — из раздела «Подготовка руки к письму» того же файла тестов. Ключ картинки owl проверен по PICTURE_IMAGE_AVAILABLE в templates/html/worksheet-template.html. Картинка отличается от использованной в уроке 24 (house)."
+    }
+  ]
+}

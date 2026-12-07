@@ -1,0 +1,35 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "exercise-difficulty-reviewer",
+  "author_agent": "worksheet-author / exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "M1L9-E002 (после правки 2026-08-17: 'обведи по пунктиру уже показанную ПРАВИЛЬНУЮ цифру' вместо изначально задуманного 'выбери из двух печатных цифр') не содержит дистрактора — рядом с каждой группой предметов всегда стоит только верная цифра. Это ослабляет заявленные difficulty:core / cognitive_operation:application: ребёнок может обвести показанную цифру, не выполнив реального сопоставления 'количество → знак', и ошибка соотнесения физически не может проявиться на листе — при этом это единственное задание урока, прямо тренирующее итоговую цель 'соотносить количество с цифрой' (learning_objectives[2]). Автор уже задокументировал это как 'известное ограничение до следующей ревизии' (correctional_note в content.json/exercises.json), но явного решения не принято. Требуется явный выбор: (а) осознанно принять как compensatory full-scaffold дизайн для варианта 7.2 и обновить support_level с example-provided на full-scaffold, либо (б) реализовать в шаблоне компонент выбора из двух печатных цифр и вернуться к исходному дизайну.",
+      "severity": "major",
+      "location": "04-worksheet/exercises.json#M1L9-E002; 04-worksheet/content.json#M1L9-E002"
+    },
+    {
+      "summary": "exercise-plan.md не синхронизирован с правкой 2026-08-17: таблица по-прежнему описывает M1L9-E002 как exercise_type=circle-choose / response_format='обвести цифру (карандаш)', тогда как фактический тип в exercises.json/content.json — trace-rows (обводка по пунктиру уже показанной цифры). Документационный дрейф, риск ввести в заблуждение будущих проверяющих.",
+      "severity": "minor",
+      "location": "04-worksheet/exercise-plan.md:10"
+    },
+    {
+      "summary": "support_level идентичен ('example-provided') для всех трёх заданий несмотря на рост когнитивной сложности (recognition → application → synthesis). Не является нарушением само по себе, но для самого сложного задания (M1L9-E003 — synthesis + необязательный бонус) стоит явно подтвердить у ovz-lesson-adapter/exercise-content-designer, что плоский уровень опоры — осознанное решение с учётом correctional_development_focus урока.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#M1L9-E001,E002,E003"
+    },
+    {
+      "summary": "Позитивно: ни одно задание не выходит за диапазон предметов 1–2 и не использует понятий за пределами prerequisite_knowledge + new_concepts урока (число/цифра 1 из l-0008, различение один/много, число/цифра 2, состав числа 2, 'пара'). Соответствует ограничению диапазона из methodology.md §5.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json; lesson.json#prerequisite_knowledge,new_concepts"
+    },
+    {
+      "summary": "Позитивно: последовательность pedagogical_role (introduce → practice → check) + difficulty (intro → core → core) + cognitive_operation (recognition → application → synthesis) плавная, без резких скачков; justified_repetition у M1L9-E003 относительно M1L9-E001 обоснован явно (разные когнитивные операции, намеренное завершение прогрессии), approved_by зафиксирован.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json; 04-worksheet/exercise-plan.md"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

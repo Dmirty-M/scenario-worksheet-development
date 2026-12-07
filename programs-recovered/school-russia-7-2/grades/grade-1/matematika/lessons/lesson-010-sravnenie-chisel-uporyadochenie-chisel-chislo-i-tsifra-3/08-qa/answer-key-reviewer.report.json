@@ -1,0 +1,50 @@
+{
+  "gate": "GATE_8_ANSWERS",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "answer-key-reviewer",
+  "author_agent": "exercise-content-designer / orchestrator (быстрый пилотный режим, см. 05-answers/answers.md строка 9 и lesson.json changelog)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Полнота: все 3 exercise_id из 04-worksheet/content.json (L010-E001, L010-E002, L010-E003) имеют запись в 05-answers/answers.md — пропусков нет.",
+      "severity": "note",
+      "location": "05-answers/answers.md"
+    },
+    {
+      "summary": "Независимый пересчет L010-E001 с нуля по сырым данным content.json.items/exercises.json.task_content.groups (a:2, b:3, c:1, d:3, e:4 вишенки): единственные группы ровно из 3 — b и d. Совпадает с answers.md и exercises.json.answer_model.circle=[\"b\",\"d\"]. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E001), 04-worksheet/exercises.json (L010-E001.answer_model), 05-answers/answers.md"
+    },
+    {
+      "summary": "Независимый пересчет L010-E002: 3 зайца vs 2 морковки (content.json.right содержит ровно 2 непустых элемента) → попарное сопоставление 1:1 оставляет 1 зайца без пары, зайцев больше на 1 (3-2=1). Совпадает с answers.md и exercises.json.answer_model. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E002), 04-worksheet/exercises.json (L010-E002.answer_model), 05-answers/answers.md"
+    },
+    {
+      "summary": "Независимый пересчет L010-E003: количества групп x=2, y=1, z=3 → упорядочение по возрастанию 1<2<3 даёт порядок y,x,z. Совпадает с answers.md, exercises.json.answer_model и content.json.task_content.correct_order_by_id=[\"y\",\"x\",\"z\"]. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E003), 04-worksheet/exercises.json (L010-E003.answer_model), 05-answers/answers.md"
+    },
+    {
+      "summary": "Альтернативные формулировки верного ответа учтены корректно: L010-E002 покрывает эквивалентные формулировки направления сравнения и явно исключает типичную ошибку (перепутанное направление больше/меньше); L010-E003 допускает запись порядка цифрами количества вместо букв групп и явно исключает ответ, совпадающий с визуальным порядком групп на листе (типичная ошибка, не альтернативный верный ответ). L010-E001 — задание закрытого типа, альтернатив не требуется, поле корректно оставлено пустым.",
+      "severity": "note",
+      "location": "05-answers/answers.md"
+    },
+    {
+      "summary": "04-worksheet/content.md (устаревшая производная человекочитаемая версия) по-прежнему описывает формат ответа L010-E003 как «соедини линиями по порядку», не совпадая с фактическим форматом «подпиши в окошке порядковый номер», использованным в content.json/exercises.json/worksheet.html/answers.md. Ранее уже зафиксировано mathematics-expert (08-qa/content-qa.md, 08-qa/mathematics-expert.report.json) как документационная рассинхронизация, не предметная ошибка. answers.md сам по себе корректно отражает актуальный формат — риск только для тех, кто сверяет ответы по content.md вместо content.json. Не блокирует GATE_8 (не редактирую content.md — вне мандата этой роли).",
+      "severity": "minor",
+      "location": "04-worksheet/content.md (Задание 3) vs 04-worksheet/content.json (L010-E003.instruction)"
+    },
+    {
+      "summary": "05-answers/answers.md (строка 9) содержит дисклеймер о том, что независимая перепроверка отдельной ролью НЕ выполнена и lesson.json.qa.gates.ANSWER_KEY_PASS = NOT_STARTED — это отражало состояние ДО данной сессии. Данным проходом answer-key-reviewer независимая перепроверка выполнена без расхождений (см. остальные findings). Рекомендация production-manager: обновить lesson.json.qa.gates.ANSWER_KEY_PASS с NOT_STARTED на PASS_WITH_NOTES на основании этого отчета; сам lesson.json/answers.md этой ролью не редактируются (maker-checker).",
+      "severity": "minor",
+      "location": "05-answers/answers.md (строка 9), lesson.json.qa.gates.ANSWER_KEY_PASS"
+    },
+    {
+      "summary": "Отдельный subagent-проход math-verifier технически не запускался в этой сессии (нет оркестрации субагентов в доступном инструментарии) — независимый пересчет вычислительной части выполнен непосредственно ролью answer-key-reviewer (см. findings выше), а не отдельной ролью math-verifier. Расхождений с предложенными ответами не найдено, поэтому это не создает риска для содержания, но формально это не полностью тот же процесс, что описан в SKILL/agent-файле answer-key-reviewer (\"для математики дополнительно задействуется math-verifier\"). Рекомендация: при наличии оркестрации субагентов — выполнить отдельный проход math-verifier как дополнительное независимое подтверждение.",
+      "severity": "minor",
+      "location": "08-qa/worksheet-qa.md (раздел Answers QA, метод)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

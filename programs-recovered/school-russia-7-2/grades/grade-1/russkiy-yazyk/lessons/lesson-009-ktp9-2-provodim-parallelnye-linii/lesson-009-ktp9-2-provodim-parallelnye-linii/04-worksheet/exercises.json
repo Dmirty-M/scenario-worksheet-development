@@ -1,0 +1,51 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9009",
+  "description": "Задания урока (task_attempt/task_review) — лист 24.1. Один лист на урок, задания выполняются по ходу урока вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L9009-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9009",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "intro",
+      "instruction": "Прямая линия. Обведи каждый штрих сверху вниз и считай про себя: раз, два, три.",
+      "task_content": { "style": "straight", "row_count": 2 },
+      "answer_model": { "критерий": "все штрихи обведены сверху вниз одним движением; наклон одинаковый; промежутки равные" },
+      "worksheet_location": "L9009-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Тип задания — oblique-line-practice (templates/html/components/exercise-type-mapping.md), введён в проекте для урока 23 этой же темы. Приём «продолжи штриховку» и обводка по образцу — из раздела «Подготовка руки к письму» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md."
+    },
+    {
+      "exercise_id": "L9009-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9009",
+      "exercise_type": "oblique-line-practice",
+      "difficulty": "core",
+      "instruction": "Наклон вправо. Веди карандаш вдоль косой линии-помощницы, не отрывая руку.",
+      "task_content": { "style": "right", "row_count": 2 },
+      "answer_model": { "критерий": "наклон совпадает с направляющей разлиновки; штрихи параллельны друг другу" },
+      "worksheet_location": "L9009-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9009-E001",
+        "reason": "Тот же тип строки, но другая моторная задача: движение не строго вниз, а вниз-в-сторону с удержанием единого угла. Для 1 класса это отдельный навык, а не повтор.",
+        "approved_by": "production-manager"
+      }
+    },
+    {
+      "exercise_id": "L9009-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9009",
+      "exercise_type": "trace-and-color-picture",
+      "difficulty": "intro",
+      "instruction": "Обведи домик по контуру и раскрась его.",
+      "task_content": { "picture": "house" },
+      "answer_model": { "критерий": "контур обведён без значительных отрывов; раскрашивание — свободное, цвет любой" },
+      "worksheet_location": "L9009-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9009-E001",
+        "reason": "Общая цель урока (подготовка руки), но принципиально другая моторная задача: обводка замкнутого криволинейного контура с поворотами и углами вместо серии коротких прямых штрихов в разлиновке. Дополнительно меняется вид работы для снятия утомления кисти после двух строчек.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Формулировка «Обведи рисунок» взята из раздела «Подготовка руки к письму» в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md (Тест №1, задание 2). Ключ картинки house проверен по PICTURE_IMAGE_AVAILABLE в templates/html/worksheet-template.html."
+    }
+  ]
+}

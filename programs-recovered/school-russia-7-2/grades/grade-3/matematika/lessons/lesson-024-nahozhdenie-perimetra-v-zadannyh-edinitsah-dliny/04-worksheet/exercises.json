@@ -1,0 +1,40 @@
+{
+  "lesson_id": "matematika-g3-l-0024",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса): 1 на перевод единиц, 2 на периметр с записью ответа в двух единицах, 1 текстовая задача.",
+  "exercises": [
+    {
+      "exercise_id": "L024-E001", "lesson_id": "matematika-g3-l-0024", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Переведи в другие единицы длины.",
+      "task_content": { "items": ["6 см = ? мм", "70 мм = ? см", "4 дм = ? см"] },
+      "answer_model": { "6 см": "60 мм", "70 мм": "7 см", "4 дм": "40 см" },
+      "worksheet_location": "L024-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L024-E002", "lesson_id": "matematika-g3-l-0024", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Найди периметр треугольника со сторонами 15 мм, 25 мм и 30 мм; запиши ответ в мм и в см.",
+      "task_content": { "figure": "треугольник", "sides": [15, 25, 30], "unit": "мм" },
+      "answer_model": { "P": "70 мм", "перевод": "7 см" },
+      "worksheet_location": "L024-E002", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L024-E003", "lesson_id": "matematika-g3-l-0024", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Найди периметр прямоугольника 7 дм и 3 дм; запиши ответ в дм и в см.",
+      "task_content": { "figure": "прямоугольник", "sides": [7, 3], "unit": "дм" },
+      "answer_model": { "P": "20 дм", "перевод": "200 см" },
+      "worksheet_location": "L024-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L024-E002",
+        "reason": "Тот же формат «периметр + перевод», но другая фигура, другой приём (для прямоугольника вместо сложения всех сторон) и другая пара единиц (дм→см вместо мм→см), где действует множитель 10, а не деление. Именно на этой паре сидит типичная ошибка ×100, разбираемая в проверке.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L024-E004", "lesson_id": "matematika-g3-l-0024", "exercise_type": "word-problem-grid", "difficulty": "challenge",
+      "instruction": "Реши текстовую задачу про бордюр вокруг квадратной клумбы.",
+      "task_content": { "problem": "Клумба имеет форму квадрата со стороной 3 м. Её хотят обложить бордюром по краю. Сколько метров бордюра нужно? Сколько это дециметров?" },
+      "answer_model": { "шаг 1": "3×4=12 (м)", "шаг 2": "12 м = 120 дм", "ответ": "12 м, или 120 дм" },
+      "worksheet_location": "L024-E004", "status": "CONTENT_READY"
+    }
+  ],
+  "level_sheets_note": "Три уровневых листа (§7.3) в лимит max_exercises_by_grade НЕ входят: 18.2 обычный (перевод по образцу, квадрат в мм, прямоугольник в дм без перевода), 18.3 средний (треугольник со сторонами в РАЗНЫХ единицах, обратная задача «периметр → сторона», сравнение периметров в разных единицах), 18.4 повышенный (прямоугольник с периметром 1 м и стороной 30 см, проволока-квадрат, разбор ошибки Пети со сложением разных единиц)."
+}

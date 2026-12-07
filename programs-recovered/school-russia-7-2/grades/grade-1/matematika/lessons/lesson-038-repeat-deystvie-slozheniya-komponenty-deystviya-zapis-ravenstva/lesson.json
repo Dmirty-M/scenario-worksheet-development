@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-9069",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 38,
+  "title": "Слагаемые и сумма",
+  "slug": "repeat-deystvie-slozheniya-komponenty-deystviya-zapis-ravenstva",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2506,
+    "calculated_duration_seconds": 2506,
+    "teacher_speech_seconds": 1481,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести названия чисел при сложении — первое слагаемое, второе слагаемое, сумма — научить читать равенство этими словами и проверять записанную сумму.",
+    "Развивающие: развитие умения называть место числа в записи, а не только само число.",
+    "Коррекционные (вариант 7.2): новое слово вводится по одному и сразу закрепляется действием на листе — показать пальцем, обвести, вписать.",
+    "Воспитательные: у каждой вещи есть своё название, и у чисел в записи тоже."
+  ],
+  "planned_results": {
+    "personal": [
+      "Пользуется точным словом вместо «это число» и «вот это»."
+    ],
+    "metasubject": [
+      "Называет части целого по их месту в записи."
+    ],
+    "subject": [
+      "Ребёнок проверяет сумму в готовом примере и исправляет неверную, вычисляет сумму двух чисел в пределах 10 и соотносит пример с его суммой."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Знак плюс и знак равно, запись равенства (реальный урок 68).",
+    "Счёт предметов и состав чисел в пределах 10 (реальные уроки 56, 57, 66, 67).",
+    "Числа от 1 до 10 в прямом и обратном порядке (реальный урок 66)."
+  ],
+  "new_concepts": [
+    "Числа, которые складывают, называются слагаемыми.",
+    "Первое слагаемое стоит до знака плюс, второе — после него.",
+    "То, что получилось после знака равно, называется суммой."
+  ],
+  "vocabulary": [
+    "слагаемое",
+    "первое слагаемое",
+    "второе слагаемое",
+    "сумма"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "name-addition-components",
+    "find-sum-of-two-numbers",
+    "match-expression-to-sum"
+  ],
+  "correctional_development_focus": [
+    "Новых слов три, но вводятся они по одному и каждое сразу закрепляется действием, а не повторением вслух.",
+    "В задании 1 ребёнок проверяет готовые примеры: верных и неверных поровну, и они чередуются через одну.",
+    "В задании 2 ответы не идут по возрастанию и ни один не повторяется.",
+    "В задании 3 суммы справа стоят не в порядке записей слева — соединить сверху вниз нельзя.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе из двух занятий темы КТП 38. Один лист 69, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "каждое новое слово закрепляется действием на листе",
+      "ответ — одна цифра в клетке или обведённое число",
+      "все суммы в пределах 10",
+      "знак − не используется"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Действие сложения. Компоненты действия, запись равенства» (КТП 38). ВТОРОЕ из двух занятий, НЕ реестровый урок: реестровая запись одна (`matematika-g1-l-0038`, реальный урок 68). Реальный номер урока в проекте — 69, рабочий лист 69. Угол второго занятия: НАЗВАНИЯ КОМПОНЕНТОВ — первое слагаемое, второе слагаемое, сумма. Первое занятие вводило само действие и запись (знаки + и =). Деление темы надвое сделано сознательно: новый знак и новый термин в один урок для ребёнка с ЗПР не помещаются. Знак − не вводится — он появится в своей теме по КТП."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-25",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 66-71»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 69, 3 задания), answers.md, sources.md. Названия компонентов сложения: первое слагаемое, второе слагаемое, сумма; чтение равенства этими словами."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 69: задание 1 переделано из «обведи сумму» в проверку примеров (две записи из четырёх неверны, добавлено окошко для верного числа), формулировки заданий 2 и 3 заменены на присланные пользователем. Сцены 4 и 5 сценария переписаны под новое задание, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-25T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

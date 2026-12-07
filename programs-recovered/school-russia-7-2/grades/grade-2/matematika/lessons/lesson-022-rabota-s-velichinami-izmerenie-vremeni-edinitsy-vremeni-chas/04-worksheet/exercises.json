@@ -1,0 +1,43 @@
+{
+  "lesson_id": "matematika-g2-l-0022",
+  "description": "Задания урока (task_attempt/task_review), реальный урок 18.",
+  "exercises": [
+    {
+      "exercise_id": "L022-E001", "lesson_id": "matematika-g2-l-0022", "exercise_type": "fill-in", "difficulty": "intro",
+      "instruction": "Определи, который час, по положению стрелок.",
+      "task_content": { "items": ["Часовая стрелка на цифре 4, минутная на цифре 12. Который час?", "Часовая стрелка на цифре 7, минутная на цифре 12. Который час?"] },
+      "answer_model": { "1": "4 часа", "2": "7 часов" },
+      "worksheet_location": "L022-E001", "status": "CONTENT_READY",
+      "estimated_time_seconds": 120,
+      "correctional_note": "Только целые часы (минутная всегда на 12) — соответствует уровню первого знакомства с чтением времени."
+    },
+    {
+      "exercise_id": "L022-E002", "lesson_id": "matematika-g2-l-0022", "exercise_type": "fill-in-box", "difficulty": "core",
+      "instruction": "Заполни соотношения единиц времени.",
+      "task_content": { "items": ["1 час = ⬜ минут", "1 минута = ⬜ секунд", "2 часа = ⬜ минут"] },
+      "answer_model": { "1": "60", "2": "60", "3": "120" },
+      "worksheet_location": "L022-E002", "status": "CONTENT_READY",
+      "estimated_time_seconds": 125,
+      "correctional_note": "Третий пункт — перенос уже известного соотношения (1ч=60мин) на 2 часа, требует удвоения, не механического повтора.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L022-E001",
+        "reason": "Общая тема (измерение времени) одна на все 3 задания, но операция другая — заполнение числового соотношения, а не чтение времени по описанию стрелок.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L022-E003", "lesson_id": "matematika-g2-l-0022", "exercise_type": "word-problem-grid", "difficulty": "challenge",
+      "instruction": "Реши задачу: Кино началось в 2 часа. Оно шло 3 часа. Во сколько закончилось кино?",
+      "task_content": { "problem": "Кино началось в 2 часа. Оно шло 3 часа. Во сколько закончилось кино?", "outro": ["Запиши в клетках условие, решение и ответ."] },
+      "answer_model": "Условие: начало — 2 ч, шло — 3 ч, конец — ? Решение: 2 + 3 = 5 (ч). Ответ: кино закончилось в 5 часов.",
+      "worksheet_location": "L022-E003", "status": "CONTENT_READY",
+      "estimated_time_seconds": 125,
+      "correctional_note": "Жизненная задача — время движется вперёд, поэтому сложение (не вычитание), самый комплексный формат урока. ПЕРЕПИСАНО 2026-09-15 (прямой запрос пользователя): тип сменён с write-answer-structured на word-problem-grid — готовых строк «Действие»/«Ответ» на листе нет, ребёнок записывает условие, решение и ответ сам в поле в клетку до конца листа.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L022-E002",
+        "reason": "Общая тема одна на все 3 задания, но здесь — текстовая задача с САМОСТОЯТЕЛЬНОЙ записью условия, решения и ответа в клетку, а не заполнение готового соотношения.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

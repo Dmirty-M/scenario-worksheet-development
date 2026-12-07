@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_3_METHODOLOGY",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "education-compliance-reviewer",
+  "author_agent": "primary-school-methodologist, adaptation-7-2-methodologist (00-brief/brief.md, 02-methodology/methodology.md, lesson.json provenance)",
+  "verdict": "BLOCKED_NEEDS_SOURCE",
+  "findings": [
+    {
+      "summary": "Нет ни одного VERIFIED источника ФГОС НОО / ФГОС НОО ОВЗ (вариант 7.2) в проекте — sources/normative/ содержит только README.md. SOURCES_REQUIRED.md N1 (ФГОС НОО), N2 (ФГОС НОО ОВЗ, приложение 7.2), N3 (СанПиН) — все в статусе NEEDS_SOURCE. Соответствие learning_objectives/planned_results/correctional_development_focus действующему ФГОС физически невозможно подтвердить или опровергнуть — нет текста для сравнения. Известный пре-существующий проектный пробел, не создан и не усугублён этим уроком; не пытаюсь решить самостоятельно, эскалация к source-librarian/source-verifier.",
+      "severity": "blocker",
+      "location": "sources/normative/ (пусто); SOURCES_REQUIRED.md §1 N1/N2/N3; lesson.json.learning_objectives, lesson.json.planned_results, lesson.json.correctional_development_focus"
+    },
+    {
+      "summary": "lesson.json.provenance.status = DRAFT (не VERIFIED/USER_APPROVED) для урока в целом, т.к. методическая опора pourochnye-razrabotki-matematika-1-klass имеет статус DRAFT в registries/sources/sources-index.json (нет подтверждённых титульного листа/выходных данных PDF). Подтверждено сверкой с sources-index.json — расхождений с тем, что заявляют lesson.json/brief.md §8.2/methodology.md §3.0, не найдено. Статус честно раскрыт авторами, не завышен.",
+      "severity": "major",
+      "location": "lesson.json.provenance; 00-brief/brief.md §8.2; 02-methodology/methodology.md §3.0; registries/sources/sources-index.json (pourochnye-razrabotki-matematika-1-klass)"
+    },
+    {
+      "summary": "Коррекционно-развивающий раздел (вариант 7.2) в methodology.md §3.0 явно и честно помечает, что часть приёмов опирается на «общие принципы коррекционной работы с ЗПР» без привязки к конкретному загруженному документу (M2/N2 из SOURCES_REQUIRED.md отсутствуют) — статус DRAFT. Grep по всем файлам урока на 'ФГОС' не выявил ни одной ложной/устаревшей нормативной ссылки, выданной за VERIFIED. Хорошая практика (соответствует .claude/rules/no-invent-curriculum.md), снижает, но не устраняет критичность отсутствия N1/N2.",
+      "severity": "note",
+      "location": "02-methodology/methodology.md §3.0"
+    },
+    {
+      "summary": "GATE_1_CURRICULUM: lesson.json (lesson_id, lesson_number=9, title, slug, curriculum_hours=1) сверен с записью matematika-g1-l-0009 в registries/curriculum/curriculum.json (planned_hours=1, тот же slug/title) — полное совпадение, расхождений не найдено. provenance.source_ids согласован (programmy-onlayn-shkola-matematika-1-4-klass, USER_APPROVED на уровне записи curriculum).",
+      "severity": "note",
+      "location": "registries/curriculum/curriculum.json (matematika-g1-sec-001 → matematika-g1-l-0009); lesson.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

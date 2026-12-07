@@ -1,0 +1,108 @@
+{
+  "lesson_id": "matematika-g3-l-0006",
+  "production_note": "Заменяет более раннюю orphan-версию файла (найдена на диске с датой 2026-08-14, не отражена в lesson.json/changelog ни на одной версии — использовала 2-действия задачу вопреки итоговой рекомендации mathematics-expert §1a этой сессии и не совпадала числами с script.data.json). Текущая версия синхронизирована 1:1 с 03-script/script.data.json (числа, ответы, script_reference) и с 02-methodology/methodology.md §1a (mathematics-expert, реальный Agent-tool проход). worksheet-instructional-designer/exercise-content-designer выполнены напрямую (быстрый режим по решению координатора), не отдельными субагентами.",
+  "exercises": [
+    {
+      "exercise_id": "L006-E001",
+      "lesson_id": "matematika-g3-l-0006",
+      "objective_id": "obj-computation-addition-subtraction-100",
+      "skill_id": "computation-addition-subtraction-100",
+      "pedagogical_role": "check",
+      "exercise_type": "compute-column",
+      "cognitive_operation": "computation",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Реши примеры столбиком. Перед заданием ведущая покажет похожий пример.",
+      "task_content": {
+        "layout": "печатная разрядная сетка (столбик), единицы под единицами, десятки под десятками (methodology.md §1a — снижение риска технической ошибки смещения разряда)",
+        "demo_example_in_script": "67 + 15 = 82 (перенос десятка, показан устно в scene-03a, НЕ входит в задание)",
+        "items": ["53 + 35", "34 + 28", "52 − 27", "81 − 45"],
+        "note": "3 из 4 примеров — с переходом через разряд (34+28, 52−27, 81−45), как рекомендовано mathematics-expert §1a."
+      },
+      "answer_model": { "53 + 35": 88, "34 + 28": 62, "52 − 27": 25, "81 − 45": 36 },
+      "estimated_time_seconds": 100,
+      "expected_error": "Забывает перенести/занять десяток при переходе через разряд; смещает разряды при записи в столбик (methodology.md §1a).",
+      "hint": "Посчитай сначала единицы. Если единиц получилось больше девяти — один десяток перенеси наверх, к десяткам.",
+      "script_reference": "scene-03a-zadanie1-popytka",
+      "worksheet_location": "L006-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L006-E002",
+      "lesson_id": "matematika-g3-l-0006",
+      "objective_id": "obj-comparison-numbers-expressions-100",
+      "skill_id": "comparison-numbers-100",
+      "pedagogical_role": "check",
+      "exercise_type": "compare-sign",
+      "cognitive_operation": "comparison",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": false,
+      "instruction": "Сравни и поставь знак > , < или =. Если это примеры — сначала посчитай, потом сравнивай.",
+      "task_content": {
+        "demo_example_in_script": "48 ○ 54 → 48<54 и 23+9 ○ 40−8 → 32=32 (показаны устно в scene-05a, НЕ входят в задание)",
+        "items": ["56 ... 65", "74 ... 71", "26 + 4 ... 30 − 6"],
+        "note": "Преимущественно числа (пп.1-2) + один пример сравнения выражений через прямое вычисление обеих частей (п.3) — решение mathematics-expert §1a по TODO-пункту 3."
+      },
+      "answer_model": { "56 ... 65": "<", "74 ... 71": ">", "26 + 4 ... 30 − 6": ">" },
+      "estimated_time_seconds": 85,
+      "expected_error": "Сравнивает с разряда единиц вместо десятков; сравнивает выражения без вычисления обеих частей (methodology.md §1a).",
+      "hint": "Сначала сравни десятки. Если десятки равны — сравни единицы. Если это пример — сначала вычисли обе части.",
+      "script_reference": "scene-05a-zadanie2-popytka",
+      "worksheet_location": "L006-E002",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L006-E003",
+      "lesson_id": "matematika-g3-l-0006",
+      "objective_id": "obj-find-unknown-component",
+      "skill_id": "find-unknown-component",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Найди число вместо окошка. Сначала посмотри, что в примере — сложение или вычитание, и где стоит окошко.",
+      "task_content": {
+        "demo_example_in_script": "□ + 15 = 42 → □ = 27 (неизвестное слагаемое, показан устно в scene-06a, НЕ входит в задание)",
+        "items": ["□ + 24 = 60", "□ − 18 = 45", "70 − □ = 26"],
+        "note": "По одному примеру на каждый из трёх видов: неизвестное слагаемое, неизвестное уменьшаемое, неизвестное вычитаемое (mathematics-expert §1a — не проверять один и тот же случай трижды)."
+      },
+      "answer_model": { "□ + 24 = 60": 36, "□ − 18 = 45": 63, "70 − □ = 26": 44 },
+      "estimated_time_seconds": 95,
+      "expected_error": "Путает правило для разного вида неизвестного — например, вычитает вместо сложения при поиске неизвестного уменьшаемого (methodology.md §1a, §4).",
+      "hint": "Сначала пойми, какое число неизвестно: слагаемое, уменьшаемое или вычитаемое. Потом выбери действие: слагаемое — вычесть, уменьшаемое — прибавить вычитаемое, вычитаемое — вычесть из уменьшаемого.",
+      "script_reference": "scene-06a-zadanie3-popytka",
+      "worksheet_location": "L006-E003",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L006-E004",
+      "lesson_id": "matematika-g3-l-0006",
+      "objective_id": "obj-word-problem-1-step",
+      "skill_id": "word-problem-1-step",
+      "pedagogical_role": "check",
+      "exercise_type": "write-answer-structured",
+      "cognitive_operation": "application",
+      "difficulty": "challenge",
+      "support_level": "guided-steps",
+      "visual_support": true,
+      "instruction": "Прочитай задачу. Запиши действие и ответ в окошки.",
+      "task_content": {
+        "demo_example_in_script": "В вазе было 40 яблок. 15 съели. Сколько осталось? → 40−15=25 (показана устно в scene-07a, НЕ входит в задание)",
+        "problem": "В библиотеке было 54 книги. 26 книг взяли читатели. Сколько книг осталось в библиотеке?",
+        "structure": ["Действие: ______ − ______ = ______", "Ответ: ______"],
+        "note": "Задача в ОДНО действие — решение mathematics-expert §1a по TODO-пункту 4 (не смешивать проверку выбора действия с отдельно уже проверенным во 2 классе навыком планирования двух действий)."
+      },
+      "answer_model": { "action": "54 − 26 = 28", "answer": "28 книг" },
+      "estimated_time_seconds": 110,
+      "expected_error": "Выбирает сложение вместо вычитания по слову-сигналу; теряет вопрос задачи; вычислительная ошибка при переходе через разряд (methodology.md §1a).",
+      "hint": "Сначала вспомни вопрос: сколько КНИГ ОСТАЛОСЬ? Книги «взяли» — значит, их стало меньше. Нужно вычесть.",
+      "script_reference": "scene-07a-zadanie4-popytka",
+      "worksheet_location": "L006-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

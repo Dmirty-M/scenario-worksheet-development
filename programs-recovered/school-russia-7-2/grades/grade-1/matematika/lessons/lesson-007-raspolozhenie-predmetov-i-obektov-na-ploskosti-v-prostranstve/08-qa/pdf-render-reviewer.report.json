@@ -1,0 +1,25 @@
+{
+  "gate": "GATE_11_HTML_PDF",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "pdf-render-reviewer",
+  "author_agent": "worksheet-html-engineer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "worksheet.pdf: точный A4 (scripts/lib/pdf-utils.mjs → PDF_OPTIONS.format='A4', preferCSSPageSize:true, согласовано с templates/print/print.css → @page{size:A4;margin:12mm}, подключение print.css подтверждено и вручную (строка 85 worksheet.html), и автоматической эвристикой qa-pdf.mjs). Горизонтальный overflow не обнаружен (qa/reports/pdf-qa-report.json: findings=[], verdict=PASS для этого worksheet.html; подтверждено визуальным просмотром PDF). Рендер — ровно одна печатная страница, ни один .exercise-block/figure не разорван и не обрезан между страницами (автоматическая проверка неразрывных блоков > 1123px также вернула []). Фон/цвет (градиент шапки, цветные акцентные полосы заданий, подложки карточек, красное кольцо-опора, кастомные SVG-иконки) печатаются полностью — printBackground:true работает как задумано.",
+      "severity": "note",
+      "location": "output/pdf/school-russia-7-2/grade-1/matematika/lesson-007-raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve/worksheet.pdf"
+    },
+    {
+      "summary": "output/pdf/.../answers.pdf не существует — исходный 05-answers/answers.html ещё не создан (в директории только answers.html.placeholder). scripts/qa-pdf.mjs и scripts/export-pdf.mjs автоматически пропускают урок при отсутствии answers.html (findLessonHtmlFiles), поэтому ни в pdf-qa-report.json, ни в output/pdf/... нет записи по answers для этого урока. Это не дефект рендеринга (нечего рендерить), а незавершённый этап производства артефакта. answer_key_required=true в lesson.json — answers.html/answers.pdf обязаны быть произведены и визуально проверены до полного закрытия GATE_11_HTML_PDF/GATE_8_ANSWERS для этого урока. Возврат worksheet-html-engineer: сгенерировать 05-answers/answers.html и прогнать export-pdf.mjs/qa-pdf.mjs, затем повторный проход pdf-render-reviewer по answers.pdf.",
+      "severity": "major",
+      "location": "05-answers/answers.html (отсутствует, только answers.html.placeholder); output/pdf/school-russia-7-2/grade-1/matematika/lesson-007-raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve/answers.pdf (не существует)"
+    },
+    {
+      "summary": "Наблюдение, не входящее в мандат этого гейта, но релевантное GATE_8_ANSWERS: фактический worksheet.pdf показывает Задание 2 (MG1L0007-E002) с рядом 1 = кубик, цветок (обведён), чашка — то есть кубик физически слева от цветка, чашка физически справа, что совпадает с answer_model/answers.md. Это соответствует правке content.json от 2026-08-17 (correctional_note в exercises[1]), которая, по-видимому, устраняет layout-blocker, ранее найденный независимо answer-key-reviewer и math-verifier (08-qa/worksheet-qa.md, verdict FAIL). pdf-render-reviewer не переоткрывает и не закрывает ANSWER_KEY_PASS (maker-checker, чужой мандат) — фиксирует наблюдение для быстрого повторного официального прохода answer-key-reviewer/math-verifier.",
+      "severity": "note",
+      "location": "04-worksheet/content.json → exercises[1] (MG1L0007-E002).items; output/pdf/.../worksheet.pdf, Задание 2"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

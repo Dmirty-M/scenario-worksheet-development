@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0014",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L014-E001", "lesson_id": "matematika-g3-l-0014", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Реши примеры на умножение: 6×8, 9×4, 7×3, 8×5, 9×7.",
+      "task_content": { "structure": ["6×8=?", "9×4=?", "7×3=?", "8×5=?", "9×7=?"] },
+      "answer_model": { "6×8": 48, "9×4": 36, "7×3": 21, "8×5": 40, "9×7": 63 },
+      "worksheet_location": "L014-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L014-E002", "lesson_id": "matematika-g3-l-0014", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши примеры на деление: 32÷8, 45÷5, 63÷9, 36÷6, 56÷7.",
+      "task_content": { "structure": ["32÷8=?", "45÷5=?", "63÷9=?", "36÷6=?", "56÷7=?"] },
+      "answer_model": { "32÷8": 4, "45÷5": 9, "63÷9": 7, "36÷6": 6, "56÷7": 8 },
+      "worksheet_location": "L014-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L014-E001",
+        "reason": "Та же операция (прямое воспроизведение), другая пара действий (деление).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L014-E003", "lesson_id": "matematika-g3-l-0014", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Приём «соседний факт»: 8×8=64, значит 8×9=?",
+      "task_content": { "options": ["71", "72", "73"] },
+      "answer_model": "72",
+      "worksheet_location": "L014-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L014-E001",
+        "reason": "Другая операция — применение стратегии переноса от известного факта, а не прямое воспроизведение.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L014-E004", "lesson_id": "matematika-g3-l-0014", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Текстовая задача: 9 полок по 6 книг — сколько всего книг?",
+      "task_content": { "structure": ["9×6=?"] },
+      "answer_model": { "9×6": 54 },
+      "worksheet_location": "L014-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L014-E001",
+        "reason": "Тот же тип, но применение в текстовой задаче (запрос пользователя 2026-08-20 — самостоятельное письмо), а не изолированный факт.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

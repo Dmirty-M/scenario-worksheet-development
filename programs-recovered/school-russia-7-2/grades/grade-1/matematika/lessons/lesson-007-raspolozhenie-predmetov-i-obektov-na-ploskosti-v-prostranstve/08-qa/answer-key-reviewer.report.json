@@ -1,0 +1,25 @@
+{
+  "gate": "GATE_8_ANSWERS",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "answer-key-reviewer",
+  "author_agent": "exercise-content-designer / worksheet-author",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "summary": "04-worksheet/content.json → MG1L0007-E002.items: порядок элементов не совпадает со сценой в exercises.json ('та же композиция, что в Задании 1') и с фактическим порядком, использованным в E001. Общий рендер-движок (templates/html/worksheet-template.html, .pics grid-template-columns:repeat(3,1fr)) кладёт элементы построчно по массиву — из-за инвертированного порядка (чашка перед цветком, кубик после) на фактически напечатанном листе (qa/screenshots/.../worksheet.png, Задание 2) кубик оказывается визуально СПРАВА от цветка (в одной строке), а чашка не соседствует с цветком в той же строке ни с одной стороны. Это прямо противоречит answer_model/answers.md (справа = чашка, слева = кубик) — задание нерешаемо корректно ребёнком по фактическому изображению, хотя сама пространственная логика ключа верна. Требуется правка порядка items в content.json (цветок — средний элемент строки из 3, соседи кубик слева и чашка справа), затем перегенерация worksheet.html/PDF и повторный скриншот перед повторной проверкой ANSWER_KEY_PASS.",
+      "severity": "blocker",
+      "location": "04-worksheet/content.json → exercises[1] (MG1L0007-E002).items"
+    },
+    {
+      "summary": "04-worksheet/content.json → MG1L0007-E001.items: роль 'left_object' присвоена кубику, хотя на фактическом рендере кубик — отвлекающий предмет (decoy), не сосед слева от опорного объекта (чашки); правильный сосед слева — цветок (роль answer_object, верно). Название роли вводит в заблуждение при будущем сопровождении, хотя текущий результат E001 корректен.",
+      "severity": "minor",
+      "location": "04-worksheet/content.json → exercises[0] (MG1L0007-E001).items[2] (кубик)"
+    },
+    {
+      "summary": "Общий шаблон templates/html/worksheet-template.html (patternPicsCircle, .pics 3-в-ряд) не проверяет, что порядок items физически воспроизводит заявленные в тексте задания пространственные отношения 'слева/справа от X' — при 5+ объектах это легко нарушить незаметно для JSON-ревью. Рекомендация на будущее: для direction-relative-to-object с >3 объектами проверять итоговый рендер, а не только текст сцены.",
+      "severity": "note",
+      "location": "templates/html/worksheet-template.html → patternPicsCircle"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

@@ -1,0 +1,154 @@
+{
+  "lesson_id": "matematika-g1-l-9039",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 22,
+  "title": "Сравниваем по ширине: шире — уже",
+  "slug": "repeat-sravnenie-bez-izmereniya-vyshe-nizhe-shire-uzhe-dlinnee",
+
+  "duration": 48,
+  "target_duration_minutes": 48,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2880,
+    "calculated_duration_seconds": 2880,
+    "teacher_speech_seconds": 1870,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 445,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести пару «шире — уже» и научить сравнивать по ширине без измерения; научить находить сразу обоих крайних в ряду двумя отдельными проходами; научить удерживать признак сравнения, когда объекты различаются и по высоте, и по ширине.",
+    "Развивающие: развитие умения осознанно выбирать основание сравнения и не отвечать на некорректно поставленный вопрос.",
+    "Коррекционные (вариант 7.2): «шире — уже» показывается только на вертикальных предметах (калитки, окна), чтобы ширина не смешалась с длиной; пара слов вводится сразу вместе; в заданиях 1–2 признак изолирован, смешение появляется только в задании 3.",
+    "Воспитательные: точность вопроса — прежде чем отвечать, полезно уточнить, о чём спрашивают."
+  ],
+  "planned_results": {
+    "personal": ["Уточняет, по какому признаку сравнивать, вместо того чтобы отвечать наугад."],
+    "metasubject": ["Применяет стратегию двух отдельных проходов при поиске двух крайних элементов."],
+    "subject": ["Ребёнок сравнивает предметы по ширине без измерения, находит самый широкий и самый узкий в ряду и различает сравнение по высоте и по ширине на одном и том же наборе фигур."]
+  },
+  "prerequisite_knowledge": [
+    "Сравнение по высоте, правило «поставь на одну линию», парная формулировка «если А выше Б, то Б ниже А» (реальный урок 38).",
+    "Сравнение по длине: длиннее, короче (реальные уроки 22–23).",
+    "Счёт клеток на клетчатом поле и письмо цифр 1–5 (реальные уроки 24–38)."
+  ],
+  "new_concepts": [
+    "Предметы можно сравнивать по ШИРИНЕ: шире и уже.",
+    "Про ширину удобно говорить у предметов, которые стоят (калитка, окно); у лежащей полоски размер вбок — это длина.",
+    "Обоих крайних в ряду ищут двумя отдельными проходами.",
+    "Вопрос «какая фигура больше?» без указания признака ответа не имеет: по высоте и по ширине ответы могут быть разными."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "find-widest-of-three",
+    "find-both-extremes-by-width",
+    "choose-comparison-attribute",
+    "state-comparison-as-pair",
+    "trace-wide-shape"
+  ],
+  "correctional_development_focus": [
+    "«Шире — уже» показано только на вертикальных предметах — у лежащей полоски размер вбок читается как длина, и ребёнок с ЗПР смешал бы признаки.",
+    "Пара слов вводится сразу вместе той же формулой, что на уроке 38; опора не меняется.",
+    "В заданиях 1–2 высота у всех фигур одинаковая — признак изолирован; смешение двух признаков появляется только в задании 3, когда каждый отработан отдельно.",
+    "В задании 3 ответы на два вопроса — РАЗНЫЕ фигуры, и ребёнка предупреждают об этом заранее: задание проверяет выбор признака, а не внимательность-ловушку.",
+    "Стратегия «два отдельных прохода» проговаривается явно — за один проход двух крайних ребёнок не удержит.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движение горизонтальное, в противоположность вертикальному движению урока 38."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 430,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок сравнения по ширине без измерения, второе прохождение темы 22. Три задания урока + строка обводки широких полосок. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "ширина показана только на вертикальных предметах",
+      "пара слов вводится сразу вместе",
+      "признак изолирован в заданиях 1-2",
+      "стратегия двух отдельных проходов",
+      "ответы без письма слов"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы 22 по списку рабочей программы. НЕ реестровый урок (§1 п.13/14 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): реестровая запись одна — matematika-g1-l-0022 (реальный урок 38). Полная реестровая тема — «Сравнение без измерения: выше — ниже, шире — уже, длиннее — короче»; в title дан короткий вариант по признаку, который закрывает ИМЕННО ЭТОТ урок (ширина). Пара «длиннее — короче» отработана реальными уроками 22–23 и заданиями не дублируется. Реальный номер урока в проекте — 39, рабочий лист 39.1, по решению пользователя 2026-09-30. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md («Если ремень шире пояса, то пояс уже ремня»); см. 01-sources/sources.md. Последний урок комплекта реальных уроков 36-39."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-30", "author": "production-manager (комплект «1 класс, математика, реальные уроки 36-39»)", "summary": "Урок создан и произведён целиком: sources.md/methodology.md/script.data.json (11 сцен, 48:00)/exercises.json/content.json (лист 39.1 — 3 задания + строка обводки широких полосок)/answers.md. НЕ реестровый урок — второе прохождение темы 22, пара к реальному уроку 38; последний урок комплекта." }
+  ],
+  "created_at": "2026-09-30T00:00:00.000Z",
+  "updated_at": "2026-09-30T00:00:00.000Z"
+}

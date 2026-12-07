@@ -1,0 +1,174 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0019",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 19,
+  "title": "Пишем букву о",
+  "slug": "pismo-strochnoy-i-zaglavnoy-bukv-o-o",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1585,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 305,
+    "pause_seconds": 90,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать строчную букву «о» — один элемент, овал; показать, что заглавная «О» отличается от строчной только ростом.",
+    "Развивающие: развитие контроля за замыканием линии — конец движения приходит в ту же точку, где оно началось.",
+    "Коррекционные (вариант 7.2): новая буква не содержит ни одного нового движения — овал ребёнок писал на реальном уроке 37, поэтому нагрузка урока падает на один-единственный критерий (замкнутость), а не на освоение формы.",
+    "Воспитательные: понимание, что имя человека пишут с большой буквы."
+  ],
+  "planned_results": {
+    "personal": [
+      "Связывает большую букву с именем конкретного близкого человека."
+    ],
+    "metasubject": [
+      "Проверяет собственную работу по одному заданному признаку, считая вслух."
+    ],
+    "subject": [
+      "Ребёнок пишет строчную букву «о», объясняет, что она состоит из одного овала, и различает большую и маленькую букву по росту."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Овал как элемент письма — обводка и самостоятельное письмо (реальный урок 37, задание 1).",
+    "Строчная буква «а» из овала и крючка, самостоятельное письмо (реальные уроки 37-40).",
+    "Понятия «потолок строки» и «пол строки», удержание наклона (реальные уроки 25-26, 33)."
+  ],
+  "new_concepts": [
+    "Буква «о» состоит из ОДНОГО элемента — овала.",
+    "Овал должен замкнуться: конец линии приходит ровно в начало.",
+    "Большая «О» и маленькая «о» — одна форма, разный рост.",
+    "Звук [о] произносится губами-колечком."
+  ],
+  "vocabulary": [
+    "овал",
+    "замкнуть",
+    "большая буква",
+    "маленькая буква"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "write-lowercase-letter-o",
+    "close-the-oval",
+    "compare-letter-height",
+    "link-capital-letter-to-name"
+  ],
+  "correctional_development_focus": [
+    "Единственное новое действие урока — самостоятельное письмо буквы «о»; её форма (овал) уже отработана на реальном уроке 37, поэтому новая буква даётся как знакомое движение.",
+    "Критерий проверки ОДИН и тот же во всех трёх заданиях — замкнутость овала; ребёнок не удерживает несколько признаков сразу.",
+    "Порядок движения держится проговариваемой формулой из трёх слов «вверх, вниз, закрыл», а не памятью.",
+    "Звук [о] вводится через положение губ (колечко) — телесная опора вместо словесного определения.",
+    "Заглавная «О» в этом уроке только обводится: её самостоятельное письмо вынесено на реальный урок 42.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения круговые, по форме сегодняшней буквы, и не повторяют разминки уроков 37-40."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 305,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первый урок буквы «о». Один лист 41.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "новая буква собрана из уже отработанного овала",
+      "единственный критерий проверки на весь урок",
+      "формула из трёх слов вместо запоминания порядка",
+      "звук введён через положение губ",
+      "образец обводки остаётся на листе выше"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Тема №19 рабочей программы — «Письмо строчной и заглавной букв О, о»; в title дан короткий детский вариант, из которого строится имя папки-поставки и docx. Реальный номер урока в проекте — 41, рабочий лист 41.1 (запрос пользователя 2026-10-10: комплект реальных уроков 41-46 русского языка). ПЕРВОЕ прохождение темы, пара к реальному уроку 42. Методическая основа: 111/Поурочные разработки/Описание написания букв.docx («Письмо строчной буквы о» — вариант верхнего соединения, «Письмо заглавной буквы О») и 111/Учебники/Азбука_1_класс_1_часть.md, стр. 26 («Звук [о]. Буква О о»; слова осы, окуни, овощи). Задания с обводкой картинок в комплект НЕ включены по прямому указанию пользователя."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.3.0",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-10-10",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 41-46»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен, 41:45), exercises.json, content.json (лист 41.1, 3 задания), answers.md, sources.md. Реальный урок 41, первое прохождение темы 19, пара к реальному уроку 42. Главное содержание: буква «о» как ОДИН знакомый элемент (овал) и единственный критерий — замкнутость овала. Строки самостоятельного письма — на частой косой линейке (shape write-kosaya). В шаблон листа добавлены глифы letter-o-lower / letter-o-upper. Объём речи ведущей — по образцу реальных уроков 37/38 (указание пользователя)."
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-10-10",
+      "author": "script-writer",
+      "change": "Домашнее задание упрощено до ОДНОГО задания (поиск изучаемой буквы в имени или в названии предмета, найденного дома). Убраны нумерованные этапы «Первая/Вторая/Третья» и две лишние части — запрос пользователя: «ДЗ должны быть простыми... Оставь 1 с поиском буквы в имени/слове». Сцена homework: 200s -> 83s, итог урока 40:38."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.154Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

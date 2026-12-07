@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "instruction-consistency-reviewer",
+  "author_agent": "exercise-content-designer",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "summary": "Задание 2 (MG1L0007-E002): порядок items в 04-worksheet/content.json не сохраняет тот же физический порядок объектов сцены, что в Задании 1, хотя exercises.json/worksheet-mapping.md явно заявляют 'та же композиция, что в задании 1'. По фактическому рендеру (qa/screenshots/.../lesson-007.../worksheet.png) нижний ряд Задания 1 = 'цветок → чашка' (совпадает с эталоном), а нижний ряд Задания 2 = 'цветок → кубик' — кубик визуально оказывается СПРАВА от обведённого цветка, тогда как эталонный ответ (exercises.json.answer_model, 05-answers/answers.md) требует: справа от цветка = чашка, слева от цветка = кубик. Чашка при этом отрендерена в верхнем ряду и вообще не рядом с цветком. Ребёнок ориентируется на то, что физически напечатано на листе, а не на текстовое описание сцены, которое ему не показывается — реальная картинка ведёт к ответу, противоположному документированному правильному. Причина: дефолтная 3-колоночная .pics-сетка (templates/html/worksheet-template.html patternPicsCircle(), без single_row) заворачивает 5 items построчно по порядку массива; для E001 порядок случайно даёт верный результат, для E002 — нет (чашка переставлена перед цветком, кубик — после).",
+      "severity": "blocker",
+      "location": "04-worksheet/content.json → exercises[1] (MG1L0007-E002).items; templates/html/worksheet-template.html patternPicsCircle(); qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-007-raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve/worksheet.png"
+    },
+    {
+      "summary": "Задание 1 (MG1L0007-E001) и Задание 3 (MG1L0007-E003) проверены и подтверждены корректными: по фактическому рендеру цветок оказывается непосредственно слева от обведённой чашки (E001) и стол — непосредственно справа от обведённой кровати (E003), совпадает с instruction и answer_model/answers.md. Глагол действия ('обведи') во всех трёх instruction и в шапке листа согласован с type/exercise_type='circle-choose'. Число items в каждом задании соответствует тому, что подразумевает инструкция (E001/E003 — один искомый ответ среди дистракторов; E002 — ровно два items с ролями step1_right_of_flower/step2_left_of_flower под двусоставную инструкцию).",
+      "severity": "note",
+      "location": "04-worksheet/content.json → exercises[0] (MG1L0007-E001), exercises[2] (MG1L0007-E003)"
+    },
+    {
+      "summary": "Рассогласованная маркировка ролей items в E001: role='left_object' присвоена кубику, хотя непосредственно слева от опорного предмета (чашки) по описанию сцены exercises.json стоит цветок (role='answer_object'); кубик находится на шаг дальше — рядом с цветком, а не с чашкой. Ребёнку роль не видна, но эта путаница правдоподобно объясняет, почему порядок items для E002 был составлен неверно (см. blocker-находку выше). Рекомендуется переименовать роль (например, far_left_decoy) при следующей правке.",
+      "severity": "minor",
+      "location": "04-worksheet/content.json → exercises[0].items; 04-worksheet/exercises.json → exercises[0].task_content"
+    },
+    {
+      "summary": "04-worksheet/content.md описывает композицию Задания 1 как 'Наверху — книга и мяч. Внизу — кубик, цветок и чашка', но в фактическом рендере кубик из-за 3-колоночного заворота сетки попадает в верхний ряд вместе с книгой и мячом, а не в нижний. Не критично для самого Задания 1 (кубик не является искомым ответом), но подтверждает системную причину blocker-находки по Заданию 2 (отсутствие явного контроля раскладки строк items).",
+      "severity": "minor",
+      "location": "04-worksheet/content.md; qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-007-raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve/worksheet.png"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

@@ -1,0 +1,164 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9062",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 33,
+  "title": "Большие и маленькие буквы",
+  "slug": "ktp33-4-sravnivaem-nachertaniya-izuchennyh-bukv",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить сравнивать начертания заглавных и строчных гласных букв по росту и писать их в чередовании.",
+    "Развивающие: развитие удержания высоты буквы на всей строке.",
+    "Коррекционные (вариант 7.2): рост задан пунктиром высоты, а не памятью ребёнка.",
+    "Воспитательные: имя человека всегда пишется с большой буквы."
+  ],
+  "planned_results": {
+    "personal": [
+      "Сохраняет разницу в росте букв до конца строки."
+    ],
+    "metasubject": [
+      "Пользуется внешним ориентиром, когда память подводит."
+    ],
+    "subject": [
+      "Ребёнок обводит заглавные гласные до пунктира высоты, чередует большую и маленькую букву в строке и пишет первую букву имени."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо заглавных А, О, И, У (реальные уроки 38, 42, 48, 56).",
+    "Сравнение букв по общему элементу (реальный урок 61).",
+    "Правило «имя пишется с большой буквы» (реальные уроки 39, 49)."
+  ],
+  "new_concepts": [
+    "Заглавные буквы выше строчных и доходят до пунктира.",
+    "Заглавной буквы ы не бывает.",
+    "В строке большая и маленькая буквы чередуются, и рост нельзя терять."
+  ],
+  "vocabulary": [
+    "большая буква",
+    "маленькая буква",
+    "рост",
+    "пунктир"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "trace-capital-vowels",
+    "alternate-capital-and-lowercase",
+    "write-first-letter-of-name"
+  ],
+  "correctional_development_focus": [
+    "Пунктир высоты стоит у каждой строки, где буква должна быть высокой.",
+    "Отсутствие заглавной «ы» названо прямо, чтобы ребёнок не искал её на листе.",
+    "В задании 3 все слова — имена: решение «большая или маленькая» не требуется, отрабатывается только рост.",
+    "Образец чередования стоит в начале строки, а не над ней.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, четвёртое занятие по теме КТП 33. Один лист 62.1, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "пунктир высоты на всех строках задания 1 и 2",
+      "образец пары в начале каждой строки письма",
+      "в диктовке только имена",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Тема КТП 33 — «Повторяем особенности гласных звуков. Сравниваем начертания изученных букв, обозначающих гласные звуки». ЧЕТВЁРТОЕ прохождение темы, НЕ реестровый урок (пара к реальному уроку 61). Реальный номер урока в проекте — 62, рабочий лист 62.1 (запрос пользователя 2026-11-20). Угол этого занятия: сравнение заглавных и строчных по росту."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 61-66»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 62.1, 3 задания), answers.md, sources.md. Сравнение заглавных и строчных гласных по росту."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-23",
+      "author": "оркестратор (по прямому запросу пользователя)",
+      "summary": "Лист 62.1 пересобран на вырезках из «Прописи. Заглавные»: задание 1 — пять строк обводки (И с. 1, У с. 5, А с. 14 ×2, О «снизу» с. 18), задание 2 — те же буквы в том же порядке строками «образец в начале + пустая строка» (И с. 2, У с. 5, А с. 14, О с. 18), правый образец срезан кропом. Формулировки по запросу пользователя: «Обведи заглавные буквы» и «Пропиши самостоятельно заглавные буквы» (слово «строчные» убрано — строчных на листе нет). Сценарий приведён в соответствие: сцены 4, 5, 7, 8 переписаны под новые строки, по всему уроку «пунктир высоты» заменён на «верхнюю линию» строки прописи (сцены 2 и 11 тоже). Длительность сохранена: 41:43 против 41:45, check-lesson-structure и check-timing PASS. Перегенерированы script.md, teleprompter.md, teleprompter-text.txt, docx сценария и суфлёра, PDF листа и папка-поставка. В шаблон добавлены флаги строк no_slants/narrow_line/lead_solid и глиф прописной заглавной А (letter-a-upper-loop-tall-dot) — на этом листе не используются, остаются в арсенале."
+    }
+  ],
+  "created_at": "2026-11-20T00:00:00.000Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

@@ -1,0 +1,60 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "mathematics-expert",
+  "author_agent": "script-writer / worksheet-instructional-designer / exercise-content-designer (быстрый пилотный режим оркестратора, см. lesson.json changelog v0.4)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Состав числа 3 «3 — это 2 и ещё 1» воспроизводится дословно и неизменно во всех 3 предъявлениях script.data.json (scene-02b3, scene-03b, scene-07-itogi) и в домашнем задании; соответствует уже отработанному приёму для числа 2 в matematika-g1-l-0009 (prerequisite_knowledge). Ошибок не найдено.",
+      "severity": "note",
+      "location": "03-script/script.data.json (scene-02b3, scene-03b, scene-07-itogi, scene-08-domashnee-zadanie)"
+    },
+    {
+      "summary": "Числовой диапазон 1–3 нигде не нарушен ни в script.data.json, ни в content.json/exercises.json; единственное упоминание «4» — дистрактор в задании 1 (группа из 4 вишенок, которую нельзя обводить) и текст типичной ошибки — корректное методическое использование, не забегание вперёд программы.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E001.items), 04-worksheet/exercises.json"
+    },
+    {
+      "summary": "Знаки сравнения >, <, = нигде не встречаются в детском контенте (presenter_text/on_screen_text/instruction); единственное упоминание символов — в служебном correctional_note задания 2, поясняющем их сознательное отсутствие. Соответствует программе источника (знаки вводятся на Уроке 21, на 10 уроков позже).",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E002.correctional_note)"
+    },
+    {
+      "summary": "Приём сравнения через составление пар вводится в сценарии как новый (scene-02d1→02d3) на постороннем материале ДО того, как требуется в задании 2 рабочего листа; упорядочение (задание 3) явно строится как опора на уже выполненное в задании 2 сравнение, а не как отдельная новая операция — соответствует methodology.md §3.2/§3.3 (компенсация нагрузки для варианта 7.2) и prerequisite_knowledge урока.",
+      "severity": "note",
+      "location": "03-script/script.data.json (scene-02d1..02d3, scene-06a, scene-06b)"
+    },
+    {
+      "summary": "Траектория написания цифры 3 в content.json/exercises.json («точка вверху слева → закругление вправо-вниз → закругление влево-вниз, верхний полуовал меньше нижнего») дословно соответствует мнемоническому приёму источника методички (печ. с. 50: «Верхний полуовал должен быть меньше нижнего»), ранее независимо подтверждено прямой сверкой с PDF в 08-qa/content-qa.md (2026-08-14). Реализация DIGIT_PATHS['3'] в templates/html/worksheet-template.html (2 дуговых сегмента, верхняя dx=12 меньше нижней dx=15) согласована с текстовым описанием.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E001.correctional_note), 04-worksheet/exercises.json (L010-E001.task_content.tracing), templates/html/worksheet-template.html (DIGIT_PATHS['3'])"
+    },
+    {
+      "summary": "Условия всех трёх заданий однозначны и решаемы предложенным способом: задание 1 — точный пересчёт даёт единственный набор верных групп (b, d); задание 2 — приём «один к одному» однозначно даёт «зайцев больше» независимо от порядка сопоставления; задание 3 — единственный порядок по возрастанию при трёх различных значениях без повторов.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (L010-E001, L010-E002, L010-E003)"
+    },
+    {
+      "summary": "В задании 3 набор значений {1,2,3} без повторов означает, что порядковый номер группы численно совпадает с количеством предметов в ней — формально возможен «короткий путь» (переписать пересчитанное количество как номер), минуя явное попарное сравнение между группами. Не искажает результат и не создаёт двусмысленности условия; task_review (scene-06b) всё равно явно требует проговорить рассуждение через сравнение, так что цель задания (научить сравнивать) достигается на этапе разбора.",
+      "severity": "minor",
+      "location": "04-worksheet/content.json (L010-E003), 03-script/script.data.json (scene-06a, scene-06b)"
+    },
+    {
+      "summary": "04-worksheet/content.md (устаревшая производная человекочитаемая версия) содержит старую формулировку задания 3 («Соедини линиями по порядку — от 1 до 3»), не совпадающую с актуальной формулировкой в content.json/worksheet.html («Подпиши в окошке порядковый номер...»). content.json, worksheet.html, exercises.json и answers.md между собой согласованы — расхождение только в content.md. Документационная рассинхронизация, не предметная ошибка; требует регенерации content.md.",
+      "severity": "minor",
+      "location": "04-worksheet/content.md (Задание 3) vs 04-worksheet/content.json (L010-E003.instruction)"
+    },
+    {
+      "summary": "00-brief/brief.md §«Цели урока» (строка 35) по-прежнему формулирует цель как «расположение по возрастанию/убыванию», тогда как methodology.md §3.5 (явное методическое решение), lesson.json.learning_objectives, script.data.json и content.json/exercises.json последовательно ограничивают тему ТОЛЬКО возрастанием. Сам сценарий и рабочий лист внутренне непротиворечивы (нигде не встречается упорядочение по убыванию) — расхождение только в brief.md. Ранее зафиксировано в 08-qa/content-qa.md (Находка 3, 2026-08-14) и остаётся неисправленным.",
+      "severity": "minor",
+      "location": "00-brief/brief.md (строка 35) vs 02-methodology/methodology.md §3.5"
+    },
+    {
+      "summary": "Источник методических приёмов (pourochnye-razrabotki-matematika-1-klass), на который опирается мнемоника цифры 3 и приём составления пар, имеет статус DRAFT в registries/sources/sources-index.json (обложка/выходные данные PDF не подтверждены). Предметное содержание, взятое из него, уже подтверждено прямой сверкой текста (08-qa/content-qa.md), но формальный provenance-статус требует прохода source-verifier до продвижения lesson.json.status выше WORKSHEET_DRAFT.",
+      "severity": "minor",
+      "location": "registries/sources/sources-index.json (pourochnye-razrabotki-matematika-1-klass), lesson.json.provenance"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

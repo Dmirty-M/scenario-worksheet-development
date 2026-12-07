@@ -1,0 +1,41 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0011",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Ориентируемся на рабочей строке",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L0011-E001",
+      "exercise_ref": "L0011-E001",
+      "type": "oblique-line-practice",
+      "instruction": "Задание 1. Обведи по контуру прямые линии сверху вниз.",
+      "difficulty": "intro",
+      "style": "straight", "kosaya_ruling": true,
+      "row_count": 2,
+      "correctional_note": "Тот же тип строки, что в предыдущих уроках, но принципиально другой критерий: оценивается не наклон и не ритм, а удержание ГРАНИЦ строки. В проверке ищутся два вида выхода: выше потолка и недоведение до пола."
+    },
+    {
+      "exercise_id": "L0011-E002",
+      "exercise_ref": "L0011-E002",
+      "type": "shape-trace-row",
+      "instruction": "Задание 2. Обведи дуги.",
+      "difficulty": "core",
+      "rows": [
+        { "shape": "half-circle-top-on-line", "repetitions": 8, "kosaya_ruling": true, "caption": "Начинаем снизу вверх." },
+        { "shape": "half-circle-bottom-on-line", "repetitions": 8, "kosaya_ruling": true, "caption": "Начинаем сверху вниз." }
+      ],
+      "correctional_note": "Введение деления строки на половины — подготовка к тому, что разные буквы занимают разную высоту (заглавная «А» — всю строку, строчная «о» — нижнюю половину). Это объясняется в проверке."
+    },
+    {
+      "exercise_id": "L0011-E003",
+      "exercise_ref": "L0011-E003",
+      "type": "trace-and-color-picture",
+      "instruction": "Задание 3. Обведи сову по контуру и раскрась её.",
+      "difficulty": "intro",
+      "picture": "owl",
+      "correctional_note": "Смена вида работы после двух строчек. Сова выбрана как объект, собранный из уже знакомых фигур: овал — тело, круги — глаза, уголки — ушки. В проверке ребёнок находит их, что связывает работу в строке со свободным рисунком."
+    }
+  ],
+  "assets_used": ["propis-owl"],
+  "production_note": "Печатается как «Лист 27.1» — один лист на урок. Реестровая позиция — КТП №11, реальный номер урока в проекте — 27."
+}

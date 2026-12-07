@@ -1,0 +1,25 @@
+{
+  "gate": "EXERCISE_COUNT_LIMIT_PASS",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "exercise-diversity-controller",
+  "author_agent": "exercise-content-designer",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "04-worksheet/exercises.json содержит 3 задания (M1L9-E001..E003). Лимит для 1 класса в config/lesson-structure.json (max_exercises_by_grade[\"1\"]) равен 3 — лимит не превышен (3 ≤ 3).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json; config/lesson-structure.json"
+    },
+    {
+      "summary": "03-script/script.data.json содержит ровно 3 пары lesson_stage task_attempt/task_review (scene-09/scene-10, scene-12/scene-13, scene-14/scene-15), что совпадает с числом заданий рабочего листа (3 = 3).",
+      "severity": "note",
+      "location": "03-script/script.data.json"
+    },
+    {
+      "summary": "Инструмент выполнения shell-команд недоступен агенту в этой сессии — node scripts/check-lesson-structure.mjs не был запущен напрямую; проверка выполнена вручную по тем же первичным файлам, которые читает скрипт.",
+      "severity": "minor",
+      "location": "n/a — методологическая оговорка"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

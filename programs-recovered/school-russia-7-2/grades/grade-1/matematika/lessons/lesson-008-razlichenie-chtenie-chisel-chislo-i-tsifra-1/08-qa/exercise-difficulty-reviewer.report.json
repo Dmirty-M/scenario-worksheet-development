@@ -1,0 +1,36 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "exercise-difficulty-reviewer",
+  "author_agent": "worksheet-author/exercise-content-designer (04-worksheet/content.json, 04-worksheet/exercises.json — не эта роль, maker-checker соблюден)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Прогрессия difficulty по трём заданиям: intro (L0008-E001, classification, visual-support) → intro (L0008-E002, recognition, example-provided) → core (L0008-E003, application, guided-steps). Значения difficulty идентичны между exercises.json (педагогический source of truth) и content.json (верстка) — рассинхронизации нет. Единственный шаг вверх по шкале (intro→core), без прыжка к challenge; уровень опоры (support_level) нарастает синхронно с самым требовательным (моторным) заданием, а не снижается перед ним — корректно для профиля 7.2.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#L0008-E001,L0008-E002,L0008-E003; 04-worksheet/content.json#exercises"
+    },
+    {
+      "summary": "Отсутствие резких скачков сложности подтверждено: cognitive_operation идёт classification → recognition → application (различить → узнать → воспроизвести), что прямо реализует заявленную в lesson.json.correctional_development_focus цепочку «предмет → число → цифра» без одновременного предъявления нескольких новых элементов. Соответствует lesson.json.difficulty = \"standard\" (не advanced) — урок первого предъявления полностью нового материала, поэтому нет ни одного задания уровня challenge, это ожидаемо и корректно, не является дефектом.",
+      "severity": "note",
+      "location": "lesson.json#difficulty, adaptation.profile; 04-worksheet/exercise-plan.md"
+    },
+    {
+      "summary": "Задание 1 (различение «один»/«много») строго опирается на prerequisite_knowledge (сравнение групп предметов по количеству без называния чисел, matematika-g1-l-0004/0005) и не задействует числа 2/3 даже количественно (стороны «много» — 4-6 предметов — используются только как нерасчленённая масса, без счёта). Задание 2 (узнавание цифры 1) и Задание 3 (обводка цифры 1) опираются исключительно на new_concepts этого урока (число/цифра 1). Задания не выходят за пределы prerequisite_knowledge + new_concepts этого урока.",
+      "severity": "note",
+      "location": "lesson.json#prerequisite_knowledge, new_concepts; 04-worksheet/exercises.json#L0008-E001.task_content.note, L0008-E002.task_content.note"
+    },
+    {
+      "summary": "Задание 2 использует буквы русского алфавита (О, Т, Ш, Л) как отвлекающие знаки для узнавания цифры 1 среди них — намеренный выбор, чтобы не предъявлять ещё не изученные цифры 2/3 (задокументировано в exercise-plan.md). Формально визуальное различение «цифра / не цифра-буква» не ссылается ни на один prerequisite_knowledge этого урока математики (там нет пункта про азбуку/русский язык), хотя задача не требует чтения или знания названий букв — только перцептивное сравнение формы с уже показанным образцом (support_level: example-provided). Не расценивается как нарушение критерия (задействуется общая визуально-перцептивная функция, не предметное знание другого урока), но рекомендуется, не блокируя вердикт, явное подтверждение primary-school-methodologist, что буквы О/Т/Ш/Л к 8-му уроку года уже визуально знакомы ребёнку по параллельному курсу русского языка/азбуки.",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json#L0008-E002.task_content; 04-worksheet/exercise-plan.md#Задание-2"
+    },
+    {
+      "summary": "Суммарное estimated_time_seconds трёх заданий (90+90+140=320) точно совпадает с lesson.json.timing.worksheet_seconds (320) — косвенное подтверждение согласованности оценок сложности/нагрузки с таймингом сценария (сам тайминг — отдельный под-гейт WORKSHEET_TIMING_PASS, здесь только наблюдение в пользу общей согласованности прогрессии, не отдельная проверка тайминга).",
+      "severity": "note",
+      "location": "lesson.json#timing.worksheet_seconds; 04-worksheet/exercises.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z",
+  "notes": "Проверена только прогрессия сложности и её соответствие lesson.json.difficulty/prerequisite_knowledge/new_concepts (зона ответственности exercise-difficulty-reviewer) — не answer correctness (см. mathematics-expert.report.json, PASS), не diversity/novelty (см. exercise-novelty-qa.md, EXERCISE_NOVELTY_PASS=PASSED в lesson.json), не typography/accessibility/pdf-render. Контент 04-worksheet/exercises.json и content.json не редактировался — только findings. Единственная minor-находка не блокирует: PASS_WITH_NOTES, возврат worksheet-author не требуется."
+}

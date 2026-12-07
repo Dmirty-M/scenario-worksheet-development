@@ -1,0 +1,87 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9046",
+  "description": "Задания урока (task_attempt/task_review) — лист 46.1. Урок без письма букв; новое — сравнение слов по длине и проверка чужого ответа.",
+  "exercises": [
+    {
+      "exercise_id": "L9046-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9046",
+      "objective_id": "obj-1-schet-slogov-dlinnee",
+      "skill_id": "count-syllables",
+      "pedagogical_role": "practice",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "счёт слогов с осознанным замедлением речи на длинных словах",
+      "instruction": "Я назову слово — напиши в клеточку цифру: сколько в нём слогов.",
+      "task_content": {
+        "caption": "Шесть слов. Длинное слово говори медленнее.",
+        "cells": [
+          { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" },
+          { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+        ],
+        "dictation": ["СОК", "ВОДА", "СОБАКА", "ЛЕС", "РУКА", "МОЛОКО"]
+      },
+      "answer_model": { "ответ": [1, 2, 3, 1, 2, 3], "критерий": "цифра соответствует числу слогов" },
+      "expected_error": "Ошибки концентрируются на трёхсложных словах (СОБАКА, МОЛОКО) — теряется средний слог.",
+      "hint": "Длинное слово говори медленнее — тогда средняя часть не потеряется.",
+      "estimated_time_seconds": 135,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9046-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0022-E001",
+        "reason": "Та же форма (цифра в клетке), но слова новые и подобраны парами «однослоговое — трёхсложное», чтобы при разборе было видно, что ошибка возникает не вообще, а именно на длинных словах. На уроке 45 набор был смешанным и такого вывода не давал.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Слова с открытыми слогами (ВО-ДА, СО-БА-КА, РУ-КА, МО-ЛО-КО) — то же ограничение, что на реальном уроке 45: ребёнок считает слоги, а не решает, куда отнести согласный. Источник приёмов — 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md."
+    },
+    {
+      "exercise_id": "L9046-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9046",
+      "objective_id": "obj-2-tri-sloga-s-lovushkoy",
+      "skill_id": "select-by-syllable-count",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "intro",
+      "cognitive_operation": "отбор по точному числу слогов при наличии более длинного слова-ловушки",
+      "instruction": "Обведи те картинки, в названии которых ТРИ слога.",
+      "task_content": {
+        "items": ["🦉 сова", "🐢 черепаха", "⚽ мяч", "🧺 корзина", "🍃 лист", "🚗 машина"]
+      },
+      "answer_model": { "ответ": ["корзина", "машина"], "критерий": "обведены ровно две картинки; черепаха (4 слога) не обведена" },
+      "expected_error": "Обводит черепаху: слово самое длинное на слух, и ребёнок действует по правилу «длинное — значит подходит», не досчитывая до четырёх.",
+      "hint": "Считай точно: нам нужны ровно три слога, не «побольше».",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9046-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0022-E002",
+        "reason": "На реальном уроке 45 отбирались двусложные и все лишние слова отличались от нужных в обе стороны поровну. Здесь впервые есть слово ДЛИННЕЕ нужного (четыре слога), то есть проверяется точность счёта, а не грубое различение «короткое — длинное».",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Все слова новые относительно реального урока 45 (там были луна, сыр, роза, бабочка, груша, паровоз). Эмодзи проверены на однозначность названия."
+    },
+    {
+      "exercise_id": "L9046-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9046",
+      "objective_id": "obj-3-proverka-chuzhogo-otveta",
+      "skill_id": "verify-someone-elses-answer",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "true-false",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка чужого утверждения собственным счётом",
+      "instruction": "Я назову слово и скажу, сколько в нём слогов. Отметь Да, если я права, и Нет, если ошиблась.",
+      "task_content": {
+        "items": ["🐟 рыба — 2 слога", "🐱 кот — 2 слога", "🐶 собака — 3 слога", "🏠 дом — 1 слог", "🐄 корова — 2 слога", "🌙 луна — 2 слога"]
+      },
+      "answer_model": { "ответ": ["Да", "Нет", "Да", "Да", "Нет", "Да"], "критерий": "обе ошибки ведущей (кот, корова) отмечены «Нет»" },
+      "expected_error": "Соглашается со взрослым не считая — отмечает «Да» подряд.",
+      "hint": "Считай сам, не слушай мой ответ. Я предупредила, что ошибусь не один раз.",
+      "estimated_time_seconds": 75,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9046-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «честное предупреждение о ловушке» — docs/production/LESSON_STYLE_GUIDE.md §4.10 (подтверждённый стиль 1 класса). Здесь он обязателен: без предупреждения ребёнок с ЗПР соглашается со взрослым автоматически, и задание превращается в шесть «Да». Обе ошибки ведущей сделаны в сторону МЕНЬШЕГО числа — ровно так ошибается сам ребёнок, и он видит свою типичную ошибку со стороны."
+    }
+  ]
+}

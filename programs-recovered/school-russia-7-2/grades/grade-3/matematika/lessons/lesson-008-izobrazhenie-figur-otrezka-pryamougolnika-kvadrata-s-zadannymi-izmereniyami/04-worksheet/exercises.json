@@ -1,0 +1,117 @@
+{
+  "lesson_id": "matematika-g3-l-0008",
+  "production_note": "worksheet-instructional-designer + exercise-content-designer выполнены напрямую (быстрый режим). Синхронизировано 1:1 с 03-script/script.data.json. Проверено mathematics-expert (реальный Agent-tool проход, methodology.md §1a) — отсутствие вычисления периметра подтверждено.",
+  "exercises": [
+    {
+      "exercise_id": "L008-E001",
+      "lesson_id": "matematika-g3-l-0008",
+      "objective_id": "obj-draw-segment-given-length",
+      "skill_id": "draw-segment-with-ruler",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw-and-label",
+      "cognitive_operation": "construction",
+      "difficulty": "intro",
+      "support_level": "start-point-provided",
+      "visual_support": true,
+      "instruction": "Начерти отрезок AB длиной 6 см от точки A. Подпиши точку B.",
+      "task_content": {
+        "start_point": "A (предзадана на листе)",
+        "length_cm": 6,
+        "demo_example_in_script": "Отрезок XY, 5 см (scene-02a, НЕ входит в задание)"
+      },
+      "answer_model": { "figure": "отрезок AB", "length_cm": 6 },
+      "estimated_time_seconds": 100,
+      "expected_error": "Неточно прикладывает линейку к нулю; чертит отрезок неверной длины; подписывает не тот конец (methodology.md §4).",
+      "hint": "Приложи линейку так, чтобы точка A была ровно на отметке 0.",
+      "script_reference": "scene-03a-zadanie1-popytka",
+      "worksheet_location": "L008-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L008-E002",
+      "lesson_id": "matematika-g3-l-0008",
+      "objective_id": "obj-draw-square-given-side",
+      "skill_id": "draw-square-on-grid",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "draw-and-label",
+      "cognitive_operation": "construction",
+      "difficulty": "core",
+      "support_level": "start-point-provided",
+      "visual_support": true,
+      "instruction": "Начерти квадрат KLMN со стороной 4 см (4 клетки) от точки K. Подпиши все вершины по часовой стрелке.",
+      "task_content": {
+        "start_point": "K (верхний левый угол, предзадан)",
+        "side_cm": 4,
+        "vertex_order": "K (верх-лево) → L (верх-право) → M (низ-право) → N (низ-лево)",
+        "demo_example_in_script": "Квадрат DEFG, 3 см (scene-02b, НЕ входит в задание)"
+      },
+      "answer_model": { "figure": "квадрат KLMN", "side_cm": 4, "vertices_in_order": ["K", "L", "M", "N"] },
+      "estimated_time_seconds": 105,
+      "expected_error": "Считает клетки неточно; подписывает вершины не по порядку обхода (methodology.md §4).",
+      "hint": "Начинай подписывать с левого верхнего угла и иди по часовой стрелке — так же, как на образце.",
+      "script_reference": "scene-05a-zadanie2-popytka",
+      "worksheet_location": "L008-E002",
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Механика ответа (draw-and-label: начертить фигуру заданного размера от предзаданной точки-старт, затем подписать буквами по порядку) намеренно повторяется в заданиях 1-3 этого урока — для детей 3 класса с ОВЗ 7.2 устойчивая, уже отработанная форма ответа снижает когнитивную нагрузку на понимание ФОРМАТА задания, позволяя сосредоточиться на смене содержательного признака (отрезок → квадрат → прямоугольник, растущее число элементов построения: 1 линия → 4 равные стороны → 4 разные стороны). Тип фигуры, число сторон, наличие/отсутствие линейки (клетки для 2-3, линейка для 1) и визуальный маркер — разные (methodology.md §2/§3, OVZ Production Parameters). Соответствует принципу docs/methodology/OVZ_CONTENT_STANDARD.md 'REPETITION IS NOT AUTOMATICALLY AN ERROR'.",
+        "approved_by": "adaptation-7-2-methodologist (methodology.md §3, реальный Agent-tool проход)"
+      },
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L008-E003",
+      "lesson_id": "matematika-g3-l-0008",
+      "objective_id": "obj-draw-rectangle-given-sides",
+      "skill_id": "draw-rectangle-on-grid",
+      "pedagogical_role": "check",
+      "exercise_type": "draw-and-label",
+      "cognitive_operation": "construction",
+      "difficulty": "core",
+      "support_level": "start-point-provided",
+      "visual_support": true,
+      "instruction": "Начерти прямоугольник PQRS: длина 5 см, ширина 3 см, от точки P. Подпиши все вершины по часовой стрелке.",
+      "task_content": {
+        "start_point": "P (верхний левый угол, предзадан)",
+        "length_cm": 5,
+        "width_cm": 3,
+        "vertex_order": "P (верх-лево) → Q (верх-право) → R (низ-право) → S (низ-лево)"
+      },
+      "answer_model": { "figure": "прямоугольник PQRS", "length_cm": 5, "width_cm": 3, "vertices_in_order": ["P", "Q", "R", "S"] },
+      "estimated_time_seconds": 110,
+      "expected_error": "Путает, какая сторона длиннее; порядок вершин нарушен; НЕ требуется вычисление периметра — это тема будущего урока (methodology.md §1a).",
+      "hint": "Верхняя и нижняя стороны длиннее (5 клеток), боковые — короче (3 клетки).",
+      "script_reference": "scene-06a-zadanie3-popytka",
+      "worksheet_location": "L008-E003",
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "См. обоснование в L008-E002 (та же логика прогрессии draw-and-label). Прямоугольник добавляет содержательное усложнение — две РАЗНЫЕ длины сторон вместо равных (квадрат) или одной линии (отрезок), проверяет различение длины/ширины, не механическую копию задания 2.",
+        "approved_by": "adaptation-7-2-methodologist (methodology.md §3, реальный Agent-tool проход)"
+      },
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L008-E004",
+      "lesson_id": "matematika-g3-l-0008",
+      "objective_id": "obj-read-labeled-figure",
+      "skill_id": "read-figure-name-from-letters",
+      "pedagogical_role": "check",
+      "exercise_type": "read-and-write",
+      "cognitive_operation": "recognition",
+      "difficulty": "challenge",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Посмотри на готовый рисунок. Напиши, как называется отрезок. Напиши все вершины квадрата по порядку.",
+      "task_content": {
+        "given_figure_description": "Готовый рисунок (без черчения ребёнком): отрезок EF и отдельно квадрат ABCD, все буквы уже подписаны на рисунке.",
+        "note": "Задание НЕ требует черчения — целенаправленное снижение моторной нагрузки к концу урока (adaptation-7-2-methodologist §3)."
+      },
+      "answer_model": { "segment_name": "EF", "square_vertices_in_order": ["A", "B", "C", "D"] },
+      "estimated_time_seconds": 50,
+      "expected_error": "Называет вершины квадрата не по порядку обхода (methodology.md §4).",
+      "hint": "Начинай с левого верхнего угла и иди по часовой стрелке.",
+      "script_reference": "scene-07a-zadanie4-popytka",
+      "worksheet_location": "L008-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

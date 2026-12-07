@@ -1,0 +1,7 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0012",
+  "description": "Машиночитаемый timing-plan. Хронометраж по образцу эталонных уроков окружающего мира (46:50, 19 сцен): 45 минут — нижняя граница, добирается реальным содержанием.",
+  "target_duration_seconds": 2810,
+  "draft_range_seconds": { "min": 2760, "max": 2880 },
+  "blocks": []
+}

@@ -1,0 +1,112 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9070",
+  "description": "Задания урока (task_attempt/task_review) — лист 70. Заглавная С по убывающей заготовке, заглавная С между наклонными, выбор роста первой буквы на слух.",
+  "exercises": [
+    {
+      "exercise_id": "L9070-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9070",
+      "objective_id": "obj-1-zaglavnaya-s-po-zagotovke",
+      "skill_id": "write-capital-s-guided",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-capital-fading",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение заглавной буквы при убывающей опоре — от почти целой заготовки к одному крючку",
+      "instruction": "Напиши заглавную букву С.",
+      "task_content": {
+        "source": "Прописи. Заглавные, с. 26, задание ①, все 4 строки",
+        "ruling": "рабочая строка + дополнительная сверху",
+        "rows": 4,
+        "support": "заготовка убывает от строки к строке, образцы по краям"
+      },
+      "answer_model": {
+        "критерий": [
+          "буква поднимается до верхней дополнительной строки",
+          "полукруг остался открытым справа",
+          "в четвёртой строке буква дописана целиком, а не оставлена крючком"
+        ]
+      },
+      "expected_error": "Пишет заглавную С ростом со строчную — получается маленькая буква на большой строке.",
+      "hint": "Большая С начинается у самого верха строки.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9070-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Речевая формула пособия: «Пишу влево „Полукруг“ с середины дополнительной строки, пишу элемент „Крючок“ до середины рабочей строки»."
+    },
+    {
+      "exercise_id": "L9070-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9070",
+      "objective_id": "obj-2-zaglavnaya-s-sam",
+      "skill_id": "write-capital-s-unaided",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-capital-unaided",
+      "difficulty": "core",
+      "cognitive_operation": "воспроизведение заглавной буквы без заготовки, с опорой на образцы по краям строки",
+      "instruction": "Напиши букву С между наклонными.",
+      "task_content": {
+        "source": "Прописи. Заглавные, с. 26, задание ②, первые 4 строки",
+        "ruling": "рабочая строка + дополнительная сверху",
+        "rows": 4,
+        "support": "образец в начале и в конце строки, наклонные-ориентиры"
+      },
+      "answer_model": {
+        "критерий": [
+          "буквы в строке одного роста",
+          "последняя буква совпадает по высоте с образцом справа",
+          "все семь строк дописаны до конца"
+        ]
+      },
+      "expected_error": "Буквы мельчают к концу строки: образец остался далеко слева.",
+      "hint": "В конце строки тоже стоит образец — сравни с ним последнюю букву.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9070-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Блок задания ② взят целиком: в пособии это один непрерывный ряд строк, разбивать его по разным урокам нет смысла. Правка пользователя 2026-11-27. Из семи строк оставлены первые четыре."
+    },
+    {
+      "exercise_id": "L9070-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9070",
+      "objective_id": "obj-3-vybor-rosta-s",
+      "skill_id": "choose-letter-height-s",
+      "pedagogical_role": "check",
+      "exercise_type": "dictation-cells-height",
+      "difficulty": "challenge",
+      "cognitive_operation": "решение о росте буквы в зависимости от того, имя это или обычное слово",
+      "instruction": "Послушай слова. Запиши в каждую клетку первую букву слова.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "Соня",
+          "Стас",
+          "сосна",
+          "санки",
+          "Света",
+          "слива"
+        ],
+        "answer": "С С с с С с"
+      },
+      "answer_model": {
+        "клетки": [
+          "С",
+          "С",
+          "с",
+          "с",
+          "С",
+          "с"
+        ],
+        "критерий": [
+          "буква всегда с, решается только рост",
+          "имена и слова идут не через одно — решение принимается про каждое слово"
+        ]
+      },
+      "expected_error": "Пишет все буквы большими, потому что урок про заглавную С.",
+      "hint": "Это имя? Тогда буква высокая.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9070-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Два имени стоят подряд в начале ряда: чередование через одно, на которое ребёнок опирался на листе 66, здесь сознательно сломано. Правка пользователя 2026-11-27. Подпись «Слова» над рядом клеток убрана."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9064",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 34,
+  "title": "Выбираем гласную",
+  "slug": "ktp34-2-pishem-bukvy-oboznachayuschie-glasnye-zvuki",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить выбирать нужную гласную букву на слух — в начале и в середине слова.",
+    "Развивающие: развитие слухового выделения гласного внутри слова.",
+    "Коррекционные (вариант 7.2): письмо и слух разведены по заданиям — сначала рука, потом ухо.",
+    "Воспитательные: буква выбирается по звуку, а не угадывается."
+  ],
+  "planned_results": {
+    "personal": [
+      "Протягивает слово, вместо того чтобы угадать букву."
+    ],
+    "metasubject": [
+      "Выделяет нужную часть целого на слух."
+    ],
+    "subject": [
+      "Ребёнок чередует изученные гласные в строке и записывает гласную, услышанную в начале и в середине слова."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Самостоятельное письмо гласных (реальный урок 63).",
+    "Запись первой буквы слова на слух (реальные уроки 55-58).",
+    "Звуковой анализ слова и место звука (реальные уроки 59, 60)."
+  ],
+  "new_concepts": [
+    "Гласная бывает не только в начале слова, но и в середине.",
+    "Чтобы найти гласную внутри слова, слово надо протянуть.",
+    "В коротком слове гласная обычно одна."
+  ],
+  "vocabulary": [
+    "середина слова",
+    "протянуть",
+    "выбрать",
+    "гласная"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-mixed-vowel-row",
+    "write-first-vowel-by-sound",
+    "write-middle-vowel-by-sound"
+  ],
+  "correctional_development_focus": [
+    "Письменная работа стоит первой и служит разминкой руки перед слуховой.",
+    "В парах чередования рядом стоят непохожие буквы — овальная и крючковая.",
+    "В задании 2 две буквы повторяются: стратегия «все ответы разные» не работает.",
+    "В задании 3 во всех словах ровно одна гласная — ответ однозначный.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие темы КТП 34. Один лист 64.1, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "слова короткие, из трёх-четырёх звуков",
+      "в каждом слове ровно одна гласная",
+      "ударный звук в задании 2",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Пишем буквы, обозначающие гласные звуки» (КТП 34). ВТОРОЕ из двух занятий, НЕ реестровый урок: реестровая запись одна (`russkiy-yazyk-g1-l-0034`, реальный урок 63). Реальный номер урока в проекте — 64, рабочий лист 64.1 (запрос пользователя 2026-11-20). Угол второго занятия: выбор нужной гласной на слух, в том числе внутри слова."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 61-66»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 64.1, 3 задания), answers.md, sources.md. Выбор гласной на слух в начале и середине слова."
+    }
+  ],
+  "created_at": "2026-11-20T00:00:00.000Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

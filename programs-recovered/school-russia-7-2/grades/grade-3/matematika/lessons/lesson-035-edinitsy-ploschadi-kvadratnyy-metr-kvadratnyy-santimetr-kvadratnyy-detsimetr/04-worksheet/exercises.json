@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g3-l-0035",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса): 1 на выбор единицы площади, 1 на обе формулы, 1 текстовая задача в м², 1 обратная задача.",
+  "exercises": [
+    {
+      "exercise_id": "L035-E001", "lesson_id": "matematika-g3-l-0035", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Выбери подходящую единицу площади для трёх предметов.",
+      "task_content": { "items": ["площадь почтовой марки", "площадь обложки учебника", "площадь классной комнаты"] },
+      "answer_model": { "марка": "квадратный сантиметр", "обложка учебника": "квадратный дециметр", "классная комната": "квадратный метр" },
+      "worksheet_location": "L035-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L035-E002", "lesson_id": "matematika-g3-l-0035", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Найди площадь прямоугольника и площадь квадрата.",
+      "task_content": { "structure": ["прямоугольник 7 см × 3 см", "квадрат со стороной 6 см"] },
+      "answer_model": { "прямоугольник": "21 см²", "квадрат": "36 см²" },
+      "worksheet_location": "L035-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L035-E001",
+        "reason": "Тот же exercise_type, но другая когнитивная операция: в E001 выбирают единицу измерения (узнавание), в E002 вычисляют по формуле. Формально одинаковый формат записи, содержательно — разные умения.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L035-E003", "lesson_id": "matematika-g3-l-0035", "exercise_type": "word-problem-grid", "difficulty": "core",
+      "instruction": "Реши текстовую задачу про площадь пола комнаты.",
+      "task_content": { "problem": "Комната имеет форму прямоугольника: длина 5 м, ширина 4 м. Весь пол хотят застелить ковролином. Какова площадь пола?" },
+      "answer_model": { "решение": "5×4=20", "ответ": "20 м²" },
+      "worksheet_location": "L035-E003", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L035-E004", "lesson_id": "matematika-g3-l-0035", "exercise_type": "word-problem-grid", "difficulty": "challenge",
+      "instruction": "Обратная задача: по площади и длине найти ширину.",
+      "task_content": { "problem": "Площадь прямоугольника 24 см². Его длина 8 см. Чему равна ширина?" },
+      "answer_model": { "решение": "24:8=3", "ответ": "3 см (без слова «квадратных»)" },
+      "worksheet_location": "L035-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L035-E003",
+        "reason": "Тот же формат текстовой задачи, но обратное направление: в E003 по сторонам ищут площадь, в E004 по площади ищут сторону. Дополнительно проверяются единицы (см² против см).",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    }
+  ],
+  "level_sheets_note": "Три уровневых листа (§7.3) в лимит max_exercises_by_grade НЕ входят: 21.2 обычный (выбор единицы по образцу, формулы на малых числах, задача про ковёр), 21.3 средний (две обратные задачи, сравнение площадей двух комнат, задача-сопоставление с огородом из урока про периметр), 21.4 повышенный (подбор сторон при площади 18 см², сравнение периметра и площади квадрата со стороной 4 см — оба числа равны 16, площадь составной фигуры)."
+}

@@ -1,0 +1,119 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0015",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 15,
+  "title": "Комнатные растения и их приметы",
+  "slug": "komnatnye-rasteniya-rasteniya-v-tvoem-dome-kratkoe-opisanie",
+
+  "duration": 45,
+  "target_duration_minutes": 44,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2615,
+    "calculated_duration_seconds": 2615,
+    "teacher_speech_seconds": 1610,
+    "student_activity_seconds": 475,
+    "worksheet_seconds": 390,
+    "pause_seconds": 0,
+    "transition_seconds": 140,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: ввести понятие комнатного растения (растёт в помещении, в горшке) и причину, по которой оно живёт в доме, а не на улице (приехало из жарких стран, у нас на улице замёрзнет); дать НАЗВАНИЕ и одну узнаваемую ПРИМЕТУ четырём растениям — фикус, герань, фиалка, кактус; показать, что краткое описание растения состоит из трёх вещей: имя, примета, где стоит.",
+    "Развивающие: узнавание объекта по одному названному признаку; построение короткого описания по готовому плану.",
+    "Коррекционные (вариант 7.2): у каждого растения ровно ОДНА примета, и она проверяется рукой или носом, а не на слух; новых названий четыре, вводятся по одному; понятие «комнатное» проверяется одним вопросом — «замёрзнет ли оно зимой на улице».",
+    "Воспитательные: внимание к растению, которое стоит в доме каждый день и обычно не замечается."
+  ],
+  "planned_results": {
+    "personal": ["Замечает растение у себя дома и может сказать о нём три вещи."],
+    "metasubject": ["Узнаёт предмет по одному названному признаку."],
+    "subject": ["Ребёнок объясняет, какие растения называют комнатными и почему они живут в доме, узнаёт фикус, герань, фиалку и кактус по примете и коротко описывает растение по плану «имя — примета — где стоит»."]
+  },
+  "prerequisite_knowledge": [
+    "Части растения и значение каждой (реальные уроки 21, 23).",
+    "Кактус: толстый стебель с запасом воды, колючки вместо листьев (реальный урок 22).",
+    "Дикорастущие и культурные растения; растения, которые человек выращивает сам (реальные уроки 15, 16).",
+    "Выполненное домашнее задание урока 24: ребёнок провёл ревизию на кухне и отложил семечко на блюдце."
+  ],
+  "new_concepts": [
+    "Комнатное растение — то, которое растёт в помещении, в горшке.",
+    "Многие комнатные растения приехали к нам из жарких стран, поэтому на нашей улице они замёрзнут.",
+    "Комнатные растения зелёные круглый год и не сбрасывают листья, как берёза.",
+    "ФИКУС — большие плотные блестящие листья.",
+    "ГЕРАНЬ — круглые мягкие листья, которые пахнут, если их потрогать.",
+    "ФИАЛКА — маленькая, листья толстые и пушистые, цветочки сидят в самой середине.",
+    "Коротко описать растение — значит сказать три вещи: имя, примету и где оно стоит."
+  ],
+  "vocabulary": ["комнатное растение", "фикус", "герань", "фиалка", "примета"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["recognise-house-plant-by-one-feature", "tell-house-plant-from-outdoor-plant", "describe-plant-by-three-point-plan"],
+  "correctional_development_focus": [
+    "У каждого растения ровно ОДНА примета, и она проверяется действием: лист фикуса можно потрогать (плотный и гладкий), лист герани понюхать, лист фиалки погладить (пушистый), кактус — только посмотреть.",
+    "Новых названий четыре, и они вводятся по одному, с интервалом в сцену; кактус пятым не считается — он знаком с урока 22 и работает как опора.",
+    "Понятие «комнатное растение» проверяется ОДНИМ вопросом, который ребёнок может задать сам: замёрзнет ли оно зимой на улице?",
+    "Слово «родина» в значении «откуда растение родом» намеренно НЕ используется: оно занято уроками 1-4 в значении «родная страна», и для ребёнка с ЗПР второе значение рядом с первым создаёт путаницу. Сказано просто: «приехали из жарких стран».",
+    "В задании 2 отрицательные строки стоят не подряд, и ведущая читает все шесть строк вслух.",
+    "В задании 3 дан готовый порядок рисования (подоконник чертой, горшок, растение, окно, солнце), иначе рисунок рассыпается.",
+    "Физкультминутка повторяет приметы телом сидя: большой лист фикуса, круглый лист герани, пушистый листик фиалки, колючки кактуса.",
+    "Домашнее задание без письма и с заранее названной заменой, если комнатных растений в доме нет.",
+    "Объём речи ведущей удержан в пределах 4 страниц Word (требование пользователя 2026-10-17)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 390, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, третий урок комплекта реальных уроков 23-28. Один лист 25, три задания без самостоятельного письма: соединение, да/нет, рисование. Два устных задания. Одна физкультминутка строго между проверкой задания 1 и заданием 2.",
+    "supports": ["одна примета на растение", "примета проверяется действием", "по одному новому названию на сцену", "один проверочный вопрос про «комнатное»"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": null },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №15 — «Комнатные растения. Растения в твоём доме: краткое описание» (title урока сокращён до «Комнатные растения и их приметы», потому что из него строится имя папки-поставки и docx). ПЕРВОЕ прохождение темы, реальный номер урока в проекте — 25, рабочий лист 25 (запрос пользователя 2026-11-21). Состав растений (фикус, герань, фиалка, кактус) и их приметы — из учебника «Окружающий мир», 1 класс, часть 1, тема «Что растёт на подоконнике?», и поурочных разработок, уроки 9 и 29. См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-11-21", "author": "production-manager (комплект «1 класс, окружающий мир, реальные уроки 23-28»)", "summary": "Урок произведён целиком: script.data.json (17 сцен, 43:35), exercises.json, content.json (лист 25, 3 задания), answers.md, sources.md. Содержание: что такое комнатное растение и почему оно живёт в доме; фикус, герань, фиалка, кактус и по одной примете у каждого; краткое описание по плану «имя — примета — где стоит». Title сокращён для имени папки-поставки, полная реестровая тема — в provenance.note." }
+  ],
+  "created_at": "2026-08-19T09:17:02.482Z",
+  "updated_at": "2026-11-21T00:00:00.000Z"
+}

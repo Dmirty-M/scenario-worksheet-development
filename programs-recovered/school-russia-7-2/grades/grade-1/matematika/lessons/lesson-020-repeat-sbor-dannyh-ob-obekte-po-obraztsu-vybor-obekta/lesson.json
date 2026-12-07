@@ -1,0 +1,162 @@
+{
+  "lesson_id": "matematika-g1-l-9035",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 20,
+  "title": "Описываем фигуру: проверяем описание",
+  "slug": "repeat-sbor-dannyh-ob-obekte-po-obraztsu-vybor-obekta",
+  "duration": 46,
+  "target_duration_minutes": 46,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2760,
+    "calculated_duration_seconds": 2760,
+    "teacher_speech_seconds": 1795,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 400,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить проверять готовое описание объекта по двум признакам; познакомить с описанием, в котором признаки заданы отрицанием («не круг и не красная»); закрепить соотнесение объекта и его описания.",
+    "Развивающие: развитие критичности мышления и умения удерживать два условия одновременно.",
+    "Коррекционные (вариант 7.2): отрицание разбирается как последовательное отбрасывание, без логических терминов; формат «поймай ошибку ведущей» снимает страх собственной ошибки; набор фигур тот же, что на уроке 34.",
+    "Воспитательные: уверенность в собственной проверке — можно не согласиться со взрослым, если проверил."
+  ],
+  "planned_results": {
+    "personal": [
+      "Спокойно указывает на ошибку взрослого, опираясь на собственную проверку."
+    ],
+    "metasubject": [
+      "Применяет стратегию последовательного отбрасывания при нескольких условиях."
+    ],
+    "subject": [
+      "Ребёнок проверяет описание фигуры по форме и цвету, находит фигуру по описанию с отрицанием, соотносит фигуру с её описанием."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Признаки предмета (форма, цвет, размер), порядок описания, правило «нужны два признака» (реальный урок 34).",
+    "Круг и квадрат, число углов квадрата (реальные уроки 20-21)."
+  ],
+  "new_concepts": [
+    "Описание можно проверить: сравнить по очереди форму и цвет.",
+    "Если хоть один признак не совпал — описание неверное.",
+    "Описание бывает с отрицанием: «не круг», «не красная».",
+    "При нескольких условиях отбрасываем лишнее по одному условию за раз."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "verify-description-of-object",
+    "choose-object-by-negative-description",
+    "match-object-to-description",
+    "compare-by-two-features",
+    "write-digit-in-cell"
+  ],
+  "correctional_development_focus": [
+    "Отрицание объясняется как вычёркивание по шагам, без логических терминов.",
+    "Формат «поймай ошибку ведущей» снимает страх собственной ошибки и делает проверку безопасной.",
+    "Во всех описаниях задания 1 верен цвет, а ошибка в форме — ребёнок вынужден проверить оба признака.",
+    "Набор фигур тот же, что на уроке 34: вся нагрузка приходится на новый тип вопроса, а не на новый материал.",
+    "Физкультминутка отличается от урока 34 — движение «верно/неверно» вместо форм и цветов."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок на проверку описания и работу с отрицанием, второе прохождение темы 20. Три задания урока + строка обводки цифр. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "отрицание как отбрасывание по шагам",
+      "проверка чужого описания вместо собственного выбора",
+      "знакомый набор фигур",
+      "жёсткий порядок «форма → цвет»",
+      "контрастные цвета"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы 20 по списку рабочей программы. НЕ реестровый урок (§1 п.13/14 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): реестровая запись одна — matematika-g1-l-0020 (реальный урок 34). Реальный номер урока в проекте — 35, рабочий лист 35.1, по запросу пользователя 2026-09-19. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md (признаки предмета; приём «один называет признак — остальные оценивают»); см. 01-sources/sources.md. Последний урок комплекта реальных уроков 30-35."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-09-19",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 30-35»)",
+      "summary": "Урок создан и произведён целиком: sources.md/methodology.md/script.data.json (11 сцен, 46:00)/exercises.json/content.json (лист 35.1 — 3 задания + строка обводки)/answers.md. НЕ реестровый урок — второе прохождение темы 20, пара к реальному уроку 34; последний урок комплекта."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-12-04",
+      "author": "production-manager (запрос пользователя 2026-12-04: вернуть задание 2 из старых листов)",
+      "summary": "Лист 35.1, задание 2 возвращено в редакцию старого листа: «Обведи фигуру, которая НЕ круг и НЕ красная» — ответ снова синий квадрат. Правка 2026-11-01 («не круглая и при этом красного цвета», ответ — красный квадрат) отменена по запросу пользователя. Ключ ответов переписан; сценарий (сцены 05a, 05b) описывал старую формулировку и теперь снова совпадает с листом."
+    }
+  ],
+  "created_at": "2026-09-19T00:00:00.000Z",
+  "updated_at": "2026-12-04T00:00:00.000Z"
+}

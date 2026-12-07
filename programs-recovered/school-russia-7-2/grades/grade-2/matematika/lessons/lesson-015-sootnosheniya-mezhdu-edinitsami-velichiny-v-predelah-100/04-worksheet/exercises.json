@@ -1,0 +1,43 @@
+{
+  "lesson_id": "matematika-g2-l-0015",
+  "description": "Задания урока (task_attempt/task_review), реальный урок 14.",
+  "exercises": [
+    {
+      "exercise_id": "L015-E001", "lesson_id": "matematika-g2-l-0015", "exercise_type": "fill-in-box", "difficulty": "intro",
+      "instruction": "Заполни соотношения между единицами длины.",
+      "task_content": { "items": ["1 дм = ⬜ см", "1 см = ⬜ мм", "1 дм = ⬜ мм"] },
+      "answer_model": { "1": "10", "2": "10", "3": "100" },
+      "worksheet_location": "L015-E001", "status": "CONTENT_READY",
+      "estimated_time_seconds": 105,
+      "correctional_note": "Три соотношения в порядке возрастания сложности: см→дм, мм→см (уже знакомо), затем самое сложное — сквозной перевод мм→дм."
+    },
+    {
+      "exercise_id": "L015-E002", "lesson_id": "matematika-g2-l-0015", "exercise_type": "compare-sign", "difficulty": "core",
+      "instruction": "Сравни длины в разных единицах. Поставь знак >, < или =.",
+      "task_content": { "items": ["5 см ⬜ 40 мм", "3 дм ⬜ 30 см", "70 мм ⬜ 8 см"] },
+      "answer_model": { "1": ">", "2": "=", "3": "<" },
+      "worksheet_location": "L015-E002", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "Три пары дают все три знака (>, =, <) — не даёт ребёнку угадать закономерность по единообразию ответов.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L015-E001",
+        "reason": "Общая тема (соотношения единиц длины) одна на все 3 задания, но операция другая — сравнение через перевод к одной единице, а не прямое заполнение известного соотношения.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L015-E003", "lesson_id": "matematika-g2-l-0015", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Реши задачу. Карандаш длиной 12 см. Ластик короче карандаша на 7 см. Найди длину ластика в сантиметрах и в миллиметрах.",
+      "task_content": { "problem": "Карандаш — 12 см. Ластик короче карандаша на 7 см. Какова длина ластика?", "structure": ["Действие: 12 − 7 = ______ см", "Длина ластика в мм: ______ мм"] },
+      "answer_model": "12 − 7 = 5 см = 50 мм.",
+      "worksheet_location": "L015-E003", "status": "CONTENT_READY",
+      "estimated_time_seconds": 115,
+      "correctional_note": "Реальная жизненная задача (запрос пользователя) — вычитание + перевод см→мм в одном задании, самый комплексный формат урока.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L015-E002",
+        "reason": "Общая тема (единицы длины) одна на все 3 задания, но здесь — текстовая задача с вычитанием и переводом единиц в ОТВЕТЕ, а не сравнение готовых длин.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "gate": "GATE_3_METHODOLOGY",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "education-compliance-reviewer",
+  "author_agent": "primary-school-methodologist / adaptation-7-2-methodologist (00-brief/brief.md, 02-methodology/methodology.md); curriculum-architect (registries/curriculum/curriculum.json)",
+  "verdict": "BLOCKED_NEEDS_SOURCE",
+  "findings": [
+    {
+      "summary": "Проверка непротиворечия формулировок learning_objectives/planned_results/correctional_development_focus актуальному ФГОС НОО и ФГОС НОО ОВЗ (вариант 7.2) не может быть завершена по существу: первичные документы N1 (ФГОС НОО) и N2 (ФГОС НОО ОВЗ / АООП вариант 7.2) отсутствуют в sources/normative/, статус NEEDS_SOURCE в SOURCES_REQUIRED.md. Это пре-существующий проектный пробел (не новая находка этой проверки, не пытаюсь решить самостоятельно) — эскалация уже зафиксирована в SOURCES_REQUIRED.md, дублирования не создаю.",
+      "severity": "blocker",
+      "location": "SOURCES_REQUIRED.md#N1,N2; lesson.json#provenance_overrides.correctional_development_focus"
+    },
+    {
+      "summary": "Ни один source_id урока (programmy-onlayn-shkola-matematika-1-4-klass, matematika-1-klass-1-chast, pourochnye-razrabotki-matematika-1-klass) не является нормативным документом ФГОС/ФГОС ОВЗ и не выдаётся за таковой. Устаревших/отменённых нормативных ссылок не найдено — по факту ни одна нормативная ссылка вообще не используется (прямое следствие NEEDS_SOURCE по N1/N2). Оснований для эскалации к source-verifier по отменённому/устаревшему документу нет.",
+      "severity": "note",
+      "location": "lesson.json#provenance, provenance_overrides; 02-methodology/methodology.md (врезка провенанса §3)"
+    },
+    {
+      "summary": "Дисциплина provenance по фактически используемым источникам соблюдена: programmy-onlayn-shkola-matematika-1-4-klass — USER_APPROVED, согласован между lesson.json и registries/curriculum/curriculum.json (matematika-g1-l-0008). matematika-1-klass-1-chast — VERIFIED, использован для сверки предметного содержания. pourochnye-razrabotki-matematika-1-klass — DRAFT, явно и многократно продекларирован как вспомогательный (не единственное основание учебной цели), риск не скрыт. GATE_2_SOURCES = PASSED в lesson.json не противоречит этой картине.",
+      "severity": "note",
+      "location": "lesson.json#source_ids,provenance; registries/sources/sources-index.json; registries/curriculum/curriculum.json (matematika-g1-l-0008)"
+    },
+    {
+      "summary": "Запись matematika-g1-l-0008 в registries/curriculum/curriculum.json (lesson_number 8, title, slug, planned_hours 1, section matematika-g1-sec-001) полностью согласована с lesson.json (lesson_number, title, slug, curriculum_hours, section) — расхождений не найдено.",
+      "severity": "note",
+      "location": "registries/curriculum/curriculum.json (matematika-g1-l-0008); lesson.json"
+    },
+    {
+      "summary": "02-methodology/methodology.md, врезка «Источники методических приёмов» (строка 10), содержит формулировку «использованы нейтральные ФГОС-совместимые приёмы» для приёмов, честно помеченных там же как «источника нет». Ярлык «ФГОС-совместимые» создаёт видимость верифицированного нормативного соответствия при отсутствии в проекте самого текста ФГОС НОО (N1 = NEEDS_SOURCE). Рекомендация: заменить на нейтральную формулировку без слова «ФГОС» до загрузки и верификации N1. Не блокирует текущий гейт по существу приёмов — вопрос точности provenance-маркировки.",
+      "severity": "minor",
+      "location": "02-methodology/methodology.md, строка 10 (врезка «Источники методических приёмов»)"
+    },
+    {
+      "summary": "Триада planned_results (personal/metasubject/subject) в lesson.json структурно соответствует общепринятому для ФГОС НОО делению планируемых результатов на личностные/метапредметные/предметные — структурная проверка пройдена. Содержательное подтверждение непротиворечия конкретных формулировок актуальному тексту ФГОС НОО невозможно без N1 (см. blocker-находку выше) — это ограничение объёма проверки, а не найденное противоречие.",
+      "severity": "note",
+      "location": "lesson.json#planned_results"
+    },
+    {
+      "summary": "Коррекционно-развивающий раздел (correctional_development_focus, methodology.md §3) корректно и явно понижен до provenance_overrides.status=DRAFT с точной ссылкой на отсутствие документа АООП НОО вариант 7.2 (N2/M2 в SOURCES_REQUIRED.md) — риск не скрыт, самостоятельная выдумка нормативного обоснования отсутствует, содержание опирается на честно заявленные общие принципы коррекционной педагогики ЗПР без приписывания им статуса федерального норматива. Соответствует правилам no-invent-curriculum/provenance.",
+      "severity": "note",
+      "location": "lesson.json#provenance_overrides.correctional_development_focus; 02-methodology/methodology.md §3 (врезка провенанса)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

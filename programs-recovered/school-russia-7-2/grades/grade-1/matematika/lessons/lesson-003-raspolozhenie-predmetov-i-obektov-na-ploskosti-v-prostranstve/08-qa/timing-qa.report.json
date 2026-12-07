@@ -1,0 +1,67 @@
+[
+  {
+    "gate": "FINAL_TIMING_PASS",
+    "lesson_id": "matematika-g1-l-0003",
+    "reviewer_agent": "script-timing-auditor",
+    "author_agent": "script-writer",
+    "verdict": "PASS_WITH_NOTES",
+    "findings": [
+      {
+        "summary": "Механический пересчет по timing_breakdown (независимо перепроверен вручную по алгоритму scripts/lib/timing.mjs): TOTAL_CALCULATED 45:00 (2700s), DELTA_FROM_TARGET +00:00, все 13 сцен имеют полный timing_breakdown без unaccounted-остатка. RESULT: PASS (коридор DRAFT 44:00-46:00).",
+        "severity": "note",
+        "location": "03-script/script.data.json (все сцены)"
+      },
+      {
+        "summary": "Блок устного объяснения (scene-02-vvod-levo-pravo, scene-03-vvod-verkh-niz, scene-04-vvod-mezhdu; суммарно 1170s / 19.5 мин, ~43% урока) имеет системный разрыв 82-117 секунд на сцену между правдоподобным временем начитки presenter_text (независимый подсчет слов при медленном темпе ~90 слов/мин для 1 класса + явно промаркированные внутритекстовые паузы) и заявленным teacher_speech_seconds. Суммарный разрыв ≈5 минут (≈11% всего урока). Демонстрации в этих сценах уже отдельно учтены в demonstration_seconds (60/70/100s) и не объясняют разрыв. Риск: при реальной озвучке готовое видео может выйти заметно короче заявленных 45:00, за пределы коридора 44:00-46:00 по факту, а не только на бумаге. Не формальное нарушение (категории числово сходятся с duration_seconds), рекомендация - не хардблок DRAFT-стадии, но обязательная хронометражная проверка (реальная начитка) перед SCRIPT_REVIEW/APPROVED.",
+        "severity": "major",
+        "location": "03-script/script.data.json → scenes[1..3] (scene-02-vvod-levo-pravo, scene-03-vvod-verkh-niz, scene-04-vvod-mezhdu) → timing_breakdown.teacher_speech_seconds"
+      },
+      {
+        "summary": "В остальных 10 сценах (приветствие, задания-попытки, проверки, физкультминутка, итоги, домашнее задание) разрыв между подсчетом слов и заявленным teacher_speech_seconds небольшой (9-22с на сцену) и хорошо объясним естественным медленным темпом для 1 класса/ОВЗ - эти сцены реалистичны, дополнительной проверки не требуют.",
+        "severity": "note",
+        "location": "03-script/script.data.json → scenes[0,4-12]"
+      },
+      {
+        "summary": "Пауза 30 сек после каждого task_attempt (scene-05, scene-08, scene-10) реальна и осмысленна: student_pause=true, student_response_time_seconds=30 совпадает с pause_seconds в timing_breakdown, привязана к явной реплике 'Останови видео. Выполни задание.'. Дополнительно заложено реалистичное worksheet_seconds (50/60/70с), растущее пропорционально сложности задания (простое лево/право → сверху/снизу → между с обманкой) - не механическое копирование одного числа.",
+        "severity": "note",
+        "location": "03-script/script.data.json → scene-05-zadanie-1-popytka, scene-08-zadanie-2-popytka, scene-10-zadanie-3-popytka"
+      },
+      {
+        "summary": "04-worksheet/exercises.json ещё не создан (lesson.json.status=PLANNED) - сверка script.worksheet_seconds с реальным estimated_time_seconds заданий невозможна на этой стадии, ожидаемо, требует повторной проверки WORKSHEET_TIMING_PASS после появления рабочего листа.",
+        "severity": "minor",
+        "location": "04-worksheet/exercises.json (отсутствует)"
+      }
+    ],
+    "checked_at": "2026-08-14T00:00:00Z"
+  },
+  {
+    "gate": "LESSON_STRUCTURE_PASS",
+    "lesson_id": "matematika-g1-l-0003",
+    "reviewer_agent": "script-timing-auditor",
+    "author_agent": "script-writer",
+    "verdict": "PASS",
+    "findings": [
+      {
+        "summary": "Технический precheck node scripts/check-lesson-structure.mjs: все обязательные этапы присутствуют в правильном порядке (greeting:1, explanation:3, task_attempt:3, task_review:3, physical_break:1, vocabulary:0 [ожидаемо, математика], summary:1, homework:1), лимит заданий для 1 класса (3, config/lesson-structure.json → max_exercises_by_grade.1) соблюден. NO_EXERCISES_YET - ожидаемое предупреждение, рабочий лист ещё не создан.",
+        "severity": "note",
+        "location": "03-script/script.data.json (порядок сцен)"
+      },
+      {
+        "summary": "Физкультминутка (scene-07-fizminutka) идёт строго между task_review задания 1 (scene-06) и task_attempt задания 2 (scene-08), содержательно связана с темой урока (движения вверх/вниз/влево/вправо повторяют телом словарь урока и готовят к заданию 2), не нейтральная вставка.",
+        "severity": "note",
+        "location": "03-script/script.data.json → scene-07-fizminutka"
+      },
+      {
+        "summary": "Все три task_review (scene-06, scene-09, scene-11) содержательно разбирают логику ответа через возврат к телесной/образной опоре, использованной при объяснении (браслет на левой руке, образ поднимающегося кубика, повторный проход 'дорожки' пальцем с явным объяснением, почему предмет-обманка 'пенёк' не подходит) - не формальное объявление правильного ответа.",
+        "severity": "note",
+        "location": "03-script/script.data.json → scene-06-zadanie-1-proverka, scene-09-zadanie-2-proverka, scene-11-zadanie-3-proverka"
+      },
+      {
+        "summary": "Домашнее задание (scene-13) конкретно (4 предмета по направлениям + 1 предмет 'между двумя другими', явные примеры), использует ту же лексику и не сложнее заданий урока (задание 3 на уроке даже сложнее - обязательная 'обманка', в ДЗ её нет). Соответствует homework_requirements (config/lesson-structure.json) и LESSON_STRUCTURE_STANDARD.md §8.",
+        "severity": "note",
+        "location": "03-script/script.data.json → scene-13-domashnee-zadanie"
+      }
+    ],
+    "checked_at": "2026-08-14T00:00:00Z"
+  }
+]

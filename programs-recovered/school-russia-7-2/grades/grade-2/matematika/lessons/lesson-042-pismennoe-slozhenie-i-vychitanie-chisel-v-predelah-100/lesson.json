@@ -1,0 +1,189 @@
+{
+  "lesson_id": "matematika-g2-l-0042",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-002",
+  "module": null,
+  "lesson_number": 42,
+  "title": "Письменное сложение и вычитание — столбик (1 часть)",
+  "slug": "pismennoe-slozhenie-i-vychitanie-chisel-v-predelah-100",
+
+  "duration": 54,
+  "target_duration_minutes": 54,
+  "curriculum_hours": 4,
+
+  "timing": {
+    "planned_duration_seconds": 2980,
+    "calculated_duration_seconds": 2980,
+    "teacher_speech_seconds": 1660,
+    "student_activity_seconds": 440,
+    "worksheet_seconds": 525,
+    "pause_seconds": 95,
+    "transition_seconds": 260,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести запись сложения и вычитания двузначных чисел столбиком; научить складывать и вычитать без перехода через разряд и складывать с переходом через разряд; ввести случай «дополнение до круглого числа» (единиц ровно десять).",
+    "Развивающие: удержание порядка действий «справа налево»; перевод записи из строчки в столбик; контроль собственной записи.",
+    "Коррекционные (вариант 7.2): столбик пишется ПО КЛЕТКАМ — одна цифра в клетку, разряды выстраиваются сами; перенесённый десяток обязан быть виден на бумаге, а не удерживаться в уме; разбор заданий начинается с проверки записи, а не ответа.",
+    "Воспитательные: аккуратность записи как часть правильного решения, а не как требование к почерку."
+  ],
+
+  "planned_results": {
+    "personal": ["Проверяет сначала запись, потом ответ."],
+    "metasubject": ["Переводит пример из строчки в столбик; находит причину ошибки в записи, а не в счёте."],
+    "subject": [
+      "Ребёнок записывает сложение и вычитание двузначных чисел столбиком с выравниванием разрядов; вычисляет без перехода через разряд и складывает с переходом; понимает случай, когда единиц ровно десять."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Разрядный состав двузначного числа (реальные уроки 3–5).",
+    "Приёмы устного сложения и вычитания, в том числе с переходом через десяток (реальные уроки 24 и 25).",
+    "Проверка вычисления обратным действием (реальный урок 24)."
+  ],
+
+  "new_concepts": [
+    "Запись столбиком: единицы под единицами, десятки под десятками.",
+    "Порядок вычисления в столбике — справа налево.",
+    "В столбике вычитания верхнее число — то, из которого вычитают.",
+    "Десять единиц — это один десяток: под чертой ноль, десяток наверх.",
+    "Перенос десятка при сложении с переходом через разряд."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов создаётся только для уроков русского языка (§3 LESSON_STRUCTURE_STANDARD.md). Для математики его наличие считается нарушением структуры."
+  },
+
+  "skills": [
+    "write-column-addition-subtraction",
+    "compute-column-without-regrouping",
+    "complete-units-to-ten-in-column",
+    "add-with-carry-over",
+    "solve-word-problem-with-full-record"
+  ],
+
+  "correctional_development_focus": [
+    "Столбик пишется строго по клеткам: одна цифра — одна клетка, и разряды выстраиваются без дополнительного усилия.",
+    "Отдельная устная сцена проверяет ЗАПИСЬ, а не счёт: «какая цифра окажется под шестёркой», включая разбор заведомо неверной записи.",
+    "Разбор задания 1 начинается с проверки записи и только потом переходит к ответам — ребёнок узнаёт, где живут ошибки столбика.",
+    "Перенесённый десяток требуется писать наверху видимой цифрой, а не держать в уме.",
+    "Особый случай (единиц ровно десять) вводится ДО общего случая с переходом — он проще и объясняет, откуда берётся десяток наверху.",
+    "Физкультминутка отрабатывает различение разрядов движением: единицы — вниз, десятки — вверх."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 525,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — первая часть блока «Письменное сложение и вычитание»; объединены 4 реестровые записи (l-0042 анкер + l-0041, l-0043, l-0067 доноры). Официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2 листа 26), после вычитания — дополнительная короткая сидячая пауза вне машинной схемы.",
+    "supports": [
+      "клетчатое поле 5×5 мм как разметка разрядов",
+      "подсветка столбцов единиц и десятков разным цветом на экране",
+      "устная сцена на проверку записи, включая неверный образец",
+      "видимая маленькая единица переноса",
+      "разбор, начинающийся с записи, а не с ответа",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 26.2 обычный / 26.3 средний / 26.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0042", "ktp_number": 42, "title": "Письменное сложение и вычитание чисел в пределах 100. Сложение без перехода через разряд" },
+    { "lesson_id": "matematika-g2-l-0041", "ktp_number": 41, "title": "Письменное сложение и вычитание чисел в пределах 100. Дополнение до круглого числа" },
+    { "lesson_id": "matematika-g2-l-0043", "ktp_number": 43, "title": "Письменное сложение и вычитание чисел в пределах 100. Вычитание без перехода через разряд" },
+    { "lesson_id": "matematika-g2-l-0067", "ktp_number": 67, "title": "Алгоритм письменного сложения чисел" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 26 БЛОК „Письменное сложение/вычитание\" (1/2): Без перехода + Дополнение до круглого + С переходом (+ листы)». Объединяет 4 реестровые записи: l-0042 (анкер) + l-0041, l-0043, l-0067 (доноры, переведены в MERGED). Реальный номер урока в проекте — 26, печатный номер основного листа — 26, уровневые листы — 26.2 / 26.3 / 26.4. Методическая основа — поурочные разработки по математике 2 класса: уроки о письменном сложении и вычитании двузначных чисел без перехода и с переходом через десяток."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 2 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «2 класс, реальные уроки 24-30», запрос пользователя 2026-10-20)", "summary": "Урок произведён как первая часть блока «Письменное сложение и вычитание» (реальный номер 26, анкер l-0042 + доноры l-0041/l-0043/l-0067): sources.md, methodology.md, script.data.json (18 сцен), основной лист 26 (самостоятельная запись столбиков на клетчатом поле, сумма с переходом, задача со столбиком), листы уровней 26.2/26.3/26.4, answers.md. Задачи оформлены по правилу 2026-10-20: условие + поле в клетку 5×5 мм до футера. Числовой и сюжетный материал сверен на неповторяемость с уроками 7–25 математики 2 класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:06.314Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

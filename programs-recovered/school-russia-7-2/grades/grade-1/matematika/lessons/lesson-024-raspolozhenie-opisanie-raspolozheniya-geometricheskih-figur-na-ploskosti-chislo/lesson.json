@@ -1,0 +1,111 @@
+{
+  "lesson_id": "matematika-g1-l-0024",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 24,
+  "title": "Число и цифра 6",
+  "slug": "raspolozhenie-opisanie-raspolozheniya-geometricheskih-figur-na-ploskosti-chislo",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2445,
+    "calculated_duration_seconds": 2445,
+    "teacher_speech_seconds": 1520,
+    "student_activity_seconds": 385,
+    "worksheet_seconds": 310,
+    "pause_seconds": 90,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: познакомить с образованием числа 6 из 5, научить писать цифру 6 и определять положение фигуры в ряду (слева, справа, между).",
+    "Развивающие: развитие пересчёта с опорой на палец и голос.",
+    "Коррекционные (вариант 7.2): опора при письме цифры убывает постепенно — две пунктирные, одна, ноль; счёт ведётся касанием каждого предмета.",
+    "Воспитательные: внимательность при сравнении двух похожих рядов."
+  ],
+  "planned_results": {
+    "personal": ["Доводит счёт до конца, не перескакивая через предметы."],
+    "metasubject": ["Проверяет количество повторным пересчётом."],
+    "subject": ["Ребёнок получает число 6 из 5, пишет цифру 6 и описывает положение фигуры словами «слева», «справа», «между»."]
+  },
+  "prerequisite_knowledge": [
+    "Числа и цифры 1-5, письмо цифры 5 (реальные уроки по числам 1-5).",
+    "Пересчёт предметов и запись результата цифрой.",
+    "Названия фигур: треугольник, квадрат, ромб, круг (реальные уроки 40-41)."
+  ],
+  "new_concepts": [
+    "Шесть — это пять и ещё один.",
+    "Цифра 6 пишется одним движением: хвостик сверху, замкнутый животик внизу.",
+    "«Между» — когда с одной стороны один предмет, с другой другой."
+  ],
+  "vocabulary": ["шесть", "цифра", "между", "слева", "справа"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке математики нет." },
+  "skills": ["write-digit-6", "count-objects-write-digit", "describe-position"],
+  "correctional_development_focus": [
+    "Опора при письме цифры убывает внутри задания (две пунктирные цифры → одна → ни одной), а не исчезает сразу.",
+    "Состав числа 6 показан длиной ряда предметов, а не записью сложения, которая ещё не изучена.",
+    "Счёт ведётся касанием каждого предмета и вслух — пропуск становится невозможным.",
+    "Пространственное задание стоит последним и не требует письма: нагрузка к концу урока падает.",
+    "Слово «между» отрабатывается сначала телом (ладони на крайние предметы), потом на листе.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; все движения выполняются по шесть раз — счёт работает на тему урока."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 310, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, новое число 6. Один лист 42.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["убывающая опора при письме цифры", "счёт касанием и вслух", "состав числа показан длиной ряда", "пространственное задание без письма", "слово «между» сначала телом"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема №24 рабочей программы — «Расположение, описание расположения геометрических фигур на плоскости. Число и цифра 6»; в title дан короткий детский вариант. Реальный номер урока в проекте — 42, рабочий лист 42.1 (запрос пользователя 2026-10-10). ПЕРВОЕ прохождение темы, пара к реальному уроку 43. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 24 «Числа 6 и 7. Письмо цифры 6»; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-10", "author": "production-manager (комплект «1 класс, математика, реальные уроки 40-47»)", "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 42.1, 3 задания), answers.md, sources.md. Реальный урок 42, первое прохождение темы 24. В шаблон листа добавлена траектория цифры 6 (DIGIT_PATHS) и поддержка подписи у рядов клеток. Количество карточек в задании 3 ограничено тремя: при четырёх ряд переносится на вторую строку и слово «между» теряет смысл." }
+  ],
+  "created_at": "2026-08-19T09:16:57.154Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

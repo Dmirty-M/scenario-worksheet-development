@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_8_ANSWERS",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "math-verifier",
+  "author_agent": "worksheet-author / exercise-content-designer",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "M1L9-E001 ('Обведи те группы, где ровно два предмета') независимо пересчитан от сырых данных task_content.groups в exercises.json: a=🍄×1 (не обводится), b=🍁×2 (обводится), c=🍎×2 (обводится), d=🥕×1 (не обводится). Совпадает с answer_model.circle=['b','c'] и с текстом 05-answers/answers.md. Число эмодзи-глифов в 04-worksheet/content.json.items ('🍄','🍁🍁','🍎🍎','🥕') совпадает с count в exercises.json. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#M1L9-E001; 04-worksheet/content.json#M1L9-E001; 05-answers/answers.md#M1L9-E001"
+    },
+    {
+      "summary": "M1L9-E002 ('Посчитай предметы, обведи цифру рядом по пунктиру') независимо пересчитан: a=⚽×1→цифра 1, b=✏️×2→цифра 2, c=⭐×1→цифра 1. Совпадает с answer_model={a:1,b:2,c:1}, с traced_digit (1,2,1) и с 04-worksheet/content.json.rows (icon/digit пары идентичны количеству предметов), а также с текстом answers.md. Расхождений в счёте/арифметике нет. (Не относится к математической точности: задание не содержит дистрактора — печатается только верная цифра; это уже отдельно зафиксировано как finding у exercise-difficulty-reviewer/instruction-consistency-reviewer как вопрос педагогического дизайна, не корректности вычисления, и не дублируется здесь как отдельная находка.)",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#M1L9-E002; 04-worksheet/content.json#M1L9-E002; 05-answers/answers.md#M1L9-E002"
+    },
+    {
+      "summary": "M1L9-E003 ('Дорисуй ещё один предмет, чтобы стало два' + бонус 'варежка без пары') независимо пересчитан: a: 🎈 count=1, target_count=2 → дорисовать 2-1=1 шарик; b: 🍁 count=1, target_count=2 → дорисовать 2-1=1 лист. Бонус: cells=[{count:2},{count:2},{count:1}], unpaired_cell_index=2 (0-индексация) → единственная непарная ячейка = 3-я по счёту с единицы. Совпадает с answer_model (a, b, bonus) и с текстом answers.md; content.json.bonus.items поячеечно совпадает с bonus_item.cells. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#M1L9-E003; 04-worksheet/content.json#M1L9-E003; 05-answers/answers.md#M1L9-E003"
+    },
+    {
+      "summary": "Итог: 3 из 3 вычислительных/счётных заданий урока (100%) независимо пересчитаны с нуля от 'сырых' данных task_content, без предварительной опоры на предложенный ответ в answers.md. Ни одного расхождения (severity: blocker) не найдено. Дополнительно: независимый пересчёт совпал с параллельно выполненным пересчётом раздела ANSWER_KEY_PASS (answer-key-reviewer) в 08-qa/worksheet-qa.md — два разных прохода дали идентичный результат по всем трём заданиям.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json; 05-answers/answers.md"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

@@ -1,0 +1,85 @@
+{
+  "lesson_id": "matematika-g1-l-0018",
+  "description": "Задания урока (task_attempt/task_review) — лист 30.1. Строка обводки цифр (L0018-E004) в этот файл НЕ входит: она не разбирается устно с 30-секундной паузой и не считается заданием урока.",
+  "exercises": [
+    {
+      "exercise_id": "L0018-E001",
+      "lesson_id": "matematika-g1-l-0018",
+      "objective_id": "obj-1-dlina-otrezka-v-kletkah",
+      "skill_id": "count-segment-length-in-cells",
+      "pedagogical_role": "practice",
+      "exercise_type": "example-figures",
+      "difficulty": "intro",
+      "cognitive_operation": "счёт клеток и сравнение длин словами",
+      "instruction": "Сосчитай, сколько клеток в каждом отрезке. Обведи самый длинный отрезок.",
+      "task_content": {
+        "figures": [
+          { "kind": "segment", "cells": 2, "labels": ["А", "Б"] },
+          { "kind": "segment", "cells": 4, "labels": ["В", "Г"] },
+          { "kind": "segment", "cells": 3, "labels": ["Д", "Е"] }
+        ]
+      },
+      "answer_model": { "АБ": 2, "ВГ": 4, "ДЕ": 3, "обвести": "ВГ — самый длинный" },
+      "expected_error": "Определяет длину на глаз или считает точки вместо клеток.",
+      "hint": "Веди пальцем по отрезку и считай клетки по одной.",
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L0018-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «Посчитать, сколько клеточек составляет длина каждого отрезка» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 18. Сравнение выражено словом, знаки >, < не используются (позиция 21 программы)."
+    },
+    {
+      "exercise_id": "L0018-E002",
+      "lesson_id": "matematika-g1-l-0018",
+      "objective_id": "obj-2-postroenie-otrezka",
+      "skill_id": "draw-segment-by-two-points",
+      "pedagogical_role": "check",
+      "exercise_type": "draw",
+      "difficulty": "core",
+      "cognitive_operation": "построение отрезка заданной длины по двум точкам",
+      "instruction": "Отсчитай от точки А три клетки вправо и поставь вторую точку. Соедини точки по линейке.",
+      "task_content": { "start_point": { "label": "А" }, "length_cells": 3 },
+      "answer_model": { "критерий": "вторая точка стоит через три клетки от А; отрезок начерчен по линейке; на обоих концах есть точки" },
+      "expected_error": "Ставит точку на глаз, не отсчитав клетки, или чертит линию от руки без линейки.",
+      "hint": "Считай клетки пальцем: одна, две, три — и ставь точку.",
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L0018-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0018-E001",
+        "reason": "Тот же материал (отрезок и счёт клеток), но операция обратная: в задании 1 ребёнок ЧИТАЕТ готовый чертёж, здесь СТРОИТ отрезок сам по правилу «две точки + линейка».",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Как начертить отрезок? Поставить две точки и соединить их» — тот же источник, урок 18; механика «Соедини точки по линейке» — рабочая тетрадь 1 класса."
+    },
+    {
+      "exercise_id": "L0018-E003",
+      "lesson_id": "matematika-g1-l-0018",
+      "objective_id": "obj-3-priznaki-otrezka",
+      "skill_id": "recognise-segment-properties",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "true-false",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка утверждений о признаках точки и отрезка",
+      "instruction": "Послушай утверждения. Отметь Да, если верно, и Нет, если неверно.",
+      "task_content": {
+        "items": [
+          "У отрезка есть начало и конец.",
+          "Точка — это маленькая метка, след карандаша.",
+          "Отрезок можно продолжать без конца, он бесконечный."
+        ]
+      },
+      "answer_model": { "1": "Да", "2": "Да", "3": "Нет — без конца можно продолжать прямую, у отрезка есть оба конца" },
+      "expected_error": "Отмечает «Да» в третьем утверждении, путая отрезок с прямой линией.",
+      "hint": "Вспомни нитку: отрезанный кусочек продолжать нельзя.",
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L0018-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0018-E001",
+        "reason": "Та же тема, но работа не с чертежом, а со словесным утверждением: ребёнок проверяет признак, а не считает клетки. Формат ответа (Да/Нет) отличается от обводки и черчения.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Формулировки признаков взяты из источника: «у отрезка есть и начало, и конец», «прямая не имеет ни начала, ни конца». Слово «луч» в уроке не используется — его различение по программе идёт позже."
+    }
+  ]
+}

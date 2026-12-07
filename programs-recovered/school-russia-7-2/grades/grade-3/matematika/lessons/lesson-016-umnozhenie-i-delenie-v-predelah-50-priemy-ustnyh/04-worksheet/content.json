@@ -1,0 +1,66 @@
+{
+  "lesson_id": "matematika-g3-l-0016",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Приёмы устных вычислений: круглые числа и сумма на число",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L016-E001",
+      "exercise_ref": "L016-E001",
+      "type": "fill-in",
+      "instruction": "Задание 1. Реши примеры на умножение круглых чисел.",
+      "difficulty": "intro",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "10 × 2 =",
+        "3 × 10 =",
+        "20 × 2 ="
+      ],
+      "answer_ref": "L016-E001",
+      "correctional_note": "Круглые числа — считаем только десятки, ноль возвращаем к ответу. Правка 2026-09-20 (запрос пользователя): вместо поля на 2 клетки — полоса клеток 5×5мм ДО ПРАВОГО КРАЯ листа (`fill-in` + `numeric_blanks`, тот же `.write-row-cells`, что на листе 14). Ребёнку есть где записать рассуждение целиком, а не только готовый ответ."
+    },
+    {
+      "exercise_id": "L016-E002",
+      "exercise_ref": "L016-E002",
+      "type": "fill-in",
+      "instruction": "Задание 2. Реши примеры на деление круглых чисел.",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "40 : 2 =",
+        "30 : 10 =",
+        "40 : 20 ="
+      ],
+      "answer_ref": "L016-E002",
+      "correctional_note": "Тот же приём, что задание 1, для деления — включая круглое на круглое (40:20). Правка 2026-09-20 (запрос пользователя): клетки доведены до правого края листа (`fill-in` + `numeric_blanks`)."
+    },
+    {
+      "exercise_id": "L016-E003",
+      "exercise_ref": "L016-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. Заполни схему разложения.",
+      "difficulty": "core",
+      "structure": [
+        "32 × 3 = (30 + 2) × 3 = 30×3 + 2×3 = [[2]] + [[1]] = [[2]]"
+      ],
+      "answer_ref": "L016-E003",
+      "correctional_note": "Подробная схема способа «сумма на число» — все промежуточные шаги видны."
+    },
+    {
+      "exercise_id": "L016-E004",
+      "exercise_ref": "L016-E004",
+      "type": "write-answer-structured",
+      "instruction": "Задание 4. В библиотеке 84 книги. Их расставили поровну на 4 полки. Сколько книг на одной полке?",
+      "difficulty": "challenge",
+      "problem": "В библиотеке 84 книги расставили поровну на 4 полки. Сколько книг на одной полке?",
+      "structure": [
+        "84 : 4 = (80 + 4) : 4 = 80:4 + 4:4 = [[2]] + [[1]] = [[2]]"
+      ],
+      "answer_ref": "L016-E004",
+      "correctional_note": "Применение способа суммы для деления в текстовой задаче."
+    }
+  ],
+  "assets_used": []
+}

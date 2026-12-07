@@ -1,0 +1,60 @@
+{
+  "lesson_id": "matematika-g1-l-0013",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Многоугольники. Число и цифра 4",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L013-E001",
+      "exercise_ref": "L013-E001",
+      "type": "cross-out-odd",
+      "instruction": "Задание 1. Три фигуры — многоугольники (есть углы), одна — нет. Зачеркни фигуру без углов.",
+      "difficulty": "intro",
+      "items": ["🔺 треугольник", "⚪ круг", "🟥 квадрат", "🔷 ромб"],
+      "no_check_mark": true,
+      "answer_ref": "L013-E001",
+      "correctional_note": "Круг — единственная фигура без углов, остальные три — многоугольники с разным числом сторон (3, 4, 4)."
+    },
+    {
+      "exercise_id": "L013-E002",
+      "exercise_ref": "L013-E002",
+      "type": "draw",
+      "instruction": "Задание 2. От точки А начерти квадрат. Все стороны — по 3 клетки.",
+      "difficulty": "core",
+      "start_point": { "x_mm": 20, "y_mm": 20, "label": "А" },
+      "height_mm": 60,
+      "answer_ref": "L013-E002",
+      "correctional_note": "Черчение от руки на клетчатом поле — прямое требование темы урока («изображение от руки на листе в клетку»). Точка в узле клетки (кратно 5мм), сторона 3 клетки = 15мм."
+    },
+    {
+      "exercise_id": "L013-E003",
+      "exercise_ref": "L013-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Сколько углов у треугольника? Обведи число.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": ["2", "3", "4"],
+      "answer_ref": "L013-E003",
+      "correctional_note": "Сравнение количества углов у разных многоугольников (треугольник — 3, квадрат — 4) — прямое требование темы урока («сравнение»)."
+    },
+    {
+      "exercise_id": "L013-E004",
+      "exercise_ref": "L013-E004",
+      "type": "digit-trace-row",
+      "instruction": "Задание 4. Обведи цифру 4 по пунктиру до конца строки.",
+      "difficulty": "intro",
+      "small_cells": true,
+      "cells": [
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" },
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" },
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" },
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" },
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" },
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" },
+        { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }, { "cell": "digit", "value": "4" }
+      ],
+      "correctional_note": "Тренировка руки (запрос пользователя 2026-08-20) — цифра 4 введена ВПЕРВЫЕ на этом уроке. Не входит в exercises.json — не разбирается устно с 30-секундной паузой. Правка 2026-10-15 (решение пользователя): клетка 8×8мм вместо 17×17мм — большая клетка 8мм остаётся единственным увеличенным размером в проекте, 17мм не используется; при 8мм строка доводится до конца листа (21 клетка = 188мм из 189.4мм доступной ширины) по правилу «любые прописи всегда доводим до конца строки», тогда как 6 клеток по 17мм занимали только половину строки."
+    }
+  ],
+  "assets_used": []
+}

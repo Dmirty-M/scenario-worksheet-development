@@ -1,0 +1,126 @@
+{
+  "lesson_id": "matematika-g3-l-0013",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "matematika",
+  "section": "matematika-g3-sec-001",
+  "module": null,
+  "lesson_number": 13,
+  "title": "Таблица умножения и деления",
+  "slug": "tablitsa-umnozheniya-i-deleniya",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1305,
+    "student_activity_seconds": 265,
+    "worksheet_seconds": 365,
+    "pause_seconds": 200,
+    "transition_seconds": 200,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести таблицу умножения и деления как инструмент запоминания уже известных фактов (не новое правило вычисления).",
+    "Научить читать таблицу — находить произведение по строке и столбцу и множитель по строке и произведению.",
+    "Начать перенос табличных фактов в самостоятельное вычисление и текстовые задачи."
+  ],
+  "planned_results": {
+    "personal": ["Готовность постепенно заучивать таблицу наизусть небольшими порциями, без тревожности перед объёмом."],
+    "metasubject": ["Умение пользоваться справочным инструментом (таблицей) для проверки/ускорения вычислений."],
+    "subject": ["Ребёнок находит произведение и множитель по таблице, самостоятельно воспроизводит табличные факты, применяет их в текстовой задаче."]
+  },
+  "prerequisite_knowledge": ["Переместительное свойство умножения (matematika-g3-l-0011, реальный урок 10).", "Взаимосвязь умножения и деления (matematika-g3-l-0012, реальный урок 11)."],
+  "new_concepts": ["Таблица умножения и деления (структура: строка × столбец = пересечение)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Чтение таблицы умножения (прямое и обратное направление).", "Самостоятельное воспроизведение табличных фактов.", "Применение табличного факта в текстовой задаче."],
+  "correctional_development_focus": [
+    "Таблица вводится как инструмент ПОМОЩИ, а не новая тема для зубрёжки с нуля — снижает тревожность перед большим объёмом фактов.",
+    "Постепенность: чтение готовой таблицы (задания 1-2) → самостоятельное вспоминание строки (задание 3) → применение в текстовой задаче (задание 4).",
+    "Домашнее задание разбито на маленький конкретный шаг (3 примера в день), а не «выучи всю таблицу целиком» — реалистичный объём для варианта 7.2.",
+    "Два справочных постера (Лист 12.2, запрос пользователя 2026-08-20) — не задание, а материал для развешивания дома и постепенного визуального заучивания."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 365,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс — таблица вводится как инструмент, не новая тема; постепенный переход чтение→самостоятельное вычисление→применение; домашнее задание с конкретным малым объёмом (3 примера в день).",
+    "supports": ["демонстрация чтения таблицы на конкретном примере (6×7=42)", "1 устный пример-задание перед листом", "словесный маркер смены типа перед каждым заданием", "физкультминутка строго сидячая, тематически связана с поиском строки/столбца", "два справочных постера для развешивания и постепенного заучивания дома"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g3-l-0013, точное совпадение названия с позицией 13 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил двойную нумерацию: по списку 13, реальный номер урока в проекте — 12 (--real-lesson-number 12 при экспорте docx/komplekt). Содержание постеров (Лист 12.2) — два образца multiplication table предоставлены пользователем напрямую 2026-08-20 (C:\\Users\\mgoup\\Downloads\\таблица умножения.jpg, таблица умножения особая.jpg), USER_APPROVED, воспроизведены как детерминированный HTML/CSS (не встроенное изображение) через новые exercise_type multiplication-table-list/multiplication-table-grid."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 3 из 5, реальный урок 12)", "summary": "Полное производство: methodology/timing-plan/script.data.json (1 устный пример перед листом, физкультминутка строго сидячая, рекомендация повесить постер на стену в homework, Пик/Тиша — немые визуальные спутники)/content.json+exercises.json (4 задания: чтение таблицы прямое/обратное, самостоятельное воспроизведение строки, текстовая задача + 2 справочных постера L013-E005/E006 НЕ в exercises.json)/answers.md. Новые компоненты шаблона multiplication-table-list/multiplication-table-grid добавлены в templates/html/worksheet-template.html. exercises.total=4, provenance с двойной нумерацией (список 13 / реальный 12)." }
+  ],
+  "created_at": "2026-08-19T09:17:19.495Z",
+  "updated_at": "2026-08-20T07:40:00.000Z"
+}

@@ -1,0 +1,137 @@
+{
+  "lesson_id": "matematika-g1-l-0040",
+  "description": "Задания урока (task_attempt/task_review) — лист 72. Запись примера по словам «увеличить на», увеличение числа предметов на 3, различение записей по второму слагаемому.",
+  "exercises": [
+    {
+      "exercise_id": "L0040-E001",
+      "lesson_id": "matematika-g1-l-0040",
+      "objective_id": "obj-1-zapis-po-slovam",
+      "skill_id": "write-increase-as-sum",
+      "pedagogical_role": "intro",
+      "exercise_type": "words-to-equation",
+      "difficulty": "intro",
+      "cognitive_operation": "перевод словесного задания в числовую запись с сохранением порядка чисел",
+      "instruction": "Запиши пример в окошки.",
+      "task_content": {
+        "items": [
+          "4 увеличить на 2",
+          "3 увеличить на 5",
+          "6 увеличить на 1",
+          "2 увеличить на 4"
+        ],
+        "cells_per_row": 3
+      },
+      "answer_model": {
+        "по строкам": [
+          "4 + 2 = 6",
+          "3 + 5 = 8",
+          "6 + 1 = 7",
+          "2 + 4 = 6"
+        ]
+      },
+      "expected_error": "Меняет числа местами: пишет 2 + 4 там, где надо 4 + 2.",
+      "hint": "Первое окошко — то, что было; второе — на сколько увеличили.",
+      "estimated_time_seconds": 135,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0040-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Оба слагаемых напечатаны словами рядом — придумывать ничего не нужно, работа идёт только над ПОРЯДКОМ и над результатом. Первая и последняя строки дают одинаковый ответ 6 при разных числах: это связывает урок с темой вчерашнего занятия (одна сумма из разных пар) и не даёт решать «по виду записи»."
+    },
+    {
+      "exercise_id": "L0040-E002",
+      "lesson_id": "matematika-g1-l-0040",
+      "objective_id": "obj-2-uvelichit-na-3",
+      "skill_id": "increase-number-by-n",
+      "pedagogical_role": "practice",
+      "exercise_type": "count-and-increase",
+      "difficulty": "core",
+      "cognitive_operation": "счёт предметов и увеличение полученного числа на постоянную величину",
+      "instruction": "Посчитай предметы, увеличь число на 3 и запиши ответ в клетку.",
+      "task_content": {
+        "rows": [
+          {
+            "icon": "ёлочка",
+            "count": 2,
+            "answer": 5
+          },
+          {
+            "icon": "пончик",
+            "count": 4,
+            "answer": 7
+          },
+          {
+            "icon": "снежинка",
+            "count": 5,
+            "answer": 8
+          },
+          {
+            "icon": "птичка",
+            "count": 1,
+            "answer": 4
+          },
+          {
+            "icon": "крендель",
+            "count": 6,
+            "answer": 9
+          }
+        ]
+      },
+      "answer_model": {
+        "по строкам": [
+          5,
+          7,
+          8,
+          4,
+          9
+        ]
+      },
+      "expected_error": "Записывает в клетку количество картинок, забыв прибавить три.",
+      "hint": "Посчитал картинки — теперь прибавь к этому числу три.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0040-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Прибавляемое число одно и то же во всех пяти строках — это снимает половину нагрузки и позволяет ребёнку сосредоточиться на счёте. Строка с ОДНОЙ картинкой стоит четвёртой, а не первой: ребёнок, привыкший к группам из нескольких предметов, должен увидеть и такой случай. Количества 2, 4, 5, 1, 6 не повторяют числа задания 1."
+    },
+    {
+      "exercise_id": "L0040-E003",
+      "lesson_id": "matematika-g1-l-0040",
+      "objective_id": "obj-3-na-skolko-uvelichili",
+      "skill_id": "recognize-increase-by-2",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-records-by-second-addend",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение признака записи без вычисления её значения",
+      "instruction": "Обведи записи, в которых число увеличили на 2.",
+      "task_content": {
+        "items": [
+          "3 + 2",
+          "4 + 1",
+          "6 + 2",
+          "5 + 3",
+          "1 + 2",
+          "7 + 4"
+        ]
+      },
+      "answer_model": {
+        "обвести": [
+          "3 + 2",
+          "6 + 2",
+          "1 + 2"
+        ],
+        "не обводить": [
+          "4 + 1",
+          "5 + 3",
+          "7 + 4"
+        ]
+      },
+      "expected_error": "Обводит записи с большим первым числом, решив, что «увеличили сильнее».",
+      "hint": "Смотри только на второе число записи.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0040-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Единственное задание листа, где СЧИТАТЬ не надо вовсе: ответов в карточках нет, решение принимается по признаку. Это и есть проверка главной мысли урока — «на сколько увеличили» показывает второе число. Нужные карточки стоят на позициях 1, 3 и 5; в паре «6 + 2» и «1 + 2» первые числа нарочно сильно разные, чтобы разобрать на проверке, что размер первого числа на ответ не влияет."
+    }
+  ]
+}

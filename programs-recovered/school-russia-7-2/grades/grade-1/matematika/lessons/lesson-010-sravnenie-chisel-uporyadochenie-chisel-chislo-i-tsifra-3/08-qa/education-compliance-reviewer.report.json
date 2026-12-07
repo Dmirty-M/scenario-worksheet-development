@@ -1,0 +1,35 @@
+{
+  "gate": "GATE_3_METHODOLOGY",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "education-compliance-reviewer",
+  "author_agent": "primary-school-methodologist + adaptation-7-2-methodologist + curriculum-architect + production-manager (create-lessons.mjs) + content-director",
+  "verdict": "BLOCKED_NEEDS_SOURCE",
+  "findings": [
+    {
+      "summary": "В проекте физически отсутствует любой документ типа normative: sources/normative/ содержит только README.md, в registries/sources/sources-index.json нет ни одной записи с type: normative. SOURCES_REQUIRED.md §1 фиксирует N1 (ФГОС НОО), N2 (ФГОС НОО ОВЗ / АООП вариант 7.2) и N3 (СанПиН) как NEEDS_SOURCE — тот же пре-существующий проектный пробел, что уже зафиксирован для matematika-g1-l-0003. Формальная сверка learning_objectives/planned_results/correctional_development_focus/adaptation.profile урока matematika-g1-l-0010 с текстом ФГОС НОО и ФГОС НОО ОВЗ невозможна. Эскалируется source-librarian/source-verifier для загрузки и верификации N1/N2/N3.",
+      "severity": "blocker",
+      "location": "sources/normative/README.md; registries/sources/sources-index.json; SOURCES_REQUIRED.md §1 (N1, N2, N3)"
+    },
+    {
+      "summary": "lesson.json.adaptation.profile и correctional_development_focus используют формулировку «АООП ЗПР 7.2» как обозначение нормативной рамки для конкретных коррекционных приёмов (карточки 1/2/3 в кадре весь урок, лимит слов в инструкции, доп. паузы 2-5 сек). methodology.md §3.0 сам явно фиксирует отсутствие в проекте профильного нормативного/методического документа именно по коррекционной методике варианта 7.2 (SOURCES_REQUIRED.md M2/N2 = NEEDS_SOURCE) — приёмы построены на общеотраслевых принципах дефектологии и внутреннем docs/methodology/OVZ_CONTENT_STANDARD.md, не на тексте АООП 7.2. Прозрачность methodology.md снижает, но не устраняет риск того, что ярлык воспринимается как подтверждённое нормативное соответствие.",
+      "severity": "major",
+      "location": "lesson.json → adaptation.profile, correctional_development_focus; 02-methodology/methodology.md §3.0"
+    },
+    {
+      "summary": "Provenance учебных целей смешанный: основной source_id (programmy-onlayn-shkola-matematika-1-4-klass, USER_APPROVED) технически не прочитан (.docx), статус присвоен решением пользователя, не по факту сверки текста; вспомогательный source_id для конкретных методических формулировок (pourochnye-razrabotki-matematika-1-klass) имеет статус DRAFT в реестре. lesson.json.provenance.note честно и явно разграничивает подтверждённые и неподтверждённые по существу поля — позитивная практика прозрачности, снижающая, но не устраняющая риск для GATE_2_SOURCES/GATE_3_METHODOLOGY.",
+      "severity": "note",
+      "location": "lesson.json.provenance; registries/sources/sources-index.json → programmy-onlayn-shkola-matematika-1-4-klass, pourochnye-razrabotki-matematika-1-klass"
+    },
+    {
+      "summary": "Содержательно (без опоры на VERIFIED текст ФГОС, на основании общеизвестного содержания типовой программы 1 класса) явных признаков противоречия ФГОС НОО/ФГОС НОО ОВЗ в learning_objectives/planned_results не обнаружено. Решение methodology.md §3.5 ограничить упорядочение только возрастанием на этом занятии (без убывания) — обоснованная дозировка новизны для варианта 7.2, а не занижение программной цели темы (убывание явно отложено на следующий урок, не удалено из программы) — соответствует принципу «форма/темп меняется, цель не занижается» (docs/methodology/OVZ_CONTENT_STANDARD.md). Наблюдение не заменяет формальную сверку и не может быть основанием для PASS.",
+      "severity": "note",
+      "location": "lesson.json.learning_objectives, planned_results; 02-methodology/methodology.md §1, §3.5"
+    },
+    {
+      "summary": "Запись matematika-g1-l-0010 в registries/curriculum/curriculum.json внутренне согласована с lesson.json (lesson_number, title, slug, planned_hours/curriculum_hours, основной source_id) — расхождений реестр↔урок для GATE_1_CURRICULUM не найдено. Отдельно подтверждено ранее зафиксированное (mathematics-expert, 08-qa/script-qa.md и content-qa.md) невыполненное расхождение brief.md §2 («возрастание и убывание») vs фактически принятое ограничение только возрастанием — документационное, не искажает предметную цель темы.",
+      "severity": "note",
+      "location": "registries/curriculum/curriculum.json → узел matematika-g1-l-0010; 00-brief/brief.md §2"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

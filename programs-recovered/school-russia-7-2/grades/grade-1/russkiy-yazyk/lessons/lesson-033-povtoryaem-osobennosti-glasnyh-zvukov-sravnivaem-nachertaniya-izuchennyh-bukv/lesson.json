@@ -1,0 +1,114 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0033",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 33,
+  "title": "Повторяем гласные звуки",
+  "slug": "povtoryaem-osobennosti-glasnyh-zvukov-sravnivaem-nachertaniya-izuchennyh-bukv",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 390,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "azbuka-1-klass-1-chast", "propisi-1kl-1ch-shkola-rossii"],
+
+  "learning_objectives": [
+    "Образовательные: повторить главную особенность гласного звука (тянется, поётся, воздух выходит свободно) и сравнить начертания четырёх изученных гласных букв по их деталям.",
+    "Развивающие: поиск гласного звука ВНУТРИ слова; сличение услышанного с названным.",
+    "Коррекционные (вариант 7.2): примета гласного проверяется ртом и рукой, а не запоминается определением; у каждой строки письма свой критерий, названный отдельно.",
+    "Воспитательные: проверять чужое утверждение, а не соглашаться по инерции."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет услышанное собственным произнесением."],
+    "metasubject": ["Видит общие детали в разных знаках."],
+    "subject": ["Ребёнок пишет по памяти четыре гласные буквы, объясняет, почему звук гласный, находит гласный внутри слова и проверяет названный звук."]
+  },
+  "prerequisite_knowledge": [
+    "Письмо букв а, о, и, ы (реальные уроки 37-52).",
+    "Особенность гласных: тянутся и поются (реальные уроки 31, 32).",
+    "Детали букв: овал и крючок (реальные уроки 29-34).",
+    "Проверка чужого ответа (реальный урок 51 математики — приём «поймай ошибку» встречался и там)."
+  ],
+  "new_concepts": [
+    "Все четыре изученные гласные тянутся и поются: воздух выходит свободно.",
+    "Согласный звук можно протянуть, но он гудит, а не поётся.",
+    "Все четыре буквы собраны из двух деталей — овала и крючка.",
+    "Гласный звук может стоять и внутри слова, а не только в начале."
+  ],
+  "vocabulary": ["гласный", "поётся", "свободно", "деталь", "овал", "крючок"],
+  "spelling_vocabulary": { "status": "SUSPENDED", "entry_id": null, "words": [], "note": "Словарные слова в 1 классе приостановлены. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["write-letters-from-memory", "find-vowel-in-word", "verify-statement"],
+  "correctional_development_focus": [
+    "Примета гласного проверяется телом: ребёнок тянет звук, пробует протянуть [м], кладёт ладошку под подбородок.",
+    "Сравнение начертаний идёт через ДЕТАЛИ (овал, крючок), которые ребёнок писал отдельными уроками, — новых понятий не вводится.",
+    "В задании 1 у каждой строки свой критерий, он называется отдельно; общий критерий один и проверяется в конце.",
+    "В задании 2 встроена самопроверка: все четыре ответа обязаны быть разными.",
+    "В задании 3 верные и неверные строки идут блоками по три: после трёх совпадений подряд удержать внимание труднее всего.",
+    "Физкультминутка — пение всех четырёх гласных с движением: примета «поётся» проверяется голосом.",
+    "Домашнее задание — ОДНО задание на самом близком ребёнку слове: его собственном имени."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 410, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, седьмой урок комплекта реальных уроков 47-54. Один лист 53.1, три задания, слов ребёнок не пишет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["проверка приметы ртом и рукой", "свой критерий у каждой строки", "самопроверка по различию ответов", "предупреждение о ловушке"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "azbuka-1-klass-1-chast", "propisi-1kl-1ch-shkola-rossii"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №33 «Повторяем особенности гласных звуков. Сравниваем начертания изученных букв, обозначающих гласные звуки». Поле title сокращено до «Повторяем гласные звуки» для имени папки-поставки и docx; полная реестровая формулировка — здесь. Реальный номер урока в проекте — 53, рабочий лист 53.1 (запрос пользователя 2026-10-17). См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 47-54»)", "summary": "Урок произведён целиком: script.data.json (12 сцен, 41:45), exercises.json, content.json (лист 53.1, 3 задания), answers.md, sources.md. Реальный номер 53. Главное содержание: примета гласного звука, сравнение начертаний четырёх букв по деталям, поиск гласного внутри слова." }
+  ],
+  "created_at": "2026-08-19T09:16:51.664Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

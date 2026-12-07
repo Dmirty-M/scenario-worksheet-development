@@ -1,0 +1,14 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0016",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: корень слова — окончание",
+  "student_instructions_header": "Рабочий лист 13.3 — средний уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    { "exercise_id": "L0016-SR-E001", "exercise_ref": "L0016-SR-E001", "type": "fill-in", "instruction": "Выпиши окончание каждой формы слова.", "difficulty": "medium", "items": ["сестра", "сестры", "сестре", "сестру", "сестрой", "сёстры"], "answer_ref": "L0016-SR-E001", "correctional_note": "6 форм вместо 5 — больший объём." },
+    { "exercise_id": "L0016-SR-E002", "exercise_ref": "L0016-SR-E002", "type": "sort-classify", "instruction": "Раздели слова: нулевое окончание/окончание видно.", "difficulty": "medium", "items": ["нож", "дверь", "стул", "ваза", "путь", "зверь"], "columns": ["Нулевое окончание", "Окончание видно"], "answer_ref": "L0016-SR-E002", "correctional_note": "6 слов, включая существительные женского рода с мягким знаком (дверь/путь/зверь — тоже нулевое окончание)." },
+    { "exercise_id": "L0016-SR-E003", "exercise_ref": "L0016-SR-E003", "type": "open-question", "instruction": "Измени слово «облако» по падежам — напиши 4 разные формы.", "difficulty": "medium", "items": ["облако"], "answer_ref": "L0016-SR-E003", "correctional_note": "4 формы вместо 3 на основном листе." },
+    { "exercise_id": "L0016-SR-E004", "exercise_ref": "L0016-SR-E004", "type": "fill-in", "instruction": "Допиши окончание по указанному падежу.", "difficulty": "medium", "items": ["нет мост_ (Р.п.)", "дал пут_ (Д.п.)", "вижу озер_ (В.п.)", "горжусь стран_ (Т.п.)"], "answer_ref": "L0016-SR-E004", "correctional_note": "Слова сложнее, включая существительное на -ть (путь)." },
+    { "exercise_id": "L0016-SR-E005", "exercise_ref": "L0016-SR-E005", "type": "fill-in", "instruction": "Есть ли у слова нулевое окончание? Да/нет.", "difficulty": "medium", "items": ["путь", "озеро", "степь", "река", "ночь"], "answer_ref": "L0016-SR-E005", "correctional_note": "Включает существительные женского рода с мягким знаком на конце (степь/ночь — тоже нулевое)." }
+  ],
+  "assets_used": []
+}

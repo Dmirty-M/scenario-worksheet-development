@@ -1,0 +1,155 @@
+{
+  "lesson_id": "matematika-g1-l-0022",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 22,
+  "title": "Сравниваем по высоте: выше — ниже",
+  "slug": "sravnenie-bez-izmereniya-vyshe-nizhe-shire-uzhe-dlinnee",
+
+  "duration": 48,
+  "target_duration_minutes": 48,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2880,
+    "calculated_duration_seconds": 2880,
+    "teacher_speech_seconds": 1870,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 445,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить сравнивать предметы по высоте без измерительного прибора; ввести правило «прежде чем сравнивать, поставь предметы на одну линию»; научить находить самый высокий и самый низкий из трёх попарным перебором; научить проверять готовое утверждение о высоте.",
+    "Развивающие: развитие умения удерживать основание сравнения (общая линия) и вести перебор, а не выбирать первое попавшееся.",
+    "Коррекционные (вариант 7.2): пара слов «выше — ниже» вводится сразу вместе по формуле «если А выше Б, то Б ниже А»; телесная опора — сравнение собственного роста со взрослым; во всех заданиях предметы стоят на одной линии, слово «выше» никогда не значит «расположенный выше».",
+    "Воспитательные: честность сравнения — не подставлять «книжку под башню», чтобы казаться выше."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет утверждение взрослого, прежде чем с ним согласиться."],
+    "metasubject": ["Удерживает единое основание сравнения и ведёт попарный перебор при трёх объектах."],
+    "subject": ["Ребёнок сравнивает два и три предмета по высоте без измерения, называет результат парой слов «выше — ниже», находит самый низкий из трёх и проверяет истинность утверждения о высоте."]
+  },
+  "prerequisite_knowledge": [
+    "Сравнение по длине: длиннее, короче, одинаковые; правило «совмести один конец» (реальные уроки 22–23).",
+    "Счёт клеток на клетчатом поле и письмо цифр 1–5 (реальные уроки 24–37).",
+    "Проверка чужого утверждения как формат работы (реальные уроки 35, 37)."
+  ],
+  "new_concepts": [
+    "Сравнивать можно не только по длине, но и по ВЫСОТЕ — и тоже без линейки.",
+    "Прежде чем сравнивать, предметы надо поставить на одну линию; поднятая верхушка не делает предмет выше.",
+    "Одно сравнение — два слова: если один выше другого, то другой ниже первого.",
+    "Из трёх предметов крайние — самый высокий и самый низкий — находят попарным перебором."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "compare-two-objects-by-height",
+    "find-lowest-of-three",
+    "verify-height-statement",
+    "state-comparison-as-pair",
+    "trace-tall-shape"
+  ],
+  "correctional_development_focus": [
+    "Слово «выше» на всём уроке значит только «более высокий»: во всех заданиях предметы стоят на одной линии, объектов на разных уровнях нет намеренно.",
+    "Пара слов вводится сразу вместе по формуле источника «если А выше Б, то Б ниже А» — второе слово не заучивается отдельно.",
+    "Телесная опора: ребёнок сравнивает свой рост с ростом взрослого, встав на один пол.",
+    "Признак изолирован: ширина всех фигур на листе одинаковая, различает только высота.",
+    "Ответы без письма слов: обводка, цифра-номер, обводка слова ДА/НЕТ.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движение вводит третье, среднее положение — прямая подготовка к заданию 2."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 430,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок сравнения по высоте без измерения, первое прохождение темы 22. Три задания урока + строка обводки высоких столбиков. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "все предметы на одной линии — никакой многозначности слова «выше»",
+      "пара слов вводится сразу вместе",
+      "клетчатое поле как опора для счёта высоты",
+      "ширина всех фигур одинаковая — признак изолирован",
+      "ответы без письма слов"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровый урок. Полная реестровая тема — «Сравнение без измерения: выше — ниже, шире — уже, длиннее — короче» (позиция 22 рабочей программы); в lesson.json.title дан короткий вариант по признаку, который закрывает ИМЕННО ЭТОТ урок (высота), из title строится имя папки-поставки и docx. Пара «длиннее — короче» уже полностью отработана реальными уроками 22–23 (тема 14) и заданиями не дублируется; пара «шире — уже» закрывается парным реальным уроком 39. ПЕРВОЕ прохождение темы, реальный номер урока в проекте — 38, рабочий лист 38.1 (решение пользователя 2026-09-30). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md; см. 01-sources/sources.md. Третий урок комплекта реальных уроков 36–39."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-30", "author": "production-manager (комплект «1 класс, математика, реальные уроки 36-39»)", "summary": "Урок произведён целиком: sources.md/methodology.md/script.data.json (11 сцен, 48:00)/exercises.json/content.json (лист 38.1 — 3 задания + строка обводки высоких столбиков)/answers.md. Первое прохождение темы 22, признак урока — высота; пара «шире — уже» отдана реальному уроку 39, «длиннее — короче» не дублируется (отработано на реальных уроках 22-23). В шаблон рабочего листа добавлены фигуры обводки rect-tall/rect-wide." }
+  ],
+  "created_at": "2026-08-19T09:16:51.429Z",
+  "updated_at": "2026-09-30T00:00:00.000Z"
+}

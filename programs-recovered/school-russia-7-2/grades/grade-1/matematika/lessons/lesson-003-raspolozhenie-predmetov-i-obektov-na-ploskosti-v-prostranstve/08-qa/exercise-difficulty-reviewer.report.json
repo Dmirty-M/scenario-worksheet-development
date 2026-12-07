@@ -1,0 +1,45 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "exercise-difficulty-reviewer",
+  "author_agent": "exercise-content-designer (+ worksheet-author для content.json)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Прогрессия difficulty корректна и монотонна: L003-E001=intro (recognition, слева/справа) → L003-E002=core (recognition, сверху/снизу) → L003-E003=challenge (comparison, между). Порядок совпадает с порядком введения понятий в 02-methodology/methodology.md §1 (бинарные отношения к одному ориентиру раньше тернарного «между», которое когнитивно сложнее и опирается на уже освоенные направления).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: difficulty, cognitive_operation всех трёх заданий"
+    },
+    {
+      "summary": "cognitive_operation эскалирует адекватно сложности: recognition → recognition → comparison. Переход на comparison в E003 предметно обоснован — «между» требует одновременного удержания и сравнения положения относительно ДВУХ ориентиров (тернарное отношение), а не одного, что качественно отличается от E001/E002 (бинарное отношение к одному anchor_object). Соответствует methodology.md §1a.1.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: L003-E003.cognitive_operation"
+    },
+    {
+      "summary": "estimated_time_seconds растёт вместе со сложностью (60 → 65 → 75 сек), что реалистично отражает рост когнитивной нагрузки задания и не создаёт эффект «сложнее, но время то же». Сумма 200с точно соответствует lesson.json.exercises.estimated_duration_seconds и timing.worksheet_seconds — согласованность подтверждена (пересечение с WORKSHEET_TIMING_PASS, отдельный гейт, не переоценивался повторно).",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: estimated_time_seconds; lesson.json.exercises.estimated_duration_seconds"
+    },
+    {
+      "summary": "support_level растёт вместе с difficulty (example-provided → visual-support → full-scaffold), а не убывает («fading scaffold»), как можно было бы наивно ожидать при движении intro→challenge. Это НЕ дефект: E003 — не просто сложнее по формату, а вводит качественно новое (тернарное) отношение впервые на письме, поэтому дополнительная опора (landmark_objects уже выделены на листе, hint «веди пальцем по дорожке», обманка decoy_object) методически обоснована methodology.md §3.1/§3.3 и §3.5 (таблица рисков) — компенсирует более крупный скачок сложности между E002 и E003, а не снижает цель задания (форма меняется, цель нет — согласуется с приоритетом ОВЗ проекта). Рекомендация: фиксировать это обоснование как есть при любых будущих правках E003, чтобы non-monotonic support_level не выглядел немотивированной непоследовательностью для стороннего проверяющего.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: support_level всех трёх заданий; 02-methodology/methodology.md §3.1, §3.3, §3.5"
+    },
+    {
+      "summary": "Скачок сложности между заданием 2 (3 предмета, один ориентир, распознавание) и заданием 3 (4 предмета, два ориентира + обманка, сравнение) заметно больше, чем между заданием 1 и 2 (одинаковая механика circle-choose 3-в-ряд, только меняется ось лево/право → верх/низ, задокументировано как justified_repetition). Это ожидаемо и не является резким немотивированным скачком: (а) само понятие «между» предметно тернарно и не может быть введено «мягче» без потери математической корректности (methodology.md §1a.1, п.1-2); (б) скачок компенсирован — устное предварительное объяснение перед заданием 3 (scene-04-vvod-mezhdu) обязательно предшествует попытке (methodology.md §2, приём «два ориентира и предмет между ними»), добавлена отдельная пауза-переключение перед «между» (methodology.md §3.1), задание получает максимальный support_level уровня листа (full-scaffold). Вывод: скачок оправдан природой понятия и явно смягчён методическими средствами, не является дефектом прогрессии.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: L003-E002 vs L003-E003; 02-methodology/methodology.md §1a.1, §2, §3.1"
+    },
+    {
+      "summary": "Ни одно из трёх заданий не требует знаний за пределами prerequisite_knowledge (счёт в пределах 3, порядковый счёт, узнавание бытовых предметов/фигур) + new_concepts урока (слева, справа, сверху, снизу, между). Объекты во всех заданиях (кубик, мяч, мишка, книга, чашка, кот-игрушка, ёлка, гриб, заяц, пенёк) — бытовые узнаваемые предметы без вычислительной нагрузки; лексика ограничена пятью новыми понятиями урока, запрещённые синонимы («над», «под», «выше», «ниже» — methodology.md §1a.2) в exercises.json/content.json не встречаются.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: task_content всех трёх заданий; lesson.json.prerequisite_knowledge, new_concepts"
+    },
+    {
+      "summary": "justified_repetition механики ответа (circle-choose, 3-в-ряд) между E001 и E002 методически усиливает плавность прогрессии, а не нарушает её: одинаковый формат ответа снижает нагрузку на понимание «что вообще нужно делать» именно в момент, когда меняется содержательный признак (лево/право → верх/низ) — ребёнок тратит когнитивный ресурс на новое содержание, а не на новый формат одновременно. Соответствует docs/methodology/OVZ_CONTENT_STANDARD.md.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json: L003-E002.justified_repetition"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

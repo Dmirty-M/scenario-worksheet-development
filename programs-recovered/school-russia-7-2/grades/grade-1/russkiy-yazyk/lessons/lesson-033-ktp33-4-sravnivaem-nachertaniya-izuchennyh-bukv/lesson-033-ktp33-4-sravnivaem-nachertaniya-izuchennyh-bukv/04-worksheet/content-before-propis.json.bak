@@ -1,0 +1,133 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9062",
+  "template_id": "worksheet-template",
+  "title": "Большие и маленькие буквы",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей. Сядь ровно, локоть на столе.",
+  "production_note": "Лист 62.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 62 --sheet-number \"62.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9062-E001",
+      "exercise_ref": "L9062-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Обведи большие буквы до пунктира.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "shape": "letter-a-upper-tall-dot",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "repetitions": 5,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-a-upper-tall-dot",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "repetitions": 5,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-o-upper-tall-dot",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "repetitions": 5,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-u-upper-tall-dot",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "repetitions": 5,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-i-upper-tall-dot",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "repetitions": 5,
+          "cap_guide": true
+        }
+      ],
+      "correctional_note": "Все четыре заглавные буквы собраны в одном задании — на отдельных уроках они вводились порознь (реальные уроки 38, 42, 48, 56), и сравнить их рост ребёнок до сих пор не мог. Пунктир высоты стоит у каждой строки: признак роста здесь структурный, а не «на глаз». Заглавной «ы» не бывает, поэтому в этом ряду её нет — это проговаривается в уроке."
+    },
+    {
+      "exercise_id": "L9062-E002",
+      "exercise_ref": "L9062-E002",
+      "type": "shape-trace-row",
+      "instruction": "Задание 2. Напиши сам: сначала большую букву, потом маленькую.",
+      "difficulty": "core",
+      "rows": [
+        {
+          "shape": "write-kosaya",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "lead_shapes": [
+            "letter-a-upper-tall-dot",
+            "letter-a-lower-dot"
+          ],
+          "cap_guide": true
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "lead_shapes": [
+            "letter-o-upper-tall-dot",
+            "letter-o-lower-dot"
+          ],
+          "cap_guide": true
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "lead_shapes": [
+            "letter-u-upper-tall-dot",
+            "letter-u-lower-dot"
+          ],
+          "cap_guide": true
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "lead_shapes": [
+            "letter-i-upper-tall-dot",
+            "letter-i-lower-dot"
+          ],
+          "cap_guide": true
+        }
+      ],
+      "correctional_note": "Пара «большая — маленькая» стоит в начале каждой строки как образец чередования, дальше ребёнок пишет сам. Это самое трудное место темы: рост буквы легко потерять, когда пишешь подряд. Пунктир высоты оставлен, чтобы ориентир был виден на всей строке, а не только у образца."
+    },
+    {
+      "exercise_id": "L9062-E003",
+      "exercise_ref": "L9062-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Послушай имена. Запиши в каждую клетку первую букву имени.",
+      "difficulty": "challenge",
+      "cells": [
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        },
+        {
+          "cell": "empty"
+        }
+      ],
+      "correctional_note": "Первая буква имени — всегда большая, и это единственное правило задания. Все шесть слов — имена, поэтому решение «большая или маленькая» принимать не нужно: ребёнок отрабатывает только РОСТ буквы. Имена подобраны на четыре разные гласные (О, И, А, У), ответы не идут подряд."
+    }
+  ],
+  "assets_used": []
+}

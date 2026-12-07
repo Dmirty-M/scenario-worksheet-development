@@ -1,0 +1,128 @@
+{
+  "lesson_id": "matematika-g1-l-9071",
+  "description": "Задания урока (task_attempt/task_review) — лист 71. Одна и та же сумма из разных пар: группировка записей по сумме, проверка записи по рисунку, поиск пар с одинаковой суммой.",
+  "exercises": [
+    {
+      "exercise_id": "L9071-E001",
+      "lesson_id": "matematika-g1-l-9071",
+      "objective_id": "obj-1-gruppirovka-po-summe",
+      "skill_id": "group-expressions-by-sum",
+      "pedagogical_role": "practice",
+      "exercise_type": "sort-expressions-by-sum",
+      "difficulty": "intro",
+      "cognitive_operation": "вычисление суммы и отнесение записи к группе по её результату",
+      "instruction": "Распредели примеры на две группы. В первый столбик запиши примеры с суммой 6, а во второй — с суммой 8.",
+      "task_content": {
+        "columns": [
+          "Сумма 6",
+          "Сумма 8"
+        ],
+        "items": [
+          "4 + 2",
+          "5 + 3",
+          "1 + 5",
+          "6 + 2",
+          "3 + 3",
+          "7 + 1"
+        ],
+        "answer": "Сумма 6: 4+2, 1+5, 3+3; Сумма 8: 5+3, 6+2, 7+1"
+      },
+      "answer_model": {
+        "Сумма 6": [
+          "4 + 2",
+          "1 + 5",
+          "3 + 3"
+        ],
+        "Сумма 8": [
+          "5 + 3",
+          "6 + 2",
+          "7 + 1"
+        ],
+        "критерий": [
+          "в каждом столбике ровно три записи"
+        ]
+      },
+      "expected_error": "Раскладывает по размеру первого числа, не считая всю запись.",
+      "hint": "Посчитай запись и посмотри, под какой заголовок она подходит.",
+      "estimated_time_seconds": 160,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9071-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Суммы 6 и 8 близки намеренно: при далёких суммах выбор делался бы на глаз, по размеру слагаемых."
+    },
+    {
+      "exercise_id": "L9071-E002",
+      "lesson_id": "matematika-g1-l-9071",
+      "objective_id": "obj-2-proverka-zapisi",
+      "skill_id": "check-expression-against-picture",
+      "pedagogical_role": "check",
+      "exercise_type": "find-expression-not-matching-picture",
+      "difficulty": "core",
+      "cognitive_operation": "сверка двух чисел записи с двумя группами рисунка",
+      "instruction": "Проверь, подходят ли примеры к рисункам. Зачеркни неверный пример и запиши рядом правильный.",
+      "task_content": {
+        "rows": [
+          "4 дельфина + 2 дельфина — 4 + 2",
+          "3 яйца + 4 яйца — 3 + 4",
+          "5 носков + 1 носок — 5 + 2",
+          "2 ракеты + 3 ракеты — 2 + 3",
+          "1 сова + 6 сов — 1 + 6"
+        ],
+        "answer": "зачёркнут третий пример, рядом написано 5 + 1"
+      },
+      "answer_model": {
+        "зачеркнуть и исправить": [
+          "5 + 2 → 5 + 1 (нарисовано 5 и 1)"
+        ],
+        "критерий": [
+          "проверены ОБА числа каждого примера",
+          "остальные четыре примера не тронуты"
+        ]
+      },
+      "expected_error": "Сверяет только первое число и пропускает ошибку во втором.",
+      "hint": "Посчитай первую группу и сравни с первым числом, потом вторую — со вторым.",
+      "estimated_time_seconds": 130,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9071-E002",
+      "status": "CONTENT_READY",
+      "source_note": "В ошибочной строке первое число верное — проверка только по нему ошибку не находит. С 2026-11-27 между группами стоит крупный знак + вместо союза «и», а после примера идёт линия для записи верного (правка пользователя)."
+    },
+    {
+      "exercise_id": "L9071-E003",
+      "lesson_id": "matematika-g1-l-9071",
+      "objective_id": "obj-3-pary-s-odinakovoy-summoy",
+      "skill_id": "find-pairs-with-equal-sum",
+      "pedagogical_role": "check",
+      "exercise_type": "match-expressions-by-equal-sum",
+      "difficulty": "challenge",
+      "cognitive_operation": "вычисление сумм с обеих сторон и поиск совпадения результатов",
+      "instruction": "Посчитай и соедини линией примеры с одинаковой суммой.",
+      "task_content": {
+        "pairs": [
+          "3 + 4 → 2 + 5 (7)",
+          "4 + 5 → 8 + 1 (9)",
+          "6 + 4 → 3 + 7 (10)",
+          "1 + 4 → 2 + 3 (5)"
+        ]
+      },
+      "answer_model": {
+        "пары": [
+          "3 + 4 и 2 + 5 — сумма 7",
+          "4 + 5 и 8 + 1 — сумма 9",
+          "6 + 4 и 3 + 7 — сумма 10",
+          "1 + 4 и 2 + 3 — сумма 5"
+        ],
+        "критерий": [
+          "все четыре суммы разные, у каждой записи ровно одна пара"
+        ]
+      },
+      "expected_error": "Соединяет записи, у которых совпадает одно из чисел, а не сумма.",
+      "hint": "Посчитай запись слева, запомни сумму и ищи такую же справа.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9071-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Ни одна пара не является перевёрнутой копией другой: перестановка слагаемых — отдельная тема КТП 72-73."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0018",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: корень слова — корень, приставка, суффикс",
+  "student_instructions_header": "Рабочий лист 14.2 — обычный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    { "exercise_id": "L0018-OB-E001", "exercise_ref": "L0018-OB-E001", "type": "sort-classify", "instruction": "Раздели слова: есть приставка/нет приставки.", "difficulty": "easy", "items": ["заход", "подход", "ходьба"], "columns": ["Есть приставка", "Нет приставки"], "answer_ref": "L0018-OB-E001", "correctional_note": "3 слова вместо 5." },
+    { "exercise_id": "L0018-OB-E002", "exercise_ref": "L0018-OB-E002", "type": "fill-in", "instruction": "Выдели суффикс.", "difficulty": "easy", "items": ["лесник", "дубок"], "answer_ref": "L0018-OB-E002", "correctional_note": "2 слова вместо 5." },
+    { "exercise_id": "L0018-OB-E003", "exercise_ref": "L0018-OB-E003", "type": "fill-in", "instruction": "Допиши суффикс -ость- или -ов-.", "difficulty": "easy", "items": ["смел_ь", "дуб_ый"], "answer_ref": "L0018-OB-E003", "correctional_note": "2 знакомых слова из устных примеров — облегчённое закрепление." },
+    { "exercise_id": "L0018-OB-E004", "exercise_ref": "L0018-OB-E004", "type": "open-question", "instruction": "Разбери слово «домик» по составу (приставки нет).", "difficulty": "easy", "items": ["домик"], "answer_ref": "L0018-OB-E004", "correctional_note": "Слово проще («подводный» на основном листе имеет все 4 части, «домик» — только 3)." },
+    { "exercise_id": "L0018-OB-E005", "exercise_ref": "L0018-OB-E005", "type": "open-question", "instruction": "Выдели суффикс: ручка, дубок.", "difficulty": "easy", "items": ["ручка", "дубок"], "answer_ref": "L0018-OB-E005", "correctional_note": "2 слова вместо 5." }
+  ],
+  "assets_used": []
+}

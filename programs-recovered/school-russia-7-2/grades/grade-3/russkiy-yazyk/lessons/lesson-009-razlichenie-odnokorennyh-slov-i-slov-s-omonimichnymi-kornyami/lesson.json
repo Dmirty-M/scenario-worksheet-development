@@ -1,0 +1,180 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-004",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Различение однокоренных слов и слов с омонимичными корнями",
+  "slug": "razlichenie-odnokorennyh-slov-i-slov-s-omonimichnymi-kornyami",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1405,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 430,
+    "pause_seconds": 150,
+    "transition_seconds": 145,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Закрепить и углубить понимание того, что внешне похожий корень не всегда означает родство слов — ввести понятие «слова с омонимичными (случайно похожими) корнями» как самостоятельное явление, отличное от однокоренных слов.",
+    "Тренировать применение алгоритма «Проверь дважды» (russkiy-yazyk-g3-l-0006) на более трудных парах/группах.",
+    "Закрепить, что для различения нужны оба признака одновременно (общая часть + общее значение), применённые к более сложному материалу."
+  ],
+  "planned_results": {
+    "personal": [
+      "Языковая наблюдательность, установка не делать поспешных выводов по одному внешнему признаку."
+    ],
+    "metasubject": [
+      "Сравнивать слова по двум признакам одновременно, делать обоснованный вывод, не путать формальное сходство с содержательным родством."
+    ],
+    "subject": [
+      "Различают однокоренные слова и слова с омонимичными корнями; применяют алгоритм проверки на новом материале; приводят примеры обоих типов слов."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "russkiy-yazyk-g3-l-0006 — оба признака однокоренных слов, алгоритм «Проверь дважды», один контрастный пример уже показан.",
+    "russkiy-yazyk-g2-l-0032, russkiy-yazyk-g2-l-0033, russkiy-yazyk-g2-l-0035 — базовое понятие однокоренных слов и корня."
+  ],
+  "new_concepts": [
+    "слова с омонимичными (случайно похожими) корнями"
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": [
+      "интересный",
+      "Красная площадь",
+      "Кремль"
+    ],
+    "letter_focus": [
+      { "index": 3, "type": "vowel" },
+      null,
+      null
+    ],
+    "note": "3 слова по алгоритму lesson_number=9 → индекс 24 в russkiy-yazyk-g3-slova (101 слов всего), см. docs/production/LESSON_STRUCTURE_STANDARD.md §3. letter_focus добавлен 2026-08-23 (запрос пользователя): интересный — безударная «е» (индекс 3). «Красная площадь»/«Кремль» — имена собственные, намеренно БЕЗ цветовой разметки (их сложность — заглавная буква, не гласная/согласная буква)."
+  },
+  "skills": [
+    "distinguishing-related-words-from-homonymous-roots"
+  ],
+  "correctional_development_focus": [
+    "Коррекция устойчивости мыслительных операций анализа и сравнения при повышении сложности материала — поддержание сформированного в russkiy-yazyk-g3-l-0006 алгоритма последовательной двухшаговой проверки без ускорения или «сворачивания» его в неосознанный шаблон при работе с более трудными, формально более похожими парами омонимичных корней.",
+    "Развитие произвольной организации деятельности при выполнении многошаговой классификации (сортировка перемешанных слов в 2 фиксированные группы) — формирование умения удерживать заданное число категорий и последовательно распределять весь материал по ним с опорой на внешнюю визуальную структуру (2 рамки + пронумерованный список с чекбоксом).",
+    "Развитие словесно-логического мышления при переходе от интуитивного к формально-понятийному уровню обобщения — соотнесение уже усвоенного интуитивного распознавания явления с его новым формальным названием «слова с омонимичными корнями», без требования самостоятельно воспроизводить термин в заданиях 1, 2, 4."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 430,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: прямой перенос опор из l-0006 (алгоритм «Проверь дважды», жест, значки шагов, цветовая маркировка корня) без изменения формы + новая опора «2 явные рамки» и пронумерованный список с чекбоксом для задания 3 (активная сортировка) (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "прямой перенос алгоритма «Проверь дважды» и жеста из l-0006",
+      "термин вводится ПОСЛЕ уже знакомой интуитивной фразы, не требуется от ребёнка в заданиях 1,2,4",
+      "2 явные рамки фиксированного вида для задания 3",
+      "пронумерованный список слов с чекбоксом самоконтроля",
+      "темп и паузы не сокращаются несмотря на знакомость алгоритма"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "MAPPED_NOT_REVIEWED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник USER_APPROVED на уровне реестра. Прямое содержательное продолжение russkiy-yazyk-g3-l-0006 (явление уже описано в methodology.md §1a.2 того урока, термин не был введён). Лингвистическая точность нового материала подтверждена реальным Agent-tool проходом russian-language-expert."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.6",
+  "changelog": [
+    { "version": "0.6", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для интересный (безударная «е»); «Красная площадь»/«Кремль» намеренно оставлены без разметки (имена собственные). worksheet.html/PDF пересобраны." },
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "russian-language-expert + adaptation-7-2-methodologist+ovz-lesson-adapter (реальные Agent-tool проходы, параллельно) + прямая оркестрация для остального (быстрый пилотный режим)",
+      "summary": "БЫСТРЫЙ РЕЖИМ: brief.md/methodology.md §1,2,4,5 написаны напрямую (4 задания, прямое продолжение l-0006, формальное введение термина «омонимичные корни»). Реальные Agent-tool проходы: russian-language-expert заполнил methodology.md §1a (определение, отклонил неподходящих кандидатов лук/лист как лексическую омонимию/полисемию — не тема урока, подобрал 5 НОВЫХ пар: нос/носить, пять/пятно, кот/котёл, лев/левый, сок/сокол — все НЕ пересекаются с l-0006); adaptation-7-2-methodologist+ovz-lesson-adapter заполнили methodology.md §3 + brief.md §6 + 08-qa/methodology-qa.md → OVZ Production Parameters (прямой перенос опор l-0006 без изменений + новая опора «2 рамки»+чекбоксы для задания 3 — активной сортировки). Далее напрямую: timing-plan.json/.md (13 блоков, 2700 сек), script.data.json (13 сцен, полный presenter_text), exercises.json (4 задания: L009-E001 кот/котёнок; L009-E002 сок/сочный/соковыжималка/сокол; L009-E003 сортировка 6 слов пять/пятно-группа в 2 рамки; L009-E004 итоговая сортировка нос/носить-группа, возврат к спору из приветствия), content.json/content.md, answers.md, worksheet-mapping.md, sources.md. Проверки: check-timing.mjs → PASS (45:00 точно; exercises estimate 07:10 → PASS); check-lesson-structure.mjs → FAIL с единственной честно ожидаемой VOCABULARY_MISSING; check-duplicates.mjs (local и --global) → 0 кандидатов (в отличие от l-0008, здесь все 4 задания используют РАЗНЫЕ форматы ответа — circle-choice/cross-out/sort-with-checkbox/sort-two-groups, дублей не найдено). registries/exercises/exercises-index.json НЕ редактировался. status: PLANNED → WORKSHEET_DRAFT."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-16",
+      "author": "scripts/add-vocabulary-to-lesson.mjs (детерминированный, по прямому запросу пользователя добавить словарные слова во все уроки русского языка кроме 1 класса)",
+      "summary": "Добавлен блок словарных слов: интересный, Красная площадь, Кремль (индекс 24/101 в russkiy-yazyk-g3-slova, lesson_number=9). Вставлена сцена \"scene-vocab-slovarnye-slova\" (lesson_stage=vocabulary, 45с) между последним task_review и summary в 03-script/script.data.json, все последующие сцены сдвинуты на 45с. lesson.json.spelling_vocabulary.status: NOT_AVAILABLE → AVAILABLE. 04-worksheet/content.json не менялся — слова передаются в worksheet.html через generate-worksheet-html.mjs (meta.spelling_vocabulary_words), рендерятся ВСЕГДА отдельным блоком (.vocab-block), не заданием."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.730Z",
+  "updated_at": "2026-08-16T22:47:36.092Z"
+}

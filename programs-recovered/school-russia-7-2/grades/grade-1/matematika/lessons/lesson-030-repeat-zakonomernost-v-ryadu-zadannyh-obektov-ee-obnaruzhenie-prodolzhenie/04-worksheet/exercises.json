@@ -1,0 +1,104 @@
+{
+  "lesson_id": "matematika-g1-l-9055",
+  "description": "Задания урока (task_attempt/task_review) — лист 55.1. Применение правила ряда тремя способами: продолжение вправо, пропуск в середине, достройка начала.",
+  "exercises": [
+    {
+      "exercise_id": "L9055-E001",
+      "lesson_id": "matematika-g1-l-9055",
+      "objective_id": "obj-1-dlinnoe-pravilo",
+      "skill_id": "continue-pattern-row",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "обнаружение правила большей длины и его воспроизведение до конца строки",
+      "instruction": "Обведи фигуры и продолжи ряд до конца строки.",
+      "task_content": {
+        "rows": [
+          { "pattern": ["circle", "square", "triangle"], "dotted": 3, "empty": 6 },
+          { "pattern": ["circle", "circle", "square", "square"], "dotted": 4, "empty": 4 }
+        ]
+      },
+      "answer_model": {
+        "ряд 1": "круг — квадрат — треугольник, повторено три раза (треугольников ровно три)",
+        "ряд 2": "круг, круг, квадрат, квадрат, круг, круг, квадрат, квадрат"
+      },
+      "expected_error": "Во втором ряду переносит правило реального урока 54 и чередует фигуры по одной.",
+      "hint": "Посмотри, сколько одинаковых фигур стоит подряд в начале ряда.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9055-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0030-E001",
+        "reason": "Механика та же (обвести начало и продолжить ряд), но правила принципиально труднее: три разные фигуры и фигуры парами. Второй ряд намеренно противоречит правилу прошлого урока — на нём проверяется, читает ли ребёнок ряд заново или действует по привычке.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 17."
+    },
+    {
+      "exercise_id": "L9055-E002",
+      "lesson_id": "matematika-g1-l-9055",
+      "objective_id": "obj-2-propusk-v-seredine",
+      "skill_id": "restore-middle-of-row",
+      "pedagogical_role": "check",
+      "exercise_type": "trace-rows",
+      "difficulty": "core",
+      "cognitive_operation": "восстановление пропуска внутри ряда с опорой одновременно на левого и правого соседа",
+      "instruction": "Найди шаг ряда и впиши числа, которых не хватает.",
+      "task_content": {
+        "rows": [
+          { "given": [2, null, 6, null, 10] },
+          { "given": [1, null, 5, null, 9] },
+          { "given": [10, null, 6, null, 2] }
+        ]
+      },
+      "answer_model": {
+        "ряд 1": [4, 8],
+        "ряд 2": [3, 7],
+        "ряд 3": [8, 4],
+        "приём": "любое вписанное число проверяется с двух сторон и должно совпасть"
+      },
+      "expected_error": "В третьем ряду считает вперёд и пишет 12 вместо 8 — не заметил направления.",
+      "hint": "Посмотри на соседа слева и на соседа справа: оба должны дать одно и то же число.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9055-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0030-E002",
+        "reason": "Числовой ряд с шагом два знаком по реальному уроку 54, но там пропуски стояли в конце. Пропуск в середине требует удерживать два числа одновременно — это другая операция, а не та же в новом оформлении.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Спиши, вставляя пропущенные числа» — 111/Учебники/Математика_1_класс_1_часть.md."
+    },
+    {
+      "exercise_id": "L9055-E003",
+      "lesson_id": "matematika-g1-l-9055",
+      "objective_id": "obj-3-dostroit-nachalo",
+      "skill_id": "extend-pattern-backwards",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "trace-rows",
+      "difficulty": "challenge",
+      "cognitive_operation": "чтение ряда справа налево и отсчёт правила в обратную сторону",
+      "instruction": "Дорисуй фигуры, которых не хватает в начале ряда.",
+      "task_content": {
+        "rows": [
+          { "pattern": ["circle", "square"], "missing_at_start": 2, "given": ["circle", "square", "circle", "square"] },
+          { "pattern": ["circle", "triangle", "triangle"], "missing_at_start": 2, "given": ["circle", "triangle", "triangle", "circle", "triangle", "triangle"] }
+        ]
+      },
+      "answer_model": {
+        "ряд 1": ["circle", "square"],
+        "ряд 2": ["triangle", "triangle"],
+        "проверка": "прочитать получившийся ряд слева направо — правило повторяется без сбоев"
+      },
+      "expected_error": "Копирует в пустые клетки начало готовой части вместо отсчёта правила назад.",
+      "hint": "Посмотри, что стоит ПЕРЕД такой же фигурой дальше в ряду.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9055-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Опора — приём «назвать предыдущее число», 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 31."
+    }
+  ]
+}

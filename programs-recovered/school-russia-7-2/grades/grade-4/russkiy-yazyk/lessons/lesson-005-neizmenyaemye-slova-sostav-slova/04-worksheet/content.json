@@ -1,0 +1,47 @@
+{
+  "lesson_id": "russkiy-yazyk-g4-l-0005",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Неизменяемые слова: состав слова",
+  "student_instructions_header": "Реши задания. После каждого — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L005-E001",
+      "exercise_ref": "L005-E001",
+      "type": "circle-choose",
+      "instruction": "Обведи кружком неизменяемые слова.",
+      "difficulty": "core",
+      "items": [
+        "стол",
+        "кино",
+        "книга",
+        "метро",
+        "мяч",
+        "кофе"
+      ],
+      "answer_ref": "L005-E001"
+    },
+    {
+      "exercise_id": "L005-E002",
+      "exercise_ref": "L005-E002",
+      "type": "true-false",
+      "instruction": "Отметь, верно это утверждение или нет.",
+      "difficulty": "challenge",
+      "items": [
+        "У слова «стол» окончание нулевое, потому что оно меняется в других формах",
+        "У слова «пальто» окончание нулевое",
+        "Неизменяемое слово целиком является основой"
+      ],
+      "answer_ref": "L005-E002"
+    },
+    {
+      "exercise_id": "L005-E003",
+      "exercise_ref": "L005-E003",
+      "type": "open-question",
+      "instruction": "Напиши (или продиктуй взрослому) своё неизменяемое слово.",
+      "difficulty": "core",
+      "example_given": "Например: такси.",
+      "answer_ref": "L005-E003"
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,70 @@
+{
+  "gate": "GATE_4_SUBJECT_ACCURACY",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "fact-checker",
+  "author_agent": "lesson-script-architect / worksheet-instructional-designer / exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Подтверждено источником: методичка (печ. с. 40) дословно содержит вопрос «Что у человека одно? Нос, рот, лоб, голова» — presenter_text scene-01 корректно воспроизводит этот приём, анатомически точен.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-01-privetstvie"
+    },
+    {
+      "summary": "Подтверждено источником: методичка (печ. с. 40) дословно — «С какого числа начинают счет? С числа 1. Число 1 также называют единицей» — совпадает со scene-02.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-02-odin-i-mnogo"
+    },
+    {
+      "summary": "Подтверждено источником: методичка (печ. с. 40) дословно — «Числа мы называем, а цифры пишем» — формула scene-04/scene-12/scene-13 передаёт эту мысль точно, без смешения понятий.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-04, scene-12, scene-13; 02-methodology/methodology.md"
+    },
+    {
+      "summary": "Подтверждено источником: методичка (печ. с. 41) и учебник (печ. с. 22, диаграмма) — траектория письма цифры 1 «точка в центре клетки → правый верхний угол → вниз до середины нижней линии» совпадает дословно со scene-11 и exercises.json.task_content.tracing.guide.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-11; 04-worksheet/exercises.json → L0008-E003"
+    },
+    {
+      "summary": "Подтверждено источником: методичка (печ. с. 41, стихотворение) — образы «ракета», «крючок» для запоминания графемы цифры 1 дословно унаследованы; «палочка» — нейтральное непротиворечащее дополнение.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-05-na-chto-pohozha-tsifra"
+    },
+    {
+      "summary": "Подтверждено источником: учебник «Математика 1 класс, 1 часть» (Моро/Волкова/Степанова), печ. с. 22-23, раздел дословно называется «Много. Один. Число 1. Цифра 1» — совпадает с заявленным в 01-sources/sources.md и lesson.json.provenance.",
+      "severity": "note",
+      "location": "01-sources/sources.md; lesson.json → provenance"
+    },
+    {
+      "summary": "Подтверждено источником: registries/curriculum/curriculum.json → matematika-g1-l-0009.title = «Число и количество. Число и цифра 2» — анонс следующего урока в scene-14 («число и цифра два») фактически корректен.",
+      "severity": "note",
+      "location": "03-script/script.data.json → scene-14-domashnee-zadanie"
+    },
+    {
+      "summary": "Подтверждено прямым чтением кода: SVG-иконка гриба в worksheet.html (ICON_SVG.mushroom) отрисована коричневым (fill #8B5A2B), не красно-крапчатым мухомором — соответствует заявлению в correctional_note L0008-E001.",
+      "severity": "note",
+      "location": "04-worksheet/worksheet.html → ICON_SVG.mushroom; 04-worksheet/content.json → exercises[0].correctional_note"
+    },
+    {
+      "summary": "04-worksheet/content.md (раздел «Задание 3») описывает устаревшую, уже отменённую версию задания — «3 клетки обводки + напиши цифру 1 в окошке» (самостоятельное письмо с нуля). Это прямо противоречит текущему content.json/exercises.json (5 клеток: 4×обводка по пунктиру + 1×иконка цветка, без 'окошка') и запрету lesson.json → adaptation.supports («без самостоятельного письма «с нуля» ни на одном уровне дифференциации»). Файл не был регенерирован после правки 2026-08-17, зафиксированной в script-qa.md. Источники истины (content.json, exercises.json, script.data.json, worksheet.html) корректны — расхождение только во вспомогательном читаемом представлении, которое само себя заявляет как соответствующее content.json.",
+      "severity": "major",
+      "location": "04-worksheet/content.md → раздел «Задание 3. Обведи цифру 1 по точкам», строки 19-23"
+    },
+    {
+      "summary": "04-worksheet/exercise-plan.md (раздел «Задание 3») содержит ту же устаревшую формулировку — «вписать цифру 1 в окошко» — вместо актуальной «обвести цифру 1 по пунктиру ещё раз рядом с цветком». Тот же характер и причина, что и в major-находке по content.md; не регенерирован после правки 2026-08-17.",
+      "severity": "minor",
+      "location": "04-worksheet/exercise-plan.md → раздел «Задание 3», строка 22"
+    },
+    {
+      "summary": "05-answers/answers.md (раздел «Задание 2») ссылается на несуществующий scene_id «scene-13-zadanie-2-proverka». В актуальном script.data.json проверка задания 2 — это scene-10-zadanie-2-proverka; scene-13 — это scene-13-itogi (итоги урока, не связана с заданием 2). Сам текст ответа задания 2 корректен, ошибка только в перекрёстной ссылке.",
+      "severity": "minor",
+      "location": "05-answers/answers.md → раздел «Задание 2», строка 20"
+    },
+    {
+      "summary": "03-script/worksheet-mapping.md (строки 15-16, текстовые пункты чек-листа) ссылается на устаревшую нумерацию сцен («сценах 07, 12, 16» и «сценах 08, 13, 17»), не соответствующую текущей структуре script.data.json (14 сцен, scene-06…scene-14; проверки заданий — scene-07/scene-10/scene-12). Таблица выше в том же файле (строки 7-9) уже содержит верные scene_id — расхождение только в текстовом пункте, оставшемся от более ранней версии сценария (до объединения task_attempt+task_review в одну сцену на задание).",
+      "severity": "minor",
+      "location": "03-script/worksheet-mapping.md → строки 15-16"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

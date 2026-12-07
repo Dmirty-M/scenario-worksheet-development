@@ -1,0 +1,3171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Живое и неживое. Где живёт живое — Рабочий лист 14</title>
+
+<!--
+  templates/html/worksheet-template.html — v2
+  =============================================
+  ЗАМЕНЯЕТ версию v1 (построенную visual-designer/worksheet-html-engineer
+  реверс-инжинирингом из PNG-рендеров эталонных PDF, см. git-историю файла
+  и templates/html/components/design-system.md → секция "v1, superseded").
+  Причина замены: пользователь 2026-08-15 предоставил РЕАЛЬНЫЕ production HTML
+  рабочие листы (не PDF-скриншоты) — C:\Aschool\worksheets\111\*.html (5 файлов,
+  ~27 листов разных классов/тем) + официальный документ спецификации дизайна
+  "111/Настройки листа.docx" (точные HEX, px/weight шрифтов, правила героев,
+  критические требования к заданиям "обведи"/"раскрась") + реальные PNG/WEBP
+  ассеты логотипа и персонажей (111/картинки для рабочих листов/).
+  Все CSS-классы, значения и структура ниже — ДОСЛОВНО перенесены из этих
+  реальных файлов (не приближены на глаз), кроме двух явно помеченных ниже
+  паттернов (compute-column, compare-sign), которых не было ни в одном из
+  просмотренных образцов и которые спроектированы по аналогии с общим
+  визуальным языком — их обязательно свериться с пользователем/visual-designer
+  при первом реальном использовании в уроке.
+
+  МЕХАНИЗМ ПОДСТАНОВКИ ДАННЫХ (не изменился относительно v1)
+  -------------------------------------------------------------
+  Чистый HTML + инлайн JS, без внешнего templating-движка. На DOMContentLoaded:
+    1. читает JSON из <script type="application/json" id="worksheet-data"> —
+       форма 04-worksheet/content.json конкретного урока;
+    2. читает JSON из <script type="application/json" id="worksheet-meta"> —
+       поля шапки, которых нет в content.json по схеме (см. "ДОПУЩЕНИЕ: meta");
+    3. вызывает renderWorksheet(data, meta), которая строит DOM листа.
+  Работает офлайн в Playwright/Chromium (scripts/export-pdf.mjs).
+
+  ИНТЕГРАЦИЯ ДЛЯ КОНКРЕТНОГО УРОКА (инструкция для worksheet-html-engineer)
+  --------------------------------------------------------------------------
+  1. Скопируйте файл в .../<lesson-dir>/04-worksheet/worksheet.html.
+  2. Замените содержимое #worksheet-data на реальный 04-worksheet/content.json.
+  3. Заполните #worksheet-meta данными из lesson.json (см. комментарий у блока).
+  4. ОБЯЗАТЕЛЬНО пересчитайте относительные пути (см. <link> print.css и
+     <img class="logo">/data-hero-src ниже) под фактическую глубину вложенности
+     конкретного урока — см. пример-расчёт в v1 (git-история), логика та же:
+     считайте "../" по числу уровней от 04-worksheet/ до корня репозитория.
+  5. Ничего не меняйте в CSS/JS-логике рендера без отдельного согласования —
+     общий шаблон для ВСЕХ уроков (CLAUDE.md п.11), после правки — regression-qa.
+
+  ДОПУЩЕНИЕ: "Лист N"
+  --------------------
+  111/Настройки листа.docx (позднейшая часть документа, чат с клиентом) явно
+  требует нумерацию "Урок N → Рабочий лист N", а при разбиении урока на
+  несколько печатных страниц — "Рабочий лист N.1", "N.2" и т.д. Поэтому в
+  этой версии meta.sheet_number ОБЯЗАТЕЛЕН (не имеет тихого default=1, как в
+  v1) — worksheet-html-engineer передаёт его явно как lesson.json.lesson_number
+  урока (плюс ".1"/".2" суффикс, если лист урока разбит на несколько
+  .a4-page). Если meta.sheet_number не передан — рендерится "Лист ?" и в
+  консоль пишется предупреждение (не тихий дефолт, чтобы ошибка была заметна).
+
+  ДОПУЩЕНИЕ: exercise.type vs схема (не изменилось относительно v1)
+  ----------------------------------------------------------------------
+  schemas/worksheet-content.schema.json ограничивает "type" 9 значениями, но
+  реальные content.json используют более гранулярные строки (compute-column,
+  compare-sign, fill-in-box, write-answer-structured и т.д.) — рассинхронизация
+  схемы и данных, не мой mandate чинить. TYPE_TO_PATTERN ниже покрывает оба
+  набора + безопасный fallback на любой незнакомый exercise_type.
+
+  ЧЕСТНОЕ ОГРАНИЧЕНИЕ: "фигурные" задания (обведи ёжика/гриб/кораблик и т.п.)
+  ------------------------------------------------------------------------------
+  В реальных образцах (111/*.html) есть паттерн .trace-grid/.trace-cell с
+  РУЧНЫМИ пунктирными SVG-контурами конкретных персонажей/предметов (улитка,
+  гриб, кораблик, бабочка, ромашка — десятки уникальных SVG-путей). Это
+  content-специфичная работа иллюстратора/script-writer'а для каждого
+  конкретного урока, НЕ данные, которые можно сгенерировать автоматически из
+  произвольного content.json. Шаблон ниже реализует .trace-grid только для
+  МАЛОГО набора БЕЗОПАСНЫХ геометрических примитивов, которые можно построить
+  по имени фигуры из данных (круг/квадрат/треугольник/ромб) — для остальных
+  случаев (конкретный зверь/растение/транспорт) остаётся честный fallback:
+  подписанная пунктирная рамка без псевдо-контура (см. patternTraceShape()).
+  Бespoke SVG для конкретных фигур урока — отдельная работа illustration-art-
+  director/asset-manager по конкретному 06-visuals/visual-brief.md, не задача
+  этого общего шаблона.
+-->
+
+<link rel="stylesheet" href="../../../../../../../../templates/print/print.css">
+
+<style>
+  /* ===========================================================
+     Design tokens — ДОСЛОВНО из 111/*.html + 111/Настройки листа.docx
+     (см. templates/html/components/design-system.md → "v2, источник:
+     реальные production-файлы"). Это НЕ приближение — точные значения,
+     предоставленные пользователем 2026-08-15.
+     =========================================================== */
+  :root {
+    --dash:#B0B0B0;
+    --red:#EC3B4F; --orange:#FF790E; --blue:#006CB5; --cyan:#00A0E3;
+    --dark:#2B2A29; --white:#FEFEFE;
+    --red-rgb:236,59,79; --orange-rgb:255,121,14; --blue-rgb:0,108,181;
+    --cyan-rgb:0,160,227; --dark-rgb:43,42,41;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+  /* Шрифт — ТОЧНО по спецификации ('Segoe UI','Arial',sans-serif). Segoe UI —
+     системный шрифт Windows, не является свободно распространяемым файлом
+     для встраивания; на не-Windows Chromium (напр. Linux CI, где вероятно
+     работает Playwright в этом проекте) он отсутствует и браузер落 упадёт на
+     следующий в стеке ('Arial', затем generic sans-serif). Это соответствует
+     букве спецификации (стек указан как есть, не выдуман), но НЕ гарантирует
+     пиксель-в-пиксель то же начертание на сервере рендера, что и на Windows
+     у автора макета — см. SOURCES_REQUIRED.md D3 (нужен либо лицензионный
+     файл шрифта, метрически совместимого с Segoe UI, либо подтверждение, что
+     рендер-среда — Windows). НЕ мой mandate тихо заменять шрифт на что-то
+     другое — используется буквально то, что в спецификации. */
+  html,body{
+    font-family:'Segoe UI','Arial',sans-serif;color:var(--dark);
+    -webkit-print-color-adjust:exact;print-color-adjust:exact;
+  }
+
+  @media screen {
+    body{background:#c8c8c8}
+    .a4-page{margin:0 auto 8mm;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+  }
+
+  /* .a4-page: геометрия A4/page-break — контракт templates/print/print.css,
+     НЕ переопределяется здесь (см. CLAUDE.md п.10/11). Визуальный фон
+     страницы (градиенты Aschool) добавляется поверх — это дизайн, не
+     геометрия, поэтому уместен в шаблоне. */
+  .a4-page{
+    background:
+      radial-gradient(ellipse 85% 55% at 0% 0%,rgba(var(--red-rgb),.07),transparent 55%),
+      radial-gradient(ellipse 75% 45% at 100% 0%,rgba(var(--orange-rgb),.08),transparent 50%),
+      radial-gradient(ellipse 65% 40% at 50% 100%,rgba(var(--blue-rgb),.06),transparent 55%),
+      linear-gradient(180deg,#FFF9F5 0%,#FEFEFE 40%,#F7FBFF 100%);
+    overflow:hidden;
+  }
+
+  /* .inner: по 111/Настройки листа.docx — "height: 297mm (не min-height!),
+     overflow: hidden". print.css даёт .a4-page min-height (не фиксирует
+     верхнюю границу) — .inner дублирует требуемое строгое поведение
+     (контент, не влезающий в 297mm, ОБРЕЗАЕТСЯ, а не растягивает страницу),
+     не трогая сам класс .a4-page из общего print.css. */
+  .inner{
+    height:297mm;overflow:hidden;position:relative;z-index:1;
+    padding:4.5mm 7.5mm 4mm;
+    display:flex;flex-direction:column;gap:1.2mm; /* было 2mm — уплотнено при production-тестировании 2026-08-15: 4-задачные листы (макс. для 3-4 класса, config/lesson-structure.json) обрезались по нижнему краю. Шрифты НЕ трогались (запрет в 111/Настройки листа.docx), см. DECISIONS.md. */
+  }
+
+  /* ---------- Шапка ---------- */
+  .hdr{
+    display:flex;align-items:center;justify-content:space-between;gap:6px;
+    padding:1.6mm 3mm;
+    background:linear-gradient(90deg,rgba(var(--red-rgb),.12),rgba(var(--orange-rgb),.09));
+    border-radius:9px;border:1.5px solid rgba(var(--red-rgb),.25);
+  }
+  .hdr img.logo{height:9mm;width:auto;flex-shrink:0}
+  /* flex:1;min-width:0 — БЕЗ этого длинный .topic (напр. составной русскоязычный
+     заголовок темы урока) переносится на 2 строки, но не сжимается по ширине
+     корректно и визуально наезжает на логотип (найдено и исправлено при
+     production-тестировании 2026-08-15, см. DECISIONS.md). */
+  .hdr-meta{text-align:right;line-height:1.25;flex:1;min-width:0}
+  /* Звёзды сложности (§7.5 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя
+     2026-08-22, комплекты 2-4 класса «основной + 3 уровня») — слева от
+     бейджа «Лист N», золотая гамма (закрашенная ★ / контурная ☆, ОБЕ золотые
+     — не серые/чёрные). НЕ ставится на основном листе, только на 3
+     дополнительных (meta.difficulty_stars = 1/2/3, генератор передаёт
+     только если явно запрошено). */
+  .hdr-meta .difficulty-stars{
+    display:inline-block;margin-right:2mm;vertical-align:middle;
+  }
+  /* Закрашенная и контурная звезда — ОБЕ золотые (§7.5), но с разной
+     насыщенностью: глиф ☆ у некоторых шрифтов при мелком кегле визуально
+     почти неотличим от ★ на глаз (найдено 2026-08-22 при первой проверке
+     PDF) — низкая непрозрачность у незакрашенной делает разницу надёжной
+     независимо от конкретного шрифта/рендерера. */
+  .hdr-meta .difficulty-stars .star{font-size:22px;font-weight:900;color:#C9A227;letter-spacing:1px}
+  .hdr-meta .difficulty-stars .star--empty{opacity:.3}
+  .hdr-meta .sheet{
+    display:inline-block;background:var(--red);color:#fff;
+    font-size:22px;font-weight:900;
+    padding:3px 16px;border-radius:24px;margin-bottom:3px;
+    letter-spacing:.04em;
+    box-shadow:0 3px 0 rgba(var(--red-rgb),.35),0 4px 10px rgba(var(--red-rgb),.25);
+    border:2px solid #fff;
+  }
+  .hdr-meta .cls{font-size:14px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.04em}
+  .hdr-meta .topic{font-size:25px;font-weight:800;color:var(--dark)}
+  .hdr-meta .prog{font-size:13px;color:rgba(var(--dark-rgb),.55);margin-top:0.5px}
+  .hdr-meta .instr{font-size:15px;font-weight:500;color:rgba(var(--dark-rgb),.7);margin-top:1mm}
+
+  /* ---------- Карточка задания ---------- */
+  .task{
+    background:#fff;border-radius:8px;padding:1.1mm 2.8mm 1.3mm; /* было 1.8mm/2mm — уплотнено, см. .inner */
+    box-shadow:0 2px 8px rgba(var(--dark-rgb),.06);
+    border-left:4.5px solid var(--blue);position:relative;
+  }
+  .task.t1{border-left-color:var(--red)}
+  .task.t2{border-left-color:var(--orange)}
+  .task.t3{border-left-color:var(--blue)}
+  .task.t4{border-left-color:var(--cyan)}
+
+  .task-head{display:flex;align-items:center;gap:2mm;margin-bottom:1.2mm}
+  .task-num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:8.5mm;height:8.5mm;border-radius:50%; /* было 9mm — в пределах диапазона 8-9mm */
+    color:#fff;font-size:17px;font-weight:800;flex-shrink:0;
+    /* Правка 2026-09-18 (запрос пользователя по листу 16.1 русского языка
+       3 класса): кружок-номер ВСЕГДА у ВЕРХА блока задания, а не по центру.
+       При длинной инструкции (задание 2 того листа — 10 строк) центрирование
+       уводило «2» в середину абзаца, и номер переставал читаться как заголовок
+       задания — на коротких инструкциях он выглядит сверху, поэтому листы
+       смотрелись несогласованно. align-self у самого кружка, а не
+       align-items:flex-start у .task-head: у однострочных заголовков
+       (большинство листов проекта) вид не меняется вообще. */
+    align-self:flex-start;
+  }
+  /* Маскот справа — по той же причине к верху блока: иначе на длинной
+     инструкции Пик/Тиша «плавает» в середине текста. */
+  .task-head .hero-side{align-self:flex-start}
+  .task.t1 .task-num{background:var(--red)}
+  .task.t2 .task-num{background:var(--orange)}
+  .task.t3 .task-num{background:var(--blue)}
+  .task.t4 .task-num{background:var(--cyan)}
+  .task-title{font-size:23px;font-weight:700;color:var(--dark);flex:1;line-height:1.15}
+  .task-title .hint{font-weight:500;font-size:16px;color:rgba(var(--dark-rgb),.5)}
+  .hero-side{width:11mm;height:auto;flex-shrink:0;object-fit:contain} /* было 13mm — в пределах документированного диапазона 11-13mm (design-system.md) */
+
+  /* ---------- Строчки для письма ---------- */
+  .ruled{display:flex;flex-direction:column;gap:0;margin-top:1.2mm}
+  .ruled-line{
+    height:8.5mm; /* было 9.5mm — в пределах документированного диапазона 8.5-9.5mm (design-system.md), не нарушает запрет на уменьшение ШРИФТОВ */
+    border-top:1.5px solid rgba(var(--dark-rgb),.28);
+    border-bottom:1.5px solid rgba(var(--dark-rgb),.28);
+    background:linear-gradient(to bottom,transparent 48%,rgba(var(--blue-rgb),.06) 48%,rgba(var(--blue-rgb),.06) 52%,transparent 52%);
+    width:100%;margin-bottom:-1.5px;
+  }
+  .ruled-line:last-child{margin-bottom:0}
+
+  .write-row{display:flex;align-items:stretch;gap:2mm;margin-top:1.2mm;flex-wrap:wrap}
+  /* Правка 2026-08-22 (найдено на длинном утверждении true-false —
+     russkiy-yazyk-g2-l-0023 §7 тестовый прогон): white-space:nowrap был
+     рассчитан на короткие подписи ("1 дм ⬜ 8 см") и обрезал/вылезал за
+     границы карточки на полноценном предложении. flex:1 1 auto + min-width:0
+     позволяет label переноситься по словам и сжиматься в доступную ширину
+     строки, короткие подписи внешне не меняются (переносить всё равно нечего). */
+  /* Правка 2026-09-15 (запрос пользователя по листам окружающего мира 3 класса:
+     «доведи строчки до тире / до вопросительного знака / до двоеточия»):
+     flex-grow у label изменён 1 → 0. Прежде РАСТЯГИВАЛИСЬ ОБА элемента, и
+     свободное место делилось между ними поровну — из-за чего после короткой
+     подписи («Границы —») оставался широкий пустой зазор, и строка для письма
+     начиналась далеко от знака. Теперь label занимает ровно свою ширину, а
+     строка начинается сразу за ним и тянется до правого края карточки.
+     flex-shrink:1 + min-width:0 сохранены — длинная подпись по-прежнему
+     сжимается и переносится по словам, а .ruled не уходит уже 30mm. */
+  .write-row .label{font-size:18px;font-weight:600;white-space:normal;display:flex;align-items:center;padding-top:1px;flex:0 1 auto;min-width:0}
+  .write-row .ruled{flex:1 1 auto;margin-top:0;min-width:30mm}
+  /* Поле подписанной строки для ЦИФРОВОГО ответа (ex.numeric_blanks=true) —
+     правило «цифровой ответ = клетка», 2026-09-15. Клетка 5×5мм тем же
+     .grid-bg, что поле черчения; ширина и положение строки те же, что у
+     .ruled — меняется только разлиновка. ЭТО ПОВЕДЕНИЕ ПО УМОЛЧАНИЮ и оно
+     не менялось: см. ниже отдельный флаг ex.cells_row_full_width. */
+  .write-row .write-row-cells{
+    flex:1 1 auto;min-width:30mm;height:9mm;align-self:center;
+    border:1.8px solid rgba(var(--dark-rgb),.55);border-radius:3px;
+  }
+  /* ex.cells_row_full_width=true (2026-09-20, запрос пользователя, листы
+     15.1/16.1 математики 3 класса) — ОТДЕЛЬНЫЙ режим того же поля:
+     ряд НАСТОЯЩИХ клеток .inline-cell 8×8мм (те же, что в заданиях со схемами
+     [[2]]), продолженный до правого края листа. Отличия от поведения по
+     умолчанию: размер клетки 8мм вместо фоновых 5мм, ровно один ряд, и
+     подписи всех таких строк листа выравниваются по ширине, поэтому ряды
+     начинаются и заканчиваются на одной вертикали, а границы клеток стоят
+     столбиками. Флаг включается ЗАДАНИЕМ — листы без него печатаются
+     по-прежнему. Число клеток считается после рендера в fillWriteRowCells():
+     ширина строки зависит от длины подписи и на этапе сборки HTML неизвестна. */
+  .write-rows-grid{
+    display:grid;grid-template-columns:minmax(30mm, max-content) 1fr;
+    column-gap:2mm;row-gap:1.2mm;align-items:center;margin-top:1.2mm;
+  }
+  .write-rows-grid .label{font-size:18px;font-weight:600;display:flex;align-items:center;min-width:0}
+  .write-rows-grid .cells-row{display:flex;overflow:hidden;min-width:30mm}
+
+  /* Строки «значок + условие + поле в клетку» (icon-rows-grid) и
+     пронумерованные ячейки для рисования (numbered-draw-cells) — 2026-09-20,
+     перенос старых листов математики 1 класса. */
+  .icon-rows{display:flex;flex-direction:column;gap:2.5mm;margin-top:1.5mm}
+  .icon-rows__row{display:flex;align-items:center;gap:3mm}
+  .icon-rows__icon{font-size:30px;line-height:1;flex:0 0 auto;width:12mm;text-align:center}
+  .icon-rows__label{font-size:16px;font-weight:600;line-height:1.2;flex:0 0 58mm}
+  .icon-rows__field{
+    flex:1 1 auto;min-width:40mm;
+    border:1.8px solid rgba(var(--dark-rgb),.45);border-radius:3px;
+  }
+  .num-cells{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:1.5mm}
+  .num-cells__cell{display:flex;flex-direction:column;gap:1.5mm}
+  .num-cells__head{display:flex;align-items:flex-start;gap:2mm}
+  .num-cells__n{
+    flex:0 0 auto;width:8mm;height:8mm;border-radius:50%;
+    background:var(--blue);color:#fff;font-size:16px;font-weight:800;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .num-cells__txt{font-size:15px;font-weight:600;line-height:1.2}
+  .num-cells__field{
+    border:2px dashed rgba(var(--blue-rgb),.45);border-radius:8px;background:#fff;
+  }
+  /* Несколько независимых наборов слов в одном order-sequence (item.row) */
+  .order-groups{display:flex;flex-direction:column;gap:2mm;margin-top:1mm}
+  /* Строка текста для обводки по пунктиру (trace-text-line) */
+  .trace-text-line{
+    border-bottom:1.5px solid rgba(var(--dark-rgb),.35);
+    padding:1.5mm 1mm 2mm;margin-top:2.5mm;
+  }
+  .trace-text-line__txt{
+    font-size:30px;font-weight:700;letter-spacing:.5px;
+    color:rgba(var(--dark-rgb),.22);
+    -webkit-text-stroke:0.6px rgba(var(--dark-rgb),.45);
+  }
+
+  /* ---------- Иконки-варианты (выбор — ребёнок обводит саму иконку от руки,
+     печатного кружка НЕТ; см. changelog/DECISIONS.md 2026-08-17 — было
+     "мелкая подпись + маленький печатный кружок под ней", по запросу
+     заменено на "крупная самостоятельная иконка, кружок рисует ребёнок") ---------- */
+  .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;margin-top:1mm}
+  /* Поле для ответа СПРАВА от ряда предметов (ex.answer_cells_right=true),
+     добавлено 2026-09-18 по запросу пользователя («Лист 8» математики 3 класса,
+     задание 3: «обведи более длинный предмет, запиши, на сколько он длиннее» —
+     записать ответ было физически негде). Поле ставится в тот же ряд, в
+     пустующее место справа от предметов, а НЕ отдельной строкой снизу — на
+     этом листе строка снизу вытолкнула бы задание 4 на вторую страницу.
+     Разлиновка — математическая клетка 5×5мм (.grid-bg), как во всех полях
+     для числового ответа (правило «цифровой ответ = клетка», 2026-09-15). */
+  .pics-with-answer{display:flex;align-items:stretch;gap:3mm;margin-top:1mm}
+  .pics-with-answer .pics{flex:1 1 auto;min-width:0;margin-top:0}
+  .pics-answer{flex:0 1 52mm;min-width:38mm;display:flex;flex-direction:column;gap:1mm}
+  .pics-answer .cap{font-size:15px;font-weight:700;line-height:1.1}
+  .pics-answer .grid-bg{
+    flex:1 1 auto;min-height:14mm;
+    border:1.8px solid rgba(var(--dark-rgb),.55);border-radius:3px;
+  }
+  .pic-item{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm;
+    background:rgba(var(--cyan-rgb),.06);border:1.5px solid rgba(var(--cyan-rgb),.28);
+    border-radius:8px;padding:2.5mm 1.5mm;text-align:center;min-height:19mm;
+  }
+  .pic-item .icon{font-size:50px;line-height:1}
+  .pic-item .lbl{font-size:15px;font-weight:600}
+  /* Кластер из N одинаковых иконок без подписи (реальное количество = число в задании) */
+  .icon-cluster{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.2mm;max-width:100%}
+  .count-icon{font-size:26px;line-height:1}
+  .count-icon svg{width:0.85em;height:0.85em}
+  /* Красное кольцо вокруг иконки — предмет уже отмечен на картинке (НЕ печатный
+     кружок-ответ, тот убран из пикчер-паттерна целиком) */
+  .pic-item--red-ring .icon{
+    border:3px solid var(--red);border-radius:50%;
+    width:1.5em;height:1.5em;display:flex;align-items:center;justify-content:center;margin:0 auto;
+  }
+
+  /* ---------- Клетки для прописи цифр (математика — крупная тетрадная
+     клетка, НЕ строка для письма букв — та см. .ruled/.ruled-line ниже) ---------- */
+  .cell-row-caption{font-size:16px;font-weight:600;margin-top:2.5mm;margin-bottom:0.5mm}
+  .cell-row{display:flex;flex-wrap:wrap;gap:2.2mm;margin-top:1.5mm}
+  .grid-cell{
+    width:17mm;height:17mm;flex-shrink:0;box-sizing:border-box;
+    border:1.8px solid rgba(var(--dark-rgb),.55);border-radius:3px;background:#fff;
+    display:flex;align-items:center;justify-content:center;
+  }
+  /* Мелкая клетка — см. patternDigitTraceRow/ex.small_cells (2026-08-18):
+     nowrap — весь ряд ОБЯЗАН остаться в одну строку, не переноситься. */
+  .cell-row--sm{flex-wrap:nowrap;gap:1mm}
+  .cell-row--sm .grid-cell{width:8mm;height:8mm}
+  .cell-row--sm .grid-cell svg{width:70%;height:70%}
+  .cell-dot{width:3mm;height:3mm;border-radius:50%;background:#111}
+  .cell-icon{font-size:32px;line-height:1}
+  .digit-trace-svg{width:14mm;height:14mm}
+
+  /* ---------- ПРОПИСЬ (1 класс): строка обводки геометрических фигур
+     "по пунктиру до конца строки". Дискретные фигуры — flex-ряд из N РАВНЫХ
+     ячеек (flex:1 1 0 без фиксированной мм-ширины тайла), поэтому ряд САМ
+     растягивается ровно на всю ширину листа независимо от числа фигур —
+     здесь НЕТ ловушки background-repeat:round (см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md
+     §2/§6), т.к. ширина ячейки не задаётся в мм, а вычисляется браузером
+     через flex-раскладку. Непрерывные линии (зигзаг/волна) — ОДИН svg на
+     всю ширину строки, preserveAspectRatio="none" — растяжение по одной
+     оси не портит узнаваемость волны/зигзага (не мера длины, в отличие от
+     measure-line-objects, где мм физически важны). */
+  /* Правка 2026-08-19 (запрос пользователя): строка прописи — И для дискретных
+     фигур, И для непрерывных линий — ВСЕГДА имеет верхнюю и нижнюю границу
+     (как рабочая строка в настоящей прописи/тетради, см. .ruled-line выше —
+     та же толщина/цвет границы, для визуального единообразия обоих стандартов
+     письма проекта). */
+  .shape-trace-row{display:flex;align-items:stretch;gap:1.5mm;margin-top:2mm;width:100%;height:16mm;box-sizing:border-box;border-top:1.5px solid rgba(var(--dark-rgb),.28);border-bottom:1.5px solid rgba(var(--dark-rgb),.28)}
+  .shape-trace-cell{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center}
+  .shape-trace-cell svg{width:100%;height:100%}
+  .shape-trace-row--line{display:block;width:100%;height:16mm;margin-top:2mm;border-top:1.5px solid rgba(var(--dark-rgb),.28);border-bottom:1.5px solid rgba(var(--dark-rgb),.28);box-sizing:border-box}
+  .shape-trace-row--line svg{width:100%;height:100%;display:block}
+
+  /* ---------- ПРОПИСЬ (1 класс): косая (наклонная) разлиновка для отработки
+     письма — урок "Проводим параллельные линии" (запрос пользователя
+     2026-08-24). Параметры — ТОЧНО по прямому указанию пользователя: высота
+     рабочей строки 8мм, диагональные направляющие наклон вправо 65° от
+     горизонтали, расстояние между ними 3.7мм (перпендикулярно линиям, как
+     подписано на образце пользователя). CSS-угол repeating-linear-gradient
+     115deg даёт визуальный наклон 65° от горизонтали вправо-вверх (180-65=115,
+     проверено эмпирически тестовым рендером перед применением). */
+  .oblique-row{
+    position:relative;height:8mm;box-sizing:border-box;width:100%;
+    border-top:1.5px solid rgba(var(--dark-rgb),.28);
+    border-bottom:1.5px solid rgba(var(--dark-rgb),.28);
+    background-image:repeating-linear-gradient(115deg, rgba(var(--blue-rgb),.35) 0, rgba(var(--blue-rgb),.35) 0.14mm, transparent 0.14mm, transparent 3.7mm);
+    margin-bottom:1.5mm;
+  }
+  .oblique-row:last-child{margin-bottom:0}
+  .oblique-row svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .oblique-block{margin-top:1.2mm}
+
+  /* ---------- ПРОПИСЬ (1 класс): крупная картинка "обведи и раскрась"
+     (примерно треть объема листа — запрос пользователя 2026-08-19). ---------- */
+  .trace-picture-wrap{display:flex;justify-content:center;margin-top:3mm}
+  .trace-picture-svg{height:95mm;width:auto;max-width:100%}
+  /* Правка 2026-08-20 (запрос пользователя): реальная картинка (JPG, пользователь
+     предоставил дашд-контурные раскраски) вместо самодельного SVG — та же высота,
+     что и .trace-picture-svg, для визуального единообразия. */
+  .trace-picture-img{height:95mm;width:auto;max-width:100%;object-fit:contain}
+
+  /* ---------- Измерительная линия точной длины (measure-line-objects) ---------- */
+  .measure-block{display:flex;flex-direction:column;gap:3mm;margin-top:1.5mm}
+  .measure-row{display:flex;flex-direction:column;gap:1mm}
+  .measure-label{font-size:17px;font-weight:600}
+  .measure-line{position:relative;height:1.5px;background:var(--red);margin:3mm 0 1.5mm}
+  .measure-cap{position:absolute;top:-2mm;width:1.5px;height:4mm;background:var(--red)}
+  .measure-cap:first-child{left:0}
+  .measure-cap:last-child{right:0}
+
+  /* ---------- Текстовая карточка (цитата/отрывок) ---------- */
+  .text-card{
+    background:rgba(var(--blue-rgb),.05);border:1.5px solid rgba(var(--blue-rgb),.22);
+    border-radius:6px;padding:1.1mm 2.4mm;margin-top:0.8mm;
+    font-size:20px;line-height:1.22; /* line-height уплотнён (не font-size), см. .inner */
+  }
+  .text-card strong{color:var(--blue)}
+  .check-mark{
+    display:inline-block;width:8mm;height:8mm;border:2.5px solid var(--red); /* было 9mm — в пределах диапазона 8-9mm */
+    border-radius:3px;vertical-align:middle;margin-left:3mm;
+  }
+
+  /* ---------- Варианты ответа (чекбоксы a/b/в) ---------- */
+  .opts{margin-top:1.2mm;font-size:20px;line-height:1.55}
+  .opt{display:inline-flex;align-items:center;gap:2mm;margin-right:4mm}
+  .opt .cb{width:7.5mm;height:7.5mm;border:2px solid var(--dark);border-radius:3px;flex-shrink:0}
+  /* «Да»/«Нет» как одна неразрывная пара (см. patternTrueFalse, правка 2026-08-18) —
+     переносится на новую строку целиком, не разрывается между вариантами. */
+  .opt-pair{display:inline-flex;align-items:center;flex-shrink:0;white-space:nowrap}
+
+  /* ---------- Развёрнутая вводная инструкция (task-intro) — правка 2026-09-09,
+     запрос пользователя (matematika-g2-l-0018 "Лист 16"): некоторые задания
+     нуждаются в нескольких предложениях объяснения ПЕРЕД самим содержанием
+     (не помещаются в однострочный .task-title). ex.instruction остаётся
+     коротким ("Задание N."), развёрнутый текст — в отдельном блоке ниже. ---------- */
+  /* Плотность ниже — правка 2026-09-09 (сразу после первого прогона):
+     3 новых задания урока matematika-g2-l-0018 на одном листе печатают МНОГО
+     текста (вводные абзацы + 4 строки + 4 утверждения), исходные интервалы
+     (по образцу остальных компонентов страницы) физически не влезали в 1
+     страницу A4 даже без 4-го задания — сжато до минимума, при котором текст
+     остаётся читаемым (15-17px, не менее project-wide допустимого). */
+  .task-intro{font-size:15px;line-height:1.2;margin-top:0.5mm}
+  .task-intro p{margin:0 0 0.6mm}
+  .task-intro p:last-child{margin-bottom:0}
+
+  /* ---------- Утверждение + пустой круг для раскрашивания вручную (задание
+     "истина/ложь — раскрась круг", matematika-g2-l-0018 Задание 1) — в отличие
+     от .opt .cb (квадратный чекбокс) здесь ИМЕННО круг, ребёнок сам решает,
+     каким цветом его закрасить (зелёный/красный), печатной подсказки цвета
+     на самом круге нет. ---------- */
+  .tf-color-row{display:flex;align-items:center;gap:3mm;margin-top:1mm}
+  .tf-color-row .stmt{flex:1;font-size:17px;font-weight:700}
+  .color-circle{width:8mm;height:8mm;border:2px solid var(--dark);border-radius:50%;flex-shrink:0;background:#fff}
+
+  /* ---------- Ленточки разной длины (matematika-g2-l-0018 Задание 2) — цветная
+     полоса заданной ширины в один ряд, три ряда друг под другом. Ширина в мм
+     задаёт РЕАЛЬНОЕ соотношение длин (самая длинная/средняя/самая короткая),
+     не приближение на глаз. ---------- */
+  .ribbon-row{display:flex;align-items:center;margin-top:1.2mm}
+  .ribbon-bar{height:7mm;border-radius:3px;border:1.3px solid rgba(var(--dark-rgb),.3)}
+
+  /* ---------- Список утверждений на зачёркивание (matematika-g2-l-0018
+     Задание 2) и уравнений на проверку (Задание 3) ---------- */
+  .statements-title{font-weight:800;font-size:15px;margin-top:1.2mm;margin-bottom:0.4mm}
+  .statements-list{margin:0;padding-left:5mm;font-size:15px;line-height:1.3}
+  .statements-list li{margin-bottom:0.2mm}
+
+  /* 2 колонки — 4 коротких равенства занимают вдвое меньше высоты, чем
+     стопкой в 1 колонку (правка после первого прогона, см. выше). */
+  .equation-list{margin-top:1mm;display:grid;grid-template-columns:1fr 1fr;gap:1.2mm 3mm}
+  .equation-item{font-size:17px;font-weight:700;background:#fff;border:1.3px solid rgba(var(--dark-rgb),.2);border-radius:5px;padding:1mm 2.5mm;text-align:center}
+
+  /* ---------- Поле для свободного рисунка БЕЗ математической клетки
+     (draw-free) — добавлено 2026-09-09 (окружающий мир, 1 класс: «нарисуй
+     свой узор на поясе»). Существующий .draw-box всегда идёт с .grid-bg
+     (тетрадная клетка 5×5мм) — это правильно для черчения на математике,
+     но мешает свободному рисунку на окружающем мире: ребёнок начинает
+     привязываться к клеткам вместо рисования. Здесь — чистое поле с
+     мягкой рамкой. ---------- */
+  .draw-free{
+    border:2.5px dashed rgba(var(--blue-rgb),.55);border-radius:8px;
+    background:#fff;margin-top:1.5mm;width:100%;
+  }
+  .draw-free-caption{font-size:15px;font-weight:600;color:rgba(var(--dark-rgb),.6);margin-top:1.5mm}
+  /* Круглое поле — «распиши тарелку» (окружающий мир, декоративное искусство). */
+  .draw-free--circle{border-radius:50%;margin-left:auto;margin-right:auto}
+  /* Квадратное поле — «укрась платок узором по краю». */
+  .draw-free--square{margin-left:auto;margin-right:auto}
+  /* Поле с полосой-предметом внутри (напр. пояс): сама рамка поля становится
+     незаметной, а видимыми остаются ДВЕ линии — верхняя и нижняя границы
+     предмета, между которыми ребёнок рисует узор. Правка 2026-09-10. */
+  .draw-free--band{border-style:none;padding-left:0;padding-right:0}
+  .draw-band{
+    width:100%;box-sizing:border-box;background:#fff;
+    border-top:2px solid rgba(var(--dark-rgb),.55);
+    border-bottom:2px solid rgba(var(--dark-rgb),.55);
+  }
+
+  /* ---------- Задание, растягивающееся на весь остаток страницы (ex.fill_remaining
+     — см. JS renderWorksheet) — правка 2026-09-09, запрос пользователя. ---------- */
+  .exercise-block.fill-remaining{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
+  .exercise-block.fill-remaining .fill-grid{flex:1 1 auto;min-height:15mm;margin-top:1.2mm}
+
+  /* ---------- Пронумеруй по порядку ---------- */
+  .order-row{display:flex;flex-wrap:wrap;gap:2mm;margin-top:1.2mm}
+  .order-item{
+    background:#fff;border:1.5px solid rgba(var(--dark-rgb),.22);border-radius:6px;
+    padding:2.5mm 3mm;font-size:20px;display:flex;align-items:center;gap:2.5mm;
+  }
+  .order-num{width:9mm;height:9mm;border:2px dashed var(--blue);border-radius:4px;flex-shrink:0}
+
+  /* Абзацы (для reorder длинных фрагментов текста, не коротких фраз) */
+  .para-card{
+    display:flex;align-items:center;gap:2.5mm;margin-top:1.5mm;
+    padding:2mm 2.5mm;background:rgba(var(--blue-rgb),.04);
+    border:1.5px solid rgba(var(--blue-rgb),.22);border-radius:7px;
+    font-size:16px;line-height:1.3;
+  }
+  .para-card .txt{flex:1}
+  .num-box{width:11mm;height:11mm;border:2px solid rgba(var(--dark-rgb),.35);border-radius:5px;background:#fff;flex-shrink:0}
+
+  /* ---------- Соедини / сопоставь ---------- */
+  .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm 6mm;margin-top:2mm}
+  .match-box{
+    border:2px solid rgba(var(--blue-rgb),.35);border-radius:8px;padding:2.5mm;
+    background:#fff;font-size:17px;font-weight:700;text-align:center;
+    min-height:12mm;display:flex;align-items:center;justify-content:center;
+  }
+  .match-box.right{border-color:rgba(var(--orange-rgb),.4);font-weight:600;font-size:16px}
+  /* Фото без рамки-бокса (val.no_box_border=true на icon_picture-ячейке) —
+     добавлено 2026-09-06, запрос пользователя (okruzhajuschij-mir-g2-l-0004
+     задание 3): «не нужно обводить их отдельной линией» — крупное фото само
+     по себе, без прямоугольной рамки/фона/паджинга .match-box. Опционально
+     per-ячейка, НЕ меняет поведение по умолчанию (обычные текстовые и другие
+     icon_picture-ячейки без этого флага остаются в рамке, как раньше). */
+  .match-box.match-box--plain{border:none;background:transparent;box-shadow:none;padding:0;min-height:0}
+  /* Картинка над списком пар (найти элементы НА изображении) — добавлено
+     2026-08-27, см. patternMatch/tc.picture. */
+  .match-picture-wrap{display:flex;justify-content:center;margin:1mm 0 3mm}
+  .match-picture-img{height:55mm;width:auto;max-width:100%;object-fit:contain}
+  .match-picture-svg{height:55mm;width:auto;max-width:100%}
+  /* Иконка вместо слова внутри пары (match-box-icon) — добавлено 2026-08-27. */
+  .match-box-icon{height:11mm;width:auto;max-width:100%;object-fit:contain}
+  /* Готовая пара-образец со стрелкой между боксами (tc.example_pair) —
+     добавлено 2026-08-27: занимает всю ширину сетки (grid-column:1/-1),
+     чтобы визуально отделяться от перемешанного списка ниже. */
+  .match-example-row{display:flex;align-items:center;gap:2mm;margin-bottom:1.5mm}
+  .match-example-row .match-box{flex:1;margin:0}
+  .match-box.example{border-color:var(--green,#2e8b3d);background:rgba(46,139,61,.06)}
+  /* Ряд/сетка с картинками вместо слов (match-box-icon) — колонке с картинкой
+     достаётся больше ширины, чем колонке-слову (добавлено 2026-08-27, запрос
+     пользователя: картинки должны заполнять лист, а не быть мелкой иконкой
+     рядом с равной по ширине текстовой колонкой). Без картинок (обычный
+     текст-текст match) поведение НЕ меняется — класс has-icons не ставится. */
+  .match-grid.has-icons{grid-template-columns:3fr 1fr}
+  .match-example-row.has-icons .match-box:first-child{flex:3}
+  .match-example-row.has-icons .match-box.right{flex:1}
+  /* Зеркальный случай — картинки в ПРАВОЙ колонке (правка 2026-09-10):
+     широкой становится правая сторона, а не левая. */
+  .match-grid.has-icons-right{grid-template-columns:1fr 3fr}
+  .match-example-row.has-icons-right .match-box:first-child{flex:1}
+  .match-example-row.has-icons-right .match-box.right{flex:3}
+  .match-example-connector{flex:0 0 9mm;height:2px;background:var(--dark);position:relative}
+  .match-example-connector::after{
+    content:'';position:absolute;right:-0.5mm;top:50%;transform:translateY(-50%);
+    border:1.4mm solid transparent;border-left-color:var(--dark);border-right-width:0;
+  }
+  .match-example-note{margin:0 0 2mm;font-size:13px;font-style:italic;color:rgba(var(--dark-rgb),.7)}
+
+  /* Распредели по группам-мишеням (сортировка коротких фраз в 2 категории) */
+  .sent-grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm;margin-top:1.5mm}
+  .sent-box{border:2px solid rgba(var(--blue-rgb),.3);border-radius:7px;padding:2mm 2.5mm;background:#fff;font-size:15px;line-height:1.25;text-align:center}
+  .targets{display:flex;gap:4mm;justify-content:center;margin-top:2.5mm;flex-wrap:wrap}
+  .target{border:2.5px dashed var(--dash);border-radius:50%;width:38mm;height:22mm;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;background:#fff;text-align:center;padding:1mm}
+
+  /* Раздели на группы-колонки (N подписанных столбцов, sort-classify) */
+  .day-table{display:grid;gap:2.5mm;margin-top:1.5mm}
+  .day-cell{border:2px dashed rgba(var(--blue-rgb),.35);border-radius:8px;padding:1.5mm;background:#fff}
+  .day-cell .h{font-size:18px;font-weight:800;color:var(--blue);margin-bottom:1mm;text-align:center}
+  .day-cell .area{border:2px dashed rgba(var(--dark-rgb),.2);border-radius:5px;min-height:20mm;background-color:#fff;padding:1.5mm;font-size:16px;line-height:1.6}
+
+  /* Слова-фишки для составления фразы */
+  .words-row{display:flex;flex-wrap:wrap;gap:2mm;margin-top:1.5mm}
+  .word-chip{background:rgba(var(--orange-rgb),.12);border:1.5px solid rgba(var(--orange-rgb),.4);border-radius:6px;padding:1.5mm 3mm;font-size:16px;font-weight:700}
+
+  /* Тип текста — цветной бейдж-буква + рамка для ответа (используется ТОЛЬКО
+     когда в task_content есть явные type_options — иначе не рендерится, см.
+     patternTypeBadge()). */
+  .type-badge{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:10mm;height:10mm;border-radius:50%;font-weight:800;font-size:16px;color:#fff;
+    margin-right:1.5mm;vertical-align:middle;
+  }
+  .type-badge.p{background:var(--red)}
+  .type-badge.o{background:var(--orange)}
+  .type-badge.r{background:var(--blue)}
+  .type-answer{display:inline-block;width:16mm;height:10mm;border:2px solid var(--dark);border-radius:4px;vertical-align:middle;margin-left:2mm}
+
+  /* Свободное рисование / черчение — правка 2026-08-18 (запрос пользователя):
+     поле для черчения ОБЯЗАНО быть полностью заполнено математической клеткой
+     5×5мм (не пустой пунктирный прямоугольник) — ребёнок чертит по клеткам,
+     считая их, как в тетради в клетку. .grid-bg — переиспользуемый фон-паттерн
+     (два повторяющихся линейных градиента, клетки примыкают друг к другу и
+     доходят до краёв контейнера за счёт бесшовного тайлинга), применяется и
+     к полю черчения (.draw-box), и к корзинкам сортировки (.day-cell .area). */
+  .grid-bg{
+    background-image:
+      linear-gradient(to right, rgba(var(--dark-rgb),.32) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(var(--dark-rgb),.32) 1px, transparent 1px);
+    background-size:5mm 5mm;
+    background-repeat:round; /* Правка 2026-08-18 (находка пользователя): без round
+      последняя клетка у правого/нижнего края обрезается наполовину, если
+      ширина/высота контейнера не кратна ровно 5мм — round заставляет браузер
+      слегка подогнать фактический размер тайла (только у ЭТОГО экземпляра
+      .grid-bg, глобальную переменную --cell-size не трогает), чтобы влезало
+      ЦЕЛОЕ число клеток без обрезки, с обеих осей независимо. */
+    background-color:#fff;
+  }
+  /* Свободное рисование */
+  .draw-box{border:2.5px solid rgba(var(--blue-rgb),.5);border-radius:2px;min-height:36mm;margin-top:1.2mm;position:relative}
+  /* Точка-ориентир (напр. точка А, от которой ребёнок строит фигуру) —
+     жирная красная точка + подпись буквой над ней. ex.task_content.start_point
+     = {x_mm, y_mm, label} — координаты от левого верхнего угла поля черчения. */
+  .draw-point{position:absolute;transform:translate(-50%,-50%);z-index:2}
+  .draw-point .dot{display:block;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--red);box-shadow:0 0 0 1px #fff} /* радиус/2, запрос пользователя 2026-08-18 */
+  .draw-point .lbl{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:0.8mm;font-weight:800;font-size:17px;color:var(--red);white-space:nowrap}
+
+  /* Обведи по контуру (только безопасные геометрические примитивы —
+     см. комментарий "ЧЕСТНОЕ ОГРАНИЧЕНИЕ" вверху файла) */
+  .trace-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(38mm,1fr));gap:3mm;margin-top:1.5mm;flex:1}
+  .trace-cell{border:2px solid rgba(var(--dark-rgb),.12);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5mm;background:#fff;position:relative;min-height:40mm;padding:2mm}
+  .trace-cell .lbl{font-size:14px;font-weight:600;color:rgba(var(--dark-rgb),.5)}
+
+  /* compute-column — НЕ найден дословно в предоставленных образцах,
+     спроектирован по аналогии (белая карточка/тонкие границы/тёмный текст/
+     достаточно места для ответа) — см. предупреждение вверху файла. */
+  .compute-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(28mm,1fr));gap:4mm;margin-top:1.5mm}
+  .compute-item{border:1.5px solid rgba(var(--dark-rgb),.2);border-radius:6px;padding:2mm;background:#fff;font-size:19px;font-weight:700;text-align:right;line-height:1.5}
+  .compute-item .op-line{border-top:2px solid var(--dark);margin-top:1mm;padding-top:1mm;min-height:8mm}
+
+  /* compare-sign — НЕ найден дословно в образцах, спроектирован по аналогии. */
+  .compare-row{display:flex;align-items:center;gap:3mm;margin-top:1.5mm;font-size:20px;font-weight:700;flex-wrap:wrap}
+  .compare-box{display:inline-block;width:12mm;height:10mm;border:2px solid var(--dark);border-radius:4px}
+
+  /* ---------- Словарные слова — ВСЕГДА отдельный блок, не задание ----------
+     Намеренно НЕ похож на .task: без номерного кружка, без героя-маскота,
+     пунктирная (не сплошная) рамка — по требованию пользователя (2026-08-16,
+     см. docs/production/LESSON_STRUCTURE_STANDARD.md §3 "Распределение по
+     урокам") словарные слова должны визуально читаться как отдельная секция,
+     а не ещё одно пронумерованное задание. */
+  .vocab-block{
+    background:rgba(var(--orange-rgb),.08);
+    border:2px dashed var(--orange);
+    border-radius:10px;
+    padding:1mm 3mm;
+    display:flex;align-items:center;gap:3mm;flex-wrap:wrap;flex-shrink:0;
+  }
+  .vocab-head{display:flex;align-items:center;gap:1.5mm;flex-shrink:0}
+  .vocab-icon{font-size:18px;line-height:1}
+  .vocab-title{font-size:16px;font-weight:800;color:var(--dark);white-space:nowrap}
+  .vocab-words{display:flex;flex-wrap:wrap;gap:1.5mm}
+  .vocab-word{background:#fff;border:1.5px solid var(--orange);border-radius:6px;padding:0.8mm 2.8mm;font-size:17px;font-weight:700;color:var(--dark)}
+  /* Правка 2026-08-23 (запрос пользователя): при разборе словарного слова
+     буква, из-за которой слово вообще словарное, выделяется цветом —
+     зелёным непроверяемая безударная гласная, синим непроверяемая парная
+     согласная (когда слово словарное именно из-за согласной). */
+  .vocab-letter--vowel{color:#2e7d32;font-weight:900}
+  .vocab-letter--consonant{color:#1565c0;font-weight:900}
+
+  /* ---------- Футер ---------- */
+  .footer{
+    margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:2.5mm;
+    padding:1.3mm 3mm;flex-shrink:0;
+    background:linear-gradient(90deg,rgba(var(--blue-rgb),.08),rgba(var(--cyan-rgb),.08));
+    border-radius:9px;border:1.5px solid rgba(var(--blue-rgb),.2);
+  }
+  .footer .heroes{display:flex;align-items:flex-end;gap:2.5mm}
+  .footer .heroes img{height:11mm;width:auto}
+  .footer-txt{flex:1;text-align:center;font-size:16px;line-height:1.3}
+  .footer-txt strong{color:var(--red);font-size:18px}
+  .name-f{font-size:15px;color:rgba(var(--dark-rgb),.65);min-width:42mm;line-height:1.5}
+  .name-f .ln{border-bottom:1.5px solid rgba(var(--dark-rgb),.35);display:inline-block;width:24mm;height:4.5mm;vertical-align:bottom}
+
+  /* Настоящая таблица (renderDataTable) — правка 2026-08-18 */
+  .data-table{border-collapse:collapse;margin-top:1.5mm;font-size:17px}
+  .data-table th,.data-table td{border:1.8px solid rgba(var(--dark-rgb),.5);padding:1.5mm 5mm;text-align:center}
+  .data-table th{background:rgba(var(--blue-rgb),.12);color:var(--blue);font-weight:800}
+  .data-table td{font-weight:600}
+
+  /* Круговая диаграмма + классическая легенда (renderPieChart) — правка 2026-08-18 */
+  .pie-chart-block{display:flex;align-items:center;gap:6mm;margin-top:1.5mm}
+  .pie-chart-block svg{flex-shrink:0}
+  .pie-legend{display:flex;flex-direction:column;gap:1.8mm}
+  .pie-legend-row{display:flex;align-items:center;gap:2mm;font-size:16px;font-weight:600}
+  .pie-legend-swatch{display:inline-block;width:5mm;height:5mm;border:1.5px solid var(--dark);border-radius:2px;flex-shrink:0}
+
+  .ex-generic-note{color:rgba(var(--dark-rgb),.5);font-style:italic;font-size:15px}
+  .fallback-note{border:1.5px dashed var(--dash);border-radius:8px;padding:2mm;font-size:14px;color:rgba(var(--dark-rgb),.6);margin-top:1.5mm}
+
+  /* Инлайн-рамка пропуска (⬜ / ___) внутри строки — см. renderInlineBlanks() */
+  .inline-blank{display:inline-block;width:10mm;height:8mm;border:2px solid var(--dark);border-radius:4px;vertical-align:middle;margin:0 1mm}
+  .inline-blank--wide{width:20mm}
+  /* Пропуск ВНУТРИ предложения, куда ребёнок вписывает СЛОВО (ex.word_blanks=true),
+     добавлено 2026-09-18 по запросу пользователя (листы 16.1/16.2 русского языка
+     2 класса, задание 2 — вставить синоним: «Дети встречали его ⬜ песнями»).
+     Обычные 10мм/20мм рассчитаны на цифру или короткий знак — слово вроде
+     «радостными» туда не вписать. Строка до края карточки (.inline-line--ruled)
+     здесь НЕ подходит: пропуск стоит в середине предложения, после него идёт
+     продолжение текста. Ширина 42мм — примерно 10 рукописных букв 2-классника,
+     проверено на реальном рендере обоих листов. */
+  .inline-blank--word{width:42mm}
+  /* Пропуск-слово и следующее за ним слово — один неразрывный блок: без этого
+     при переносе длинного предложения «песнями.» оставалось сиротой на
+     следующей строке, оторванным от своего пропуска (видно на реальном рендере
+     листа 16.1). Теперь на новую строку уходит вся пара «[поле] песнями.». */
+  .blank-pair{white-space:nowrap}
+  .inline-line{font-size:20px;font-weight:700;margin-top:1.2mm;line-height:2.2}
+  /* Вопрос, ответ на который — СЛОВО/НАЗВАНИЕ, а не цифра: вместо квадратика-
+     пропуска печатается строка для письма до правого края карточки (2026-09-18,
+     запрос пользователя по «Листу 9.1» математики 3 класса, задание 2 —
+     «Каких фруктов продали больше всего?»: в квадратик 10мм название фрукта не
+     помещается). Включается ТОЛЬКО маркером [[line]] в тексте вопроса — без
+     маркера строка вопроса рендерится как раньше (см. renderQuestionRow).
+     Геометрия строки та же, что у .write-row (правка 2026-09-15): подпись
+     занимает свою ширину, линейка начинается сразу за ней и тянется до края. */
+  .inline-line--ruled{display:flex;align-items:center;gap:2mm}
+  .inline-line--ruled .q{flex:0 1 auto;min-width:0}
+  .inline-line--ruled .ruled{flex:1 1 auto;margin-top:0;min-width:30mm}
+  /* Группа примыкающих клеток внутри строки текста (renderInlineCellGroup) —
+     см. правку 2026-08-18. Клетки СОПРИКАСАЮТСЯ (отрицательный margin гасит
+     удвоенную границу между соседними), первая и последняя — обычный угол. */
+  .inline-cell-group{display:inline-flex;vertical-align:middle;margin:0 1mm}
+  .inline-cell{display:inline-block;width:8mm;height:8mm;border:1.8px solid var(--dark);box-sizing:border-box}
+  /* Клетка образца с уже вписанным ответом (маркер [[=2]]) */
+  .inline-cell--filled{
+    display:inline-flex;align-items:center;justify-content:center;
+    font-size:19px;font-weight:700;line-height:1;color:var(--dark);
+  }
+  .inline-cell + .inline-cell{margin-left:-1.8px}
+
+  /* ---------- Постер «Таблица умножения» (запрос пользователя 2026-08-20,
+     matematika-g3-l-0013 «Таблица умножения и деления») — справочный лист
+     БЕЗ ответа/проверки, вешается на стену. Два стиля:
+     multiplication-table-list — 10 столбцов-«визитка» (1×1..1×10, 2×1..2×10…);
+     multiplication-table-grid — классический квадрат Пифагора 11×11. ---------- */
+  .mult-table-list{display:grid;grid-template-columns:repeat(10,1fr);gap:1.2mm;margin-top:1.5mm}
+  .mtl-col{border:1.3px solid rgba(var(--dark-rgb),.3);border-radius:4px;overflow:hidden;background:#fff}
+  .mtl-col .row{padding:1mm 0;font-size:10.5px;font-weight:700;text-align:center;white-space:nowrap;border-bottom:1px solid rgba(var(--dark-rgb),.12)}
+  .mtl-col .row:last-child{border-bottom:none}
+  .mtl-col .row:nth-child(even){background:rgba(var(--blue-rgb),.06)}
+
+  .mult-table-grid{display:grid;margin-top:2mm;border:2px solid var(--dark);border-radius:4px;overflow:hidden}
+  .mtg-cell{display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;
+    padding:2mm 0;border:.6px solid rgba(var(--dark-rgb),.18);box-sizing:border-box}
+  .mtg-cell.hdr{background:var(--blue);color:#fff}
+  .mtg-cell.diag{background:rgba(var(--orange-rgb),.22)}
+  .mtg-cell.even{background:rgba(var(--blue-rgb),.05)}
+
+  .mult-table-caption{font-size:15px;font-weight:700;color:var(--blue);margin-top:1mm;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="a4-page">
+<div class="inner" id="worksheet-root">
+  <!-- Заполняется JS из renderWorksheet(data, meta) при DOMContentLoaded. -->
+</div>
+</div>
+
+<!-- ДЕМО-ЗАГЛУШКА для просмотра шаблона напрямую в браузере — worksheet-html-engineer
+     заменяет целиком на реальный content.json урока. -->
+<script type="application/json" id="worksheet-data">
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9014",
+  "template_id": "worksheet-template",
+  "title": "Живое и неживое. Где живёт живое",
+  "student_instructions_header": "Слушай внимательно и выполняй задание. После каждого — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L9014-E001",
+      "exercise_ref": "L9014-E001",
+      "type": "circle-choose",
+      "instruction": "Задание 1. Обведи всё НЕживое.",
+      "difficulty": "intro",
+      "items": [
+        "🌼 Цветок",
+        "🚗 Машина",
+        "🐝 Пчела",
+        "🧱 Кирпич",
+        "🐟 Рыбка",
+        "🪑 Стул"
+      ],
+      "answer_ref": "L9014-E001",
+      "correctional_note": "Задание ОБРАТНОЕ к листу 13: там обводили живое, здесь неживое. В сценарии это проговаривается отдельно и ребёнок повторяет условие про себя — иначе сработает привычка прошлого урока. Обводить нужно три картинки из шести. Два трудных объекта: цветок (он в горшке, но живой) и стул (он деревянный, но неживой). Шесть картинок ложатся в два ряда по три."
+    },
+    {
+      "exercise_id": "L9014-E002",
+      "exercise_ref": "L9014-E002",
+      "type": "cross-out-odd",
+      "instruction": "Задание 2. Зачеркни лишнее в каждом ряду.",
+      "difficulty": "core",
+      "no_check_mark": true,
+      "items": [
+        "🌳 Берёза · 🌼 Ромашка · 🌲 Ёлка · ☂️ Зонт",
+        "🐱 Кошка · 🐶 Собака · 🧸 Мишка · 🐄 Корова",
+        "🪨 Камень · 🏖️ Песок · 🍄 Гриб · 🧊 Лёд",
+        "🐟 Рыбка · 🐦 Птица · 🐝 Пчела · 🚗 Машина"
+      ],
+      "answer_ref": "L9014-E002",
+      "correctional_note": "Четыре ряда, в каждом один крестик. Флаг no_check_mark включён намеренно: ребёнок зачёркивает саму картинку, отдельное поле-отметка рядом дублировало бы действие и путало. Третий ряд с ОБРАТНОЙ логикой (лишний — единственный живой гриб) заранее анонсирован в постановке задания и подробно разобран в проверке, включая разбор самой вероятной ошибки."
+    },
+    {
+      "exercise_id": "L9014-E003",
+      "exercise_ref": "L9014-E003",
+      "type": "draw-free",
+      "instruction": "Задание 3. Нарисуй живое существо и его дом.",
+      "difficulty": "core",
+      "shape": "square",
+      "height_mm": 80,
+      "caption": "Птице — гнездо, белке — дупло, кроту — нору, рыбке — воду.",
+      "answer_ref": "L9014-E003",
+      "correctional_note": "Второй обязательный элемент рисунка — МЕСТО, где живёт существо (в листе 13 это была еда). Порядок рисования подсказан прямо: сначала дом, потом жилец. Забытый дом дорисовывается, рисунок не переделывается. Букв ребёнок не пишет."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Печатается как «Лист 14» (--display-lesson-number 14 --sheet-number 14). Реальный урок 14, реестровая позиция — КТП №9, ВТОРОЕ прохождение темы (первое — лист 13). Три задания — предел 1 класса, все без самостоятельного письма: обведение, зачёркивание, рисование."
+}
+</script>
+
+<!--
+  worksheet-meta — поля, которых нет в content.json по схеме, но нужны шапке.
+  worksheet-html-engineer заполняет их из lesson.json того же урока.
+    subject_label   — "ПРЕДМЕТ · КЛАСС" заглавными
+    lesson_meta      — "Урок N" (правка 2026-08-23, запрос пользователя: подпись
+                        "АООП ЗПР (вариант N) · " убрана со ВСЕХ листов, остаётся
+                        только номер урока)
+    sheet_number     — ОБЯЗАТЕЛЬНО: lesson.json.lesson_number урока (+ ".1"/".2"
+                        суффикс при разбиении на несколько печатных страниц) —
+                        см. "ДОПУЩЕНИЕ: Лист N" вверху файла
+    footer_message   — лаконичный бренд "Aschool" (НЕ длинный слоган/подпись —
+                        см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, правка 2026-08-17;
+                        было "Aschool — рабочие листы для детей с ОВЗ", убрано
+                        по явному запросу пользователя)
+    spelling_vocabulary_words — необязательно, массив из 3 элементов (только
+                        русский язык): словарные слова урока, посчитанные по
+                        алгоритму docs/production/LESSON_STRUCTURE_STANDARD.md
+                        §3 "Распределение по урокам" (lesson.json.spelling_vocabulary.
+                        words). Если поле отсутствует/пусто — блок "Словарные
+                        слова" не рендерится. Элемент — строка (без выделения)
+                        ИЛИ {word, highlight:{index,type}} (правка 2026-08-23,
+                        запрос пользователя) — красит одну букву слова: зелёным
+                        (type:"vowel") непроверяемую безударную гласную, синим
+                        (type:"consonant") непроверяемую парную согласную,
+                        из-за которой слово вообще словарное. Источник разметки
+                        — lesson.json.spelling_vocabulary.letter_focus.
+-->
+<script type="application/json" id="worksheet-meta">
+{
+  "subject_label": "ОКРУЖАЮЩИЙ МИР · 1 КЛАСС",
+  "lesson_meta": "Урок 14",
+  "sheet_number": "14",
+  "difficulty_stars": null,
+  "footer_message": "Aschool",
+  "exercise_index_offset": 0
+}
+</script>
+
+<script>
+  /* Пути к реальным ассетам — см. registries/assets/assets-index.json.
+     ОБЯЗАТЕЛЬНО пересчитать глубину "../" под конкретный урок (см. комментарий
+     "ИНТЕГРАЦИЯ" вверху файла) — здесь путь корректен для расположения самого
+     ШАБЛОНА (templates/html/ -> assets/, 1 уровень вверх). */
+  // Правка 2026-08-18 (запрос пользователя, общий стандарт): математика и
+  // русский язык оформляют поля для письма ПО-РАЗНОМУ — клетка vs строка.
+  // Устанавливается в renderWorksheet() из meta.subject_label ("МАТЕМАТИКА..."
+  // vs "РУССКИЙ ЯЗЫК..."), используется паттернами, которые встречаются в
+  // ОБОИХ предметах (напр. sort-classify — «разложи по группам» есть и в
+  // математике "разложи числа", и в русском "раздели слова на группы").
+  // По умолчанию true (математика) — минимизирует риск для уже проверенных
+  // математических листов, если meta почему-то не передан.
+  var IS_MATH_SUBJECT = true;
+  var ASSETS = {
+    logo: '../../../../../../../../assets/branding/aschool-logo.png',
+    hedgehog: '../../../../../../../../assets/illustrations/characters/pik-hedgehog.png',
+    turtle: '../../../../../../../../assets/illustrations/characters/tisha-turtle.png',
+    illustrationsBase: '../../../../../../../../assets/illustrations/propis/'
+  };
+
+  /* Фиксированная ротация цвета/героя по НОМЕРУ задания (1-indexed), НЕ по
+     modulo произвольного размера — так задано в 111/Настройки листа.docx:
+     "Красный — задание 1", "Оранжевый — задание 2", "Синий — задание 3",
+     "Голубой — задание 4"; "ежик → задания 1 и 3, черепашка → задания 2 и 4".
+     Лимит заданий в проекте (config/lesson-structure.json) — максимум 4 на
+     класс 3-4 и 3 на класс 1-2, поэтому 4 значения покрывают все реальные
+     случаи; 5-е и далее (не должно происходить) безопасно деградируют на t4. */
+  var ACCENT_CLASSES = ['t1', 't2', 't3', 't4'];
+  function accentFor(index) { return ACCENT_CLASSES[Math.min(index, 3)]; }
+  function heroFor(index) { return (index % 2 === 0) ? ASSETS.hedgehog : ASSETS.turtle; } // index 0,2.. (1,3..) -> ёжик; 1,3.. (2,4..) -> черепашка
+
+  function escapeHtml(value) {
+    if (value === undefined || value === null) return '';
+    return String(value)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function getItemLabel(item) {
+    if (typeof item === 'string') return item;
+    if (item && typeof item === 'object') {
+      if (typeof item.label === 'string') return item.label;
+      var strs = Object.keys(item).map(function (k) { return item[k]; }).filter(function (v) { return typeof v === 'string'; });
+      if (strs.length) return strs.join(' ');
+    }
+    return String(item);
+  }
+
+  /** Нормализует доступ к данным задания: РЕАЛЬНЫЕ 04-worksheet/content.json
+   *  кладут items/problem/structure/columns и т.п. на ВЕРХНИЙ уровень объекта
+   *  задания (ex.items, ex.problem...), а не во вложенный task_content — это
+   *  форма только у exercises.json (более ранняя стадия пайплайна, richer
+   *  pedagogical source). Обе формы должны поддерживаться везде одинаково,
+   *  поэтому все паттерны читают данные ТОЛЬКО через getTC(ex), никогда
+   *  напрямую через ex.task_content. */
+  function getTC(ex) {
+    return (ex.task_content && typeof ex.task_content === 'object') ? ex.task_content : ex;
+  }
+
+  /** Достаёт items из task_content (форма exercises.json) либо ex.items
+   *  (форма content.json/схемы) — обе поддерживаются, т.к. на диске
+   *  встречаются обе. */
+  function getItems(ex) {
+    var tc = getTC(ex);
+    if (Array.isArray(tc.items)) return tc.items;
+    if (Array.isArray(tc.options)) return tc.options;
+    if (Array.isArray(tc.words)) return tc.words;
+    if (Array.isArray(tc.statements)) return tc.statements;
+    if (Array.isArray(tc.steps)) return tc.steps; // "write-answer" с пошаговым алгоритмом (напр. "Букв: ___", "Звуков: ___") — та же форма, что structure[]
+    return [];
+  }
+
+  /** Заменяет плейсхолдер пропуска (⬜ — реально используется в content.json
+   *  для "вставь число"/"вставь знак") и длинные подчёркивания (___...) на
+   *  компактную инлайн-рамку для письменного ответа — ВНУТРИ строки, не
+   *  отдельной строкой ниже (иначе теряется контекст "что именно вписать
+   *  куда", см. changelog/DECISIONS.md о найденном и исправленном баге
+   *  2026-08-15). Остальной текст экранируется как обычно. */
+  /** Группа из N примыкающих математических клеток ВСТРОЕННО в строку текста
+   *  (напр. "Действие: [2 клетки] + [2 клетки] = [2 клетки]") — не путать с
+   *  .grid-cell (17мм, для отдельных заданий обводки цифр) — здесь клетка
+   *  меньше (8мм), чтобы вписываться в строку текста. Правка 2026-08-18
+   *  (запрос пользователя, matematika-g3-l-0007): поля для записи чисел в
+   *  математике заполняются клеткой, а не одной сплошной рамкой-пропуском. */
+  function renderInlineCellGroup(n) {
+    var cells = '';
+    for (var i = 0; i < n; i++) cells += '<span class="inline-cell"></span>';
+    return '<span class="inline-cell-group">' + cells + '</span>';
+  }
+  /** Клетка с уже вписанным ответом — образец выполнения в первой строке
+   *  задания (маркер [[=2]], 2026-09-20). Значение печатается тем же кеглем,
+   *  что и текст задания, чтобы читалось как написанное от руки в клетке. */
+  function renderFilledCell(value) {
+    return '<span class="inline-cell-group">' +
+      '<span class="inline-cell inline-cell--filled">' + escapeHtml(String(value)) + '</span>' +
+    '</span>';
+  }
+  /** ПРАВИЛО ПРОЕКТА (2026-09-15, прямой запрос пользователя, действует для ВСЕХ
+   *  предметов и ВСЕХ классов): поле для ответа, в котором ответ — ЦИФРЫ, всегда
+   *  печатается математической КЛЕТКОЙ, а не одной сплошной рамкой-пропуском.
+   *  Полная формулировка — ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1.
+   *
+   *  Раньше это соблюдалось только там, где автор вручную написал маркер [[N]];
+   *  обычный ⬜ / ______ всегда рисовался как .inline-blank (одна рамка), в том
+   *  числе в «1 час = ⬜ минут» и «8 + 5 + 2 = ⬜». Теперь тип пропуска
+   *  определяется автоматически по КОНТЕКСТУ самой строки задания, чтобы правило
+   *  выполнялось по умолчанию, а не держалось на внимательности автора.
+   *
+   *  Определение работает по ПОЛОЖИТЕЛЬНЫМ признакам числового ответа, а не по
+   *  «в строке есть цифра» — первая версия этой правки так и делала и ошибалась
+   *  на «Почему 24 не подходит: ______» (ответ словами) и «1 рубль ⬜ 100 копеек»
+   *  (ответ — знак сравнения). Порядок проверок:
+   *   0) ПРОПУСК-ЗНАК: число (+ необязательное слово-единица) слева и число
+   *      справа — «10 ⬜ 5», «1 м ⬜ 100 см», «1 рубль ⬜ 100 копеек»,
+   *      «26 + 4 ⬜ 30 − 6». Ответ — знак сравнения → обычная рамка. Проверяется
+   *      ПЕРВЫМ, иначе признак «рядом знак действия» перехватил бы последний
+   *      пример;
+   *   1) пропуск примыкает к знаку действия или «=» → «8 + 5 + 2 = ⬜»,
+   *      «⬜ + 24 = 60», «Действие: ______ − ______ = ______» → КЛЕТКА;
+   *   2) сразу после пропуска идёт единица измерения или счётное слово из
+   *      UNIT_AFTER_BLANK_RE → «Масса гуся — ⬜ кг», «Ответ: ______ яблок» →
+   *      КЛЕТКА;
+   *   3) слева от пропуска «равно/равна/получится/итого/всего/Действие:» →
+   *      «Сумма чисел 6 и 4 равна ⬜» → КЛЕТКА;
+   *   4) строка — вопрос «Сколько …?» → «Сколько предложений в этом тексте? ⬜»
+   *      → КЛЕТКА (в отличие от «Каких фруктов меньше всего? ⬜», где ответ —
+   *      название, а не количество);
+   *   5) в строке есть слово «число» → «какое число следующее?», «Правильное
+   *      число вместо 24: ______» → КЛЕТКА;
+   *   6) строка целиком состоит из чисел, запятых и пропусков → числовой ряд
+   *      «1, 2, ⬜, 4, 5», «20, 18, 16, ⬜, ⬜» → КЛЕТКА;
+   *   7) иначе → обычная рамка, как раньше.
+   *  Проверено на всех пропусках, реально встречающихся в content*.json проекта
+   *  (222 вхождения, 202 уникальных строки): ложных срабатываний нет. Известные
+   *  консервативные пропуски — «У ломаной 3 звена. Вершин у неё ⬜» и нумерация
+   *  предложений «⬜ Настя убрала игрушки…» — закрываются явным флагом.
+   *
+   *  ЯВНОЕ ПЕРЕОПРЕДЕЛЕНИЕ (per-exercise, сильнее автоопределения):
+   *   ex.numeric_blanks = true  — все ⬜/______ этого задания печатать клеткой;
+   *   ex.numeric_blanks = false — все ⬜/______ печатать обычной рамкой;
+   *   ex.blank_cells = N        — сколько клеток в группе (по умолчанию 2 для ⬜
+   *                               и 3 для широкого ______).
+   *  Маркер [[N]] в тексте по-прежнему всегда даёт ровно N клеток и не зависит
+   *  ни от автоопределения, ни от флага. */
+  var BLANK_MARKER_RE = /⬜|_{3,}/;
+  // \[\[=…\]\] — клетка с уже вписанным ответом (образец), см. renderFilledCell.
+  var BLANK_SPLIT_RE = /(⬜|_{3,}|\[\[\d+\]\]|\[\[=[^\]]+\]\])/g;
+  /* Единицы измерения и счётные слова, которые могут стоять СРАЗУ ПОСЛЕ
+     числового пропуска. Список намеренно явный и расширяемый — пополнять по
+     мере появления в реальных заданиях, а не выдумывать заранее. */
+  /* ВНИМАНИЕ при правке этих регулярок: в JavaScript \w и \b определены ТОЛЬКО
+     по [A-Za-z0-9_] и с кириллицей не работают — «равн\w*» матчит лишь «равн»,
+     а «сколько\b» не срабатывает вовсе. Поэтому здесь везде явные [а-яё] и
+     lookahead (?![а-яё]) вместо \w и \b (поймано при прогоне детектора по всем
+     реальным заданиям проекта — половина правил молча не срабатывала).
+     Второе: «—» (тире) НЕ является знаком действия. В русском тексте это
+     обычное тире («большой — ______», «Прямоугольник — ⬜», «двор — ______»),
+     и его наличие в списке операторов давало ложное «ответ числовой» на
+     словарных заданиях русского языка. Минус в примерах пишется как «−»
+     (U+2212) или «-». */
+  var UNIT_AFTER_BLANK_RE = /^\s*(?:мм|см|дм|км|м|кг|г|л|мин|минут[а-яё]*|секунд[а-яё]*|час[а-яё]*|сут[а-яё]*|руб[а-яё]*|копе[а-яё]*|штук[а-яё]*|шт|раз|яблок[а-яё]*|груш[а-яё]*|слив[а-яё]*|книг[а-яё]*|лет|год[а-яё]*|пассажир[а-яё]*|наклеек|вершин[а-яё]*|звен[а-яё]*)(?![а-яё])/i;
+  var OP_BEFORE_BLANK_RE = /[=+\-−×·]\s*$/;
+  var OP_AFTER_BLANK_RE = /^\s*[=+\-−×·]/;
+  var SIGN_LEFT_RE = /\d+\s*[а-яё]*\.?\s*$/i;
+  var SIGN_RIGHT_RE = /^\s*\d/;
+  var NUM_WORD_BEFORE_RE = /(?:равн[а-яё]*|получ[а-яё]*|итого|всего|действие:)\s*$/i;
+  var COUNT_QUESTION_RE = /скольк[оа](?![а-яё])[^?]*\?\s*$/i;
+  var NUMBER_NOUN_RE = /(?:^|[^а-яё])числ[оаеу](?![а-яё])/i;
+  var NUMERIC_SEQUENCE_RE = /^[\s\d,;⬜_]+$/;
+  /** Ответ в этом пропуске — цифры? text — вся строка задания, index — позиция
+   *  конкретного пропуска в ней (у одной строки пропусков может быть несколько,
+   *  но в реальных данных они всегда однородны — «54 мм = ⬜ см ⬜ мм»). */
+  function isNumericAnswerBlank(text, index) {
+    var s = String(text);
+    var at = (typeof index === 'number' && index >= 0) ? index : s.search(BLANK_MARKER_RE);
+    if (at < 0) at = s.length;
+    var left = s.slice(0, at);
+    var right = s.slice(at).replace(/^(?:⬜|_{3,})/, '');
+    if (SIGN_LEFT_RE.test(left) && SIGN_RIGHT_RE.test(right)) return false; // 0
+    if (OP_BEFORE_BLANK_RE.test(left) || OP_AFTER_BLANK_RE.test(right)) return true; // 1
+    if (UNIT_AFTER_BLANK_RE.test(right)) return true; // 2
+    if (NUM_WORD_BEFORE_RE.test(left)) return true; // 3
+    if (COUNT_QUESTION_RE.test(left)) return true; // 4
+    if (NUMBER_NOUN_RE.test(s)) return true; // 5
+    if (NUMERIC_SEQUENCE_RE.test(s) && /\d/.test(s)) return true; // 6
+    return false; // 7
+  }
+  /** Сколько клеток печатать вместо пропуска на позиции index; 0 — обычная рамка. */
+  function blankCellsFor(ex, text, index, wide) {
+    var declared = (ex && typeof ex.numeric_blanks === 'boolean') ? ex.numeric_blanks : null;
+    var numeric = (declared === null) ? isNumericAnswerBlank(text, index) : declared;
+    if (!numeric) return 0;
+    var n = parseInt(ex && ex.blank_cells, 10);
+    if (n > 0) return n;
+    return wide ? 3 : 2;
+  }
+  /** ex.word_blanks=true (2026-09-18, запрос пользователя, листы 16.1/16.2
+   *  русского языка 2 класса) — в пропуски ВНУТРИ предложения вписывается
+   *  СЛОВО, а не цифра: поле 42мм (.inline-blank--word) вместо квадратика
+   *  10мм, клетка не печатается никогда, даже если автоопределение сочло бы
+   *  ответ числовым (флаг сильнее автоопределения, как и numeric_blanks).
+   *  Поле склеивается со СЛЕДУЮЩИМ словом в неразрывную пару — иначе при
+   *  переносе строки это слово остаётся сиротой, оторванным от своего
+   *  пропуска («…встречали его [поле]» / «песнями.»). */
+  function renderWordBlanks(text) {
+    var parts = String(text).split(BLANK_SPLIT_RE);
+    var html = '';
+    for (var i = 0; i < parts.length; i++) {
+      var part = parts[i];
+      var isBlank = part === '⬜' || /^_{3,}$/.test(part) || /^\[\[\d+\]\]$/.test(part);
+      if (!isBlank) { html += escapeHtml(part); continue; }
+      var field = '<span class="inline-blank inline-blank--word"></span>';
+      var next = (i + 1 < parts.length) ? String(parts[i + 1]) : '';
+      var m = next.match(/^(\s*)(\S+)([\s\S]*)$/);
+      if (m) {
+        html += '<span class="blank-pair">' + field + escapeHtml(m[1] + m[2]) + '</span>' + escapeHtml(m[3]);
+        i++;
+      } else {
+        html += field;
+      }
+    }
+    return html;
+  }
+  function renderInlineBlanks(text, ex) {
+    if (ex && ex.word_blanks === true) return renderWordBlanks(text);
+    var src = String(text);
+    var parts = src.split(BLANK_SPLIT_RE);
+    var offset = 0;
+    return parts.map(function (part) {
+      var at = offset;
+      offset += part.length;
+      if (part === '⬜') {
+        var cells = blankCellsFor(ex, src, at, false);
+        return cells ? renderInlineCellGroup(cells) : '<span class="inline-blank"></span>';
+      }
+      if (/^_{3,}$/.test(part)) {
+        var wideCells = blankCellsFor(ex, src, at, true);
+        return wideCells ? renderInlineCellGroup(wideCells) : '<span class="inline-blank inline-blank--wide"></span>';
+      }
+      // [[=2]] — клетка с УЖЕ ВПИСАННЫМ ответом (2026-09-20, запрос
+      // пользователя, старый лист 9 русского языка 1 класса): первая строка
+      // задания служит образцом, ребёнок видит, что именно писать в клетку.
+      var filled = part.match(/^\[\[=([^\]]+)\]\]$/);
+      if (filled) return renderFilledCell(filled[1]);
+      var m = part.match(/^\[\[(\d+)\]\]$/);
+      if (m) return renderInlineCellGroup(parseInt(m[1], 10));
+      return escapeHtml(part);
+    }).join('');
+  }
+
+  /** Маркер [[line]] в тексте вопроса — ответ здесь СЛОВО/НАЗВАНИЕ, а не цифра:
+   *  вместо инлайн-квадратика печатается строка для письма до правого края
+   *  карточки (2026-09-18, запрос пользователя, «Лист 9.1» задание 2). Правило
+   *  «цифровой ответ = клетка» (isNumericAnswerBlank) отвечает на вопрос «клетка
+   *  или рамка», но обе формы — короткое поле фиксированной ширины; название
+   *  («Яблоки», «Среда») в него физически не влезает. Маркер задаётся АВТОРОМ в
+   *  content.json вместо «______» и ничего не меняет там, где его нет. */
+  var LINE_MARKER_RE = /\[\[line\]\]/;
+  function renderQuestionRow(q, ex) {
+    var s = String(q);
+    if (!LINE_MARKER_RE.test(s)) return '<div class="inline-line">' + renderInlineBlanks(s, ex) + '</div>';
+    var head = s.replace(LINE_MARKER_RE, '').replace(/\s+$/, '');
+    return '<div class="inline-line inline-line--ruled">' +
+      '<span class="q">' + renderInlineBlanks(head, ex) + '</span>' +
+      '<div class="ruled"><div class="ruled-line"></div></div>' +
+      '</div>';
+  }
+
+  /* ---------- Паттерн: строчки для письма (открытый ответ) ---------- */
+  function patternRuled(ex, linesCount) {
+    var n = linesCount || 4;
+    var html = '<div class="ruled">';
+    for (var i = 0; i < n; i++) html += '<div class="ruled-line"></div>';
+    html += '</div>';
+    return html;
+  }
+
+  /* ---------- Паттерн: чистые клетки от левого до правого края (blank-grid) —
+     добавлено 2026-09-09, прямой запрос пользователя (matematika-g2-l-0016,
+     "Лист 15"). Задание печатается БЕЗ условия/решения — ребёнок сам
+     записывает условие задачи и решение в математическую клетку 5×5мм (та же
+     .grid-bg/.draw-box, что и в "Свободное рисование/черчение"), условие
+     диктует ведущий по видео (см. script.data.json той же сцены). Номер
+     задания (кружок .task-num + текст "Задание N.") остаётся — убирается
+     только содержательный текст задачи, ex.instruction ограничен коротким
+     "Задание N." без описания. tc.blank_rows — число строк клеток (по
+     умолчанию 16, как явно указал пользователь), высота считается от размера
+     клетки .grid-bg (5мм на строку) — НЕ приближение на глаз. */
+  function patternBlankGrid(ex) {
+    var tc = getTC(ex);
+    var rows = Math.max(1, parseInt(tc.blank_rows, 10) || 16);
+    var heightMm = rows * 5;
+    return '<div class="draw-box grid-bg" style="height:' + heightMm + 'mm;width:100%;min-height:0"></div>';
+  }
+
+  /* ---------- Паттерн: строки «значок + условие + поле в клетку справа»
+     (icon-rows-grid) — 2026-09-20, перенос старого листа 9 математики
+     1 класса, задание «Нарисуй рядом». Каждая строка: цветной значок
+     предмета-образца, словесное условие и поле для рисования справа —
+     математическая клетка 5×5мм высотой tc.grid_rows рядов (по умолчанию 3),
+     тянется до правого края карточки задания. ---------- */
+  function patternIconRowsGrid(ex) {
+    var tc = getTC(ex);
+    var items = getItems(ex);
+    if (!items.length) return patternRuled(ex, 2);
+    var rows = Math.max(1, parseInt(tc.grid_rows, 10) || 3);
+    return '<div class="icon-rows">' + items.map(function (it) {
+      var isObj = it && typeof it === 'object';
+      var iconHtml = (isObj && it.icon) ? '<span class="icon-rows__icon">' + resolveIcon(it.icon) + '</span>' : '';
+      var label = isObj ? (it.label || '') : String(it);
+      return '<div class="icon-rows__row">' + iconHtml +
+        '<span class="icon-rows__label">' + escapeHtml(label) + '</span>' +
+        '<span class="icon-rows__field grid-bg" style="height:' + (rows * 5) + 'mm"></span>' +
+      '</div>';
+    }).join('') + '</div>';
+  }
+
+  /* ---------- Паттерн: пронумерованные ячейки «номер → описание → поле для
+     рисования» (numbered-draw-cells) — 2026-09-20, перенос старого листа 9,
+     задание «Нарисуй по описанию». В исходном листе номер стоял СПРАВА от
+     описания и читался как его часть; по запросу пользователя порядок
+     фиксирован: сначала крупный номер, потом текст, под ними поле. ---------- */
+  function patternNumberedDrawCells(ex) {
+    var tc = getTC(ex);
+    var items = getItems(ex);
+    if (!items.length) return patternRuled(ex, 2);
+    var heightMm = Math.max(10, parseFloat(tc.cell_height_mm) || 30);
+    return '<div class="num-cells">' + items.map(function (it, i) {
+      var isObj = it && typeof it === 'object';
+      var label = isObj ? (it.label || '') : String(it);
+      var num = (isObj && it.number) ? String(it.number) : String(i + 1);
+      return '<div class="num-cells__cell">' +
+        '<div class="num-cells__head"><span class="num-cells__n">' + escapeHtml(num) + '</span>' +
+        '<span class="num-cells__txt">' + escapeHtml(label) + '</span></div>' +
+        '<div class="num-cells__field" style="height:' + heightMm + 'mm"></div>' +
+      '</div>';
+    }).join('') + '</div>';
+  }
+
+  /* ---------- Паттерн: чистое поле для свободного рисунка (draw-free) —
+     добавлено 2026-09-09 (окружающий мир 1 класс, «нарисуй узор на поясе»).
+     tc.height_mm — высота поля (по умолчанию 30мм; для полоски-пояса задаётся
+     меньше, для полноценного рисунка — больше). tc.caption — необязательная
+     подпись под полем. НЕТ математической клетки, в отличие от patternDraw:
+     клетка провоцирует ребёнка чертить по узлам вместо свободного рисования. */
+  function patternDrawFree(ex) {
+    var tc = getTC(ex);
+    var heightMm = parseFloat(tc.height_mm) || 30;
+    var captionHtml = tc.caption ? '<div class="draw-free-caption">' + escapeHtml(tc.caption) + '</div>' : '';
+    // tc.shape === 'circle' — круглое поле (напр. тарелка, которую ребёнок
+    // расписывает). Ширина принудительно равна высоте, поле центрируется:
+    // прямоугольная рамка вместо круга сбивала бы замысел задания «распиши
+    // тарелку». Все остальные случаи — прежнее поле во всю ширину.
+    if (tc.shape === 'circle') {
+      return '<div class="draw-free draw-free--circle" style="height:' + heightMm + 'mm;width:' + heightMm + 'mm"></div>' + captionHtml;
+    }
+    // tc.shape === 'square' — квадратное поле (напр. платок, который ребёнок
+    // украшает узором по краю). Тоже центрируется, но без скругления.
+    if (tc.shape === 'square') {
+      return '<div class="draw-free draw-free--square" style="height:' + heightMm + 'mm;width:' + heightMm + 'mm"></div>' + captionHtml;
+    }
+    // tc.band_mm — внутри поля рисуются ДВЕ горизонтальные линии на заданном
+    // расстоянии друг от друга (в мм): это границы предмета, который ребёнок
+    // украшает, — например пояса (правка 2026-09-10, запрос пользователя,
+    // okruzhajuschij-mir-g1-l-9006 задание 3). Полоса центрируется по высоте
+    // поля; ребёнок рисует узор МЕЖДУ линиями, а не по всему полю. Без
+    // band_mm поведение прежнее — просто пустое поле.
+    if (tc.band_mm) {
+      // Расстояние между линиями задаётся В МИЛЛИМЕТРАХ и должно совпадать с
+      // реальным замером линейкой на распечатанном листе, поэтому применяется
+      // та же эмпирическая поправка печати, что и в measure-line-objects:
+      // CSS-мм в этом пайплайне печатаются КОРОЧЕ заданных, компенсируем
+      // делением на MM_PRINT_CALIBRATION (см. комментарий у этой константы).
+      var bandMm = parseFloat(tc.band_mm) / MM_PRINT_CALIBRATION;
+      var padMm = Math.max(0, (heightMm - bandMm) / 2);
+      return '<div class="draw-free draw-free--band" style="height:' + heightMm + 'mm;padding:' + padMm + 'mm 0">' +
+        '<div class="draw-band" style="height:' + bandMm + 'mm"></div>' +
+        '</div>' + captionHtml;
+    }
+    return '<div class="draw-free" style="height:' + heightMm + 'mm"></div>' + captionHtml;
+  }
+
+  /** Рендерит ex.intro (массив строк-абзацев) как читаемый вводный текст —
+   *  общая функция для нескольких новых паттернов ниже (добавлено 2026-09-09,
+   *  запрос пользователя). Пусто/отсутствует -> пустая строка, ничего не ломает. */
+  function renderIntro(tc) {
+    var intro = Array.isArray(tc.intro) ? tc.intro : [];
+    if (!intro.length) return '';
+    return '<div class="task-intro">' + intro.map(function (p) { return '<p>' + escapeHtml(p) + '</p>'; }).join('') + '</div>';
+  }
+
+  /* ---------- Паттерн: утверждение + пустой круг для раскрашивания вручную
+     (matematika-g2-l-0018 "Лист 16" Задание 1, правка 2026-09-09, прямой
+     запрос пользователя). ex.intro — вводные абзацы (см. renderIntro), ex.items —
+     массив строк-утверждений, каждое получает свой пустой круг справа. Цвет
+     раскраски (зелёный=верно/красный=неверно) ребёнок выбирает сам по смыслу
+     задания — на самом круге печатной подсказки цвета нет. ---------- */
+  function patternTrueFalseColorCircle(ex) {
+    var tc = getTC(ex);
+    var items = getItems(ex);
+    var rows = items.map(function (item) {
+      return '<div class="tf-color-row"><span class="stmt">' + escapeHtml(getItemLabel(item)) + '</span><span class="color-circle"></span></div>';
+    }).join('');
+    return renderIntro(tc) + rows;
+  }
+
+  /* ---------- Паттерн: ленточки разной длины + утверждения на зачёркивание
+     (matematika-g2-l-0018 Задание 2, правка 2026-09-09, прямой запрос
+     пользователя). tc.ribbons — [{color,width_mm}], сверху вниз в заданном
+     порядке (самая длинная/средняя/самая короткая — порядок и цвет передаёт
+     content.json, паттерн их не выбирает). tc.middle_text — абзацы между
+     ленточками и списком утверждений. tc.statements_title/tc.statements —
+     пронумерованный список (ребёнок зачёркивает ложные от руки). ---------- */
+  var RIBBON_COLORS = { red: '#D52B1E', green: '#2E8B3D', blue: '#0039A6' };
+  function patternRibbonsTrueFalse(ex) {
+    var tc = getTC(ex);
+    var ribbons = Array.isArray(tc.ribbons) ? tc.ribbons : [];
+    var ribbonsHtml = ribbons.map(function (r) {
+      var color = RIBBON_COLORS[r.color] || r.color || '#999';
+      var widthMm = parseFloat(r.width_mm) || 100;
+      return '<div class="ribbon-row"><span class="ribbon-bar" style="width:' + widthMm + 'mm;background:' + color + '"></span></div>';
+    }).join('');
+    var middleHtml = renderIntro({ intro: tc.middle_text });
+    var statementsHtml = '';
+    if (Array.isArray(tc.statements) && tc.statements.length) {
+      statementsHtml =
+        (tc.statements_title ? '<div class="statements-title">' + escapeHtml(tc.statements_title) + '</div>' : '') +
+        '<ol class="statements-list">' + tc.statements.map(function (s) { return '<li>' + escapeHtml(s) + '</li>'; }).join('') + '</ol>';
+    }
+    return renderIntro(tc) + ribbonsHtml + middleHtml + statementsHtml;
+  }
+
+  /* ---------- Паттерн: уравнения на проверку + клетка на весь остаток листа
+     (matematika-g2-l-0018 Задание 3, правка 2026-09-09, прямой запрос
+     пользователя). tc.equations — список примеров текстом (как есть, ребёнок
+     сам решает, верны ли они). tc.outro — абзацы после списка (инструкция
+     "выпиши неверные ниже"). Сама клетка добавляется через ex.fill_remaining
+     (см. JS renderWorksheet/CSS .fill-remaining) — этот паттерн только
+     помечает класс .fill-grid, высоту разруливает flex вокруг. ---------- */
+  function patternEquationsFixAndWrite(ex) {
+    var tc = getTC(ex);
+    var equations = Array.isArray(tc.equations) ? tc.equations : [];
+    var equationsHtml = equations.length
+      ? '<div class="equation-list">' + equations.map(function (eq) { return '<span class="equation-item">' + escapeHtml(eq) + '</span>'; }).join('') + '</div>'
+      : '';
+    var outroHtml = renderIntro({ intro: tc.outro });
+    var gridHtml = '<div class="draw-box grid-bg fill-grid"></div>';
+    return renderIntro(tc) + equationsHtml + outroHtml + gridHtml;
+  }
+
+  /* ---------- Паттерн: открытый вопрос с примером-подсказкой (open-question) ---------- */
+  function patternOpenQuestion(ex) {
+    var tc = getTC(ex);
+    var exampleHtml = tc.example_given ? '<p class="ex-generic-note">' + escapeHtml(tc.example_given) + '</p>' : '';
+    // ex.items_row=true (2026-09-18, запрос пользователя по листу 12.1 русского
+    // языка 3 класса, задание 4 «найди слово-ловушку») — слова задания печатаются
+    // ОТДЕЛЬНЫМ рядом карточек (.word-chip, как в sort-classify), а не только
+    // упоминаются внутри текста инструкции. Раньше open-question игнорировал
+    // items полностью, и обходным путём слова вписывали в саму инструкцию — в
+    // длинной формулировке они терялись, ребёнок не видел ряда слов, с которым
+    // надо работать. Без флага поведение прежнее (items не печатаются), чтобы
+    // не задваивать слова там, где они уже перечислены в инструкции.
+    var itemsRowHtml = '';
+    if (tc.items_row === true) {
+      var rowItems = getItems(ex);
+      if (rowItems.length) {
+        itemsRowHtml = '<div class="words-row">' + rowItems.map(function (it) {
+          return '<span class="word-chip">' + escapeHtml(getItemLabel(it)) + '</span>';
+        }).join('') + '</div>';
+      }
+    }
+    // tc.answer_lines (2026-09-24, запрос пользователя по листу 18.1 русского
+    // языка 3 класса, задание 4 «лесенка из четырёх предложений») — число
+    // строчек в поле ответа. Без флага — прежние 3 строки, ни один выпущенный
+    // лист не меняется.
+    var answerLines = Math.max(1, parseInt(getTC(ex).answer_lines, 10) || 3);
+    return exampleHtml + itemsRowHtml + patternRuled(ex, answerLines);
+  }
+
+  /* ---------- Паттерн: подписанная строка (label + одна строчка) ---------- */
+  function patternWriteRow(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternRuled(ex, 2);
+    // Правило «цифровой ответ = клетка» (2026-09-15, см. renderInlineBlanks):
+    // здесь, в отличие от инлайн-пропусков, автоопределение по наличию цифры
+    // в строке НЕНАДЁЖНО — у подписанной строки ответ свободный, и цифра часто
+    // стоит в САМОМ ВОПРОСЕ, а не в ответе («Числа 12, 45, 30, 78 — все они…»
+    // → ответ «двузначные», «Сообщество 1 — главные растения:» → ответ словами,
+    // «В записи 5 + 2 = 7 число 5 —» → ответ «слагаемое»). Поэтому для этого
+    // паттерна признак задаётся ЯВНО: ex.numeric_blanks = true у заданий, где
+    // ребёнок вписывает именно ЧИСЛО («Который час?», «Абзац 2 начинается с
+    // предложения №», «В ряду 10, 30, 45, 60 лишнее число —»).
+    // Поле в этом случае — непрерывная строка клеток 5×5мм во всю ширину
+    // (тот же .grid-bg, что и «Ответ» в given-find), а не линейка для письма:
+    // ширина строки сохраняется, меняется только разлиновка.
+    var numeric = ex && ex.numeric_blanks === true;
+    // ex.cells_row_full_width=true (2026-09-20, запрос пользователя) — ряд
+    // настоящих клеток 8мм до правого края, строки собираются в grid, чтобы
+    // подписи получили одинаковую ширину и ряды выровнялись между собой.
+    // Флаг включается ЗАДАНИЕМ: без него поле печатается как раньше.
+    if (numeric && ex.cells_row_full_width === true) {
+      return '<div class="write-rows-grid">' + items.map(function (item) {
+        return '<span class="label">' + escapeHtml(getItemLabel(item)) + '</span>' +
+               '<span class="cells-row"></span>';
+      }).join('\n') + '</div>';
+    }
+    return items.map(function (item) {
+      var field = numeric
+        ? '<span class="grid-bg write-row-cells"></span>'
+        : '<div class="ruled"><div class="ruled-line"></div></div>';
+      return '<div class="write-row"><span class="label">' + escapeHtml(getItemLabel(item)) + '</span>' + field + '</div>';
+    }).join('\n');
+  }
+
+  /* ---------- Паттерн: короткая строка с инлайн-пропуском(и) в тексте
+     (fill-in-box "⬜ + 24 = 60", compare-sign "56 ⬜ 65") — компактная строка
+     с рамкой ПРЯМО на месте пропуска, а не отдельная строка ниже. ---------- */
+  function patternInlineBlankLine(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternRuled(ex, 2);
+    var rows = items.map(function (item) {
+      var text = getItemLabel(item);
+      // Если в данных нет явного плейсхолдера пропуска — не выдумываем его
+      // расположение, показываем текст как есть + одну инлайн-рамку в конце.
+      var hasBlank = BLANK_MARKER_RE.test(text);
+      // Явного маркера пропуска в данных нет — не выдумываем его место внутри
+      // текста, дописываем поле в конце строки. Тип поля — по тому же правилу
+      // «цифровой ответ = клетка» (см. blankCellsFor выше), напр. «Разность
+      // равна» без ⬜ всё равно получит клетку, а не сплошную рамку.
+      var tailCells = blankCellsFor(ex, text + ' ⬜', text.length + 1, false);
+      var tail = tailCells ? renderInlineCellGroup(tailCells) : '<span class="inline-blank"></span>';
+      var body = hasBlank ? renderInlineBlanks(text, ex) : (escapeHtml(text) + ' ' + tail);
+      return '<div class="inline-line">' + body + '</div>';
+    }).join('');
+    return rows;
+  }
+
+  /** Отделяет ведущую последовательность эмодзи (иконку) от текста подписи —
+   *  реальные items хранят и то, и другое одной строкой ("🎲 кубик"), т.к.
+   *  content.json не заводит для этого отдельного поля. Чисто текстовые
+   *  items (буквы/цифры для узнавания графемы, напр. "О"/"1"/"Ш") иконки не
+   *  содержат — splitIconLabel честно возвращает icon:'' и рендерит только
+   *  подпись, без пустой иконки. */
+  function splitIconLabel(text) {
+    var s = String(text);
+    var m = s.match(/^((?:\p{Extended_Pictographic}️?‍?)+)\s*(.*)$/su);
+    if (m && m[1]) return { icon: m[1], text: m[2] || '' };
+    // Правка 2026-08-17 (находка typography-reviewer, matematika-g1-l-0008,
+    // Задание 2 «найди цифру 1 среди букв»): одиночный алфавитно-цифровой
+    // символ без emoji (буква/цифра сама по себе, без подписи) — это тоже
+    // содержательная "иконка" задания, а не подпись к ней. Без этого правила
+    // такой символ уходил в .lbl (15px) вместо .icon (50px) — единственный
+    // различающий признак задания оказывался едва читаемым мелким текстом.
+    if (/^[0-9A-Za-zА-Яа-яЁё]$/.test(s)) return { icon: s, text: '' };
+    return { icon: '', text: s };
+  }
+
+  /** Кастомные SVG-иконки для предметов, которых нет как отдельного Unicode
+   *  emoji с нужным видом (напр. "обычный гриб с коричневой шляпкой", НЕ
+   *  мухомор 🍄 — см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, правка 2026-08-17).
+   *  Ключ используется в items как item.icon; resolveIcon() возвращает либо
+   *  эту SVG-разметку, либо переданную строку как есть (если это обычный
+   *  emoji-символ, а не ключ из этой карты). */
+  var ICON_SVG = {
+    // Розовая бабочка, зелёный кораблик и синий воздушный шар (2026-09-20,
+    // перенос старых листов математики 1 класса): нужных ЦВЕТОВ нет среди
+    // emoji — 🦋 синяя, ⛵ с оранжевым корпусом, 🎈 красный, — а цвет здесь
+    // часть условия задания («кораблик → большой зелёный»).
+    'butterfly-pink': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<path d="M19 20 C12 8 4 8 5 17 C6 25 13 24 19 20Z" fill="#F06292" stroke="#AD1457" stroke-width="1.2"/>' +
+      '<path d="M21 20 C28 8 36 8 35 17 C34 25 27 24 21 20Z" fill="#F06292" stroke="#AD1457" stroke-width="1.2"/>' +
+      '<path d="M19 20 C13 24 7 27 9 33 C11 38 17 34 19 21Z" fill="#F8BBD0" stroke="#AD1457" stroke-width="1"/>' +
+      '<path d="M21 20 C27 24 33 27 31 33 C29 38 23 34 21 21Z" fill="#F8BBD0" stroke="#AD1457" stroke-width="1"/>' +
+      '<rect x="19" y="10" width="2" height="24" rx="1" fill="#6D4C41"/>' +
+      '<path d="M20 11 L16 5 M20 11 L24 5" stroke="#6D4C41" stroke-width="1.2" fill="none"/>' +
+      '</svg>',
+    'boat-green': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<path d="M5 27 L35 27 L30 35 L10 35 Z" fill="#43A047" stroke="#2E7D32" stroke-width="1.2"/>' +
+      '<rect x="19" y="7" width="2" height="20" fill="#5D4037"/>' +
+      '<path d="M21 9 L33 24 L21 24 Z" fill="#A5D6A7" stroke="#2E7D32" stroke-width="1"/>' +
+      '<path d="M18 12 L8 24 L18 24 Z" fill="#C8E6C9" stroke="#2E7D32" stroke-width="1"/>' +
+      '</svg>',
+    'balloon-blue': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<ellipse cx="20" cy="16" rx="11" ry="13" fill="#42A5F5" stroke="#1565C0" stroke-width="1.2"/>' +
+      '<path d="M20 29 L17 33 L23 33 Z" fill="#1565C0"/>' +
+      '<path d="M20 33 C22 36 18 37 20 40" stroke="#607D8B" stroke-width="1.2" fill="none"/>' +
+      '<ellipse cx="16" cy="12" rx="3" ry="4" fill="#90CAF9" opacity=".8"/>' +
+      '</svg>',
+    'mushroom': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<rect x="16" y="19" width="8" height="15" rx="2" fill="#F1DDBB" stroke="#C9A876" stroke-width="0.6"/>' +
+      '<path d="M4 20 Q4 6 20 6 Q36 6 36 20 Z" fill="#8B5A2B"/>' +
+      '<ellipse cx="20" cy="20.5" rx="17" ry="3" fill="#6E4620"/>' +
+      '</svg>',
+    /* Шкаф (платяной, не офисная картотека) — правка 2026-08-17, находка
+       fact-checker matematika-g1-l-0007: emoji 🗄️ рендерится как офисный
+       картотечный шкаф, не бытовой платяной шкаф, что подрывает цель задания
+       "значок = реальный предмет" при чтении схемы комнаты. */
+    'wardrobe': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<rect x="7" y="5" width="26" height="32" rx="1.5" fill="#C9A876" stroke="#8B5A2B" stroke-width="1.2"/>' +
+      '<line x1="20" y1="5" x2="20" y2="37" stroke="#8B5A2B" stroke-width="1.2"/>' +
+      '<circle cx="17" cy="21" r="1.4" fill="#6E4620"/>' +
+      '<circle cx="23" cy="21" r="1.4" fill="#6E4620"/>' +
+      '</svg>',
+    /* Стол (обеденный/письменный, не сервировка) — правка 2026-08-17,
+       находка fact-checker matematika-g1-l-0007: emoji 🍽️ рендерится как
+       тарелка с приборами, не мебель. */
+    'table': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<rect x="4" y="12" width="32" height="5" rx="1" fill="#C9A876" stroke="#8B5A2B" stroke-width="1"/>' +
+      '<rect x="8" y="17" width="3" height="16" fill="#8B5A2B"/>' +
+      '<rect x="29" y="17" width="3" height="16" fill="#8B5A2B"/>' +
+      '</svg>',
+    /* Пятиугольник — правка 2026-09-07, находка при производстве matematika-g1-l-9021
+       (сравнение многоугольников по числу углов): у стандартных цветных emoji-фигур
+       (🔺🟥🔷⚪ и т.д., см. splitIconLabel/\p{Extended_Pictographic}) нет пятиугольника —
+       символы ⬠/⬟ (U+2B20/U+2B1F) НЕ входят в Extended_Pictographic и не распознаются
+       как иконка (падают в обычный текст подписи, теряя визуальный контур фигуры).
+       Тот же принцип, что mushroom/wardrobe/table выше — не выдуманная замена, а
+       честная замена ровно этой геометрической фигуры. */
+    'pentagon': '<svg viewBox="0 0 40 40" width="1em" height="1em" style="vertical-align:-0.15em" aria-hidden="true">' +
+      '<polygon points="20,3 36,15.5 30,35 10,35 4,15.5" fill="#B983E0" stroke="#7A4FA0" stroke-width="1.4"/>' +
+      '</svg>'
+  };
+  function resolveIcon(key) {
+    return Object.prototype.hasOwnProperty.call(ICON_SVG, key) ? ICON_SVG[key] : key;
+  }
+
+  /** Кластер из N одинаковых иконок БЕЗ подписи — для заданий, где нужно
+   *  нарисовать РОВНО столько предметов, сколько указано (не текст/число
+   *  вместо картинок, не одна иконка "за всех") — см. ASCHOOL_СТАНДАРТЫ_И_
+   *  ПРАВКИ.md → "количество объектов должно визуально совпадать с числом". */
+  function renderCountIcon(item) {
+    var n = Math.max(1, parseInt(item.count, 10) || 1);
+    var glyph = resolveIcon(item.icon);
+    var reps = [];
+    for (var i = 0; i < n; i++) reps.push('<span class="count-icon">' + glyph + '</span>');
+    return '<div class="icon-cluster">' + reps.join('') + '</div>';
+  }
+
+  /* ---------- Паттерн: варианты-иконки (circle-choose) — ребёнок обводит
+     САМУ иконку от руки, печатного кружка под ней больше нет (запрос
+     пользователя 2026-08-17, DECISIONS.md): иконка крупная и самостоятельная,
+     подпись (если есть) — мелким текстом под ней. items может быть либо
+     строкой/label-объектом (иконка+подпись одной строкой), либо объектом
+     {icon,count} — кластер из count одинаковых иконок без подписи. Объект
+     может нести item.highlight ("red-ring") — рисованное цветное кольцо
+     вокруг иконки (напр. "предмет уже отмечен на картинке"), НЕ печатный
+     кружок-ответ (тот убран полностью, см. выше). Опционально
+     ex.digit_trace дорисовывает под сеткой картинок строку клеток для
+     прописи цифры (l-010 задание 1 — "обведи цифру 3" после вишенок,
+     траектория — DIGIT_PATHS['3'], одна линия из точки, см. ниже). ---------- */
+  // Вынесено из patternPicsCircle 2026-08-19 (см. group_by_row ниже) —
+  // рендер самих карточек-предметов без обёртки .pics, чтобы можно было
+  // собрать несколько отдельных строк .pics (по одной на группу), а не
+  // только одну общую сетку.
+  function renderPicItemsHtml(items) {
+    return items.map(function (item) {
+      var isObj = item && typeof item === 'object';
+      var highlightClass = (isObj && item.highlight) ? ' pic-item--' + String(item.highlight).replace(/[^a-z0-9-]/gi, '') : '';
+      var inner;
+      if (isObj && item.icon) {
+        // item.label опционален — рендерится под иконкой/кластером, если
+        // задан (напр. подписанные значки схемы, matematika-g1-l-0007
+        // Задание 3: {icon:"wardrobe", label:"шкаф"}). Существующие
+        // безподписные items ({icon,count} без label — l-0008 Задание 1)
+        // не затронуты, т.к. просто не имеют этого поля.
+        inner = renderCountIcon(item) + (item.label ? '<div class="lbl">' + escapeHtml(item.label) + '</div>' : '');
+      } else {
+        var parts = splitIconLabel(getItemLabel(item));
+        inner = (parts.icon ? '<div class="icon">' + parts.icon + '</div>' : '') +
+          (parts.text ? '<div class="lbl">' + escapeHtml(parts.text) + '</div>' : '');
+      }
+      return '<div class="pic-item' + highlightClass + '">' + inner + '</div>';
+    }).join('');
+  }
+
+  function patternPicsCircle(ex) {
+    var items = getItems(ex);
+    var tc = getTC(ex);
+    // ex.single_row=true — принудительно один ряд (repeat(N,1fr) вместо
+    // repeat(3,1fr)) для заданий, где методика ТРЕБУЕТ строгую коллинеарность
+    // (напр. "между" — 4 предмета обязаны быть в одну линию, иначе перенос
+    // 4-го элемента на новую строку рвёт зрительную ось и путает ребёнка,
+    // см. mathematics-expert QA matematika-g1-l-0003 2026-08-17). НЕ меняет
+    // поведение по умолчанию (3-в-ряд) для остальных заданий/уроков.
+    // ex.single_column=true — принудительно ОДИН столбец (grid-template-columns:1fr),
+    // предметы складываются вертикально друг под другом. Нужно для заданий на
+    // «сверху/снизу» — стандартная 3-в-ряд сетка кладёт все предметы ГОРИЗОНТАЛЬНО
+    // в одну строку, что физически не может передать вертикальное отношение
+    // (находка instruction-consistency-reviewer, matematika-g1-l-0003 Задание 2,
+    // 2026-08-17: «сверху от чашки» не читалось на рендере, все иконки были в один
+    // ряд). НЕ меняет поведение по умолчанию для остальных заданий.
+    // ex.group_by_row=true (добавлено 2026-08-19, запрос пользователя,
+    // matematika-g1-l-0008 задание 1) — items группируются по СВОЕМУ полю
+    // item.row в ОТДЕЛЬНЫЕ строки .pics (каждая строка — одна группа
+    // предметов, напр. грибочки/звёздочки/яблочки по отдельности), а не в
+    // одну общую 3-в-ряд сетку, где предметы разных групп перемешивались бы
+    // между строками. Поле item.row уже присутствовало в content.json ДО
+    // этой правки, но раньше рендером игнорировалось.
+    if (tc.group_by_row && items.length) {
+      var rowGroups = [];
+      var rowIndex = {};
+      items.forEach(function (item) {
+        var key = (item && typeof item === 'object' && item.row !== undefined) ? item.row : 0;
+        if (!(key in rowIndex)) { rowIndex[key] = rowGroups.length; rowGroups.push([]); }
+        rowGroups[rowIndex[key]].push(item);
+      });
+      return rowGroups.map(function (group) {
+        return '<div class="pics" style="grid-template-columns:repeat(' + group.length + ',1fr)">' + renderPicItemsHtml(group) + '</div>';
+      }).join('');
+    }
+    var picsStyle = (tc.single_row && items.length)
+      ? ' style="grid-template-columns:repeat(' + items.length + ',1fr)"'
+      : (tc.single_column && items.length)
+      ? ' style="grid-template-columns:1fr;max-width:55mm;margin-left:auto;margin-right:auto"' : '';
+    var picsHtml = !items.length
+      ? '<p class="ex-generic-note">' + escapeHtml(ex.instruction || '') + '</p>'
+      : '<div class="pics"' + picsStyle + '>' + renderPicItemsHtml(items) + '</div>';
+
+    // ex.answer_cells_right=true (2026-09-18, запрос пользователя, «Лист 8»
+    // математики 3 класса, задание 3) — поле для ответа в клетку СПРАВА от
+    // предметов, в том же ряду. Нужно там, где задание требует записать число
+    // («на сколько сантиметров длиннее»), но собственного поля ответа у
+    // паттерна нет, а отдельная строка снизу вытолкнула бы следующее задание
+    // на вторую страницу. Предметы при этом раскладываются по числу items
+    // (как single_row) — иначе сетка repeat(3,1fr) оставила бы им 2/3 уже
+    // уменьшенного контейнера. Подпись поля — ex.answer_caption (по умолчанию
+    // «Ответ, см:» — единица берётся из задания автором, не угадывается).
+    if (tc.answer_cells_right && items.length) {
+      var answerCaption = typeof tc.answer_caption === 'string' ? tc.answer_caption : 'Ответ, см:';
+      picsHtml = '<div class="pics-with-answer">' +
+        '<div class="pics" style="grid-template-columns:repeat(' + items.length + ',1fr)">' +
+        renderPicItemsHtml(items) + '</div>' +
+        '<div class="pics-answer">' +
+        '<span class="cap">' + escapeHtml(answerCaption) + '</span>' +
+        '<span class="grid-bg"></span>' +
+        '</div></div>';
+    }
+
+    var traceHtml = '';
+    if (tc.digit_trace && tc.digit_trace.digit) {
+      // Правка 2026-08-17 (находка terminology-controller matematika-g1-l-0010,
+      // согласуется с уже принятым в l-0008/l-0009 стандартом): раньше каждая
+      // клетка обводки чередовалась с ПУСТОЙ клеткой для самостоятельного
+      // письма "с нуля" — тот же риск, что был найден и исправлен как FAIL
+      // в l-0008/l-0009 (свободное письмо цифры без введённой обводки). Для
+      // ПЕРВОГО знакомства с новой цифрой в уроке пустых клеток быть не
+      // должно — только N подряд идущих клеток обводки по пунктиру.
+      var reps = Math.max(1, parseInt(tc.digit_trace.repetitions, 10) || 1);
+      var cells = [];
+      for (var i = 0; i < reps; i++) { cells.push({ cell: 'digit', value: tc.digit_trace.digit }); }
+      var caption = tc.digit_trace.caption
+        ? '<p class="cell-row-caption">' + escapeHtml(tc.digit_trace.caption) + '</p>' : '';
+      traceHtml = caption + renderCellRow(cells);
+    }
+    return picsHtml + traceHtml;
+  }
+
+  /** Одна "клетка" строки для прописи (математическая тетрадная клетка —
+   *  НЕ путать со строкой для письма букв .ruled/.ruled-line, у той верхняя
+   *  и нижняя граница, а не квадрат — см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md,
+   *  разные стандарты для математики и русского языка/письма).
+   *  cellSpec.cell: 'dot' (чёрная точка в центре, отдельно от цифры — для
+   *  случаев, когда точка старта нужна САМА ПО СЕБЕ, без цифры в этой же
+   *  клетке) | 'digit' (цифра cellSpec.value бледно-серым пунктиром — точка
+   *  старта уже встроена В ТУ ЖЕ клетку внутри renderDashedDigit, отдельная
+   *  клетка 'dot' перед 'digit' больше не нужна, см. правку 2026-08-17) |
+   *  'icon' (крупная иконка cellSpec.icon) | 'empty' (пустая клетка для
+   *  самостоятельного письма — умолчание). */
+  function renderCell(cellSpec) {
+    var kind = (cellSpec && cellSpec.cell) || 'empty';
+    var inner = '';
+    if (kind === 'dot') inner = '<span class="cell-dot"></span>';
+    else if (kind === 'digit') inner = renderDashedDigit(cellSpec.value);
+    else if (kind === 'icon') inner = '<span class="cell-icon">' + escapeHtml(resolveIcon(cellSpec.icon || '')) + '</span>';
+    return '<div class="grid-cell">' + inner + '</div>';
+  }
+  function renderCellRow(cells, sizeClass) {
+    var cls = 'cell-row' + (sizeClass ? ' cell-row--' + sizeClass : '');
+    return '<div class="' + cls + '">' + (Array.isArray(cells) ? cells.map(renderCell).join('') : '') + '</div>';
+  }
+
+  /** Канонические траектории обводки цифр — ОДНА непрерывная тонкая линия от
+   *  точки старта (не шрифтовой контур из нескольких примыкающих штрихов),
+   *  взято из уже существующей методики проекта (напр. matematika-g1-l-0008,
+   *  presenter_text сцены обводки: "начинаю с точки в центре клетки — веду
+   *  линию в правый верхний уголок — потом прямую линию вниз, до середины
+   *  нижней стороны клетки"). Правка 2026-08-17 — пользователь явно указал,
+   *  что цифра должна вестись ОДНОЙ линией из точки В ТОЙ ЖЕ клетке (раньше
+   *  точка старта была в отдельной соседней клетке, а сама цифра — обычный
+   *  шрифтовой глиф в кавычках-пунктире, что не совпадало с траекторией
+   *  письма). Координаты — в viewBox 0..60. Заполняется по мере реальных
+   *  запросов на конкретные цифры (не выдумывается заранее для всех 0–9). */
+  var DIGIT_PATHS = {
+    // Цифра 1 (правка 2026-09-17, прямой запрос пользователя «исправь цифру 1
+    // везде»). БЫЛО: { start: [30, 30], path: 'M30 30 L50 10 L30 52' } —
+    // нижний конец второго штриха приходил РОВНО под точку старта (x=30 и
+    // там, и там), из-за чего оба штриха образовывали очень острый угол и в
+    // мелких клетках (small_cells) цифра читалась как галочка «✓», а не как
+    // единица. СТАЛО: тот же порядок письма (короткий подъём вверх-вправо,
+    // затем длинная линия вниз), но нижний конец смещён вправо — наклон
+    // основного штриха ≈10° от вертикали, как в прописи, и угол между
+    // штрихами больше не выглядит «птичкой». Высота приведена к остальным
+    // цифрам (y 8..52 против y 10..52).
+    '1': { start: [22, 22], path: 'M22 22 L40 8 L32 52' },
+    // Цифра 2: точка вверху слева → дуга-"крючок" наверх и направо → диагональ
+    // вниз-влево к нижнему левому углу → прямая линия-основание вправо.
+    // Единый непрерывный путь (запрос пользователя 2026-08-17, QA-находка
+    // mathematics-expert по matematika-g1-l-0009: свободное письмо цифры 2
+    // без обводки не было предварительно введено уроком).
+    '2': { start: [16, 18], path: 'M16 18 A14 10 0 1 1 40 20 L16 50 L48 50' },
+    // Из exercises.json урока matematika-g1-l-0010 (L010-E001.tracing.guide):
+    // "точка вверху слева → закругление вправо и вниз к середине → закругление
+    // влево и вниз, верхний полуовал меньше нижнего" — два дуговых сегмента ОДНИМ
+    // path, верхняя дуга (rx=12,ry=10) заметно меньше нижней (rx=15,ry=14).
+    '3': { start: [24, 12], path: 'M24 12 A12 10 0 1 1 24 30 A15 14 0 1 1 22 48' },
+    // Цифра 4 (запрос пользователя 2026-08-20, matematika-g1-l-0013 «Многоугольники...
+    // Число и цифра 4», ПРАВКА того же дня — начертание приведено к печатному
+    // образцу пользователя, "4.jpg": ДВА штриха, как их реально пишут в
+    // прописи (не выдуманный вариант). Первый штрих — "флажок": короткая
+    // диагональ вниз-влево, затем горизонталь вправо (пересекает будущую
+    // вертикаль и чуть выступает за неё, как на образце). Второй штрих —
+    // отдельная длинная вертикаль сверху вниз через всю высоту клетки,
+    // пересекающая горизонталь. Два "M" (перо отрывается один раз между
+    // штрихами) — намеренно, соответствует реальному написанию цифры 4 в
+    // два приёма, а не один непрерывный росчерк (в отличие от цифр 1-3).
+    // Точка старта — начало ПЕРВОГО штриха (диагонали), как естественный
+    // порядок письма.
+    '4': { start: [20, 6], path: 'M20 6 L8 40 L50 40 M36 6 L36 54' },
+    // Цифра 5 (добавлено 2026-09-17, matematika-g1-l-0016/9027 — найдено
+    // визуальной проверкой PDF: без записи в DIGIT_PATHS цифра уходила в
+    // fallback-ветку renderDashedDigit (SVG <text> с stroke-dasharray), а та
+    // в headless-Chromium при печати НЕ рисовала глиф — в клетке оставалась
+    // одна точка старта без самой цифры. Тот же дефект уже был на выпущенном
+    // листе matematika-g1-l-9025 (реальный урок 25, строка обводки 1-2-3-4-5),
+    // где каждая пятая клетка была пустой. Траектория — по той же методике,
+    // что и цифра 4: ДВА штриха с одним отрывом пера, как цифру 5 реально
+    // пишут в прописи. Первый штрих — наклонная палочка вниз, затем большой
+    // полуовал вправо-вниз-влево ("животик"). Второй штрих — верхняя
+    // горизонтальная черта слева направо. Точка старта — начало первого штриха.
+    '5': { start: [18, 8], path: 'M18 8 L15 28 A20 11 0 0 1 15 50 M18 8 L46 8' }
+  };
+
+  /** Цифра бледно-серым ПУНКТИРОМ для обводки, точка старта — в ТОЙ ЖЕ
+   *  клетке. Если траектория цифры описана в DIGIT_PATHS — рисуется ОДНОЙ
+   *  линией (path) точно по методике письма. Если нет — честный fallback на
+   *  обычный шрифтовой контур (SVG <text> + stroke-dasharray) с точкой в
+   *  центре клетки как приближение, НЕ точная траектория письма для этой
+   *  цифры (см. предупреждение у мест использования). */
+  function renderDashedDigit(value) {
+    var digit = escapeHtml(String(value == null ? '' : value));
+    var known = DIGIT_PATHS[digit];
+    var dotHtml;
+    var strokeHtml;
+    if (known) {
+      dotHtml = '<circle cx="' + known.start[0] + '" cy="' + known.start[1] + '" r="2.6" fill="#111"/>';
+      strokeHtml = '<path d="' + known.path + '" fill="none" stroke="rgba(90,90,90,.6)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="3 2.4"/>';
+    } else {
+      dotHtml = '<circle cx="30" cy="30" r="2.6" fill="#111"/>';
+      strokeHtml = '<text x="30" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" ' +
+        'font-size="46" fill="none" stroke="rgba(90,90,90,.6)" stroke-width="1.7" stroke-dasharray="3 2.4">' + digit + '</text>';
+    }
+    return '<svg class="digit-trace-svg" viewBox="0 0 60 60" aria-hidden="true">' + strokeHtml + dotHtml + '</svg>';
+  }
+
+  /** Реестр обводимых геометрических фигур/линий для ПРОПИСИ (1 класс,
+   *  запрос пользователя 2026-08-19, урок "Звуки речи..." и далее — задание
+   *  "обведи фигуры, не отрывая руки до конца строки"). mode:'cell' — одна
+   *  фигура в viewBox 0..60, тайлится в shape-trace-row N раз (см. renderShapeTraceRow).
+   *  mode:'line' — НЕ фигура, а непрерывная линия (зигзаг/волна) уже готовая
+   *  на всю ширину ряда, viewBox 0 0 400 40, рисуется ОДИН раз. Стиль
+   *  пунктира намеренно совпадает с DIGIT_PATHS (та же методика обводки:
+   *  бледно-серый пунктир, точка старта не нужна — фигура замкнута/непрерывна). */
+  var SHAPE_DRAWERS = {
+    'square': { mode: 'cell', cellSvg: '<path d="M12 12 L48 12 L48 48 L12 48 Z"/>' },
+    'triangle': { mode: 'cell', cellSvg: '<path d="M30 8 L52 50 L8 50 Z"/>' },
+    'circle': { mode: 'cell', cellSvg: '<circle cx="30" cy="30" r="22"/>' },
+    'oval': { mode: 'cell', cellSvg: '<ellipse cx="30" cy="30" rx="25" ry="16"/>' },
+    'rhombus': { mode: 'cell', cellSvg: '<path d="M30 6 L54 30 L30 54 L6 30 Z"/>' },
+    'triangle-inverted': { mode: 'cell', cellSvg: '<path d="M8 10 L52 10 L30 52 Z"/>' },
+    // "полуовал, недостает левой стороны" — виден только ПРАВЫЙ полуовал
+    // (дуга выгнута вправо, sweep-flag=1).
+    'half-oval-missing-left': { mode: 'cell', cellSvg: '<path d="M30 8 A22 22 0 1 1 30 52"/>' },
+    // "полуовал, недостает правой стороны" — виден только ЛЕВЫЙ полуовал
+    // (дуга выгнута влево, sweep-flag=0).
+    'half-oval-missing-right': { mode: 'cell', cellSvg: '<path d="M30 8 A22 22 0 1 0 30 52"/>' },
+    // Добавлено 2026-08-24 (запрос пользователя, урок 19 русского языка 1 класса) —
+    // ГОРИЗОНТАЛЬНОЕ деление круга (в отличие от вертикального missing-left/right выше).
+    // Проверено эмпирически тестовым рендером (клок-логика sweep-flag): от ЛЕВОЙ
+    // точки (9 часов) к ПРАВОЙ (3 часа), sweep=1 (по часовой) идёт ЧЕРЕЗ ВЕРХ
+    // (12 часов) — дуга выгнута ВВЕРХ (∩); sweep=0 (против часовой) идёт через
+    // низ (6 часов) — дуга выгнута ВНИЗ (∪). Первая черновая версия перепутала
+    // sweep-flag местами (найдено визуальной проверкой PDF-рендера) — исправлено.
+    // "нижняя часть круга (половина)" — дуга выгнута ВНИЗ (∪), sweep=0.
+    'half-circle-bottom': { mode: 'cell', cellSvg: '<path d="M8 30 A22 22 0 1 0 52 30"/>' },
+    // "верхняя часть круга (половина)" — дуга выгнута ВВЕРХ (∩), sweep=1.
+    'half-circle-top': { mode: 'cell', cellSvg: '<path d="M8 30 A22 22 0 1 1 52 30"/>' },
+    // Добавлено 2026-09-19 (уроки 29/30/33/34 русского языка 1 класса, тема КТП
+    // 12/14 «Пишем элементы букв» / «Отрабатываем письмо элементов букв»).
+    // Настоящие письменные элементы, а не геометрические фигуры: без них тему
+    // «из чего состоит буква» нечем закрыть — в реестре были только круг/овал/
+    // полуовалы/дуги. Добавление НОВЫХ ключей ничего не меняет в уже выпущенных
+    // листах (ни один из них этих ключей не использует).
+    // Крючок — наклонная палочка с закруглением внизу (элемент букв и, ш, п, г).
+    'hook-bottom': { mode: 'cell', cellSvg: '<path d="M38 10 L28 42 Q27 51 41 47"/>' },
+    // Петля вниз — длинная наклонная палочка, уходящая ниже строки и
+    // закруглённая влево-вверх (элемент букв у, д, з).
+    'loop-bottom': { mode: 'cell', cellSvg: '<path d="M38 8 L26 40 Q20 54 11 48 Q6 42 20 38 L31 23"/>' },
+    'zigzag': { mode: 'line', pathD: buildZigzagPath(400, 25, 10, 30) },
+    'wave': { mode: 'line', pathD: buildWavePath(400, 40, 20, 12) }
+  };
+  /** Строит путь зигзага (M + серия L) от x=0 до x=totalW, чередуя y=yTop/yBottom
+   *  каждые segW единиц viewBox. Считается ПРОГРАММНО (не хардкод-строка) —
+   *  меньше риск опечатки в длинной координатной строке. */
+  function buildZigzagPath(totalW, segW, yTop, yBottom) {
+    var n = Math.round(totalW / segW);
+    var d = 'M0 ' + yBottom;
+    for (var i = 1; i <= n; i++) {
+      var y = (i % 2 === 1) ? yTop : yBottom;
+      d += ' L' + (i * segW) + ' ' + y;
+    }
+    return d;
+  }
+  /** Строит путь плавной волны — серия квадратичных кривых (Q), контрольная
+   *  точка чередует смещение вверх/вниз от средней линии yMid. */
+  function buildWavePath(totalW, segW, yMid, amp) {
+    var n = Math.round(totalW / segW);
+    var d = 'M0 ' + yMid;
+    for (var i = 0; i < n; i++) {
+      var x0 = i * segW, x1 = x0 + segW;
+      var cy = yMid + (i % 2 === 0 ? -amp : amp);
+      d += ' Q' + (x0 + segW / 2) + ' ' + cy + ' ' + x1 + ' ' + yMid;
+    }
+    return d;
+  }
+  var SHAPE_STROKE_ATTRS = 'fill="none" stroke="rgba(90,90,90,.6)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.4"';
+  function renderShapeCell(shapeKey) {
+    var def = SHAPE_DRAWERS[shapeKey];
+    var inner = def ? '<g ' + SHAPE_STROKE_ATTRS + '>' + def.cellSvg + '</g>' : '';
+    return '<div class="shape-trace-cell"><svg viewBox="0 0 60 60" aria-hidden="true">' + inner + '</svg></div>';
+  }
+  /** ex.repetitions по умолчанию 6 — эмпирически подобранная плотность ряда
+   *  (крупные фигуры, читаемые ребёнком 1 класса, ряд не выглядит пустым и
+   *  не перегружен). Непрерывные линии (mode:'line') repetitions игнорируют —
+   *  они уже одна линия на весь ряд. */
+  function renderShapeTraceRow(shapeKey, repetitions) {
+    var def = SHAPE_DRAWERS[shapeKey];
+    if (!def) return '';
+    if (def.mode === 'line') {
+      return '<div class="shape-trace-row--line"><svg viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">' +
+        '<path d="' + def.pathD + '" ' + SHAPE_STROKE_ATTRS + '/></svg></div>';
+    }
+    var n = Math.max(1, parseInt(repetitions, 10) || 6);
+    var cells = [];
+    for (var i = 0; i < n; i++) cells.push(renderShapeCell(shapeKey));
+    return '<div class="shape-trace-row">' + cells.join('') + '</div>';
+  }
+  /* ---------- Паттерн: ряды обводки геометрических фигур (ПРОПИСЬ, 1 класс).
+     ex.rows = [{shape,repetitions?,caption?}, ...] — по одной строке на фигуру,
+     тот же принцип "строка = одна методическая единица", что и patternTraceRows
+     ниже (математика), но геометрия/линии вместо цифр+иконок. ---------- */
+  function patternShapeTraceRows(ex) {
+    var tc = getTC(ex);
+    var rows = Array.isArray(tc.rows) ? tc.rows : [];
+    return rows.map(function (r) {
+      var caption = r.caption ? '<p class="cell-row-caption">' + escapeHtml(r.caption) + '</p>' : '';
+      return caption + renderShapeTraceRow(r.shape, r.repetitions);
+    }).join('');
+  }
+
+  /** Косая (наклонная) разлиновка для отработки письма — урок "Проводим
+   *  параллельные линии" (1 класс, запрос пользователя 2026-08-24).
+   *  ex.style: 'straight' (прямая вертикальная линия) | 'right' (наклон
+   *  вправо, вдоль направляющей 65°) | 'left' (наклон влево, зеркально).
+   *  ex.row_count — число строк на задание (по умолчанию 2, запрос
+   *  пользователя: "в каждом по 2 строчки"). Фон строки — CSS-разлиновка
+   *  (см. .oblique-row); поверх — SVG-штрихи-образцы для обводки в ТОЧНОЙ
+   *  mm-системе координат (viewBox = реальная ширина/высота строки), что
+   *  исключает искажение угла при preserveAspectRatio="none" (ширина строки
+   *  детерминирована фиксированной раскладкой .inner/.task, не резиновая
+   *  вьюпорт-зависимая величина — см. комментарии у .inner/.task выше). */
+  var OBLIQUE_ROW_WIDTH_MM = 189.4; // .inner(195мм) минус padding .task (2×2.8мм)
+  var OBLIQUE_ROW_HEIGHT_MM = 8;
+  var OBLIQUE_STROKE_ATTRS = 'fill="none" stroke="rgba(90,90,90,.65)" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2.6 2"';
+  function renderObliqueRow(style) {
+    var w = OBLIQUE_ROW_WIDTH_MM, h = OBLIQUE_ROW_HEIGHT_MM;
+    var yTop = 1, yBottom = h - 1; // отступ 1мм сверху/снизу внутри строки
+    var dx = (style === 'straight') ? 0 : (yBottom - yTop) / Math.tan(65 * Math.PI / 180); // ≈2.8мм при 65°
+    var spacing = 9; // мм между штрихами-образцами — визуально комфортная плотность
+    var paths = [];
+    for (var x = spacing / 2; x < w; x += spacing) {
+      var x2 = (style === 'left') ? (x - dx) : (x + dx);
+      paths.push('<line x1="' + x.toFixed(2) + '" y1="' + yBottom + '" x2="' + x2.toFixed(2) + '" y2="' + yTop + '" ' + OBLIQUE_STROKE_ATTRS + '/>');
+    }
+    return '<div class="oblique-row"><svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" aria-hidden="true">' + paths.join('') + '</svg></div>';
+  }
+  function patternObliqueLinePractice(ex) {
+    var tc = getTC(ex);
+    var style = tc.style || 'straight';
+    var n = Math.max(1, parseInt(tc.row_count, 10) || 2);
+    var rows = [];
+    for (var i = 0; i < n; i++) rows.push(renderObliqueRow(style));
+    return '<div class="oblique-block">' + rows.join('') + '</div>';
+  }
+
+  /** Реестр крупных картинок "обведи и раскрась" (ПРОПИСЬ, 1 класс, запрос
+   *  пользователя 2026-08-19: "рисунок должен быть большим, примерно 0.33 от
+   *  объема листа"). Простые узнаваемые силуэты из базовых SVG-фигур —
+   *  СПЛОШНОЙ контур (не пунктир), т.к. ребёнок обводит карандашом целиком
+   *  по линии, а не "довершает" пунктир как в DIGIT_PATHS. Заполняется по
+   *  мере реальных запросов на конкретную картинку (тот же принцип, что и
+   *  DIGIT_PATHS — не выдумывается заранее для всех возможных сюжетов). */
+  var PICTURE_SVG = {
+    // Правка 2026-08-19 (запрос пользователя — исходная версия «ужасно
+    // примитивная», простые круги/овалы без деталей): добавлены внутреннее
+    // ухо, нос, улыбка, усы, лапки — тонкими линиями поверх основного
+    // контура (stroke-width переопределён локально у мелких деталей, толще
+    // у основного силуэта), по образцу настоящих детских книжек-раскрасок.
+    cat:
+      '<circle cx="100" cy="88" r="42"/>' +
+      '<path d="M66 55 L54 20 L84 48 Z"/>' +
+      '<path d="M134 55 L146 20 L116 48 Z"/>' +
+      '<path d="M72 50 L65 31 L81 45" stroke-width="1.6"/>' +
+      '<path d="M128 50 L135 31 L119 45" stroke-width="1.6"/>' +
+      '<ellipse cx="100" cy="160" rx="48" ry="40"/>' +
+      '<path d="M60 180 a9 6 0 0 0 18 0" stroke-width="1.6"/>' +
+      '<path d="M122 180 a9 6 0 0 0 18 0" stroke-width="1.6"/>' +
+      '<path d="M146 168 Q182 158 176 112"/>' +
+      '<circle cx="84" cy="86" r="4" fill="#333" stroke="none"/>' +
+      '<circle cx="116" cy="86" r="4" fill="#333" stroke="none"/>' +
+      '<path d="M96 100 L104 100 L100 106 Z" fill="#333" stroke="none"/>' +
+      '<path d="M100 106 Q92 116 82 110" stroke-width="1.6"/>' +
+      '<path d="M100 106 Q108 116 118 110" stroke-width="1.6"/>' +
+      '<path d="M60 94 L34 88 M60 100 L32 100 M60 106 L34 112" stroke-width="1.2"/>' +
+      '<path d="M140 94 L166 88 M140 100 L168 100 M140 106 L166 112" stroke-width="1.2"/>',
+    dog:
+      '<ellipse cx="100" cy="86" rx="40" ry="36"/>' +
+      '<ellipse cx="62" cy="92" rx="14" ry="27" transform="rotate(-18 62 92)"/>' +
+      '<ellipse cx="138" cy="92" rx="14" ry="27" transform="rotate(18 138 92)"/>' +
+      '<ellipse cx="100" cy="156" rx="48" ry="36"/>' +
+      '<path d="M62 180 a9 6 0 0 0 18 0" stroke-width="1.6"/>' +
+      '<path d="M120 180 a9 6 0 0 0 18 0" stroke-width="1.6"/>' +
+      '<path d="M148 150 Q182 140 176 118"/>' +
+      '<circle cx="85" cy="84" r="3.2" fill="#333" stroke="none"/>' +
+      '<circle cx="115" cy="84" r="3.2" fill="#333" stroke="none"/>' +
+      '<ellipse cx="100" cy="99" rx="7" ry="4.5" fill="#333" stroke="none"/>' +
+      '<path d="M100 104 L100 110" stroke-width="1.6"/>' +
+      '<path d="M100 110 Q92 118 84 113" stroke-width="1.6"/>' +
+      '<path d="M100 110 Q108 118 116 113" stroke-width="1.6"/>',
+    owl:
+      '<ellipse cx="100" cy="122" rx="55" ry="65"/>' +
+      '<path d="M70 60 L80 34 L93 62 Z"/>' +
+      '<path d="M130 60 L120 34 L107 62 Z"/>' +
+      '<circle cx="78" cy="102" r="22"/>' +
+      '<circle cx="122" cy="102" r="22"/>' +
+      '<circle cx="78" cy="102" r="7" fill="#333" stroke="none"/>' +
+      '<circle cx="122" cy="102" r="7" fill="#333" stroke="none"/>' +
+      '<path d="M100 114 L91 130 L109 130 Z"/>' +
+      '<path d="M55 142 Q68 172 90 176"/>' +
+      '<path d="M145 142 Q132 172 110 176"/>' +
+      '<path d="M70 150 Q75 156 80 150 M92 156 Q97 162 102 156 M114 150 Q119 156 124 150" stroke-width="1.4"/>' +
+      '<path d="M85 178 L82 190 M100 180 L100 192 M115 178 L118 190" stroke-width="1.6"/>',
+    house:
+      '<path d="M36 100 L100 44 L164 100 Z"/>' +
+      '<rect x="50" y="100" width="100" height="80"/>' +
+      '<rect x="88" y="140" width="24" height="40"/>' +
+      '<rect x="62" y="115" width="24" height="24"/>' +
+      '<rect x="114" y="115" width="24" height="24"/>',
+    tree:
+      '<circle cx="72" cy="92" r="34"/>' +
+      '<circle cx="128" cy="92" r="34"/>' +
+      '<circle cx="100" cy="60" r="37"/>' +
+      '<rect x="90" y="120" width="20" height="60"/>',
+    // Флаг России — простой контур для закрашивания (НЕ дашд-контур, как остальные
+    // PICTURE_SVG выше: закрашивание требует ЧЁТКИХ сплошных границ областей, не
+    // пунктирного силуэта). 3 равные горизонтальные полосы: верх/середина/низ —
+    // порядок цветов (белый/синий/красный) объясняет ведущая в сценарии, здесь
+    // только геометрия. Добавлено 2026-08-24, запрос пользователя (окружающий мир
+    // 1 класс, урок "Символы России" — закрашивание флага).
+    'russia-flag':
+      '<rect x="20" y="50" width="160" height="100" rx="2"/>' +
+      '<line x1="20" y1="83.3" x2="180" y2="83.3"/>' +
+      '<line x1="20" y1="116.6" x2="180" y2="116.6"/>'
+  };
+  var PICTURE_STROKE_ATTRS = 'fill="none" stroke="rgba(30,30,30,.8)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+  /** Картинки, для которых пользователь предоставил РЕАЛЬНЫЙ файл (дашд-контурная
+   *  раскраска, assets/illustrations/propis/<key>.jpg, registries/assets/assets-index.json
+   *  asset_id="propis-<key>") — добавлено 2026-08-20 взамен самодельного SVG
+   *  (запрос пользователя: "рисунок кота получился ужасно примитивным"). PICTURE_SVG
+   *  выше остаётся как fallback для картинок, для которых реального файла ЕЩЁ нет —
+   *  не выдумывать заранее все возможные сюжеты, добавлять по факту запроса. */
+  var PICTURE_IMAGE_AVAILABLE = {
+    cat: true, dog: true, owl: true, house: true, tree: true,
+    // Добавлено 2026-08-24 (запрос пользователя, уроки 19-23 русского языка 1 класса).
+    giraffe: true, hedgehog: true, cow: true, 'elephant-calf': true, crocodile: true,
+    // Добавлено 2026-08-27 (запрос пользователя, okruzhajuschij-mir-g2-l-0001):
+    // значение true по-прежнему значит расширение .jpg (обратная совместимость
+    // со всеми записями выше); СТРОКА вместо true — явное расширение файла,
+    // когда пользователь предоставил не .jpg (см. resolveImageSrc ниже).
+    // Волнистый контур флага — реальный файл ЗАМЕНЯЕТ старый плоский
+    // прямоугольный SVG (ключ 'russia-flag' остаётся в PICTURE_SVG как fallback).
+    'russia-flag': true,
+    'flag-color': 'png', 'gerb-color': 'png', 'gimn-poster': 'png',
+    // Добавлено 2026-09-06 (запрос пользователя, индивидуальная правка
+    // okruzhajuschij-mir-g2-l-0003 задание 3 и okruzhajuschij-mir-g2-l-0004
+    // задание 3): реальные фотографии городов/памятников вместо слов-подписей
+    // в match-задании (icon_picture). Все 5 файлов приведены к одинаковому
+    // размеру 800x600 (cover-crop) при подготовке — см. registries/assets/assets-index.json.
+    piter: true, kazan: true, 'moskva-kreml': true,
+    'pokrovskiy-sobor': true, 'mednyy-vsadnik': true,
+    // Добавлено 2026-09-10 (запрос пользователя, okruzhajuschij-mir-g1-l-9006
+    // задание 1): национальная одежда народов вместо слов-подписей во втором
+    // столбце match — казакин (башкиры), нарядный пояс (осетины), одежда из
+    // оленьих шкур (коряки).
+    kazakin: true, 'poyas-narjadnyy': true, 'odezhda-olenyi-shkury': true,
+    // Добавлено 2026-09-10 (запрос пользователя, okruzhajuschij-mir-g1-l-0006
+    // задание 1): образцы народных росписей вместо словесных описаний примет.
+    'dymkovskaya-igrushka': true, 'gzhel-uzor': true, 'hohloma-uzor': true,
+    // Добавлено 2026-09-10 (запрос пользователя, okruzhajuschij-mir-g1-l-9008
+    // задание 1): изделия промыслов «узора без краски» вместо названий материалов.
+    'skan-izdelie': true, 'vyshivka-platok': true, 'bogorodskaya-igrushka': true
+  };
+  /** Собирает src для картинки из PICTURE_IMAGE_AVAILABLE (расширение — сама
+   *  строка-значение, либо 'jpg' по умолчанию для true) — общая логика для
+   *  patternTraceAndColorPicture и иконок в patternMatch (см. правку 2026-08-27). */
+  function resolveImageSrc(key) {
+    var avail = PICTURE_IMAGE_AVAILABLE[key];
+    var ext = (avail && avail !== true) ? avail : 'jpg';
+    return ASSETS.illustrationsBase + key + '.' + ext;
+  }
+  /** Картинка ИЛИ самодельный SVG-fallback для произвольного ex.picture-ключа —
+   *  общая логика, вынесена из patternTraceAndColorPicture (правка 2026-08-27),
+   *  чтобы patternMatch мог показать ту же картинку над списком пар (см. ниже). */
+  // heightMm — необязательное переопределение высоты (мм), нужно когда картинка
+  // делит страницу с другими заданиями и стандартная высота (95мм/55мм из
+  // класса) не помещается — по умолчанию (не передан) поведение НЕ меняется,
+  // высота берётся из CSS-класса, как раньше (правка 2026-08-27).
+  function resolvePictureHtml(key, imgClass, svgClass, heightMm) {
+    var styleAttr = heightMm ? ' style="height:' + heightMm + 'mm"' : '';
+    if (Object.prototype.hasOwnProperty.call(PICTURE_IMAGE_AVAILABLE, key)) {
+      return '<img class="' + imgClass + '"' + styleAttr + ' src="' + resolveImageSrc(key) + '" alt="">';
+    }
+    var inner = Object.prototype.hasOwnProperty.call(PICTURE_SVG, key) ? PICTURE_SVG[key] : '';
+    return '<svg class="' + svgClass + '"' + styleAttr + ' viewBox="0 0 200 200" aria-hidden="true"><g ' + PICTURE_STROKE_ATTRS + '>' + inner + '</g></svg>';
+  }
+  /* ---------- Паттерн: крупная картинка "обведи и раскрась" (ПРОПИСЬ, 1 класс).
+     ex.picture — ключ. Реальный файл (PICTURE_IMAGE_AVAILABLE) > самодельный SVG (PICTURE_SVG). ---------- */
+  function patternTraceAndColorPicture(ex) {
+    var tc = getTC(ex);
+    var caption = tc.caption ? '<p class="cell-row-caption">' + escapeHtml(tc.caption) + '</p>' : '';
+    var pictureHtml = resolvePictureHtml(tc.picture, 'trace-picture-img', 'trace-picture-svg', tc.picture_height_mm);
+    return caption + '<div class="trace-picture-wrap">' + pictureHtml + '</div>';
+  }
+
+  /* ---------- Паттерн: несколько строк "иконка + пустая клетка для дорисовки"
+     + отдельный бонус-блок ниже (l-009 задание 3: шарик и листочек — каждый
+     в своей строке, ребёнок дорисовывает пару; варежки — отдельно после,
+     не смешаны со строками). ---------- */
+  function patternTraceRows(ex) {
+    var tc = getTC(ex);
+    var rows = Array.isArray(tc.rows) ? tc.rows : [];
+    var rowsHtml = rows.map(function (r) { return renderCellRow(r.cells); }).join('');
+    var bonusHtml = '';
+    if (tc.bonus) {
+      var bonusInstruction = tc.bonus.instruction
+        ? '<p class="ex-generic-note" style="margin-top:2.5mm">' + escapeHtml(tc.bonus.instruction) + '</p>' : '';
+      var bonusItems = Array.isArray(tc.bonus.items) ? tc.bonus.items : [];
+      var bonusPics = bonusItems.length ? patternPicsCircle({ items: bonusItems }) : '';
+      bonusHtml = bonusInstruction + bonusPics;
+    }
+    return rowsHtml + bonusHtml;
+  }
+
+  /* ---------- Паттерн: одна явная строка клеток (дана целиком в ex.cells) —
+     l-008 задание 3: точка → цифра 1 пунктиром → иконка цветка → пустая
+     клетка, ровно такая последовательность, без повторов. ---------- */
+  function patternDigitTraceRow(ex) {
+    var tc = getTC(ex);
+    // ex.small_cells=true — уменьшенная клетка (8мм вместо 17мм), нужна когда
+    // много клеток должно поместиться СТРОГО в один ряд без переноса (напр.
+    // matematika-g2-l-0007 задание 3 — 17 клеток для чисел 5..15 в одну
+    // строку, запрос пользователя 2026-08-18: "допускается сделать клетки
+    // немного меньше обычного", но ряд не переносить).
+    return renderCellRow(tc.cells, tc.small_cells ? 'sm' : null);
+  }
+
+  /* ---------- Паттерн: предмет + измерительная линия точной физической длины
+     (measure-line-objects) — для заданий "измерь линейкой": печатается
+     реальная линия шириной item.length_mm МИЛЛИМЕТРОВ (CSS mm — физическая
+     единица, не приближение), с ограничителями по краям, как в реальной
+     тетради/линейке. Ребёнок действительно измеряет линию на бумаге
+     обычной линейкой — ответ образует item.length_mm (см. 05-answers).
+     Правка 2026-08-17 (запрос пользователя): раньше это задание считалось
+     нереализуемым без масштабированной иллюстрации предмета — но для
+     измерения важна не картинка предмета (она декоративная, любая), а
+     точная длина ЛИНИИ, которую CSS-миллиметры дают без каких-либо
+     иллюстраций-ассетов. ---------- */
+  /** ЭМПИРИЧЕСКАЯ КАЛИБРОВКА печати (2026-08-17): CSS-элемент с width:Nmm в
+   *  этом print-пайплайне (Chromium/Playwright page.pdf(), preferCSSPageSize
+   *  + явный @page{size:A4} в print.css) печатается КОРОЧЕ заданного —
+   *  измерено пиксельным сканированием готового PDF (300dpi, три независимые
+   *  линии 45/70/90мм дали 39.9/62.0/79.8мм — стабильный коэффициент
+   *  ~0.886 на всех трёх, не случайная погрешность). Сама страница при этом
+   *  РОВНО A4 (проверено pdfinfo: 594.96×841.92pt) — расхождение именно во
+   *  внутренней раскладке mm-юнитов, не в размере страницы. До выяснения
+   *  первопричины (возможный баг Chromium/Skia PDF) компенсируем множителем:
+   *  реальная печатная длина = запрошенная / MM_PRINT_CALIBRATION.
+   *  Использовать ТОЛЬКО там, где физическая точность критична (измерение
+   *  линейкой) — перепроверять коэффициент, если меняется версия Chromium/
+   *  Playwright или print.css (@page/margins). */
+  var MM_PRINT_CALIBRATION = 0.886;
+
+  function patternMeasureObjects(ex) {
+    var items = getItems(ex);
+    if (!items.length) return '<p class="ex-generic-note">' + escapeHtml(ex.instruction || '') + '</p>';
+    var rows = items.map(function (item) {
+      // Правка 2026-08-18 (запрос пользователя, matematika-g2-l-0008 задание 2):
+      // «убрать все иконки предметов, оставить только сами отрезки» — item.icon
+      // теперь опционален, при отсутствии иконка/значок не рендерится вообще
+      // (не пустая иконка-заглушка), остаётся только подпись (если есть) и линия.
+      var hasIcon = item && item.icon;
+      var iconHtml = hasIcon ? '<span class="cell-icon">' + resolveIcon(item.icon) + '</span> ' : '';
+      var label = escapeHtml((item && item.label) || '');
+      var lengthMm = Math.max(1, parseInt(item && item.length_mm, 10) || 0);
+      var renderMm = Math.round((lengthMm / MM_PRINT_CALIBRATION) * 100) / 100;
+      return '<div class="measure-row">' +
+        (iconHtml || label ? '<div class="measure-label">' + iconHtml + label + '</div>' : '') +
+        '<div class="measure-line" style="width:' + renderMm + 'mm"><span class="measure-cap"></span><span class="measure-cap"></span></div>' +
+        // Ответ здесь — измеренная длина в мм, то есть ЦИФРЫ → клетка, а не
+        // сплошная рамка (правило «цифровой ответ = клетка», 2026-09-15).
+        '<div class="inline-line">Ответ: ' + renderInlineCellGroup(parseInt(ex && ex.blank_cells, 10) > 0 ? parseInt(ex.blank_cells, 10) : 2) + ' мм</div>' +
+        '</div>';
+    }).join('');
+    return '<div class="measure-block">' + rows + '</div>';
+  }
+
+  /* ---------- Паттерн: варианты-чекбоксы (true-false / выбор a-б-в) ---------- */
+  function patternOpts(ex) {
+    var items = getItems(ex);
+    if (!items.length) return '<p class="ex-generic-note">' + escapeHtml(ex.instruction || '') + '</p>';
+    var opts = items.map(function (item) {
+      return '<span class="opt"><span class="cb"></span>' + escapeHtml(getItemLabel(item)) + '</span>';
+    }).join('');
+    return '<div class="opts">' + opts + '</div>';
+  }
+
+  /* ---------- Паттерн: истина/ложь по каждому утверждению — ЯВНЫЙ выбор
+     "Да"/"Нет" на каждой строке (найдено при production-тестировании
+     2026-08-15: одиночный чекбокс без подписи рядом с утверждением
+     неоднозначен для ребёнка с ОВЗ 7.2 — непонятно, отмечает ли он "верно"
+     или просто "я это прочитал"). ---------- */
+  function patternTrueFalse(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternOpts(ex);
+    // Правка 2026-08-18 (находка пользователя, matematika-g3-l-0007 задание 4):
+    // «Да» и «Нет» — ДВА отдельных flex-элемента в .write-row (flex-wrap:wrap),
+    // при длинной подписи слева «Нет» переносился на новую строку ОТДЕЛЬНО от
+    // «Да», из-за чего варианты выглядели рассинхронизированными между строками
+    // задания. Оба варианта обёрнуты в один общий флекс-контейнер
+    // (flex-shrink:0, nowrap) — теперь при переносе строки уходят на новую
+    // строку ВМЕСТЕ, парой, никогда не по отдельности.
+    return items.map(function (item) {
+      return '<div class="write-row" style="align-items:center">' +
+        '<span class="label" style="flex:1;font-weight:400">' + escapeHtml(getItemLabel(item)) + '</span>' +
+        '<span class="opt-pair">' +
+          '<span class="opt"><span class="cb"></span>Да</span>' +
+          '<span class="opt"><span class="cb"></span>Нет</span>' +
+        '</span>' +
+        '</div>';
+    }).join('');
+  }
+
+  /* ---------- Паттерн: текстовая карточка + отметка (истина/ложь по тексту) ---------- */
+  function patternTextCardCheck(ex) {
+    var items = getItems(ex);
+    var tc = getTC(ex);
+    // no_check_mark (запрос пользователя 2026-08-20, matematika-g1-l-0013
+    // задание 1 «зачеркни лишнее») — для cross-out-odd отдельное поле-ответ
+    // после карточки лишнее: ребёнок физически зачёркивает саму карточку,
+    // отдельная отметка рядом дублирует и путает. По УМОЛЧАНИЮ ложь (старое
+    // поведение сохранено — уже сделанные листы, использующие эту функцию
+    // БЕЗ флага, не меняются при регенерации), включать явно per-exercise.
+    var noMark = !!(tc.no_check_mark || ex.no_check_mark);
+    var markHtml = noMark ? '' : '<span class="check-mark"></span>';
+    if (tc.problem) {
+      return '<div class="text-card">' + escapeHtml(tc.problem) + markHtml + '</div>';
+    }
+    if (!items.length) return '<div class="text-card">' + escapeHtml(ex.instruction || '') + markHtml + '</div>';
+    return items.map(function (item) {
+      return '<div class="text-card">' + escapeHtml(getItemLabel(item)) + markHtml + '</div>';
+    }).join('\n');
+  }
+
+  /* ---------- Паттерн: пронумеруй по порядку ---------- */
+  function patternOrder(ex) {
+    var items = getItems(ex);
+    if (!items.length) return '<p class="ex-generic-note">' + escapeHtml(ex.instruction || '') + '</p>';
+    var avgLen = items.reduce(function (s, it) { return s + getItemLabel(it).length; }, 0) / items.length;
+    if (avgLen > 55) {
+      // Длинные фрагменты (абзацы) — para-card на всю ширину, не компактный chip.
+      return items.map(function (item) {
+        return '<div class="para-card"><div class="txt">' + escapeHtml(getItemLabel(item)) + '</div><div class="num-box"></div></div>';
+      }).join('\n');
+    }
+    // item.row (2026-09-20, перенос старых листов русского языка 1 класса) —
+    // НЕСКОЛЬКО независимых наборов слов в одном задании: каждое предложение
+    // («СВЕТИТ · СОЛНЫШКО · ЯРКО») нумеруется отдельно и стоит своей строкой.
+    // Без поля row поведение прежнее — один ряд чипов, как у всех выпущенных
+    // заданий order-sequence.
+    var renderChips = function (list) {
+      return '<div class="order-row">' + list.map(function (item) {
+        return '<div class="order-item"><span class="order-num"></span>' + escapeHtml(getItemLabel(item)) + '</div>';
+      }).join('') + '</div>';
+    };
+    var hasRows = items.some(function (it) { return it && typeof it === 'object' && it.row !== undefined; });
+    if (hasRows) {
+      var groups = [];
+      var index = {};
+      items.forEach(function (it) {
+        var key = (it && typeof it === 'object' && it.row !== undefined) ? it.row : 0;
+        if (!(key in index)) { index[key] = groups.length; groups.push([]); }
+        groups[index[key]].push(it);
+      });
+      return '<div class="order-groups">' + groups.map(renderChips).join('') + '</div>';
+    }
+    return renderChips(items);
+  }
+
+  /* ---------- Паттерн: строка текста для обводки по пунктиру (trace-text-line)
+     — 2026-09-20, перенос старого листа 11 русского языка 1 класса
+     («Обведи по пунктиру: Мама спит. Она устала.»). Текст печатается бледным
+     контуром на строке письма: ребёнок обводит его ручкой поверх. Каждый
+     элемент items — отдельная строка. ---------- */
+  function patternTraceTextLine(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternRuled(ex, 2);
+    return items.map(function (item) {
+      return '<div class="trace-text-line">' +
+        '<span class="trace-text-line__txt">' + escapeHtml(getItemLabel(item)) + '</span>' +
+      '</div>';
+    }).join('');
+  }
+
+  /* ---------- Паттерн: соедини / сопоставь пары ---------- */
+  /** Рендерит одну ячейку match-пары — текст (строка, как раньше) либо
+   *  картинка (объект {icon_picture:"ключ"}) — добавлено 2026-08-27 (запрос
+   *  пользователя, okruzhajuschij-mir-g2-l-0001 задание 3: "вместо слова герб
+   *  должна быть картинка"). Строковые значения рендерятся ТОЧНО как раньше —
+   *  обратная совместимость со всеми существующими match-заданиями. */
+  // val.icon_height_mm — необязательная высота конкретной иконки (мм),
+  // отличная от общего .match-box-icon (11мм) — добавлено 2026-08-27 (запрос
+  // пользователя: картинки задания "картинка ↔ слово" должны заполнять лист
+  // пропорционально по площади, напр. гимн крупнее герба/флага). Без поля —
+  // прежнее поведение (11мм из класса).
+  function renderMatchCell(val) {
+    if (val && typeof val === 'object' && val.icon_picture) {
+      var styleAttr = val.icon_height_mm ? ' style="height:' + val.icon_height_mm + 'mm"' : '';
+      return '<img class="match-box-icon"' + styleAttr + ' src="' + resolveImageSrc(val.icon_picture) + '" alt="">';
+    }
+    return escapeHtml(val !== undefined && val !== null ? val : '');
+  }
+  /** true, если хотя бы одна ячейка left/right/example_pair — картинка
+   *  (icon_picture) — используется, чтобы дать колонке с картинкой больше
+   *  ширины, чем стандартные 50/50 (см. .match-grid.has-icons, правка
+   *  2026-08-27). */
+  function matchHasIcons(tc) {
+    var isIcon = function (v) { return v && typeof v === 'object' && v.icon_picture; };
+    if (tc.example_pair && (isIcon(tc.example_pair.left) || isIcon(tc.example_pair.right))) return true;
+    return (tc.left || []).concat(tc.right || []).some(isIcon);
+  }
+  /** С КАКОЙ стороны стоят картинки — правка 2026-09-10. Прежнее правило
+   *  .match-grid.has-icons жёстко отдавало 3fr ЛЕВОЙ колонке, потому что во
+   *  всех прежних уроках картинки были слева. В okruzhajuschij-mir-g1-l-9006
+   *  задании 1 картинки оказались СПРАВА — и колонка с фотографиями сжималась
+   *  до 1fr, а широкой становилась колонка с одним словом. Теперь широкой
+   *  делается та сторона, где реально картинки. Возвращает 'left' | 'right' |
+   *  null ('both' обрабатывается как 'left' — прежнее поведение). */
+  function matchIconSide(tc) {
+    var isIcon = function (v) { return v && typeof v === 'object' && v.icon_picture; };
+    var leftIcons = (tc.left || []).some(isIcon) || (tc.example_pair && isIcon(tc.example_pair.left));
+    var rightIcons = (tc.right || []).some(isIcon) || (tc.example_pair && isIcon(tc.example_pair.right));
+    if (leftIcons) return 'left';
+    if (rightIcons) return 'right';
+    return null;
+  }
+  function patternMatch(ex) {
+    var tc = getTC(ex);
+    // Форма "left"/"right" (два параллельных массива для соединения линией,
+    // напр. L002-E002 "звук ↔ характеристика") — построчно чередуем left[i]/right[i].
+    if (Array.isArray(tc.left) && Array.isArray(tc.right)) {
+      // tc.picture — необязательная картинка НАД списком пар (напр. герб
+      // целиком, чтобы искать на нём короны/скипетр/державу/всадника) —
+      // добавлено 2026-08-27, тот же механизм картинок, что и в
+      // patternTraceAndColorPicture (реальный файл > самодельный SVG > пусто).
+      var pictureBlockHtml = tc.picture
+        ? '<div class="match-picture-wrap">' + resolvePictureHtml(tc.picture, 'match-picture-img', 'match-picture-svg', tc.picture_height_mm) + '</div>'
+        : '';
+      // tc.example_pair — уже решённая пара-образец, показанная ОТДЕЛЬНОЙ
+      // строкой над перемешанным списком, с нарисованной линией-примером
+      // между двумя боксами (добавлено 2026-08-27, запрос пользователя:
+      // "от Орла должна идти линия к слову «Орёл»" — конкретные пиксельные
+      // координаты на фотографии герба недоступны, поэтому пример рисуется
+      // как отдельная короткая готовая пара под картинкой, а не линия к
+      // произвольной точке внутри растрового изображения).
+      var hasIcons = matchHasIcons(tc);
+      // Класс зависит от того, с какой стороны картинки (правка 2026-09-10).
+      var iconSideClass = hasIcons ? (matchIconSide(tc) === 'right' ? ' has-icons-right' : ' has-icons') : '';
+      var exampleHtml = '';
+      if (tc.example_pair) {
+        var ep = tc.example_pair;
+        exampleHtml = '<div class="match-example-row' + iconSideClass + '">' +
+          '<div class="match-box example">' + renderMatchCell(ep.left) + '</div>' +
+          '<span class="match-example-connector" aria-hidden="true"></span>' +
+          '<div class="match-box right example">' + renderMatchCell(ep.right) + '</div>' +
+          '</div>' +
+          (ep.note ? '<p class="match-example-note">' + escapeHtml(ep.note) + '</p>' : '');
+      }
+      // val.no_box_border=true (на icon_picture-ячейке) — убирает рамку-бокс
+      // .match-box вокруг ЭТОЙ конкретной ячейки (см. .match-box--plain выше),
+      // per-ячейка, НЕ per-задание — соседняя текстовая ячейка той же строки
+      // сохраняет обычную рамку.
+      var plainClass = function (v) {
+        return (v && typeof v === 'object' && v.no_box_border) ? ' match-box--plain' : '';
+      };
+      var pairs = tc.left.map(function (l, i) {
+        return '<div class="match-box' + plainClass(l) + '">' + renderMatchCell(l) + '</div>' +
+          '<div class="match-box right' + plainClass(tc.right[i]) + '">' + renderMatchCell(tc.right[i]) + '</div>';
+      }).join('');
+      return pictureBlockHtml + exampleHtml + '<div class="match-grid' + iconSideClass + '">' + pairs + '</div>';
+    }
+    var items = getItems(ex);
+    if (!items.length) return '<p class="ex-generic-note">' + escapeHtml(ex.instruction || '') + '</p>';
+    var boxes = items.map(function (item, i) {
+      var rightClass = (i % 2 === 1) ? ' right' : '';
+      return '<div class="match-box' + rightClass + '">' + escapeHtml(getItemLabel(item)) + '</div>';
+    }).join('');
+    return '<div class="match-grid">' + boxes + '</div>';
+  }
+
+  /* ---------- Паттерн: раздели на группы-колонки (sort-classify/sort-into-frames) ---------- */
+  function patternGroupColumns(ex) {
+    var tc = getTC(ex);
+    var items = getItems(ex);
+    var columns = Array.isArray(tc.columns) ? tc.columns : (Array.isArray(tc.groups) ? tc.groups : null);
+    // Реальные данные (напр. sort-into-frames-with-checkbox) иногда кладут подписи
+    // рамок/групп КАК САМИ items (role: frame/group/column), а не в отдельное
+    // tc.columns — конкретные слова для сортировки при этом называются только в
+    // instruction, а не структурированы отдельно (см. exercise-type-mapping.md).
+    if (!columns && items.length && items.every(function (it) {
+      return it && typeof it === 'object' && ['frame', 'group', 'column'].indexOf(it.role) !== -1;
+    })) {
+      columns = items.map(getItemLabel);
+      items = []; // подписи уже израсходованы как колонки, не дублируем их же как word-chips
+    }
+    if (!columns) {
+      // Нет явных подписей колонок в данных — честный fallback, не выдумываем названия групп.
+      return '<div class="fallback-note">Нет явных подписей групп (task_content.columns/groups) для этого задания — верстальщику нужно указать их вручную по 04-worksheet/exercises.json.</div>' + patternOrder(ex);
+    }
+    // Правка 2026-08-18 (запрос пользователя, matematika-g2-l-0007 задание
+    // «разложи по корзинкам»): числа/слова для сортировки показываются
+    // СВЕРХУ (это то, что ребёнок раскладывает), а корзинки — СНИЗУ (то,
+    // куда раскладывает) — раньше было наоборот. Корзинки залиты клетчатым
+    // фоном (.grid-bg) — ребёнок либо вписывает число в клетку, либо
+    // соединяет число с корзинкой линией; оба способа ответа теперь
+    // физически возможны на листе.
+    var wordsHtml = items.length
+      ? '<div class="words-row">' + items.map(function (it) { return '<span class="word-chip">' + escapeHtml(getItemLabel(it)) + '</span>'; }).join('') + '</div>'
+      : '';
+    // Правка 2026-08-18: математика — клетка (.grid-bg), русский язык —
+    // строки для письма (.ruled, верхняя+нижняя граница, НЕ клетка) —
+    // разные предметные стандарты (ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md).
+    // tc.area_lines (2026-09-24, запрос пользователя по листу 19.1 русского
+    // языка 3 класса, задание 2 «два столбика: разделительный ь / ъ») — число
+    // строчек для письма внутри КАЖДОГО столбика. Без флага — прежние 3 строки,
+    // ни один выпущенный лист не меняется. Для математики (клетка) флаг не
+    // применяется: там высота поля задаётся самим .grid-bg.
+    var areaLines = Math.max(1, parseInt(tc.area_lines, 10) || 3);
+    var ruledLinesHtml = '';
+    for (var li = 0; li < areaLines; li++) ruledLinesHtml += '<div class="ruled-line"></div>';
+    var areaHtml = IS_MATH_SUBJECT
+      ? '<div class="area grid-bg"></div>'
+      : '<div class="area"><div class="ruled">' + ruledLinesHtml + '</div></div>';
+    var cells = columns.map(function (colLabel) {
+      return '<div class="day-cell"><div class="h">' + escapeHtml(colLabel) + '</div>' + areaHtml + '</div>';
+    }).join('');
+    return wordsHtml +
+      '<div class="day-table" style="grid-template-columns:repeat(' + columns.length + ',1fr);margin-top:1.5mm">' + cells + '</div>';
+  }
+
+  /* ---------- Паттерн: постер «Таблица умножения» (запрос пользователя
+     2026-08-20, matematika-g3-l-0013) — справочная страница без ответа,
+     печатается на отдельном физическом листе («вешаем на стену»). Данные НЕ
+     приходят из content.json (это не задание с items, а полная таблица 1-10)
+     — генерируется детерминированно по диапазону task_content.range (default
+     10), чтобы не переносить вручную 100 чисел в JSON. */
+  function patternMultTableList(ex) {
+    var tc = getTC(ex);
+    var n = tc.range || 10;
+    var cols = '';
+    for (var c = 1; c <= n; c++) {
+      var rows = '';
+      for (var r = 1; r <= n; r++) rows += '<div class="row">' + c + '×' + r + '=' + (c * r) + '</div>';
+      cols += '<div class="mtl-col">' + rows + '</div>';
+    }
+    var caption = tc.caption ? '<div class="mult-table-caption">' + escapeHtml(tc.caption) + '</div>' : '';
+    return '<div class="mult-table-list">' + cols + '</div>' + caption;
+  }
+
+  function patternMultTableGrid(ex) {
+    var tc = getTC(ex);
+    var n = tc.range || 10;
+    var cells = '<div class="mtg-cell hdr">×</div>';
+    for (var c = 1; c <= n; c++) cells += '<div class="mtg-cell hdr">' + c + '</div>';
+    for (var r = 1; r <= n; r++) {
+      cells += '<div class="mtg-cell hdr">' + r + '</div>';
+      for (var c = 1; c <= n; c++) {
+        var cls = 'mtg-cell' + (r === c ? ' diag' : '') + (r % 2 === 0 ? ' even' : '');
+        cells += '<div class="' + cls + '">' + (r * c) + '</div>';
+      }
+    }
+    var caption = tc.caption ? '<div class="mult-table-caption">' + escapeHtml(tc.caption) + '</div>' : '';
+    return '<div class="mult-table-grid" style="grid-template-columns:repeat(' + (n + 1) + ',1fr)">' + cells + '</div>' + caption;
+  }
+
+  /* ---------- Паттерн: свободное рисование / черчение ---------- */
+  function patternDraw(ex) {
+    var tc = getTC(ex);
+    var sp = tc.start_point;
+    // Правка 2026-08-18 (запрос пользователя): точка ОБЯЗАНА стоять строго в
+    // узле клетки (кратно 5мм) — ребёнок опирается на разлиновку при
+    // черчении, точка "между" клетками сбивает отсчёт. Координаты округляются
+    // до ближайших 5мм автоматически (защита от неточных данных), не только
+    // документируется как требование к content.json.
+    var snap5 = function (v) { return Math.round(v / 5) * 5; };
+    var pointHtml = (sp && typeof sp.x_mm === 'number' && typeof sp.y_mm === 'number')
+      ? '<div class="draw-point" style="left:' + snap5(sp.x_mm) + 'mm;top:' + snap5(sp.y_mm) + 'mm">' +
+        '<span class="dot"></span>' +
+        (sp.label ? '<span class="lbl">' + escapeHtml(sp.label) + '</span>' : '') +
+        '</div>'
+      : '';
+    // Правка 2026-08-18 #2 (находка пользователя — квадрат/отрезок "съехал"
+    // относительно точки): .grid-bg использует `background-repeat:round`
+    // (см. правку про обрезанные клетки), который слегка МЕНЯЕТ фактический
+    // размер тайла, чтобы влезло целое число клеток в контейнер ПРОИЗВОЛЬНОЙ
+    // ширины — если контейнер не кратен ровно 5мм, реальная клетка становится
+    // НЕ 5.00мм, а координаты точки/фигуры (посчитанные в предположении
+    // ровно 5мм) расходятся с фактической сеткой. Фикс: ширина поля ВСЕГДА
+    // явный кратный 5мм размер (width_mm, по умолчанию 170мм = 34 клетки) —
+    // тогда round ничего не подгоняет, сетка остаётся честными 5мм.
+    var widthMm = tc.width_mm || 160; // безопасный запас от правого края карточки задания
+    var heightStyle = ' style="min-height:' + (tc.height_mm || 30) + 'mm;width:' + widthMm + 'mm"';
+    return '<div class="draw-box grid-bg"' + heightStyle + '>' + pointHtml + '</div>';
+  }
+
+  /* ---------- Паттерн: слово с пропуском + выбор из кандидатов (choose-correct-check-word,
+     circle-choice-two-options) — прежде items.role='word' ошибочно попадал в
+     .opts как ещё один вариант ответа; теперь слово-цель показывается отдельно
+     текстовой карточкой, а circle-choose получают только role='candidate'/'option'. ---------- */
+  function patternChooseCandidate(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternOpts(ex);
+    var promptItem = items.find(function (it) { return it && ['word', 'pair', 'text'].indexOf(it.role) !== -1; });
+    var candidates = items.filter(function (it) { return it && ['candidate', 'option'].indexOf(it.role) !== -1; });
+    if (!promptItem && !candidates.length) return patternOpts(ex); // форма данных не распознана — честный fallback на обычные чекбоксы
+    var promptHtml = promptItem ? '<div class="text-card" style="font-size:23px;font-weight:800;text-align:center">' + escapeHtml(getItemLabel(promptItem)) + '</div>' : '';
+    var optsHtml = candidates.length ? patternOpts({ items: candidates }) : '';
+    return promptHtml + optsHtml;
+  }
+
+  /* ---------- Паттерн: прочитай текст + обведи карточку с ответом (read-and-circle-card) ---------- */
+  function patternReadCircleCard(ex) {
+    var items = getItems(ex);
+    var textItem = items.find(function (it) { return it && it.role === 'text'; });
+    var cards = items.filter(function (it) { return it && it.role === 'card'; });
+    var textHtml = textItem ? '<div class="text-card">' + escapeHtml(getItemLabel(textItem)) + '</div>' : '';
+    var cardsHtml = cards.length ? patternPicsCircle({ items: cards }) : '';
+    return textHtml + cardsHtml;
+  }
+
+  /* ---------- Паттерн: готовый образец фигур на клетчатом фоне + место для
+     ответа (example-figures) — запрос пользователя 2026-08-18,
+     matematika-g3-l-0008 задание 4: квадрат ABCD (вершины — жирные красные
+     точки, подписи БУКВАМИ С ВНЕШНЕЙ стороны угла) + отрезок EF (концы —
+     точки, подписи над ними) уже нарисованы на клетке, ребёнок только
+     подписывает названия фигур на строке под образцом (не строит сам). ---------- */
+  function patternExampleFigures(ex) {
+    var tc = getTC(ex);
+    var figures = Array.isArray(tc.figures) ? tc.figures : [];
+    // Правка 2026-08-18 (запрос пользователя): точки — строго в узлах сетки
+    // (кратно 5мм), И линии фигур должны ДОХОДИТЬ до точек без зазора/сдвига.
+    // snap5 округляет ВСЕ координаты (углы фигур и концы точек) к сетке —
+    // так граница фигуры и точка всегда используют один и тот же узел,
+    // геометрическое совпадение гарантировано, а не только "похоже совпадает".
+    var snap5 = function (v) { return Math.round((v || 0) / 5) * 5; };
+    var pointHtml = function (xMm, yMm, label, labelPos) {
+      var posStyle = {
+        tl: 'right:100%;bottom:100%;margin:0 1.2mm 0.6mm 0',
+        tr: 'left:100%;bottom:100%;margin:0 0 0.6mm 1.2mm',
+        br: 'left:100%;top:100%;margin:0.6mm 0 0 1.2mm',
+        bl: 'right:100%;top:100%;margin:0.6mm 1.2mm 0 0',
+        top: 'left:50%;bottom:100%;transform:translateX(-50%);margin-bottom:0.8mm'
+      }[labelPos || 'top'];
+      // Радиус точки уменьшен вдвое (2.8мм -> 1.4мм) по запросу пользователя 2026-08-18.
+      return '<div style="position:absolute;left:' + xMm + 'mm;top:' + yMm + 'mm;transform:translate(-50%,-50%)">' +
+        '<span style="display:block;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--red);box-shadow:0 0 0 1px #fff"></span>' +
+        (label ? '<span style="position:absolute;white-space:nowrap;font-weight:800;font-size:16px;color:var(--red);' + posStyle + '">' + escapeHtml(label) + '</span>' : '') +
+        '</div>';
+    };
+    var inner = figures.map(function (f) {
+      if (f.kind === 'square' || f.kind === 'rectangle') {
+        var w = snap5(f.width_mm || f.side_mm || 30);
+        var hh = snap5(f.height_mm || f.side_mm || 30);
+        var x = snap5(f.x_mm), y = snap5(f.y_mm);
+        var corners = [[x, y, 'tl'], [x + w, y, 'tr'], [x + w, y + hh, 'br'], [x, y + hh, 'bl']];
+        // border-box: граница рисуется РОВНО по краю прямоугольника (x,y)-(x+w,y+h) —
+        // те же координаты, что и у точек в corners, поэтому линия физически
+        // заканчивается в той же точке, где стоит точка (не рядом/не с зазором).
+        var shapeHtml = '<div style="position:absolute;left:' + x + 'mm;top:' + y + 'mm;width:' + w + 'mm;height:' + hh + 'mm;border:2.2px solid var(--dark);box-sizing:border-box"></div>';
+        var dotsHtml = corners.map(function (c, i) {
+          return pointHtml(c[0], c[1], f.labels && f.labels[i], c[2]);
+        }).join('');
+        return shapeHtml + dotsHtml;
+      }
+      if (f.kind === 'polygon' && Array.isArray(f.points) && f.points.length >= 3) {
+        // Правка 2026-09-07 (запрос пользователя, matematika-g1-l-9021 задание 1
+        // "сравнение многоугольников" — треугольник/пятиугольник не покрыты
+        // готовыми kind:'square'/'rectangle'/'segment' выше). Генерический
+        // многоугольник по произвольному списку вершин [x_mm,y_mm] — та же
+        // snap5-логика (вершины строго в узлах сетки 5мм), тот же цвет/толщина
+        // линии, что у square (var(--dark), визуально ~2.2px через stroke-width
+        // в мм-viewBox: 1 SVG-unit = 1мм ≈ 3.78px при 96dpi, 0.58мм ≈ 2.2px).
+        // f.caption — необязательная подпись ПОД конкретной фигурой (в отличие
+        // от square/segment, у которых подписи — это буквы вершин f.labels).
+        var poly = f.points.map(function (p) { return [snap5(p[0]), snap5(p[1])]; });
+        var minX = Math.min.apply(null, poly.map(function (p) { return p[0]; }));
+        var minY = Math.min.apply(null, poly.map(function (p) { return p[1]; }));
+        var maxX = Math.max.apply(null, poly.map(function (p) { return p[0]; }));
+        var maxY = Math.max.apply(null, poly.map(function (p) { return p[1]; }));
+        var pw = maxX - minX, ph = maxY - minY;
+        var svgPts = poly.map(function (p) { return (p[0] - minX) + ',' + (p[1] - minY); }).join(' ');
+        var polySvg = '<svg style="position:absolute;left:' + minX + 'mm;top:' + minY + 'mm;width:' + pw + 'mm;height:' + ph + 'mm;overflow:visible" viewBox="0 0 ' + pw + ' ' + ph + '" aria-hidden="true">' +
+          '<polygon points="' + svgPts + '" fill="none" stroke="var(--dark)" stroke-width="0.58"/></svg>';
+        var captionHtml = f.caption ? '<div style="position:absolute;left:' + minX + 'mm;top:' + (maxY + 2) + 'mm;width:' + pw + 'mm;text-align:center;font-size:14px;font-weight:600;color:rgba(var(--dark-rgb),.7)">' + escapeHtml(f.caption) + '</div>' : '';
+        return polySvg + captionHtml;
+      }
+      if (f.kind === 'segment') {
+        var x1 = snap5(f.x1_mm), y1 = snap5(f.y1_mm), x2 = snap5(f.x2_mm), y2 = snap5(f.y2_mm);
+        var len = Math.sqrt(Math.pow(x2 - x1, 2) + Math.pow(y2 - y1, 2));
+        var ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+        // Правка 2026-08-18 #6 (запрос пользователя — отрезок "чуть ниже линии
+        // клеток"): border-top на 0-высотном div рисует штрих ЦЕЛИКОМ НИЖЕ
+        // заданной координаты top (граница добавляется вне content-box вниз),
+        // а не по центру неё — визуально линия оказывается на ~половину
+        // толщины границы (1.1px) ниже настоящей линии сетки. margin-top на
+        // -половину толщины границы возвращает штрих ровно на координату y.
+        var lineHtml = '<div style="position:absolute;left:' + x1 + 'mm;top:' + y1 + 'mm;width:' + len + 'mm;height:0;border-top:2.2px solid var(--dark);margin-top:-1.1px;transform-origin:0 0;transform:rotate(' + ang + 'deg)"></div>';
+        var endsHtml = [[x1, y1], [x2, y2]].map(function (p, i) {
+          return pointHtml(p[0], p[1], f.labels && f.labels[i], 'top');
+        }).join('');
+        return lineHtml + endsHtml;
+      }
+      return '';
+    }).join('');
+    // Ширина явно кратна 5мм — та же причина, что в patternDraw (см. правку
+    // 2026-08-18 #2): без этого фактический размер клетки `.grid-bg`
+    // (после background-repeat:round) чуть отличается от 5мм, и граница
+    // фигуры/точки "съезжают" относительно сетки.
+    var widthMm = tc.width_mm || 160; // безопасный запас от правого края карточки задания
+    var box = '<div class="draw-box grid-bg" style="min-height:' + (tc.height_mm || 55) + 'mm;width:' + widthMm + 'mm;position:relative">' + inner + '</div>';
+    // compact_answer:true — узкие строки-пропуски вместо стандартных
+    // `.ruled-line` (8.5мм/строка) — используется, когда листу не хватает
+    // высоты (см. правку 2026-08-18, matematika-g3-l-0008 задание 4:
+    // страница не помещалась целиком с полноразмерными строками ответа).
+    var lines;
+    if (tc.compact_answer && tc.answer_lines) {
+      var rows = [];
+      for (var i = 0; i < tc.answer_lines; i++) rows.push('<div class="inline-line" style="margin-top:0.3mm;line-height:1.05"><span class="inline-blank inline-blank--wide" style="width:60mm;height:4mm"></span></div>');
+      lines = rows.join('');
+    } else {
+      lines = tc.answer_lines ? patternRuled(ex, tc.answer_lines) : '';
+    }
+    // tc.sentence — правка 2026-09-07 (запрос пользователя, matematika-g1-l-0014
+    // задание 3, «Дополни предложение словом длиннее/короче/одинаковые»):
+    // готовый текст с инлайн-пропуском (⬜) ПОД фигурами — та же механика,
+    // что patternInlineBlankLine, просто прикреплённая к example-figures,
+    // т.к. фигуры-образец здесь неотделимы от текста предложения к ним.
+    var sentenceHtml = tc.sentence ? '<div class="inline-line" style="margin-top:1.5mm">' + renderInlineBlanks(tc.sentence, ex) + '</div>' : '';
+    return box + sentenceHtml + lines;
+  }
+
+  /* ---------- Паттерн: список отрезков заданной длины, каждый — своё поле
+     черчения с точкой-ориентиром + строка «Ответ: ___ см» после (draw-segments-list)
+     — запрос пользователя 2026-08-18, matematika-g3-l-0008 задание 1:
+     несколько отрезков заданной длины подряд, сначала чертим, потом отвечаем
+     (по аналогии с уже принятым в проекте паттерном measure-line-objects:
+     "нарисуй/измерь -> Ответ: ___"). ---------- */
+  function patternDrawSegmentsList(ex) {
+    var tc = getTC(ex);
+    var items = Array.isArray(tc.items) ? tc.items : [];
+    var snap5 = function (v) { return Math.round((v || 0) / 5) * 5; };
+    // Правка 2026-08-18 #2: первая версия использовала тяжёлый `.inline-line`
+    // (line-height 2.2) и для подписи, и для строки ответа — на 3 отрезках
+    // подряд это увело лист на 2-ю страницу (обрезало футер и задание 4).
+    // Подпись/ответ теперь компактные inline-строки БЕЗ увеличенного
+    // межстрочного интервала, поле черчения уменьшено (12мм вместо 16мм) —
+    // клетка/точка/линия по-прежнему различимы, просто меньше пустого поля.
+    return items.map(function (it) {
+      // Правка 2026-08-18 #3: подпись "N) Отрезок X см" перенесена ВНУТРЬ
+      // поля черчения (верхний правый угол, поверх клетки) вместо отдельной
+      // строки НАД полем — экономит целую строку на каждый из 3 отрезков,
+      // не теряя ни клетки, ни содержания задания (запрет пользователя
+      // "не сокращай содержание/клетки" соблюдён — убрана только пустая
+      // межстрочная прокладка, а не элемент задания).
+      var labelHtml = it.label ? '<div style="position:absolute;right:2mm;top:1mm;font-size:15px;font-weight:700;color:rgba(var(--dark-rgb),.55)">' + escapeHtml(it.label) + '</div>' : '';
+      var px = snap5(it.x_mm !== undefined ? it.x_mm : 10), py = snap5(it.y_mm !== undefined ? it.y_mm : 10);
+      var pointLabel = it.point_label || 'A';
+      // Правка 2026-08-18 #5 (запрос пользователя, matematika-g3-l-0009 задание 1):
+      // "обратная" версия задания — отрезок УЖЕ начерчен, ребёнок ИЗМЕРЯЕТ его
+      // линейкой (а не сам чертит по точке-ориентиру). it.pre_drawn:true рисует
+      // настоящий отрезок ТОЧНОЙ длины it.length_cm (снапнутой к сетке 5мм — те
+      // же snap5-координаты для обоих концов, чтобы линия физически доходила до
+      // второй точки без сдвига, см. урок про EF в l-0008 задание 4 §6) с двумя
+      // подписанными точками-концами вместо одной точки-старта.
+      var figureHtml;
+      if (it.pre_drawn && it.length_cm) {
+        var endLabel = it.end_point_label || 'B';
+        var lenMm = snap5((it.length_cm || 0) * 10);
+        // Правка 2026-08-18 #6 (запрос пользователя — отрезок "чуть ниже
+        // линии клеток"): margin-top:-1.1px компенсирует то, что border-top
+        // рисуется ЦЕЛИКОМ НИЖЕ заданного top (не по центру) — см. тот же
+        // фикс и комментарий в patternExampleFigures выше.
+        var lineHtml = '<div style="position:absolute;left:' + px + 'mm;top:' + py + 'mm;width:' + lenMm + 'mm;height:0;border-top:2.2px solid var(--dark);margin-top:-1.1px"></div>';
+        var endPointHtml = function (xMm, yMm, label) {
+          return '<div style="position:absolute;left:' + xMm + 'mm;top:' + yMm + 'mm;transform:translate(-50%,-50%)">' +
+            '<span style="display:block;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--red);box-shadow:0 0 0 1px #fff"></span>' +
+            (label ? '<span style="position:absolute;left:50%;bottom:100%;transform:translateX(-50%);white-space:nowrap;font-weight:800;font-size:16px;color:var(--red);margin-bottom:0.8mm">' + escapeHtml(label) + '</span>' : '') +
+            '</div>';
+        };
+        figureHtml = lineHtml + endPointHtml(px, py, pointLabel) + endPointHtml(px + lenMm, py, endLabel);
+      } else {
+        figureHtml = '<div class="draw-point" style="left:' + px + 'mm;top:' + py + 'mm"><span class="dot"></span><span class="lbl">' + escapeHtml(pointLabel) + '</span></div>';
+      }
+      // Правка 2026-08-18 #4 (запрос пользователя): минимум 3 клетки (15мм)
+      // в высоту — на 1-2 клетках ребёнок не может опереться на разлиновку
+      // при черчении. Ширина — тот же безопасный кратный-5мм фикс, что и в
+      // patternDraw/patternExampleFigures (см. их комментарии выше).
+      var widthMm = it.width_mm || 160;
+      var box = '<div class="draw-box grid-bg" style="min-height:' + (it.height_mm || 15) + 'mm;width:' + widthMm + 'mm;position:relative;margin-top:0.5mm">' + figureHtml + labelHtml + '</div>';
+      // Правка 2026-08-18 #7 (запрос пользователя): строка «Ответ: ___ см»
+      // нужна ТОЛЬКО когда ребёнок ИЗМЕРЯЕТ уже готовый отрезок (pre_drawn) —
+      // для задания «сам начерти отрезок заданной длины» отвечать нечего,
+      // сама длина уже дана в условии. По умолчанию показываем строку
+      // только при pre_drawn:true; it.show_answer явно переопределяет.
+      var showAnswer = (typeof it.show_answer === 'boolean') ? it.show_answer : !!it.pre_drawn;
+      // Ответ здесь — измеренная длина в см, то есть ЦИФРЫ → клетка, а не
+      // сплошная рамка (правило «цифровой ответ = клетка», 2026-09-15).
+      var answerCells = renderInlineCellGroup(parseInt(ex && ex.blank_cells, 10) > 0 ? parseInt(ex.blank_cells, 10) : 2);
+      var answerLine = showAnswer ? '<div style="font-size:16px;font-weight:700;margin-top:0.5mm;line-height:1.15">Ответ: ' + answerCells + ' см</div>' : '';
+      return box + answerLine;
+    }).join('');
+  }
+
+  /* ---------- Паттерн: свободный ответ + опорный факт (read-and-write) ---------- */
+  function patternReadAndWrite(ex) {
+    var tc = getTC(ex);
+    var given = tc.given_figure ? '<div class="text-card">' + escapeHtml(tc.given_figure) + '</div>' : '';
+    return given + patternRuled(ex, 3);
+  }
+
+  /* ---------- Паттерн: таблица/диаграмма (значение по ключу) + вопросы
+     (read-table-answer/read-diagram-answer) — СПРОЕКТИРОВАН ПО АНАЛОГИИ, не
+     найден дословно в образцах: значения показаны построчно в text-card
+     (не как визуальная таблица с сеткой/столбиками диаграммы — упрощение,
+     см. design-system.md "compute-column"-класс оговорок). ---------- */
+  /* Спокойные, не кричащие цвета для круговой диаграммы (read-diagram-answer,
+     chart_type:"pie") — правка 2026-08-18, запрос пользователя,
+     matematika-g3-l-0010 задание 2: познакомить с круговой диаграммой. */
+  var PIE_COLORS = ['#EC3B4F', '#FF790E', '#006CB5', '#00A0E3', '#6AA84F', '#8E7CC3'];
+  function renderPieChart(dataObj) {
+    var keys = Object.keys(dataObj);
+    var total = keys.reduce(function (s, k) { return s + (parseFloat(dataObj[k]) || 0); }, 0) || 1;
+    var r = 20, cx = 22, cy = 22; // мм, viewBox в мм напрямую (1 unit = 1мм)
+    var angle = -90; // начинаем сверху
+    var slices = keys.map(function (k, i) {
+      var val = parseFloat(dataObj[k]) || 0;
+      var frac = val / total;
+      var startAngle = angle;
+      var endAngle = angle + frac * 360;
+      angle = endAngle;
+      var toXY = function (a) {
+        var rad = a * Math.PI / 180;
+        return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
+      };
+      var p1 = toXY(startAngle), p2 = toXY(endAngle);
+      var largeArc = (endAngle - startAngle) > 180 ? 1 : 0;
+      var path = 'M' + cx + ',' + cy + ' L' + p1[0].toFixed(2) + ',' + p1[1].toFixed(2) +
+        ' A' + r + ',' + r + ' 0 ' + largeArc + ' 1 ' + p2[0].toFixed(2) + ',' + p2[1].toFixed(2) + ' Z';
+      var midAngle = (startAngle + endAngle) / 2;
+      var labelPos = toXY(midAngle);
+      var labelR = r * 0.62;
+      var midRad = midAngle * Math.PI / 180;
+      var lx = cx + labelR * Math.cos(midRad), ly = cy + labelR * Math.sin(midRad);
+      var color = PIE_COLORS[i % PIE_COLORS.length];
+      return {
+        path: '<path d="' + path + '" fill="' + color + '" stroke="#fff" stroke-width="0.5"/>',
+        numLabel: frac > 0.04 ? '<text x="' + lx.toFixed(2) + '" y="' + ly.toFixed(2) + '" text-anchor="middle" dominant-baseline="middle" font-size="4.5" font-weight="800" fill="#fff">' + escapeHtml(String(dataObj[k])) + '</text>' : '',
+        legend: '<div class="pie-legend-row"><span class="pie-legend-swatch" style="background:' + color + '"></span>—&nbsp;' + escapeHtml(k) + '</div>'
+      };
+    });
+    var svg = '<svg viewBox="0 0 44 44" width="44mm" height="44mm">' + slices.map(function (s) { return s.path + s.numLabel; }).join('') + '</svg>';
+    var legend = '<div class="pie-legend">' + slices.map(function (s) { return s.legend; }).join('') + '</div>';
+    return '<div class="pie-chart-block">' + svg + legend + '</div>';
+  }
+  /* Настоящая HTML-таблица (2 столбца: ключ/значение) — правка 2026-08-18,
+     запрос пользователя, matematika-g3-l-0010 задание 1: "учим ребёнка
+     работать с таблицей" — раньше данные показывались текстовым списком
+     ("Пн: 2<br>Вт: 3..."), теперь настоящая таблица со столбцами. */
+  function renderDataTable(dataObj, colLabels) {
+    var keys = Object.keys(dataObj);
+    var head = '<tr><th>' + escapeHtml(colLabels[0] || '') + '</th><th>' + escapeHtml(colLabels[1] || '') + '</th></tr>';
+    var rows = keys.map(function (k) {
+      return '<tr><td>' + escapeHtml(k) + '</td><td>' + escapeHtml(String(dataObj[k])) + '</td></tr>';
+    }).join('');
+    return '<table class="data-table">' + head + rows + '</table>';
+  }
+  function patternTableQuestions(ex) {
+    var tc = getTC(ex);
+    var dataObj = (tc.table && typeof tc.table === 'object') ? tc.table : ((tc.diagram && typeof tc.diagram === 'object') ? tc.diagram : null);
+    var tableHtml = '';
+    if (dataObj && tc.chart_type === 'pie') {
+      tableHtml = renderPieChart(dataObj);
+    } else if (dataObj && Array.isArray(tc.table_columns)) {
+      tableHtml = renderDataTable(dataObj, tc.table_columns);
+    } else if (dataObj) {
+      var lines = Object.keys(dataObj).map(function (k) { return escapeHtml(k) + ': <strong>' + escapeHtml(String(dataObj[k])) + '</strong>'; });
+      tableHtml = '<div class="text-card">' + lines.join('<br>') + '</div>';
+    }
+    var questions = Array.isArray(tc.questions) ? tc.questions : [];
+    var qHtml = questions.map(function (q) { return renderQuestionRow(q, ex); }).join('');
+    return tableHtml + qHtml;
+  }
+
+  /* ---------- Паттерн: текст + один вычислительный вопрос (read-text-compute) ---------- */
+  function patternTextCompute(ex) {
+    var tc = getTC(ex);
+    var textHtml = tc.text ? '<div class="text-card">' + escapeHtml(tc.text) + '</div>' : '';
+    var qHtml = tc.question ? renderQuestionRow(tc.question, ex) : '';
+    return textHtml + qHtml;
+  }
+
+  /* ---------- Паттерн: сравни с данными выше + найди ошибку (compare-and-find-error) ---------- */
+  function patternCompareFindError(ex) {
+    var tc = getTC(ex);
+    var note = tc.table_reused_from ? '<p class="ex-generic-note">См. таблицу/данные из задания ' + escapeHtml(String(tc.table_reused_from).replace(/^L\d+-/, '')) + '</p>' : '';
+    var statementHtml = tc.statement ? '<div class="text-card">' + escapeHtml(tc.statement) + '</div>' : '';
+    return note + statementHtml + patternRuled(ex, 2);
+  }
+
+  /* ---------- Паттерн: обведи фигуру по контуру (только безопасные примитивы) ---------- */
+  var DASHED_SHAPES = {
+    'круг': '<svg width="120" height="120" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#B0B0B0" stroke-width="1.8" stroke-dasharray="5 4"/></svg>',
+    'квадрат': '<svg width="120" height="120" viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" fill="none" stroke="#B0B0B0" stroke-width="1.8" stroke-dasharray="5 4"/></svg>',
+    'треугольник': '<svg width="120" height="120" viewBox="0 0 100 100"><polygon points="50,8 92,90 8,90" fill="none" stroke="#B0B0B0" stroke-width="1.8" stroke-dasharray="5 4"/></svg>',
+    'ромб': '<svg width="120" height="120" viewBox="0 0 100 100"><polygon points="50,5 95,50 50,95 5,50" fill="none" stroke="#B0B0B0" stroke-width="1.8" stroke-dasharray="5 4"/></svg>',
+    'прямоугольник': '<svg width="140" height="100" viewBox="0 0 120 80"><rect x="6" y="6" width="108" height="68" fill="none" stroke="#B0B0B0" stroke-width="1.8" stroke-dasharray="5 4"/></svg>'
+  };
+  function patternTraceShape(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternDraw(ex);
+    var cells = items.map(function (item) {
+      var label = getItemLabel(item);
+      var key = label.toLowerCase().trim();
+      var svg = DASHED_SHAPES[key];
+      if (svg) {
+        return '<div class="trace-cell">' + svg + '<div class="lbl">' + escapeHtml(label) + '</div></div>';
+      }
+      // Честный fallback: подписанная пунктирная рамка БЕЗ псевдо-контура
+      // конкретного предмета — см. "ЧЕСТНОЕ ОГРАНИЧЕНИЕ" вверху файла.
+      return '<div class="trace-cell"><!-- TODO: нет безопасного геометрического SVG для "' + escapeHtml(label) + '" — нужен bespoke-контур от illustration-art-director --><div class="draw-box" style="width:100%;min-height:20mm"></div><div class="lbl">' + escapeHtml(label) + '</div></div>';
+    }).join('');
+    return '<div class="trace-grid">' + cells + '</div>';
+  }
+
+  /* ---------- Паттерн: столбиком (арифметика) — СПРОЕКТИРОВАН ПО АНАЛОГИИ ---------- */
+  function patternComputeColumn(ex) {
+    var items = getItems(ex);
+    if (!items.length) return patternRuled(ex, 3);
+    var cells = items.map(function (item) {
+      return '<div class="compute-item">' + escapeHtml(getItemLabel(item)) + '<div class="op-line"></div></div>';
+    }).join('');
+    return '<div class="compute-grid">' + cells + '</div>';
+  }
+
+  /* ---------- Паттерн: сравни числа/выражения (>, <, =) — использует
+     инлайн-пропуск (см. patternInlineBlankLine), просто с более крупным
+     шрифтом (типовые задания "56 ⬜ 65"). ---------- */
+  function patternCompareSign(ex) {
+    return patternInlineBlankLine(ex);
+  }
+
+  /* ---------- Паттерн: структурированный ответ задачи (problem + structure).
+     ВАЖНО: реальные content.json кладут problem/structure на ВЕРХНИЙ уровень
+     объекта задания (не в task_content) — см. getTC(). Полная строка
+     structure (напр. "Действие: ______ − ______ = ______") сохраняется
+     ЦЕЛИКОМ с инлайн-рамками на месте "______" — раньше здесь был баг,
+     обрезавший всё после первого подчёркивания (см. DECISIONS.md, найдено
+     и исправлено 2026-08-15 при тестировании на реальных данных урока). ---------- */
+  function patternProblemStructure(ex) {
+    var tc = getTC(ex);
+    var problemHtml = tc.problem ? '<div class="text-card">' + escapeHtml(tc.problem) + '</div>' : '';
+    var structure = Array.isArray(tc.structure) ? tc.structure : [];
+    if (!structure.length) return problemHtml + patternRuled(ex, 2);
+    // renderQuestionRow, а не renderInlineBlanks напрямую: строка structure с
+    // маркером [[line]] получает строку для письма до правого края карточки
+    // (ответ словом/фразой, напр. «Почему 24 не подходит:»), без маркера —
+    // прежний рендер с инлайн-пропусками. 2026-09-18, аудит листов 2 класса.
+    var lines = structure.map(function (line) {
+      return renderQuestionRow(line, ex);
+    }).join('\n');
+    return problemHtml + lines;
+  }
+
+  /* ---------- Паттерн: ТЕКСТОВАЯ ЗАДАЧА + клетка на весь остаток листа
+     (word-problem-grid) — добавлено 2026-09-15, прямой запрос пользователя
+     (matematika-g2-l-0022 «Лист 18», задание 3), СТАНДАРТ ДЛЯ ТЕКСТОВЫХ
+     ЗАДАЧ НА БУДУЩЕЕ (см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md).
+
+     Отличие от patternProblemStructure (write-answer-structured): там на лист
+     печатались ГОТОВЫЕ строки «Действие: 2 + 3 = ______» и «Ответ: ... ______»,
+     то есть выбор действия и форма записи были сделаны за ребёнка, а места
+     для собственной записи не оставалось. Здесь этих строк нет вообще —
+     ребёнок сам записывает условие, решение и ответ в математическую клетку
+     5×5мм (та же .grid-bg, что и в поле черчения/blank-grid).
+
+     Отличие от patternBlankGrid (blank-grid): там условия задачи на листе нет
+     совсем — его диктует ведущий по видео. Здесь текст задачи НАПЕЧАТАН
+     (tc.problem), ребёнок читает его сам.
+
+     Поля: tc.problem — текст задачи (карточка .text-card); tc.intro/tc.outro —
+     необязательные абзацы до/после карточки (напр. «Запиши условие, решение
+     и ответ в клетках»). Высота поля: при ex.fill_remaining=true клетка
+     растягивается до футера (.fill-grid, см. CSS .exercise-block.fill-remaining);
+     иначе — tc.grid_rows строк по 5мм (по умолчанию 12), высота считается от
+     размера клетки, не на глаз. ---------- */
+  function patternWordProblemGrid(ex) {
+    var tc = getTC(ex);
+    var problemHtml = tc.problem ? '<div class="text-card">' + escapeHtml(tc.problem) + '</div>' : '';
+    var outroHtml = renderIntro({ intro: tc.outro });
+    var gridHtml;
+    if (ex.fill_remaining) {
+      gridHtml = '<div class="draw-box grid-bg fill-grid"></div>';
+    } else {
+      var rows = Math.max(1, parseInt(tc.grid_rows, 10) || 12);
+      gridHtml = '<div class="draw-box grid-bg" style="height:' + (rows * 5) + 'mm;min-height:0"></div>';
+    }
+    return renderIntro(tc) + problemHtml + outroHtml + gridHtml;
+  }
+
+  /* ---------- Паттерн: «Дано / Надо узнать» с клетками (given-find) ----------
+     Правка 2026-08-18 (запрос пользователя, matematika-g3-l-0007 задание 1):
+     «Дано» — каждое значение в СВОЁМ поле из 2 примыкающих клеток (числа в
+     задаче двузначные); «Надо узнать» — НЕПРЕРЫВНАЯ строка клеток до конца
+     строки (не фиксированное число клеток), реализовано тем же .grid-bg,
+     что и поле черчения/корзинки сортировки — бесшовный тайлинг сам
+     обеспечивает "клетки доходят до края". ---------- */
+  function patternGivenFind(ex) {
+    var tc = getTC(ex);
+    var problemHtml = tc.problem ? '<div class="text-card">' + escapeHtml(tc.problem) + '</div>' : '';
+    var givenValues = Array.isArray(tc.given_values) ? tc.given_values : ['', ''];
+    // given_separator (запрос пользователя 2026-08-20) — по умолчанию запятая
+    // (старое поведение, уже сделанные листы с given-find не меняются при
+    // регенерации без явного флага); "+" — новый стандарт для будущих листов,
+    // задаётся per-exercise в content.json.
+    var givenSep = escapeHtml(tc.given_separator || ',');
+    var givenGroups = givenValues.map(function () { return renderInlineCellGroup(2); }).join('<span style="margin:0 1.5mm">' + givenSep + '</span>');
+    var givenLine = '<div class="inline-line">' + escapeHtml(tc.given_label || 'Дано') + ': ' + givenGroups + '</div>';
+    // find_label по умолчанию остаётся «Надо узнать» (обратная совместимость
+    // с уже сделанными листами) — правило на будущее (2026-08-20): новые
+    // задания given-find задают find_label:"Ответ" явно, «Надо узнать» не
+    // используется больше в новых листах (см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §2).
+    var findLabel = escapeHtml(tc.find_label || 'Надо узнать');
+    var findLine = '<div class="inline-line" style="display:flex;align-items:center;gap:2mm">' +
+      '<span style="flex-shrink:0">' + findLabel + ':</span>' +
+      '<span class="grid-bg" style="flex:1;height:9mm;border:1.8px solid rgba(var(--dark-rgb),.55);border-radius:3px"></span>' +
+      '</div>';
+    return problemHtml + givenLine + findLine;
+  }
+
+  /* ---------- Паттерн: подсказка-словарь (слова-действия/word-bank) ---------- */
+  function patternHintBox(ex) {
+    var items = getItems(ex);
+    if (!items.length) return '';
+    return '<div class="words-row" style="margin-top:1.5mm">' +
+      items.map(function (it) { return '<span class="word-chip">' + escapeHtml(getItemLabel(it)).toUpperCase() + '</span>'; }).join('') +
+      '</div>';
+  }
+
+  /* ==========================================================================
+     ТАБЛИЦА МАППИНГА exercise.type -> визуальный паттерн. Подробное
+     обоснование каждой строки — templates/html/components/exercise-type-mapping.md.
+     ========================================================================== */
+  var TYPE_TO_PATTERN = {
+    // Схема (9 значений)
+    'fill-in': patternWriteRow,
+    'match': patternMatch,
+    'circle-choose': patternPicsCircle,
+    'write-answer': patternInlineBlankLine, // если есть items/steps (напр. "Букв: ___") — рендерит их с инлайн-пропуском; если нет — падает на пустые строки (см. patternInlineBlankLine)
+    'draw': patternDraw,
+    'sort-classify': patternGroupColumns,
+    'true-false': patternTrueFalse,
+    'open-question': patternOpenQuestion,
+    'other': null,
+
+    // Реальные строки из exercises.json на диске
+    'compute-column': patternComputeColumn,
+    'compare-sign': patternCompareSign,
+    'fill-in-box': patternInlineBlankLine,
+    'write-answer-structured': patternProblemStructure,
+    'fill-letter': patternWriteRow,
+    'choose-correct-check-word': patternChooseCandidate,
+    'write-check-word': patternWriteRow,
+    'write-check-word-and-letter': patternWriteRow,
+    'measure-and-record': patternWriteRow,
+    'order-sequence': patternOrder,
+    'circle-and-compute': patternPicsCircle,
+    'cross-out-odd': patternTextCardCheck,
+    'sort-into-frames': patternGroupColumns,
+    'sort-into-frames-with-checkbox': patternGroupColumns,
+    'sort-into-two-labeled-groups': patternGroupColumns,
+    'circle-mark': patternPicsCircle,
+    'circle-choice-two-options': patternChooseCandidate,
+    'circle-and-cross-out': patternTextCardCheck,
+    'fill-in-table': patternProblemStructure,
+    'given-find': patternGivenFind, // "Дано"/"Надо узнать" с клетками — см. правку 2026-08-18
+    'fill-in-schema': patternWriteRow, // ЧЕСТНОЕ ОГРАНИЧЕНИЕ: данные не содержат структуры схемы (только описательный schema_layout), рендерится как пустые строчки — bespoke-схема "фигурная скобка" не автоматизирована, см. exercise-type-mapping.md
+    'draw-and-label': patternDraw,
+    'example-figures': patternExampleFigures,
+    'draw-segments-list': patternDrawSegmentsList,
+    'read-and-write': patternReadAndWrite,
+    'read-table-answer': patternTableQuestions,
+    'read-diagram-answer': patternTableQuestions,
+    'read-text-compute': patternTextCompute,
+    'compare-and-find-error': patternCompareFindError,
+    'read-and-circle-card': patternReadCircleCard,
+    'trace-rows': patternTraceRows,
+    'digit-trace-row': patternDigitTraceRow,
+    'measure-line-objects': patternMeasureObjects,
+    'shape-trace-row': patternShapeTraceRows,
+    'oblique-line-practice': patternObliqueLinePractice,
+    'trace-and-color-picture': patternTraceAndColorPicture,
+    'multiplication-table-list': patternMultTableList,
+    'multiplication-table-grid': patternMultTableGrid,
+    'blank-grid': patternBlankGrid,
+    'draw-free': patternDrawFree,
+    'true-false-color-circle': patternTrueFalseColorCircle,
+    'ribbons-true-false': patternRibbonsTrueFalse,
+    'equations-fix-and-write': patternEquationsFixAndWrite,
+    // Текстовая задача с самостоятельной записью условия/решения/ответа в
+    // клетку (2026-09-15, запрос пользователя) — стандарт для текстовых задач
+    // вместо write-answer-structured с готовыми строками «Действие»/«Ответ».
+    'word-problem-grid': patternWordProblemGrid,
+    // 2026-09-20, перенос старых листов математики 1 класса (см. журнал):
+    // строки «значок + условие + поле в клетку» и пронумерованные ячейки
+    // «номер → описание → поле для рисования». Новые ключи — ни один
+    // выпущенный лист их не использует, поведение старых не меняется.
+    'icon-rows-grid': patternIconRowsGrid,
+    'numbered-draw-cells': patternNumberedDrawCells,
+    'trace-text-line': patternTraceTextLine
+  };
+
+  function renderExerciseContent(ex) {
+    var hasKnown = Object.prototype.hasOwnProperty.call(TYPE_TO_PATTERN, ex.type);
+    var fn = hasKnown ? TYPE_TO_PATTERN[ex.type] : undefined;
+    if (typeof fn !== 'function') {
+      return '<!-- TODO: неизвестный exercise_type "' + escapeHtml(ex.type) + '" — использован безопасный fallback. Добавьте строку в TYPE_TO_PATTERN. -->' +
+        '<div class="fallback-note">' + escapeHtml(ex.instruction || '') + '</div>' + patternRuled(ex, 3);
+    }
+    return fn(ex);
+  }
+
+  /**
+   * renderWorksheet(data, meta)
+   */
+  function renderWorksheet(data, meta) {
+    data = data || {};
+    meta = meta || {};
+    var root = document.getElementById('worksheet-root');
+    if (!root) return;
+
+    if (meta.sheet_number === undefined || meta.sheet_number === null) {
+      console.warn('worksheet-template: meta.sheet_number не передан — см. "ДОПУЩЕНИЕ: Лист N" в шапке файла.');
+    }
+    var sheetLabel = (meta.sheet_number !== undefined && meta.sheet_number !== null) ? meta.sheet_number : '?';
+    IS_MATH_SUBJECT = !(typeof meta.subject_label === 'string' && /русск/i.test(meta.subject_label));
+
+    // meta.difficulty_stars: 1|2|3 — обычный/средний/повышенный уровень
+    // (§7.5). Не передано/0 → звёзды не рендерятся вовсе (основной лист).
+    var starsHtml = '';
+    if (meta.difficulty_stars) {
+      var filledStars = Math.max(0, Math.min(3, parseInt(meta.difficulty_stars, 10) || 0));
+      var starsSpans = '';
+      for (var starIdx = 1; starIdx <= 3; starIdx++) {
+        starsSpans += starIdx <= filledStars
+          ? '<span class="star star--filled">★</span>'
+          : '<span class="star star--empty">★</span>';
+      }
+      starsHtml = '<span class="difficulty-stars" aria-label="Уровень сложности ' + filledStars + ' из 3">' + starsSpans + '</span>';
+    }
+
+    var headerHtml =
+      '<header class="hdr">' +
+        '<img class="logo" src="' + ASSETS.logo + '" alt="Aschool">' +
+        '<div class="hdr-meta">' +
+          starsHtml +
+          '<div class="sheet">Лист ' + escapeHtml(sheetLabel) + '</div>' +
+          (meta.subject_label ? '<div class="cls">' + escapeHtml(meta.subject_label) + '</div>' : '') +
+          '<div class="topic">' + escapeHtml(data.title || '') + '</div>' +
+          (meta.lesson_meta ? '<div class="prog">' + escapeHtml(meta.lesson_meta) + '</div>' : '') +
+        '</div>' +
+      '</header>';
+
+    var exercises = Array.isArray(data.exercises) ? data.exercises : [];
+    // exercise_index_offset (правка 2026-08-18) — при разбиении урока на
+    // несколько печатных страниц (--exercises на 2-й+ странице содержит не
+    // все задания урока) кружок-номер/цвет/герой обязаны продолжать сквозную
+    // нумерацию всего урока, а не начинаться заново с 1 на каждой странице —
+    // иначе кружок "1" на 2-й странице не совпадёт с текстом "Задание 3" в
+    // самой инструкции. См. scripts/generate-worksheet-html.mjs --index-offset.
+    var indexOffset = (typeof meta.exercise_index_offset === 'number') ? meta.exercise_index_offset : 0;
+    var cardsHtml = exercises.map(function (ex, localIndex) {
+      var index = localIndex + indexOffset;
+      var accent = accentFor(index);
+      var hero = heroFor(index);
+      var hintHtml = ex.hint ? ' <span class="hint">· ' + escapeHtml(ex.hint) + '</span>' : '';
+      // ex.fill_remaining=true (добавлено 2026-09-09, запрос пользователя,
+      // matematika-g2-l-0018 "Лист 16" задание 3) — последнее задание листа
+      // растягивается на всё оставшееся место ДО футера (напр. клетка для
+      // самостоятельного письма во всю оставшуюся высоту страницы), а не
+      // оставляет пустое белое пространство ниже своего обычного содержимого.
+      // Класс .fill-remaining превращает саму карточку .task в flex-column,
+      // чтобы дочерний элемент с классом .fill-grid (см. CSS) мог получить
+      // flex:1 и растянуться на разницу.
+      var fillClass = ex.fill_remaining ? ' fill-remaining' : '';
+      return (
+        '<section class="task ' + accent + ' exercise-block no-break' + fillClass + '" data-exercise-id="' + escapeHtml(ex.exercise_id || '') + '" data-exercise-type="' + escapeHtml(ex.type || '') + '">' +
+          '<div class="task-head">' +
+            '<span class="task-num">' + (index + 1) + '</span>' +
+            '<div class="task-title">' + escapeHtml(ex.instruction || '') + hintHtml + '</div>' +
+            '<img class="hero-side" src="' + hero + '" alt="">' +
+          '</div>' +
+          renderExerciseContent(ex) +
+        '</section>'
+      );
+    }).join('\n');
+
+    /* Словарные слова — ВСЕГДА отдельный блок (см. .vocab-block выше и
+       docs/production/LESSON_STRUCTURE_STANDARD.md §3), только русский язык.
+       Источник — meta.spelling_vocabulary_words (НЕ content.json: слова урока
+       считаются по lesson.json.lesson_number детерминированно и не входят в
+       схему worksheet-content.schema.json, та же логика, что и у остальных
+       meta-полей — см. "ДОПУЩЕНИЕ: meta" вверху файла). Если поле отсутствует
+       или пусто — блок просто не рендерится (напр. не русский язык, или
+       1 класс до определённого пользователем стартового урока). */
+    var vocabWords = Array.isArray(meta.spelling_vocabulary_words) ? meta.spelling_vocabulary_words : [];
+    var vocabHtml = '';
+    if (vocabWords.length) {
+      // Правка 2026-08-23: элемент может быть простой строкой (без выделения,
+      // обратная совместимость) или {word, highlight:{index,type}} — тогда
+      // буква word[index] красится зелёным (vowel)/синим (consonant).
+      // Правка 2026-09-24 (запрос пользователя, слово «берег» на листе 18.1):
+      // в одном слове может быть НЕСКОЛЬКО орфограмм — непроверяемая безударная
+      // гласная И парная согласная одновременно. Поэтому кроме {highlight}
+      // (одна буква, прежнее поведение) принимается {highlights:[{index,type}]}
+      // — красится каждая указанная буква. Источник — lesson.json.
+      // spelling_vocabulary.letter_focus[i], где элемент может быть объектом
+      // (как раньше) или массивом объектов.
+      var vocabChips = vocabWords.map(function (item) {
+        var w = typeof item === 'string' ? item : item.word;
+        var list = [];
+        if (item && Array.isArray(item.highlights)) list = item.highlights;
+        else if (item && item.highlight) list = [item.highlight];
+        list = list.filter(function (h) {
+          return h && typeof h.index === 'number' && h.index >= 0 && h.index < w.length;
+        }).sort(function (a, b) { return a.index - b.index; });
+        if (!list.length) return '<span class="vocab-word">' + escapeHtml(w) + '</span>';
+        var html = '';
+        var pos = 0;
+        list.forEach(function (h) {
+          if (h.index < pos) return; // пересекающиеся индексы игнорируем, не ломая слово
+          var cls = h.type === 'consonant' ? 'vocab-letter--consonant' : 'vocab-letter--vowel';
+          html += escapeHtml(w.slice(pos, h.index)) +
+            '<span class="' + cls + '">' + escapeHtml(w.slice(h.index, h.index + 1)) + '</span>';
+          pos = h.index + 1;
+        });
+        html += escapeHtml(w.slice(pos));
+        return '<span class="vocab-word">' + html + '</span>';
+      }).join('');
+      vocabHtml =
+        '<section class="vocab-block no-break">' +
+          '<div class="vocab-head"><span class="vocab-icon">📖</span><span class="vocab-title">Словарные слова</span></div>' +
+          '<div class="vocab-words">' + vocabChips + '</div>' +
+        '</section>';
+    }
+
+    var footerHtml =
+      '<footer class="footer no-break">' +
+        '<div class="heroes"><img src="' + ASSETS.hedgehog + '" alt=""><img src="' + ASSETS.turtle + '" alt=""></div>' +
+        '<div class="footer-txt"><strong>Молодец!</strong><br>' + escapeHtml(meta.footer_message || '') + '</div>' +
+        '<div class="name-f">Имя: <span class="ln"></span><br>Дата: <span class="ln" style="width:18mm"></span></div>' +
+      '</footer>';
+
+    root.innerHTML = headerHtml + cardsHtml + vocabHtml + footerHtml;
+    fillWriteRowCells(root);
+  }
+
+  /** Выравнивает клеточные строки РАЗНЫХ заданий листа между собой
+   *  (2026-09-20, запрос пользователя): grid внутри одного задания уже
+   *  уравнивает подписи, но у соседнего задания подпись может быть длиннее
+   *  («40 : 5 + 3 × 2 =» против «18 − 3 × 2 =»), и ряды стартовали с разных
+   *  позиций. Здесь колонка подписи у ВСЕХ таких заданий листа выставляется
+   *  по самой длинной подписи — ряды клеток начинаются и заканчиваются
+   *  на одной вертикали по всему листу. */
+  function alignWriteRowGrids(root) {
+    var grids = root.querySelectorAll('.write-rows-grid');
+    if (grids.length < 2) return;
+    var max = 0;
+    for (var i = 0; i < grids.length; i++) {
+      var labels = grids[i].querySelectorAll('.label');
+      for (var j = 0; j < labels.length; j++) {
+        var w = labels[j].getBoundingClientRect().width;
+        if (w > max) max = w;
+      }
+    }
+    if (!max) return;
+    for (var k = 0; k < grids.length; k++) {
+      grids[k].style.gridTemplateColumns = max.toFixed(2) + 'px 1fr';
+    }
+  }
+
+  /** Заполняет поля .cells-row (ex.cells_row_full_width=true у fill-in) рядом
+   *  настоящих клеток .inline-cell 8×8мм — тех же, что в заданиях со схемами.
+   *  Считать клетки можно только после рендера: ширина поля зависит от длины
+   *  подписи слева («10 × 2 =» против «(18 − 3) × 2 =»). Клетки соприкасаются
+   *  (отрицательный margin гасит удвоенную границу), последняя неполная клетка
+   *  не печатается — ряд заканчивается целой клеткой у правого края.
+   *  2026-09-20, запрос пользователя. */
+  function fillWriteRowCells(root) {
+    var fields = root.querySelectorAll('.cells-row');
+    if (!fields.length) return;
+    alignWriteRowGrids(root);
+    var probe = document.createElement('span');
+    probe.style.cssText = 'position:absolute;visibility:hidden;width:8mm;height:0';
+    root.appendChild(probe);
+    var cellPx = probe.getBoundingClientRect().width;
+    root.removeChild(probe);
+    if (!cellPx) return;
+    for (var i = 0; i < fields.length; i++) {
+      var field = fields[i];
+      var width = field.getBoundingClientRect().width;
+      // -1.8px: соседние клетки накладываются границами, поэтому ряд из n клеток
+      // занимает n*cell - (n-1)*1.8px; берём максимальное n, влезающее в строку.
+      var n = Math.floor((width + 1.8) / (cellPx - 1.8));
+      if (n < 1) n = 1;
+      var html = '';
+      for (var j = 0; j < n; j++) html += '<span class="inline-cell"></span>';
+      field.innerHTML = html;
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var dataEl = document.getElementById('worksheet-data');
+    var metaEl = document.getElementById('worksheet-meta');
+    var data = {}, meta = {};
+    try { data = dataEl ? JSON.parse(dataEl.textContent) : {}; } catch (e) { console.error('worksheet-template: #worksheet-data JSON parse error:', e); }
+    try { meta = metaEl ? JSON.parse(metaEl.textContent) : {}; } catch (e) { console.error('worksheet-template: #worksheet-meta JSON parse error:', e); }
+    renderWorksheet(data, meta);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+{
+  "lesson_id": "matematika-g1-l-9043",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 24,
+  "title": "Считаем до шести",
+  "slug": "repeat-raspolozhenie-opisanie-raspolozheniya-geometricheskih-figur-na-ploskosti-chislo",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2430,
+    "calculated_duration_seconds": 2430,
+    "teacher_speech_seconds": 1505,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 315,
+    "pause_seconds": 90,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить дополнять множество до шести, считая дальше от имеющегося числа; закрепить письмо цифры 6 по памяти; ввести слово «справа».",
+    "Развивающие: развитие счёта «от числа», а не от единицы.",
+    "Коррекционные (вариант 7.2): число пустых клеток равно числу недостающих предметов — подсказка физическая; добавленные считаются загибанием пальцев.",
+    "Воспитательные: самопроверка — ребёнок сам выбирает самую удачную цифру."
+  ],
+  "planned_results": {
+    "personal": ["Выбирает самую удачную из своих цифр и объясняет выбор."],
+    "metasubject": ["Продолжает счёт от заданного числа, не начиная заново."],
+    "subject": ["Ребёнок дополняет ряд до шести, пишет цифру 6 по памяти и определяет фигуру справа от названной."]
+  },
+  "prerequisite_knowledge": [
+    "Число 6, письмо цифры 6 с опорой (реальный урок 42).",
+    "Пересчёт предметов ряда.",
+    "Слово «между» и чтение ряда слева направо (реальный урок 42)."
+  ],
+  "new_concepts": [
+    "Считать можно дальше от имеющегося числа, а не сначала.",
+    "Чем меньше было, тем больше нужно добавить.",
+    "«Справа» — со стороны правой руки."
+  ],
+  "vocabulary": ["дальше", "добавить", "справа", "слева"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке математики нет." },
+  "skills": ["write-digit-6", "complete-set-to-six", "describe-position"],
+  "correctional_development_focus": [
+    "Опора при письме цифры убывает до нуля — вторая строка пишется по памяти.",
+    "Подсказка в задании 2 физическая: пустых клеток ровно столько, сколько надо дорисовать.",
+    "Счёт «дальше» отрабатывается сначала на предметах, потом телом (физкультминутка), и только потом на листе.",
+    "Подвох с ответом «нисколько» даётся только устно: цифра 0 ещё не изучена, и записать такой ответ ребёнок не может.",
+    "Пространственное задание стоит последним и не требует письма.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения дополняются до шести — та же операция, что в задании 2."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 315, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, закрепление числа 6. Один лист 43.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["физическая подсказка числом пустых клеток", "счёт дальше с загибанием пальцев", "опора при письме цифры убывает до нуля", "пространственное задание без письма"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №24. НЕ реестровый урок: реестровая запись одна — matematika-g1-l-0024 (реальный урок 42). Реальный номер урока в проекте — 43, рабочий лист 43.1 (запрос пользователя 2026-10-10). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 24; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-10-10", "author": "production-manager (комплект «1 класс, математика, реальные уроки 40-47»)", "summary": "Урок создан и произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 43.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 24, пара к реальному уроку 42. Новая операция: дополнить ряд до шести, считая дальше от имеющегося числа; цифра 6 пишется по памяти; пространственное слово — «справа»." }
+  ],
+  "created_at": "2026-10-10T00:00:00.000Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

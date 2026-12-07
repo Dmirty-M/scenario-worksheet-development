@@ -1,0 +1,31 @@
+{
+  "lesson_id": "matematika-g2-l-0020",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Закономерность — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L020-OB-E001",
+      "exercise_ref": "L020-OB-E001",
+      "type": "fill-in-box",
+      "instruction": "Найди закономерность. Допиши два числа.",
+      "difficulty": "intro",
+      "items": ["1, 2, 3, 4, ⬜, ⬜"],
+      "answer_ref": "L020-OB-E001",
+      "correctional_note": "Обычный уровень — самая простая закономерность (+1), один ряд вместо двух на основном листе."
+    },
+    {
+      "exercise_id": "L020-OB-E002",
+      "exercise_ref": "L020-OB-E002",
+      "type": "circle-choose",
+      "instruction": "Ряд фигур: ⚪🟥⚪🟥⚪ — какая фигура следующая? Обведи её.",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": ["⚪ круг", "🟥 квадрат"],
+      "answer_ref": "L020-OB-E002",
+      "correctional_note": "Обычный уровень — простое чередование (цикл из 2 фигур), только 2 варианта ответа."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Дополнительный лист (§7.3) — обычный уровень (★☆☆)."
+}

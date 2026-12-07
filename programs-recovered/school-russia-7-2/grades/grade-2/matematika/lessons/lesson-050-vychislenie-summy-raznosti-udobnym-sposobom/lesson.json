@@ -1,0 +1,189 @@
+{
+  "lesson_id": "matematika-g2-l-0050",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-002",
+  "module": null,
+  "lesson_number": 50,
+  "title": "Устное сложение и вычитание — переход через десяток (2 часть)",
+  "slug": "vychislenie-summy-raznosti-udobnym-sposobom",
+
+  "duration": 52,
+  "target_duration_minutes": 52,
+  "curriculum_hours": 3,
+
+  "timing": {
+    "planned_duration_seconds": 2875,
+    "calculated_duration_seconds": 2875,
+    "teacher_speech_seconds": 1585,
+    "student_activity_seconds": 460,
+    "worksheet_seconds": 475,
+    "pause_seconds": 95,
+    "transition_seconds": 260,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести вычисление суммы и разности удобным способом (перестановка слагаемых) и приёмы прибавления и вычитания однозначного числа с переходом через разряд.",
+    "Развивающие: удержание двухшагового вычисления в уме; различение шагов приёма и действий задачи.",
+    "Коррекционные (вариант 7.2): приём опирается на один вопрос — «сколько не хватает до круглого числа»; шаги сначала ПЕЧАТАЮТСЯ на листе и только потом снимаются; быстрая проверка по цифре десятков не требует пересчёта.",
+    "Воспитательные: привычка искать удобный путь вычисления, а не считать «как написано»."
+  ],
+
+  "planned_results": {
+    "personal": ["Ищет удобный способ вычисления вместо механического счёта по порядку."],
+    "metasubject": ["Раскладывает число по условию задачи; отличает шаги устного приёма от действий, которые надо записать."],
+    "subject": [
+      "Ребёнок вычисляет сумму и разность удобным способом; прибавляет и вычитает однозначное число с переходом через разряд в пределах 100; записывает решение задачи полностью."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Состав числа 10 и дополнение до круглого числа (1 класс и реальные уроки 3–5).",
+    "Приёмы сложения и вычитания без перехода через разряд, проверка обратным действием (реальный урок 24, matematika-g2-l-0038).",
+    "Запись решения задачи с условием, действием и ответом (реальные уроки 15, 24)."
+  ],
+
+  "new_concepts": [
+    "Дополнить число до круглого.",
+    "Перестановка слагаемых: от перемены мест сумма не меняется.",
+    "Вычисление удобным способом — складывать первой ту пару, что даёт круглое число.",
+    "Приём прибавления однозначного числа с переходом через разряд (два шага).",
+    "Приём вычитания однозначного числа с переходом через разряд (два шага).",
+    "Контроль по цифре десятков: при переходе их становится на один больше или меньше."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов создаётся только для уроков русского языка (§3 LESSON_STRUCTURE_STANDARD.md). Для математики его наличие считается нарушением структуры."
+  },
+
+  "skills": [
+    "complete-to-round-number",
+    "compute-sum-convenient-way",
+    "add-single-digit-with-regrouping",
+    "subtract-single-digit-with-regrouping",
+    "solve-word-problem-with-full-record"
+  ],
+
+  "correctional_development_focus": [
+    "Весь урок держится на ОДНОМ вопросе — «сколько не хватает до круглого числа»; он отрабатывается отдельной сценой до того, как появится первый пример с переходом.",
+    "Шаги приёма сначала напечатаны на листе клетками (задание 1) и только в задании 2 снимаются — опора убирается постепенно, а не сразу.",
+    "Сложение и вычитание показаны как ОДИН приём в двух направлениях, а не два разных правила.",
+    "Быстрый контроль по цифре десятков даёт самопроверку без пересчёта.",
+    "Отдельно проговаривается, что два шага приёма — это НЕ два действия задачи: в решении пишется одно действие.",
+    "Урок начинается с примера 24 + 8, которым закончился прошлый урок, — связь между занятиями названа вслух."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 475,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — вторая часть блока «Устное сложение и вычитание»; объединены 3 реестровые записи (l-0050 анкер + l-0048, l-0049 доноры). Официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2 листа 25), после сложения — дополнительная короткая сидячая пауза вне машинной схемы.",
+    "supports": [
+      "отдельная сцена на вопрос «сколько не хватает до круглого»",
+      "шаги приёма напечатаны клетками в задании 1",
+      "числовая лента с двумя прыжками",
+      "контроль по цифре десятков",
+      "поле задачи в клетку 5×5 мм с показом трёх мест записи",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 25.2 обычный / 25.3 средний / 25.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0050", "ktp_number": 50, "title": "Вычисление суммы, разности удобным способом" },
+    { "lesson_id": "matematika-g2-l-0048", "ktp_number": 48, "title": "Устное сложение и вычитание чисел в пределах 100. Приемы прибавления однозначного числа с переходом через разряд" },
+    { "lesson_id": "matematika-g2-l-0049", "ktp_number": 49, "title": "Устное сложение и вычитание чисел в пределах 100. Приемы вычитания однозначного числа с переходом через разряд" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 25 БЛОК „Устное сложение/вычитание\" (2/2): Вычисление удобным способом + Приёмы с переходом через разряд (+ листы)». Объединяет 3 реестровые записи: l-0050 (анкер) + l-0048, l-0049 (доноры, переведены в MERGED). Реальный номер урока в проекте — 25, печатный номер основного листа — 25, уровневые листы — 25.2 / 25.3 / 25.4. Методическая основа — поурочные разработки по математике 2 класса: уроки «Приём вычислений вида 26 + 7» и «Приём вычислений вида 35 − 7»."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 2 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «2 класс, реальные уроки 24-30», запрос пользователя 2026-10-20)", "summary": "Урок произведён как вторая часть блока «Устное сложение и вычитание» (реальный номер 25, анкер l-0050 + доноры l-0048/l-0049): sources.md, methodology.md, script.data.json (18 сцен), основной лист 25 (разложение второго слагаемого клетками, разность с переходом, задача с полной записью), листы уровней 25.2/25.3/25.4, answers.md. Все задачи оформлены по правилу 2026-10-20: условие + поле в клетку 5×5 мм до футера. Числовой и сюжетный материал сверен на неповторяемость с уроками 7–24 математики 2 класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:06.164Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

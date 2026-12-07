@@ -1,0 +1,159 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0004",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-003",
+  "module": null,
+  "lesson_number": 4,
+  "title": "Блок: корень слова — шипящие и непроизносимые согласные",
+  "slug": "povtorenie-izuchennyh-orfograficheskih-pravil-glasnye-posle-shipyaschih-bukvosochetaniya",
+
+  "duration": 78,
+  "target_duration_minutes": 78,
+  "curriculum_hours": 3,
+
+  "timing": {
+    "planned_duration_seconds": 4670,
+    "calculated_duration_seconds": 4670,
+    "teacher_speech_seconds": 2950,
+    "student_activity_seconds": 460,
+    "worksheet_seconds": 420,
+    "pause_seconds": 400,
+    "transition_seconds": 270,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: повторить правило гласных после шипящих (жи-ши, ча-ща, чу-щу) и освоить новое правило — буквосочетания чк, чн, чт, щн, нч пишутся БЕЗ мягкого знака; освоить правило непроизносимых согласных в корне слова (проверка изменением формы/подбором однокоренного слова) и отработать его на большом числе примеров, включая слова-«ловушки» без скрытой буквы.",
+    "Развивающие: развитие орфографической зоркости, умения слышать место возможной ошибки в слове, умения не «придумывать» несуществующую букву там, где её нет.",
+    "Коррекционные (вариант 7.2): дробление большого объёма на 3 явных содержательных блока с промежуточным закреплением; после каждого блока — отдельная сцена из 5 устных примеров подряд.",
+    "Воспитательные: аккуратность и внимательность при письме, привычка проверять, а не угадывать написание."
+  ],
+  "planned_results": {
+    "personal": ["Не боится большого объёма урока и большого числа заданий — материал подан блоками с частым промежуточным закреплением."],
+    "metasubject": ["Умеет применять пошаговый алгоритм проверки непроизносимой согласной (подобрать форму/однокоренное слово, где звук слышен отчётливо)."],
+    "subject": ["Ребёнок правильно пишет буквосочетания чк/чн/чт/щн/нч без мягкого знака; проверяет и правильно пишет непроизносимые согласные в корне, не добавляя лишних букв в словах-«ловушках»."]
+  },
+  "prerequisite_knowledge": ["Гласные после шипящих жи-ши, ча-ща, чу-щу (2 класс, russkiy-yazyk-g2-l-0004/l-0005).", "Проверяемые/непроверяемые безударные гласные, однокоренные слова (урок 11, russkiy-yazyk-g3-l-0011)."],
+  "new_concepts": ["Буквосочетания чк, чн, чт, щн, нч (без мягкого знака).", "Непроизносимая согласная в корне слова.", "Слово-«ловушка» без непроизносимой согласной."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": ["восемь", "воскресенье", "восток"],
+    "letter_focus": [
+      { "index": 3, "type": "vowel" },
+      { "index": 1, "type": "vowel" },
+      { "index": 1, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((4−1)×3) mod 101=9. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): восемь — безударная «е» (индекс 3); воскресенье — безударная «о» первого слога (индекс 1); восток — безударная «о» первого слога (индекс 1)."
+  },
+  "skills": ["spell-sibilant-vowel-combinations", "spell-chk-chn-consonant-clusters", "check-unpronounceable-consonant-in-root", "recognize-trap-words-without-hidden-consonant"],
+  "correctional_development_focus": [
+    "Урок разбит на 3 содержательных блока с явным словесным переходом между ними — снижает риск потери нити при большом объёме.",
+    "После КАЖДОГО блока объяснения — отдельная сцена «5 устных примеров подряд».",
+    "5 письменных заданий на листе (расширено по прямому запросу пользователя — см. lesson.json.qa.waivers).",
+    "Третий блок (отработка непроизносимых согласных) намеренно включает слова-«ловушки» БЕЗ скрытой буквы — профилактика типичной ошибки «придумывания» лишней согласной по аналогии."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 5,
+    "estimated_duration_seconds": 420,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — 3 темы КТП объединены; официальная физкультминутка ровно одна; между блоками — доп. сидячие паузы. Расширенный объём по прямому запросу пользователя (2026-08-23): 5 письменных заданий на лист (вместо лимита 4 для 3 класса), 5 устных примеров на тему (вместо 1).",
+    "supports": ["3 явно обозначенных содержательных блока с переходами", "блок из 5 устных примеров подряд после каждого объяснения", "лист может дробиться на несколько физических страниц (§1 п.12) при нехватке места", "3 доп. листа разного уровня со звёздами сложности"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 12.2 обычный / 12.3 средний / 12.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g3-l-0004", "ktp_number": 4, "title": "Гласные после шипящих, буквосочетания чк, чн, чт, щн, нч" },
+    { "lesson_id": "russkiy-yazyk-g3-l-0012", "ktp_number": 12, "title": "Непроизносимые согласные в корне слова" },
+    { "lesson_id": "russkiy-yazyk-g3-l-0013", "ktp_number": 13, "title": "Отработка написания непроизносимых согласных в корне слова" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-08-23) — объединяет 3 из 5 тем КТП пользователя (см. merged_ktp_lessons); первые 2 темы — урок 11 (russkiy-yazyk-g3-l-0011). Урок АНКЕРОВАН на russkiy-yazyk-g3-l-0004 «Повторение изученных орфографических правил: гласные после шипящих, буквосочетания чк, чн, чт, щн, нч» (первая из объединённых тем этого урока). Реальный номер урока в проекте — 12, рабочие листы — 12.1 (основной)/12.2/12.3/12.4 (уровни). Реестровые записи l-0012/l-0013 переведены в status=MERGED (§7.9)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "WAIVED_BY_HUMAN",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков 2-4 класса. Пользователь явно указал «хронометраж не ограничен» для этого блока."
+      },
+      {
+        "gate": "EXERCISE_COUNT_LIMIT_PASS",
+        "status": "WAIVED_BY_HUMAN",
+        "note": "Прямой запрос пользователя 2026-08-23: «Письменных заданий для каждого листа — не менее пяти». Превышает max_exercises_by_grade.3=4 из config/lesson-structure.json — глобальный конфиг НЕ изменён. См. также урок 11 (russkiy-yazyk-g3-l-0011)."
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-23", "author": "production-manager (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя — урок 11 разбит на 11+12, расширенный объём)", "summary": "Полное производство укрупнённого урока: methodology.md/timing-plan (70 мин)/script.data.json (3 содержательных блока + блоки практики из 5 устных примеров + 5 заданий с проверкой)/4 рабочих листа (12.1 основной 5 заданий + 12.2/12.3/12.4 уровни, по 5 заданий каждый)/answers.md. Реестровые темы-доноры l-0012/l-0013 переведены в status=MERGED, merged_into_lesson_id=russkiy-yazyk-g3-l-0004. EXERCISE_COUNT_LIMIT_PASS waived." }
+  ],
+  "created_at": "2026-08-19T09:17:25.000Z",
+  "updated_at": "2026-08-23T00:00:00.000Z"
+}

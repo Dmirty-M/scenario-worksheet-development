@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9016",
+  "real_lesson_number": 16,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Правило «45:00 — пол». Скелет блоков тот же, что в уроках 11-15 комплекта 1 класса: он уже проверен на 2700 сек без остатка. Содержание блоков полностью другое — второе прохождение темы КТП №10 идёт через «что растение даёт человеку», а не через «кто посадил».",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie", "content": "Пик и Тиша; морковка с грядки и веточка лесных ягод в руках ведущего" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 170, "scene": "scene-02-zachem-vyraschivayut", "content": "зачем человек выращивает растения — еда; слово УРОЖАЙ; завтрак и откуда он пришёл" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 180, "scene": "scene-03-gde-pryachetsya-eda", "content": "три уровня: в земле, на кустике, на дереве; моторная опора жестом" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 180, "scene": "scene-04-ovoschi-frukty-yagody", "content": "три новых слова: овощи, фрукты, ягоды; быстрая проверка жестом" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 170, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — где прячется еда; ловушка «капуста»" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 180, "scene": "scene-06-les-tozhe-kormit", "content": "ЯДРО УРОКА: лес тоже кормит; пара-двойник лесная и садовая малина — сходство почти полное, различие одно" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 170, "scene": "scene-07-les-obschiy", "content": "лесной урожай общий (птицы, белка, медведь); его мало и надо искать; правило безопасности про незнакомую ягоду" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 160, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — человек посадил или никто не сажал; ловушка «черника вкусная»" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 130, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка памяти перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 110, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 50 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 110, "scene": "scene-11-zad1-proverka", "exercise_number": 1 },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "«собираем урожай» — тянемся вверх за яблоком, собираем ягоды перед собой, наклоняемся за морковкой, несём корзину; сидя, без Пика и Тиши" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 90, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 30 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 110, "scene": "scene-14-zad2-proverka", "exercise_number": 2 },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 340, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 240 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 110, "scene": "scene-16-zad3-proverka", "exercise_number": 3 },
+    { "block_id": "block-17", "stage": "summary", "seconds": 140, "scene": "scene-17-itog", "content": "3 главные мысли + повтор правила безопасности" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie", "content": "найти на кухне овощ и фрукт/ягоду и сказать вслух, где они росли" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1865,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 320,
+    "transition_seconds": 135,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

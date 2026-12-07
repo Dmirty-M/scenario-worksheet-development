@@ -1,0 +1,80 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0020",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Буква о и буква а",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 43.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 43 --sheet-number \"43.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L0020-E001",
+      "exercise_ref": "L0020-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Пропиши самостоятельно до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "above_caption": "Заглавная О, маленькая о, заглавная О",
+          "lead_shapes": ["letter-o-upper-tall-dot", "letter-o-lower-dot", "letter-o-upper-tall-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": ["letter-o-upper-tall-dot", "letter-o-lower-dot", "letter-o-upper-tall-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": ["letter-o-upper-tall-dot", "letter-o-lower-dot", "letter-o-upper-tall-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "above_caption": "Маленькая о, заглавная О, маленькая о",
+          "lead_shapes": ["letter-o-lower-dot", "letter-o-upper-tall-dot", "letter-o-lower-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": ["letter-o-lower-dot", "letter-o-upper-tall-dot", "letter-o-lower-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": ["letter-o-lower-dot", "letter-o-upper-tall-dot", "letter-o-lower-dot"]
+        }
+      ],
+      "correctional_note": "Чередование внутри ОДНОЙ строки — следующий шаг после реального урока 42, где большие и маленькие буквы стояли на разных строках. Правки 2026-11-01 по замечаниям пользователя: (1) формулировка сведена к одному действию — «Пропиши самостоятельно до конца строки»; (2) косая с узким шагом и пунктир высоты заглавной над каждой строкой; (3) в начале строк стоит ГОТОВЫЙ ОБРАЗЕЦ чередования (О — о — О на строках 1–2, о — О — о на строках 3–4) — ребёнок видит порядок, а не держит его в памяти; (4) над 1-й и 3-й строками идёт словесная разметка порядка. Это единственный разрешённый вид подписи над строкой: она называет не действие (оно уже в инструкции), а ПОРЯДОК чередования, который из одного образца не выводится."
+    },
+    {
+      "exercise_id": "L0020-E002",
+      "exercise_ref": "L0020-E002",
+      "type": "digit-trace-row",
+      "instruction": "Задание 2. Послушай внимательно слова. Запиши в каждую ячейку первую букву слова.",
+      "difficulty": "core",
+      "cells": [
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" },
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+      ],
+      "correctional_note": "Строка здесь СЧЁТНАЯ: одна клетка на одно продиктованное слово, поэтому взята клеточная разлиновка, а не сплошная косая линейка. Ребёнок не теряет место в диктовке и после проверки видит, в каком именно слове ошибся. Правка 2026-11-01 по замечанию пользователя: формулировка переписана от действия ребёнка («Послушай… Запиши…»), а не от действия ведущей («Я назову слово»); подпись «Шесть слов — шесть букв» снята — количество клеток ребёнок видит сам. Графика задания не менялась."
+    },
+    {
+      "exercise_id": "L0020-E003",
+      "exercise_ref": "L0020-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Послушай внимательно имена. Запиши в каждую ячейку первую букву имени. Помни, что имена пишутся с большой буквы!",
+      "difficulty": "challenge",
+      "cells": [
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+      ],
+      "correctional_note": "Самое трудное задание урока: ребёнок принимает ДВА решения на каждое слово — какая буква (по первому звуку) и какого она роста (имя человека). Имён четыре, а не шесть: два решения на элемент вместо одного, и объём снижен соответственно. Правка 2026-11-01 по замечанию пользователя: формулировка переписана от действия ребёнка, подпись снята, а правило про большую букву вынесено в саму инструкцию отдельным восклицательным предложением — прежде оно жило только в речи ведущей, и ребёнок, вернувшийся к листу позже, его не видел. Графика задания не менялась."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "lesson_id": "matematika-g1-l-9019",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 19,
+  "title": "Уменьшение числа на одну или несколько единиц",
+  "slug": "umenshenie-chisla-na-odnu-ili-neskolko-edinits-2",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1830,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 310,
+    "pause_seconds": 150,
+    "transition_seconds": 150,
+    "timing_status": "DRAFT"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить понимание уменьшения числа на 1 или несколько единиц через новые форматы заданий.",
+    "Тренировать перенос уже освоенного правила «было-убрали-осталось» на последовательности, соответствия и структурированную запись «Дано/Надо узнать»."
+  ],
+  "planned_results": {
+    "personal": ["Уверенность в счёте, готовность применять известное правило в новых форматах."],
+    "metasubject": ["Умение переносить освоенный способ действия на новую форму предъявления задания."],
+    "subject": ["Ребёнок применяет правило уменьшения числа в разных форматах: последовательность, соответствие, Дано/Надо узнать."]
+  },
+  "prerequisite_knowledge": ["Понятие уменьшения числа «было-убрали-осталось» (matematika-g1-l-0012, реальный урок 18)."],
+  "new_concepts": [],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Счёт предметов после уменьшения количества.", "Перенос известного правила на новые форматы заданий."],
+  "correctional_development_focus": [
+    "Все три задания используют ТЕ ЖЕ числовые факты, что урок 18, но в других форматах — перенос навыка, а не механический повтор (запрос пользователя 2026-08-20).",
+    "Отдельная длинная строка обводки чередующихся цифр 1-2-3 (12 клеток, «123123123123») — закрепляет все три уже введённые цифры сразу, каждая цифра в своей клетке."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 780,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — закрепление через смену формата предъявления одного и того же материала.",
+    "supports": ["правило «было-убрали-осталось» проговаривается перед каждым новым форматом", "постепенное усложнение формата"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "НЕ реестровый урок (registries/curriculum/curriculum.json содержит только ОДНУ позицию для этой темы — matematika-g1-l-0012, список 12). Второе реальное прохождение той же темы (программа 1 класса варианта 7.2 осваивается за 2 года, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14). Реальный номер урока в проекте — 19."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.3",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-20", "author": "production-manager", "summary": "Папка урока создана вручную (scaffoldLesson) как НЕ-реестровый повтор темы matematika-g1-l-0012 — реальный урок №19 в проекте." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 4 из 5, реальный урок 19)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+exercises.json (3 задания в НОВЫХ форматах относительно урока 18 + строка обводки 1-2-3 чередующаяся, 12 клеток)/answers.md. exercises.total=3, provenance." },
+    { "version": "0.3", "date": "2026-08-20", "author": "production-manager (правки только к рабочему листу, сценарий НЕ трогался)", "summary": "Задание 1: формулировка → «Заполни пропуски убавляя -1 от прошлого числа». Задание 3 (given-find): разделитель между ячейками «Дано» «,»→«+», подпись «Надо узнать»→«Ответ» (новый стандарт для будущих given-find листов — см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §2/§5). content.json/exercises.json/answers.md синхронизированы, worksheet.html/PDF перегенерированы." }
+  ],
+  "created_at": "2026-08-20T00:00:00.000Z",
+  "updated_at": "2026-08-20T06:00:00.000Z"
+}

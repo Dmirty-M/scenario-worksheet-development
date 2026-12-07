@@ -1,0 +1,45 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0011",
+  "description": "Задания урока (task_attempt/task_review) — только лист 11.1 (основной). 5 заданий по прямому запросу пользователя (2026-08-23), превышает max_exercises_by_grade.3=4 — см. lesson.json.qa.waivers (EXERCISE_COUNT_LIMIT_PASS=WAIVED_BY_HUMAN). Листы 11.2/11.3/11.4 НЕ входят сюда, см. methodology.md §6.",
+  "exercises": [
+    {
+      "exercise_id": "L0011-E001", "lesson_id": "russkiy-yazyk-g3-l-0011", "exercise_type": "sort-classify", "difficulty": "intro",
+      "instruction": "Раздели слова на однокоренные к «лес» и формы слова «лес»: лесник, леса, лесной, лесом, перелесок.",
+      "task_content": { "items": ["лесник", "леса", "лесной", "лесом", "перелесок"], "columns": ["Однокоренные слова", "Формы слова"] },
+      "answer_model": { "Однокоренные слова": ["лесник", "лесной", "перелесок"], "Формы слова": ["леса", "лесом"] },
+      "worksheet_location": "L0011-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L0011-E002", "lesson_id": "russkiy-yazyk-g3-l-0011", "exercise_type": "open-question", "difficulty": "core",
+      "instruction": "Напиши по одному однокоренному слову к словам снег, лес, стол.",
+      "task_content": { "items": ["снег", "лес", "стол"] },
+      "answer_model": { "снег": "снежок / снежный (любой верный вариант)", "лес": "лесник / лесной (любой верный вариант)", "стол": "столик / настольный (любой верный вариант)" },
+      "worksheet_location": "L0011-E002", "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0011-E001", "reason": "Общая тема (однокоренные слова), но другая операция — самостоятельное создание слова, а не классификация готовых.", "approved_by": "production-manager" }
+    },
+    {
+      "exercise_id": "L0011-E003", "lesson_id": "russkiy-yazyk-g3-l-0011", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Подбери проверочное слово и впиши букву: м_рской, с_довый, г_ристый, цв_тной, л_ства.",
+      "task_content": { "items": ["м_рской", "с_довый", "г_ристый", "цв_тной", "л_ства"] },
+      "answer_model": { "м_рской": "морской (море) — о", "с_довый": "садовый (сад) — а", "г_ристый": "гористый (горы) — о", "цв_тной": "цветной (цвет) — е", "л_ства": "листва (лист) — и" },
+      "worksheet_location": "L0011-E003", "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0011-E001", "reason": "Другая тема блока (проверяемые безударные гласные), не связана с классификацией однокоренных/форм.", "approved_by": "production-manager" }
+    },
+    {
+      "exercise_id": "L0011-E004", "lesson_id": "russkiy-yazyk-g3-l-0011", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Вставь непроверяемую букву: к_пуста, с_бака, м_шина, д_ректор, п_нал.",
+      "task_content": { "items": ["к_пуста", "с_бака", "м_шина", "д_ректор", "п_нал"] },
+      "answer_model": { "к_пуста": "капуста", "с_бака": "собака", "м_шина": "машина", "д_ректор": "директор", "п_нал": "пенал" },
+      "worksheet_location": "L0011-E004", "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0011-E003", "reason": "Та же общая тема (безударные гласные в корне), но противоположный тип — непроверяемые (словарные), а не проверяемые.", "approved_by": "production-manager" }
+    },
+    {
+      "exercise_id": "L0011-E005", "lesson_id": "russkiy-yazyk-g3-l-0011", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Определи: однокоренные слова или форма? Стол—столик, стол—столы, друг—дружить, друг—друга.",
+      "task_content": { "items": ["стол — столик", "стол — столы", "друг — дружить", "друг — друга"] },
+      "answer_model": { "стол — столик": "однокоренные", "стол — столы": "форма", "друг — дружить": "однокоренные", "друг — друга": "форма" },
+      "worksheet_location": "L0011-E005", "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0011-E003", "reason": "Механически похоже на E003/E004 (короткий fill-in с несколькими элементами), но содержательно — возврат к теме блока A (однокоренные/форма) на новых словах (стол/друг вместо лес), не дубль проверки гласных.", "approved_by": "production-manager" }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g1-l-0025",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Число и цифра 7",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 44.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 44 --sheet-number \"44.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L0025-E001",
+      "exercise_ref": "L0025-E001",
+      "type": "trace-rows",
+      "instruction": "Задание 1. Обведи цифру 7, а потом пиши сам. Считай: раз — крыша, два — ножка, три — перекладина.",
+      "difficulty": "intro",
+      "rows": [
+        { "caption": "Обведи две первые, дальше пиши сам.", "cells": [ { "cell": "digit", "value": "7" }, { "cell": "digit", "value": "7" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "Здесь с точками только одна.", "cells": [ { "cell": "digit", "value": "7" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Счёт до трёх при письме держит порядок элементов и, главное, не даёт забыть перекладину — самую частую потерю в этой цифре. Приём тот же, что сработал на заглавной «А» в русском языке."
+    },
+    {
+      "exercise_id": "L0025-E002",
+      "exercise_ref": "L0025-E002",
+      "type": "trace-rows",
+      "instruction": "Задание 2. Сосчитай предметы и напиши цифру в пустой клетке.",
+      "difficulty": "core",
+      "rows": [
+        { "caption": "Сколько звёздочек?", "cells": [ { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "empty" } ] },
+        { "caption": "А сколько листочков?", "cells": [ { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Ряды отличаются ровно на один предмет (7 и 6): образование нового числа показано длиной ряда, как и на уроке про число 6. Ребёнок видит, что 7 — это 6, увеличенное на один."
+    },
+    {
+      "exercise_id": "L0025-E003",
+      "exercise_ref": "L0025-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Я назову число — напиши число на один больше.",
+      "difficulty": "challenge",
+      "caption": "Пять чисел. Пиши следующее за названным.",
+      "cells": [
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+      ],
+      "correctional_note": "Первое в курсе задание на ДЕЙСТВИЕ с числом, а не на пересчёт предметов. Опора остаётся телесной: если трудно, ребёнок показывает число на пальцах и добавляет один. Чисел пять, а не шесть, — объём снижен, потому что операция новая."
+    }
+  ]
+}

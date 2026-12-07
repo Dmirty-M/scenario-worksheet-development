@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0013",
+  "real_lesson_number": 14,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Требование пользователя 2026-09-26 «укладываться в таймер 45 минут» + прежнее правило «45:00 — пол» (timing.mjs DRAFT_RANGE.min=2700) дают единственное согласованное значение 2700 сек. Вторая редакция блоков: после проверки рендера PDF задания 2 и 3 увеличены по числу пунктов (лист заполнялся на две трети), время на них выросло с 60/65 до 90/85 сек, компенсировано сокращением объяснительных блоков 2-8 и итога.",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 185, "scene": "scene-02-chto-nuzhno-rasteniyu", "content": "пять условий неживой природы" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 175, "scene": "scene-03-chto-menyaetsya-osenyu", "content": "что меняется осенью" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 185, "scene": "scene-04-listopad", "content": "листопад: две причины" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 170, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — признак и недостающее условие по картинкам" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 200, "scene": "scene-06-travy-i-hvoynye", "content": "увядание, зимний покой, хвоинки" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 170, "scene": "scene-07-nevidimye-niti", "content": "невидимые нити: ель и дятел" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 160, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — нить в трёх новых парах" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 140, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 110, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 50 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 110, "scene": "scene-11-zad1-proverka", "exercise_number": 1 },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "«осеннее дерево», сидя" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 165, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 90 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 150, "scene": "scene-14-zad2-proverka", "exercise_number": 2 },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 150, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 85 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 145, "scene": "scene-16-zad3-proverka", "exercise_number": 3 },
+    { "block_id": "block-17", "stage": "summary", "seconds": 135, "scene": "scene-17-itog", "content": "3 главные мысли + вопрос на подумать" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1900,
+    "student_activity_seconds": 425,
+    "worksheet_seconds": 225,
+    "transition_seconds": 150,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

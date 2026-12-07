@@ -1,0 +1,127 @@
+{
+  "lesson_id": "matematika-g1-l-9069",
+  "description": "Задания урока (task_attempt/task_review) — лист 69. Названия компонентов сложения: проверить сумму в готовой записи, вычислить сумму самому, соотнести пример с его суммой.",
+  "exercises": [
+    {
+      "exercise_id": "L9069-E001",
+      "lesson_id": "matematika-g1-l-9069",
+      "objective_id": "obj-1-naiti-summu",
+      "skill_id": "name-addition-components",
+      "pedagogical_role": "practice",
+      "exercise_type": "check-and-fix-sum",
+      "difficulty": "intro",
+      "cognitive_operation": "проверка суммы в готовой записи: счёт и сравнение с напечатанным числом",
+      "instruction": "Проверь примеры. Верную сумму обведи в кружок, а неверную — зачеркни и запиши рядом правильную.",
+      "task_content": {
+        "items": [
+          "6 + 2 = 8",
+          "3 + 4 = 6",
+          "5 + 5 = 10",
+          "1 + 8 = 7"
+        ],
+        "answer": "обвести 8 и 10; зачеркнуть 6 и 7, в окошках написать 7 и 9"
+      },
+      "answer_model": {
+        "обвести": [
+          "8 (6 + 2)",
+          "10 (5 + 5)"
+        ],
+        "зачеркнуть и исправить": [
+          "6 → 7 (3 + 4)",
+          "7 → 9 (1 + 8)"
+        ],
+        "критерий": [
+          "верных и неверных поровну",
+          "у верных записей окошко остаётся пустым"
+        ]
+      },
+      "expected_error": "Обводит все суммы подряд, не считая: запись выглядит аккуратной.",
+      "hint": "Посчитай сам на пальцах и сравни с числом после знака равно.",
+      "estimated_time_seconds": 110,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9069-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Правка пользователя 2026-11-27: прежде все четыре записи были верными и ребёнок только обводил сумму; теперь две записи неверны, и термин закрепляется действием над проверяемым числом."
+    },
+    {
+      "exercise_id": "L9069-E002",
+      "lesson_id": "matematika-g1-l-9069",
+      "objective_id": "obj-2-poschitat-summu",
+      "skill_id": "find-sum-of-two-numbers",
+      "pedagogical_role": "practice",
+      "exercise_type": "compute-sum-write-digit",
+      "difficulty": "core",
+      "cognitive_operation": "вычисление суммы двух чисел в пределах 10 присчитыванием по одному",
+      "instruction": "Вычисли и впиши сумму в пустое окошко.",
+      "task_content": {
+        "items": [
+          "4 + 3 = ⬜",
+          "2 + 6 = ⬜",
+          "3 + 3 = ⬜",
+          "5 + 4 = ⬜",
+          "6 + 4 = ⬜",
+          "1 + 4 = ⬜"
+        ],
+        "answer": "7 8 6 9 10 5"
+      },
+      "answer_model": {
+        "клетки": [
+          "7",
+          "8",
+          "6",
+          "9",
+          "10",
+          "5"
+        ],
+        "критерий": [
+          "в клетке стоит сумма, а не одно из слагаемых",
+          "все шесть сумм разные"
+        ]
+      },
+      "expected_error": "Переписывает в клетку одно из слагаемых вместо суммы.",
+      "hint": "Покажи первое число на пальцах и считай дальше, добавляя по одному.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9069-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Опора — счёт на пальцах, показанный ведущей; картинок рядом с записями намеренно нет."
+    },
+    {
+      "exercise_id": "L9069-E003",
+      "lesson_id": "matematika-g1-l-9069",
+      "objective_id": "obj-3-zapis-i-summa",
+      "skill_id": "match-expression-to-sum",
+      "pedagogical_role": "check",
+      "exercise_type": "match-expression-to-sum",
+      "difficulty": "challenge",
+      "cognitive_operation": "соотнесение записи с её суммой среди четырёх готовых чисел",
+      "instruction": "Найди сумму для каждого примера и соедини их линией.",
+      "task_content": {
+        "pairs": [
+          "2 + 5 → 7",
+          "4 + 4 → 8",
+          "6 + 3 → 9",
+          "2 + 4 → 6"
+        ]
+      },
+      "answer_model": {
+        "пары": [
+          "2 + 5 — 7",
+          "4 + 4 — 8",
+          "6 + 3 — 9",
+          "2 + 4 — 6"
+        ],
+        "критерий": [
+          "линии пересекаются: числа справа стоят не в порядке записей слева"
+        ]
+      },
+      "expected_error": "Соединяет сверху вниз по порядку, не считая записи.",
+      "hint": "Посчитай запись на пальцах, потом ищи это число справа.",
+      "estimated_time_seconds": 130,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9069-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Обратный ход к заданию 2: там сумму писали, здесь ищут среди готовых. Все четыре суммы разные."
+    }
+  ]
+}

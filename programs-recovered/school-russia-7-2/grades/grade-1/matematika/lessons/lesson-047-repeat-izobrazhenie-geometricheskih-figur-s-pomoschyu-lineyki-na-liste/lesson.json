@@ -1,0 +1,157 @@
+{
+  "lesson_id": "matematika-g1-l-9087",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 47,
+  "title": "Проверь каждую сторону",
+  "slug": "izobrazhenie-geometricheskih-figur-s-pomoschyu-lineyki-na-liste",
+  "duration": 43,
+  "target_duration_minutes": 43,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2560,
+    "calculated_duration_seconds": 2560,
+    "teacher_speech_seconds": 1644,
+    "student_activity_seconds": 421,
+    "worksheet_seconds": 365,
+    "pause_seconds": 90,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить обводить фигуры по линейке с поворотом листа; научить чертить квадрат и проверять равенство всех четырёх сторон; показать, что фигура может быть незамкнутой.",
+    "Развивающие: самопроверка по признаку, а не по впечатлению.",
+    "Коррекционные (вариант 7.2): приём «поверни лист» показан и проговорен отдельно — без него ребёнок выворачивает руку и линия уходит; проверка квадрата разбита на четыре отдельных счёта; открытая фигура заранее названа нормой, чтобы ребёнок не «дочерчивал» её.",
+    "Воспитательные: привычка проверять себя до того, как работу посмотрит взрослый."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет свою работу сам, по названному признаку."
+    ],
+    "metasubject": [
+      "Отличает проверку по признаку от проверки «на глаз»."
+    ],
+    "subject": [
+      "Ребёнок обводит фигуры по линейке, поворачивая лист; чертит квадрат со стороной 4 клетки и проверяет все четыре стороны; чертит три отрезка подряд с поворотами."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Черчение по клеткам и пошаговая диктовка фигуры (реальный урок 86).",
+    "Различение квадрата и прямоугольника.",
+    "Счёт в пределах десяти."
+  ],
+  "new_concepts": [
+    "Если сторону неудобно вести — поверни лист.",
+    "У квадрата все четыре стороны одинаковые, и проверять надо каждую.",
+    "Фигура может быть открытой, и это не ошибка."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": null
+  },
+  "skills": [
+    "trace-figures-with-ruler",
+    "draw-square-and-verify-sides",
+    "draw-open-polyline"
+  ],
+  "correctional_development_focus": [
+    "Приём «поверни лист» показан действием и назван словами. Без него ребёнок выворачивает кисть, и линия уходит в сторону — а выглядит это как «не умеет чертить».",
+    "Урок начинается с ОБВОДКИ, а не с черчения: линия уже есть, ребёнок только ведёт по ней и привыкает держать линейку. Самостоятельное черчение идёт вторым.",
+    "Проверка квадрата разбита на четыре отдельных счёта, по одному на сторону. «Посмотри, ровно ли» для ребёнка с ЗПР не работает — нужен счётный признак.",
+    "Открытая фигура третьего задания заранее названа нормой: иначе ребёнок, привыкший к квадратам, дочерчивает четвёртую сторону «чтобы закрылось».",
+    "Два поворота подряд в третьем задании требуют каждый раз заново прикладывать линейку — это и есть тренировка приёма.",
+    "Физкультминутка снимает напряжение кисти после обводки."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 365,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе из двух прохождений темы КТП 47. Заданий ровно 3 — лимит 1 класса. Лист 87 одностраничный. Нужны линейка и карандаш.",
+    "supports": [
+      "обводка как подготовка к черчению",
+      "приём «поверни лист»",
+      "проверка по четырём отдельным счётам",
+      "открытая фигура названа нормой заранее",
+      "разминка для кисти"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-02",
+    "note": "Запрос пользователя 2026-12-02: «Урок 87 Изображение геометрических фигур с помощью линейки на листе в клетку» — та же формулировка, что и у урока 86. ВТОРОЕ из двух прохождений реестровой темы КТП 47, lesson_id matematika-g1-l-9087 в блоке 9000+. Реальный номер урока — 87, печатный номер листа — 87. Угол занятия отличается от урока 86 и зафиксирован таблицей в 01-sources/sources.md §1; неповторяемость сверена также с реальными уроками 32 и 33. Сантиметры не вводятся."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-02",
+      "author": "production-manager (запрос пользователя 2026-12-02: комплекты 1 класса, математика уроки 80-87 и русский язык 77-80)",
+      "summary": "Урок создан и произведён как второе прохождение темы КТП 47 (реальный номер 87, lesson_id в блоке 9000+): sources.md, script.data.json (12 сцен, 42:40), лист 87 с тремя заданиями (обводка фигур по линейке; квадрат со стороной 4 клетки; три отрезка подряд без замыкания), exercises.json, answers.md. Неповторяемость сверена с реальными уроками 32, 33 и 86. Папка урока создана как второе прохождение существующей реестровой записи — новой записи в curriculum.json не добавлялось."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:52.711Z",
+  "updated_at": "2026-12-02T00:00:00.000Z"
+}

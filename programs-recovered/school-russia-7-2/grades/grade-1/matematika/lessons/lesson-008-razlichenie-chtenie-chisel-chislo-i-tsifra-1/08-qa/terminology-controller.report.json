@@ -1,0 +1,35 @@
+{
+  "gate": "GATE_9_ALIGNMENT",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "terminology-controller",
+  "author_agent": "script-writer/exercise-content-designer/worksheet-author (script.data.json, content.json, exercises.json, content.md); оркестратор внёс правку content.json/exercises.json 2026-08-17 после FAIL mathematics-expert, не эта роль — maker-checker соблюдён",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Формула-якорь «число называем и считаем, а цифру пишем» использована дословно и ровно 3 раза (scene-04, scene-12, scene-13 в script.data.json), без перефразирования, в точном соответствии с lesson.json -> adaptation.supports. Трёхзвенная цепочка «предмет -> число -> цифра» выдержана без пропуска промежуточного звена. Термины «число»/«цифра» используются в script.data.json, content.json, exercises.json, answers.md единообразно и без смешения понятий.",
+      "severity": "note",
+      "location": "03-script/script.data.json#scene-04,scene-12,scene-13; 04-worksheet/content.json; 04-worksheet/exercises.json; 05-answers/answers.md"
+    },
+    {
+      "summary": "Термин «единица» вводится ровно 1 раз (script.data.json#scene-02) как второе имя ЧИСЛА 1 (не цифры) — формулировка предметно верна. После этой сцены термин ни разу не переиспользуется ни в script.data.json (task_attempt/task_review трёх заданий, итоги, домашнее задание), ни в content.json/exercises.json/content.md/answers.md. Не нарушает явные требования lesson.json (повтор x3 требуется только для формулы «число называем/цифру пишем» и для пары «один/много», не для слова «единица»), но термин заявлен в lesson.json.vocabulary как полноценная единица словаря и слабо подкреплён повторами внутри урока.",
+      "severity": "minor",
+      "location": "03-script/script.data.json#scene-02-odin-i-mnogo; lesson.json#vocabulary"
+    },
+    {
+      "summary": "04-worksheet/content.md (раздел «Задание 3», строка 23) содержит формулировку «напиши цифру 1» (самостоятельное письмо «с нуля»), которая является ДОПРАВОЧНОЙ версией задания 3 — прямо противоречит lesson.json -> adaptation.supports («без самостоятельного письма «с нуля» ни на одном уровне дифференциации») и не синхронизирована с правкой content.json/exercises.json/script.data.json/answers.md от 2026-08-17 (после FAIL mathematics-expert, см. mathematics-expert.report.json findings 1-2, статус RESOLVED). Источник истины content.json и производственный worksheet.html (строка 474) уже содержат исправленную формулировку обводки по пунктиру. content.md сам себя описывает как «читаемую версию content.json» (шапка файла) — это описание сейчас не соответствует действительности. Риск ограничен контуром QA/производства (не влияет на PDF/worksheet.html, который ребёнок видит) — но создаёт ложное впечатление, что major-находка mathematics-expert устранена не во всех файлах пакета урока.",
+      "severity": "major",
+      "location": "04-worksheet/content.md#Задание-3 (строка 23); ср. 04-worksheet/content.json#L0008-E003 (correctional_note, правка 2026-08-17); 03-script/script.data.json#scene-11-zadanie-3-vypolnenie; 04-worksheet/worksheet.html (строка 474); 05-answers/answers.md#zadanie-3"
+    },
+    {
+      "summary": "Термины «один»/«много» использованы согласованно между script.data.json (scene-01, scene-02, scene-07) и рабочим листом (content.json#l0008-e001-odin-ili-mnogo, exercises.json#L0008-E001) — качественное противопоставление без счёта, количества для «много» (4/5/6) нигде не называются числами и не пересчитываются вслух, соответствует методическому ограничению урока (числа 2/3 не вводятся).",
+      "severity": "note",
+      "location": "03-script/script.data.json#scene-01,scene-02,scene-07; 04-worksheet/content.json#l0008-e001-odin-ili-mnogo"
+    },
+    {
+      "summary": "Cross-lesson находка (не относится к файлам matematika-g1-l-0008, зафиксирована здесь по итогам сверки первого введения термина «единица» с соседними уроками раздела matematika-g1-sec-001): в matematika-g1-l-0010 (03-script/script.data.json#scene-02a-aktualizatsiya-1-i-2) на вопрос «Какая это цифра?» ведущая отвечает «единица»/«двойка» (correct_answer: «Единица (1), двойка (2)») — то есть альтернативными ИМЕНАМИ ЧИСЕЛ (термин «единица» как имя числа 1 введён именно в matematika-g1-l-0008) вместо ответа про ЦИФРУ («цифра один»/«цифра два», как отвечает matematika-g1-l-0009#scene-02: «Как называется эта цифра? … Верно, это цифра один!»). Это ослабляет цепочку число/цифра, которую весь раздел (л-0008-л-0010) выстраивает как специальную коррекционную защиту от смешения понятий при ЗПР. Требует отдельного рассмотрения в QA-проходе по matematika-g1-l-0010, не блокирует matematika-g1-l-0008.",
+      "severity": "minor",
+      "location": "matematika-g1-l-0010/03-script/script.data.json#scene-02a-aktualizatsiya-1-i-2 (внешний файл, вне пакета matematika-g1-l-0008)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

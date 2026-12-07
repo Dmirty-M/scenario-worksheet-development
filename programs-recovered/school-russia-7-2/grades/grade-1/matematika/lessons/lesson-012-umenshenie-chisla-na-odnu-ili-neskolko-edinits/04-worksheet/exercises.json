@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g1-l-0012",
+  "description": "Задания урока (task_attempt/task_review). Строка обводки цифры — только в content.json (L012-E004), НЕ разбирается устно.",
+  "exercises": [
+    {
+      "exercise_id": "L012-E001", "lesson_id": "matematika-g1-l-0012", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "Было 3 ягодки. Съели 1 ягодку. Сколько ягодок осталось?",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "2",
+      "worksheet_location": "L012-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L012-E002", "lesson_id": "matematika-g1-l-0012", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Было 3 шарика. Лопнули 2 шарика. Сколько шариков осталось?",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "1",
+      "worksheet_location": "L012-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Тот же exercise_type (circle-choose) и общая тема урока (уменьшение числа), но операция другая — уменьшение НЕ на 1, а на 2 единицы.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L012-E003", "lesson_id": "matematika-g1-l-0012", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Было 2 рыбки. Одна уплыла. Сколько рыбок осталось?",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "1",
+      "worksheet_location": "L012-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Новое исходное число (2, а не 3) — тренирует применение правила к новому стартовому числу, не заучивание одного случая.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

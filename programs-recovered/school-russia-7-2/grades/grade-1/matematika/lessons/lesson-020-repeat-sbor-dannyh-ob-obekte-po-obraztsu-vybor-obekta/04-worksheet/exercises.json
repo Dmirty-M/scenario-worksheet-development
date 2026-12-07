@@ -1,0 +1,73 @@
+{
+  "lesson_id": "matematika-g1-l-9035",
+  "description": "Задания урока (task_attempt/task_review) — лист 35.1. Строка обводки цифр (L9035-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L9035-E001",
+      "lesson_id": "matematika-g1-l-9035",
+      "objective_id": "obj-1-proverka-opisaniya",
+      "skill_id": "verify-description-of-object",
+      "pedagogical_role": "practice",
+      "exercise_type": "true-false",
+      "difficulty": "intro",
+      "cognitive_operation": "проверка чужого описания по двум признакам",
+      "instruction": "Отметь Да, если описание фигуры верное, и Нет, если ведущая ошиблась.",
+      "task_content": { "items": ["🟢 — это зелёный квадрат.", "🔴 — это красный круг.", "🟦 — это синий круг."] },
+      "answer_model": { "1": "Нет — это зелёный круг", "2": "Да", "3": "Нет — это синий квадрат" },
+      "expected_error": "Смотрит только на цвет — он во всех трёх описаниях назван верно.",
+      "hint": "Сравнивай по очереди: сначала форму, потом цвет.",
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L9035-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «один называет признак — остальные оценивают, прав ли он» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md."
+    },
+    {
+      "exercise_id": "L9035-E002",
+      "lesson_id": "matematika-g1-l-9035",
+      "objective_id": "obj-2-opisanie-s-otritsaniem",
+      "skill_id": "choose-object-by-negative-description",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "выбор объекта по двум условиям-запретам",
+      "instruction": "Обведи фигуру, которая НЕ круг и НЕ красная.",
+      "task_content": { "items": ["🔴", "🟢", "🟦", "🟥"], "conditions": ["не круг", "не красная"] },
+      "answer_model": { "обвести": "🟦 — синий квадрат" },
+      "expected_error": "Понимает отрицание как утверждение и обводит круг или красную фигуру.",
+      "hint": "Отбрасывай по шагам: сначала все круги, потом всё красное. Что осталось — ответ.",
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L9035-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9035-E001",
+        "reason": "Тот же набор признаков, но принципиально другая логика: не проверка готового описания, а поиск по двум ЗАПРЕТАМ. Формат ответа — обводка, а не Да/Нет.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Отрицание вводится только как приём последовательного отбрасывания, без логической терминологии. Ответ единственный — проверено по составу набора."
+    },
+    {
+      "exercise_id": "L9035-E003",
+      "lesson_id": "matematika-g1-l-9035",
+      "objective_id": "obj-3-figura-k-opisaniyu",
+      "skill_id": "match-object-to-description",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "match",
+      "difficulty": "challenge",
+      "cognitive_operation": "соотнесение объекта и его описания (обратное направление)",
+      "instruction": "Соедини линией фигуру и её описание.",
+      "task_content": { "left": ["🟥", "🟢", "🔵"], "right": ["зелёный круг", "синий круг", "красный квадрат"] },
+      "answer_model": { "🟥": "красный квадрат", "🟢": "зелёный круг", "🔵": "синий круг" },
+      "expected_error": "Соединяет по цвету, не глядя на форму.",
+      "hint": "Два описания про круг — различить их можно только по цвету.",
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L9035-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9035-E002",
+        "reason": "Работа с теми же признаками, но без отрицания и в обратном направлении: от объекта к описанию. Относительно реального урока 34 направление тоже обратное (там описание → фигура).",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Предметы могут отличаться по форме, размеру и цвету» — тот же источник; признак «размер» в задании не используется."
+    }
+  ]
+}

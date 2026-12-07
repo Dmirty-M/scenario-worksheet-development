@@ -1,0 +1,51 @@
+{
+  "lesson_id": "matematika-g3-l-0022",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Периметр — средний уровень",
+  "student_instructions_header": "Дополнительный лист. Образца нет — выбирай способ сам.",
+  "exercises": [
+    {
+      "exercise_id": "L022-SR-E001",
+      "exercise_ref": "L022-SR-E001",
+      "type": "fill-in",
+      "instruction": "Найди периметр прямоугольника со сторонами 7 см и 5 см.",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "P ="
+      ],
+      "answer_ref": "L022-SR-E001",
+      "correctional_note": "Тот же приём, что на основном листе, но без подсказки и с числами, требующими перехода через десяток при умножении (12 × 2)."
+    },
+    {
+      "exercise_id": "L022-SR-E002",
+      "exercise_ref": "L022-SR-E002",
+      "type": "fill-in",
+      "instruction": "Обратная задача. Периметр квадрата равен 20 см. Чему равна его сторона?",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "Сторона ="
+      ],
+      "answer_ref": "L022-SR-E002",
+      "correctional_note": "Другая когнитивная операция: не «по стороне найти периметр», а «по периметру найти сторону» — ребёнок должен сообразить, что здесь нужно деление на 4, а не умножение."
+    },
+    {
+      "exercise_id": "L022-SR-E003",
+      "exercise_ref": "L022-SR-E003",
+      "type": "fill-in",
+      "instruction": "У четырёхугольника стороны 8 см, 3 см, 6 см и 4 см. Найди периметр.",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "P ="
+      ],
+      "answer_ref": "L022-SR-E003",
+      "correctional_note": "Четырёхугольник с РАЗНЫМИ сторонами — ловушка на привычку: у фигуры четыре стороны, но умножать на 4 нельзя, потому что они не равны."
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,160 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9059",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 36,
+  "title": "Схема слова",
+  "slug": "zvuk1-zvukovoy-analiz-slov-rabota-so-zvukovymi-modelyami-slov",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 450,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести звуковую схему слова (одна клетка — один звук) и цветовое обозначение гласного и согласного.",
+    "Развивающие: развитие различения звука и слога.",
+    "Коррекционные (вариант 7.2): клеток в ряду больше, чем звуков, — по числу пустых клеток видно, считал ребёнок или закрашивал подряд.",
+    "Воспитательные: звук можно услышать, даже если его нельзя увидеть."
+  ],
+  "planned_results": {
+    "personal": [
+      "Исправляет отдельную букву, не переделывая работу целиком."
+    ],
+    "metasubject": [
+      "Сопровождает действие речью, чтобы не сбиться."
+    ],
+    "subject": [
+      "Ребёнок чередует заглавную и строчную У в строке, пишет первую букву слова на слух и выбирает её рост для имени."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Гласные звуки и буквы а, о, у, и, ы (реальные уроки 37-58).",
+    "Счёт слогов в слове (реальные уроки 45, 46).",
+    "Счёт предметов в пределах десяти (математика, реальные уроки 42-53)."
+  ],
+  "new_concepts": [
+    "Схема слова: одна клеточка — один звук.",
+    "Гласный звук закрашивают красным, согласный синим.",
+    "Гласный узнаётся по тому, что его можно петь и тянуть.",
+    "Считать надо звуки, а не слоги."
+  ],
+  "vocabulary": [
+    "звук",
+    "схема",
+    "гласный",
+    "согласный",
+    "клеточка"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "count-sounds",
+    "match-word-to-scheme",
+    "match-scheme-by-length"
+  ],
+  "correctional_development_focus": [
+    "Клеток в ряду пять при словах из 2-4 звуков: закрасить весь ряд нельзя, надо считать.",
+    "Разница «звук / слог» разбирается прямо на слове КОШКА: два слога, пять звуков.",
+    "Деление согласных на твёрдые и мягкие не вводится — все согласные синие.",
+    "Схемы задания 3 не закрашены: остаётся единственный признак — длина.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; гласные тянутся, согласные отмечаются хлопком."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, введение звуковой схемы. Один лист 59.1, три задания. Нужны красный и синий карандаши. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "клеток больше, чем звуков",
+      "цвет вводится после счёта, а не одновременно",
+      "схемы задания 3 без цвета",
+      "слова без расхождения звуков и букв"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Тема «Звуковой анализ слов, работа со звуковыми моделями слов». НЕ реестровый урок: в реестре формулировка входит в запись №36 вместе с закреплением буквы М, которая на реальном уроке 59 ещё не изучена. Реальный номер урока в проекте — 59, рабочий лист 59.1 (запрос пользователя 2026-11-02). Методическая основа — 111/Учебники/Азбука_1_класс_1_часть.md, стр. 14-18; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-02",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 55-60»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 59.1, 3 задания), answers.md, sources.md. Первое из двух занятий по звуковому анализу; в шаблон добавлен белый (незакрашенный) звук в sound_scheme."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.300Z",
+  "updated_at": "2026-11-02T00:00:00.000Z"
+}

@@ -1,0 +1,34 @@
+{
+  "gate": "GATE_9_ALIGNMENT",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "terminology-controller",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Термин «пара», введённый в l-0009 (vocabulary/new_concepts: «пара — два одинаковых предмета», отработано на глазах/ушах/руках/варежках/ботинках), используется в непосредственно следующем уроке matematika-g1-l-0010 в ином значении — как приём взаимно однозначного сопоставления элементов ДВУХ РАЗНЫХ групп при сравнении количества (треугольники разного цвета, «Соедини линией зайца с морковкой»), без пояснения смещения смысла и без включения «пара» в vocabulary/new_concepts l-0010. Риск смешения понятий для целевой аудитории (вариант 7.2, ЗПР).",
+      "severity": "major",
+      "location": "03-script/script.data.json scene-08-zakreplenie-para (l-0009); matematika-g1-l-0010 03-script/script.data.json scene-02d1..scene-02d3, scene-05a, scene-05b"
+    },
+    {
+      "summary": "Разговорный синоним «двойка» (число 2) используется в l-0010 (scene-02a, «Верно, двойка!») как будто уже знакомый термин, наравне с «единица» — но «единица» действительно введена и задокументирована в vocabulary l-0008, тогда как «двойка» нигде не вводится и не используется в l-0009 (только «два»/«число два»/«цифра два»). Асимметричная подготовка терминов между соседними уроками раздела.",
+      "severity": "minor",
+      "location": "matematika-g1-l-0010 03-script/script.data.json scene-02a-aktualizatsiya-1-i-2; сравнение с matematika-g1-l-0008 lesson.json.vocabulary и matematika-g1-l-0009 lesson.json.vocabulary"
+    },
+    {
+      "summary": "После редизайна задания M1L9-E002 (2026-08-17: с выбора из двух печатных цифр на обводку по пунктиру уже показанной верной цифры, расположенной РЯДОМ с картинкой в той же строке) файлы 04-worksheet/content.json, content.md, exercises.json синхронно обновлены, но 03-script/script.data.json — нет: scene-12 говорит «Обведи ПОД каждой группой правильную цифру — один или два», что (а) указывает неверное расположение цифры (под вместо рядом/сбоку в той же строке-cell-row) и (б) описывает несуществующий выбор между двумя цифрами вместо обводки единственной уже верной. scene-13 не упоминает обводку по пунктиру вовсе.",
+      "severity": "major",
+      "location": "03-script/script.data.json scene-12-zadanie-2-popytka, scene-13-zadanie-2-proverka vs 04-worksheet/content.json M1L9-E002 и templates/html/worksheet-template.html renderCellRow/patternTraceRows"
+    },
+    {
+      "summary": "Формулировка задания 3 листа («Дорисуй рядом ещё один такой же предмет, чтобы стало два») по смыслу верна, но не повторяет дословно закрепляемую в сценарии формулу состава числа 2 («1 и ещё 1»/«один и ещё один») — упущенная возможность 4-го канала повторения формулы (наряду с устным хором/самостоятельным проговариванием/ДЗ), которую correctional_development_focus требует минимум 3 раза «в разных формах».",
+      "severity": "minor",
+      "location": "04-worksheet/content.json M1L9-E003.instruction vs lesson.json.correctional_development_focus и 03-script/script.data.json scene-05/scene-15/scene-17"
+    },
+    {
+      "summary": "Внутри script.data.json l-0009 непоследовательно именуется проп-опора: сцена 2 — «карточка С цифрой 1», сцены 3 и 6 — «карточка цифры 1»/«карточка цифры 2» (без предлога «с»). Соседние уроки l-0008/l-0010 последовательно используют форму «карточка с цифрой N». Метаданные не озвучиваются ребёнку — чисто документационная непоследовательность.",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-02-povtor-chisla-1.props vs scene-03/scene-06.props и production_notes"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

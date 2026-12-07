@@ -1,0 +1,17 @@
+# Содержание рабочего листа russkiy-yazyk-g1-l-0033 — Повторяем особенности гласных звуков. Сравниваем начертания изученных букв, обозначающих гласные звуки
+
+> Педагогическое содержание каждого задания проектирует `exercise-content-designer` в `04-worksheet/exercise-plan.md` + `exercises.json` (schemas/exercise.schema.json) — ДО этого файла. `worksheet-author` здесь только финализирует детскую формулировку и презентационную структуру по скелету от `worksheet-instructional-designer`, ссылаясь на `exercise_ref`.
+> Машиночитаемая версия (обязательна для верстки): `content.json` по схеме `schemas/worksheet-content.schema.json`.
+> ВАЖНО: это CONTENT (презентационная структура), не HTML-разметка и не педагогическое проектирование (то — `exercises.json`). Верстку делает `worksheet-html-engineer` в `worksheet.html` по существующему макету из `templates/html/`, и ТОЛЬКО после прохождения content QA (diversity/novelty/answers).
+
+## Задания
+
+### Задание 1 (russkiy-yazyk-g1-l-0033-ex-01)
+- exercise_ref: TODO (exercise_id из `exercises.json`, напр. L001-E001)
+- Тип: TODO
+- Инструкция ребенку: TODO
+- Сложность: TODO
+- Связь со сценарием: TODO (scene_id)
+- Ответ: см. `05-answers/answers.md`
+
+<!-- Повторить блок «Задание N» на каждое задание. Запрещено писать задания напрямую здесь без предварительного exercise-plan.md — см. docs/production/WORKSHEET_STANDARD.md. -->

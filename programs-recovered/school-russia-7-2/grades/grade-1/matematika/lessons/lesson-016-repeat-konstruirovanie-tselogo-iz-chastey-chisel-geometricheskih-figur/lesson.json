@@ -1,0 +1,141 @@
+{
+  "lesson_id": "matematika-g1-l-9027",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 27,
+  "title": "Конструирование целого из частей (чисел, геометрических фигур) (закрепление)",
+  "slug": "repeat-konstruirovanie-tselogo-iz-chastey-chisel-geometricheskih-figur",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2760,
+    "calculated_duration_seconds": 2760,
+    "teacher_speech_seconds": 1795,
+    "student_activity_seconds": 275,
+    "worksheet_seconds": 400,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить связь «части → целое» в новом формате — соединением линией, без записи числа.",
+    "Расширить тему: целое может состоять из ТРЁХ частей, а не только из двух.",
+    "Ввести обратное действие с фигурами: разделить готовый прямоугольник одной прямой линией на два одинаковых квадрата, выбирая направление линии по форме фигуры.",
+    "Научить находить недостающую третью часть при известном целом."
+  ],
+  "planned_results": {
+    "personal": ["Уверенность в уже знакомой теме при встрече с новой формой задания."],
+    "metasubject": ["Умение выполнить действие в обратную сторону — не только собрать целое из частей, но и разделить целое на части."],
+    "subject": ["Ребёнок складывает три части в целое в пределах 5, делит прямоугольник линией на два одинаковых квадрата, находит недостающую часть при известном целом."]
+  },
+  "prerequisite_knowledge": [
+    "Понятия ЦЕЛОЕ и ЧАСТЬ, счёт частей фигуры, определение целого по двум частям, черчение прямоугольника по клеткам (реальный урок 26, matematika-g1-l-0016).",
+    "Числа и цифры 1–5, состав числа 5 (реальные уроки 24 и 25)."
+  ],
+  "new_concepts": ["целое из трёх частей", "деление готовой фигуры линией на равные части", "недостающая часть при известном целом"],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": [
+    "Сложение трёх частей в целое в пределах 5.",
+    "Выбор направления линии деления по форме прямоугольника.",
+    "Нахождение недостающей части при известном целом.",
+    "Обводка цифр в обратном порядке (5-4-3-2-1)."
+  ],
+  "correctional_development_focus": [
+    "Закрепление через смену операции, а не через повтор: все три задания урока используют другие exercise_type и другое направление действия, чем задания реального урока 26.",
+    "Переход от двух частей к трём подготовлен устно и на фишках до появления в задании.",
+    "В задании 1 числа справа даны в перепутанном порядке — соединить «по строчкам» невозможно, правильные линии пересекаются.",
+    "В задании 2 линия деления у трёх фигур идёт в РАЗНЫХ направлениях — скопировать движение руки с первой фигуры нельзя.",
+    "В задании 3 все три ответа разные (2, 1, 3); две строки имеют одно и то же целое при разных частях — показывает, что одно целое собирается по-разному.",
+    "Строка обводки цифр в обратном порядке 5-4-3-2-1 — тренировка моторики письма и одновременно обратного счёта."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — закрепление через смену операции и формата предъявления (не механический повтор); новое содержание (три части, деление фигуры) вводится устно с предметной опорой до появления в задании.",
+    "supports": [
+      "фишки как предметная опора при введении трёх частей и при проверке недостающей части",
+      "разбор НЕПРАВИЛЬНОЙ линии деления в объяснении (частая ошибка показана заранее)",
+      "явное правило «делим длинную сторону пополам» проговаривается и в объяснении, и в проверке",
+      "все демонстрационные примеры отличаются от заданий листа"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "НЕ реестровый урок (registries/curriculum/curriculum.json содержит только ОДНУ позицию для этой темы — matematika-g1-l-0016, список/КТП 16). Второе реальное прохождение той же темы (программа 1 класса варианта 7.2 осваивается за 2 года, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14) — тот же паттерн, что matematika-g1-l-9017/9019/9021/9023/9025. lesson_id/lesson_number присвоены вне диапазона реестра. Реальный номер урока в проекте — 27 (пара к реальному 26 = matematika-g1-l-0016). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md («Урок 16» — палочки и 5 кругов, «уберите две палочки так, чтобы квадратов стало 2»; «Урок 55» — составление фигуры из фигур). Используется --real-lesson-number 27 --ktp-number 16 при экспорте docx/komplekt и --display-lesson-number 27 при генерации worksheet.html."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-17", "author": "production-manager (быстрый пилотный режим, по образцу matematika-g1-l-9021/9023/9025)", "summary": "Папка урока создана вручную как НЕ-реестровый повтор темы matematika-g1-l-0016 — реальный урок №27 в проекте. Полное производство: methodology.md (с опорой на 111/Поурочные разработки), timing-plan.json (11 блоков, 2760 сек = 46:00), script.data.json (11 сцен: целое из ТРЁХ частей, деление готовой фигуры линией, поиск недостающей части; montage_visuals заполнены у ключевых сцен), exercises.json + content.json (3 задания в форматах match / example-figures / fill-in-box — все отличаются от форматов реального урока 26 + строка обводки цифр 5-4-3-2-1 в обратном порядке), answers.md, worksheet-mapping.md. lesson.json заполнен (двойная нумерация КТП 16 / реальный 27). status: WORKSHEET_DRAFT. Гейты, отмеченные PASSED, подтверждены реальными прогонами детерминированных скриптов; формальные многоагентные гейты честно оставлены NOT_STARTED." }
+  ],
+  "created_at": "2026-09-17T00:00:00.000Z",
+  "updated_at": "2026-09-17T00:00:00.000Z"
+}

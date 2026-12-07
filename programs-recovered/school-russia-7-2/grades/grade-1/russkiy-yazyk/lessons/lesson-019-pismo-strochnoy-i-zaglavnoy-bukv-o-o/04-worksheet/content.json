@@ -1,0 +1,127 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0019",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Пишем букву о",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 41.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 41 --sheet-number \"41.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L0019-E001",
+      "exercise_ref": "L0019-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Пропиши строчную букву о.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "shape": "letter-o-lower-dot",
+          "repetitions": 7,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        },
+        {
+          "shape": "letter-o-lower-dot",
+          "repetitions": 7,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        },
+        {
+          "shape": "letter-o-lower-dot",
+          "repetitions": 7,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        },
+        {
+          "shape": "letter-o-lower-dot",
+          "repetitions": 7,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        },
+        {
+          "shape": "letter-o-lower-dot",
+          "repetitions": 7,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true
+        }
+      ],
+      "correctional_note": "Единственный критерий урока — замкнутость овала — вводится здесь и остаётся тем же во всех трёх заданиях. Правки 2026-11-01 по замечаниям пользователя: (1) формулировка сокращена до одного действия («Пропиши строчную букву о»), подписи над строками убраны; (2) обе строки на ЧАСТОЙ косой линейке с более узким шагом — ребёнок видит наклон под каждой буквой; (3) у каждой буквы ряда стоит жирная опорная точка в правом верхнем секторе овала — именно оттуда в прописи начинают вести «о» (против часовой стрелки). Ряд овалов-деталей снят: формулировка теперь про букву, а не про элемент, и деталь ребёнок уже отработал на реальном уроке 37."
+    },
+    {
+      "exercise_id": "L0019-E002",
+      "exercise_ref": "L0019-E002",
+      "type": "shape-trace-row",
+      "instruction": "Задание 2. Напиши самостоятельно строчные буквы о.",
+      "difficulty": "core",
+      "rows": [
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shape": "letter-o-lower-dot"
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shape": "letter-o-lower-dot"
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shape": "letter-o-lower-dot"
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shape": "letter-o-lower-dot"
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shape": "letter-o-lower-dot"
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "lead_shape": "letter-o-lower-dot"
+        }
+      ],
+      "correctional_note": "Главное задание урока — первое самостоятельное письмо буквы «о». Правки 2026-11-01 по замечаниям пользователя: подписи над строками убраны; в начале КАЖДОЙ строки стоит готовый образец буквы с опорной точкой начала письма — ребёнку не нужно возвращаться глазами к заданию 1, чтобы вспомнить траекторию; косая линейка с более узким шагом, как в задании 1. Строка остаётся сплошной: сколько букв писать, решает ребёнок, а не вёрстка."
+    },
+    {
+      "exercise_id": "L0019-E003",
+      "exercise_ref": "L0019-E003",
+      "type": "shape-trace-row",
+      "instruction": "Задание 3. Пропиши заглавную букву О.",
+      "difficulty": "challenge",
+      "rows": [
+        {
+          "shape": "letter-o-upper-tall-dot",
+          "repetitions": 6,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-o-upper-tall-dot",
+          "repetitions": 6,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-o-upper-tall-dot",
+          "repetitions": 6,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "cap_guide": true
+        },
+        {
+          "shape": "letter-o-upper-tall-dot",
+          "repetitions": 6,
+          "kosaya_ruling": true,
+          "kosaya_narrow": true,
+          "cap_guide": true
+        }
+      ],
+      "correctional_note": "Заглавная здесь только обводится — её самостоятельное письмо вынесено на реальный урок 42, чтобы в одном уроке было ровно одно новое действие. Правки 2026-11-01 по замечаниям пользователя: (1) над каждой рабочей строкой идёт горизонтальный ПУНКТИР — потолок заглавной буквы: ребёнок видит, до какого уровня вести, а сама буква теперь выходит ВЫШЕ рабочей строки, как в настоящей прописи (прежде заглавная и строчная рисовались внутри одной строки разным ростом); (2) опорная точка начала письма стоит в правом верхнем секторе каждой буквы; (3) обе строки — заглавные: прежний второй ряд строчных убран по прямой просьбе («заменить все буквы в блоке для обводки со строчных на заглавные»); (4) косая линейка с более узким шагом."
+    }
+  ]
+}

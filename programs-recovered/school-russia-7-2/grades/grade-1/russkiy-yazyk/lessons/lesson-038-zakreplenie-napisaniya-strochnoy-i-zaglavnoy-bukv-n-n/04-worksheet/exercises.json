@@ -1,0 +1,119 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0038",
+  "description": "Задания урока (task_attempt/task_review) — лист 67. Закрепление строчной н, первые слоги корпуса (ин, ни), гласный звук в слоге на слух.",
+  "exercises": [
+    {
+      "exercise_id": "L0038-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0038",
+      "objective_id": "obj-1-stroka-bukvy-n",
+      "skill_id": "write-lowercase-n-row",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-letter",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение строчной буквы по опорным точкам на крупной линейке до конца строки",
+      "instruction": "Напиши строчную букву н.",
+      "task_content": {
+        "source": "Прописи. Часть 1, с. 14 файла, блок «Прописывай буквы „н“», строки 1-4",
+        "ruling_mm": 8,
+        "rows": 4,
+        "support": "два образца в начале строки, точки-ориентиры, образец в конце"
+      },
+      "answer_model": {
+        "критерий": [
+          "все пять строк доведены до конца",
+          "буква стоит на нижней линии, не висит над ней",
+          "мостик между палочками на середине строки, а не внизу"
+        ]
+      },
+      "expected_error": "Бросает строку на середине: образцы кончились, точки кажутся необязательными.",
+      "hint": "Точка показывает, где начинается следующая буква.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0038-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Строки урока 65 (с. 12 и 13 той же книги) не переиспользованы — взят «Лист тренировок» с. 14, он оставался свободным. Правка пользователя 2026-11-27. Пятая строка убрана."
+    },
+    {
+      "exercise_id": "L0038-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0038",
+      "objective_id": "obj-2-slog-s-bukvoy-n",
+      "skill_id": "write-syllable-in-ni",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-syllable",
+      "difficulty": "core",
+      "cognitive_operation": "соединение двух букв в один слог одним непрерывным движением",
+      "instruction": "Напиши слоги.",
+      "task_content": {
+        "source": "Прописи. Часть 1, с. 16 файла, «Учимся писать верхнее соединение с буквой „н“», строки 1-6",
+        "ruling_mm": 4,
+        "rows": 6,
+        "syllables": [
+          "ин",
+          "ин",
+          "ин",
+          "ни",
+          "ни",
+          "ни"
+        ],
+        "support": "три бледных слога в начале строки, дальше пусто"
+      },
+      "answer_model": {
+        "критерий": [
+          "буквы в слоге соединены, а не стоят отдельно",
+          "соединительная линия идёт вверх, к верхней трети строки",
+          "в строках 4-6 слог начинается с н, а не с и"
+        ]
+      },
+      "expected_error": "Пишет две отдельные буквы и ставит между ними промежуток — слог распадается.",
+      "hint": "Карандаш не отрывается: из первой буквы линия сама ведёт во вторую.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0038-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Первые слоги корпуса: до буквы н согласных в проекте не было (буква М вынесена решением пользователя 2026-11-20). Правка пользователя 2026-11-27. Две последние строки со слогом «ин» убраны; первая строка каждого слога достроена бледными образцами до конца строки."
+    },
+    {
+      "exercise_id": "L0038-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0038",
+      "objective_id": "obj-3-glasnyy-v-sloge",
+      "skill_id": "hear-vowel-in-syllable",
+      "pedagogical_role": "check",
+      "exercise_type": "dictation-cells",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение гласного звука из слога на слух и запись его буквой",
+      "instruction": "Послушай слоги. Запиши в каждую клетку гласную букву.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "на",
+          "но",
+          "ни",
+          "ны",
+          "ну",
+          "ни"
+        ],
+        "answer": "а о и ы у и"
+      },
+      "answer_model": {
+        "клетки": [
+          "а",
+          "о",
+          "и",
+          "ы",
+          "у",
+          "и"
+        ],
+        "критерий": [
+          "согласная во всех слогах одна, пишется только гласная"
+        ]
+      },
+      "expected_error": "Пишет букву н — ту, которая слышна первой и которую весь урок писали рукой.",
+      "hint": "Первый звук в слоге всегда один и тот же. Нужен второй.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0038-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Все пять изученных гласных задействованы; гласная «и» повторена дважды, но не подряд. Правка пользователя 2026-11-27. Подпись «Слоги» над рядом клеток убрана."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-003",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Блок твёрдые и мягкие согласные — две работы мягкого знака (2 часть)",
+  "slug": "ispolzovanie-na-pisme-razdelitelnyh-i",
+
+  "duration": 52,
+  "target_duration_minutes": 52,
+  "curriculum_hours": 3,
+
+  "timing": {
+    "planned_duration_seconds": 0,
+    "calculated_duration_seconds": 0,
+    "teacher_speech_seconds": 0,
+    "student_activity_seconds": 0,
+    "worksheet_seconds": 380,
+    "pause_seconds": 95,
+    "transition_seconds": 265,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: показать две работы мягкого знака — показатель мягкости и разделительный; ввести признак различения (буква после мягкого знака); закрепить, что мягкий знак не обозначает звука.",
+    "Развивающие: решение по одному устойчивому признаку вместо угадывания; счёт букв и звуков; образование слов с разделительным мягким знаком.",
+    "Коррекционные (вариант 7.2): обе работы мягкого знака вводятся по очереди и только потом сравниваются; признак решения один и тот же для всех случаев — «что стоит справа»; ложная опора на место знака в слове разрушается специально подобранной парой ПАЛЬЦЫ / ПЛАТЬЕ.",
+    "Воспитательные: аккуратность в мелочах — буква, которая не звучит, всё равно меняет слово."
+  ],
+
+  "planned_results": {
+    "personal": ["Проверяет себя по признаку, а не пишет по памяти «как кажется»."],
+    "metasubject": ["Применяет один признак к разным случаям; считает буквы и звуки раздельно."],
+    "subject": [
+      "Ребёнок различает две работы мягкого знака; находит слова с разделительным мягким знаком; вставляет мягкий знак и объясняет его работу; считает звуки в словах с мягким знаком."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Твёрдые и мягкие согласные, гласные-указатели мягкости (реальный урок 29).",
+    "Правило переноса «мягкий знак не отрывается от согласной» (реальный урок 25) — здесь объясняется, почему.",
+    "Деление слова на слоги и счёт гласных (реальный урок 24)."
+  ],
+
+  "new_concepts": [
+    "Мягкий знак — показатель мягкости согласного.",
+    "Мягкий знак не обозначает звука: букв в слове больше, чем звуков.",
+    "Разделительный мягкий знак: пишется после согласной перед гласными е, ё, ю, я, и.",
+    "Признак различения двух работ: буква, стоящая после мягкого знака."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g2-slova",
+    "words": ["картина", "квитанция", "коньки"],
+    "letter_focus": [
+      { "index": 1, "type": "vowel" },
+      { "index": 2, "type": "vowel" },
+      { "index": 1, "type": "vowel" }
+    ],
+    "note": "Окно по формуле §3 LESSON_STRUCTURE_STANDARD.md: ((9−1)×3) mod 94 = 24 → индексы 24–26 списка russkiy-yazyk-g2-slova (картина, квитанция, коньки). letter_focus: «картина» — безударная «а» (индекс 1), «квитанция» — безударная «и» (индекс 2), «коньки» — безударная «о» (индекс 1). Связь с темой урока прямая: слово КОНЬКИ разбирается в самой сцене как пример мягкого знака — показателя мягкости (после него согласная К), заодно считаются буквы и звуки."
+  },
+
+  "skills": [
+    "classify-soft-sign-function",
+    "identify-separating-soft-sign",
+    "insert-soft-sign-and-name-function",
+    "count-sounds-with-soft-sign",
+    "form-plural-with-separating-soft-sign"
+  ],
+
+  "correctional_development_focus": [
+    "Две работы мягкого знака вводятся по очереди (сцены 2 и 4) и сравниваются только в сцене 5, когда каждая уже знакома.",
+    "Признак решения один и тот же во всех заданиях: буква справа от мягкого знака.",
+    "Ложная опора «в середине слова — значит, разделительный» разрушается парой ПАЛЬЦЫ / ПЛАТЬЕ на основном листе.",
+    "Тезис «мягкий знак не обозначает звука» проверяется действием: ведущая закрывает знак ладонью, ребёнок считает звуки.",
+    "Связь с уже изученным: перенос (ПЕ-ЧЕНЬ-Е) и счёт звуков опираются на уроки 24–25, а не вводятся заново.",
+    "Разделительный Ъ в урок не входит — см. 01-sources/sources.md §3.",
+    "Физкультминутка использует новые движения относительно уроков 24–29 (развести руки / обнять себя)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 380,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — вторая, завершающая часть блока «Твёрдые и мягкие согласные»; объединены 3 реестровые записи (l-0009 анкер + l-0010, l-0011 доноры). Официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2 листа 29.1), между двумя работами мягкого знака — дополнительная короткая пальчиковая пауза вне машинной схемы.",
+    "supports": [
+      "схема из двух веток на экране",
+      "приём «закрой мягкий знак ладонью»",
+      "равное число слов в группах",
+      "пропуск точно на месте мягкого знака",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 29.2 обычный / 29.3 средний / 29.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g2-l-0009", "ktp_number": 9, "title": "Использование на письме разделительных ъ и ь" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0010", "ktp_number": 10, "title": "Правописание слов с разделительным мягким знаком" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0011", "ktp_number": 11, "title": "Отработка правописания слов с разделительным мягким знаком и другими изученными орфограммами" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 30 БЛОК „Твёрдые и мягкие согласные\" (2/2): Функции мягкого знака + Отработка + листы». Объединяет 3 реестровые записи: l-0009 (анкер) + l-0010, l-0011 (доноры, переведены в MERGED). Тема «функции мягкого знака» в реестре отдельной записи не имеет — показатель мягкости входит в раздел «Фонетика», разделительный ь описан записями l-0009–l-0011; урок соединяет обе функции, как того требует запрос. Разделительный Ъ как правило в урок НЕ вынесен (01-sources/sources.md §3). Реальный номер урока в проекте — 30, рабочие листы 29.1 (основной) / 29.2 / 29.3 / 29.4 (уровни); печатный номер листа на 1 меньше номера урока по §5 «2026-08-27»."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 2 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «2 класс, реальные уроки 24-30», запрос пользователя 2026-10-20)", "summary": "Урок произведён как вторая часть блока «Твёрдые и мягкие согласные» (реальный номер 30, анкер l-0009 + доноры l-0010/l-0011): sources.md, methodology.md, script.data.json (19 сцен), основной лист 29.1 (сортировка по работе мягкого знака, поиск разделительного ь, вставка знака с обоснованием), листы уровней 29.2/29.3/29.4, answers.md. Словарные слова — картина, квитанция, коньки (формула по lesson_number 9); слово КОНЬКИ разбирается в сцене по теме урока. Словесный материал сверен на неповторяемость с уроками 10–29 второго класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:04.972Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

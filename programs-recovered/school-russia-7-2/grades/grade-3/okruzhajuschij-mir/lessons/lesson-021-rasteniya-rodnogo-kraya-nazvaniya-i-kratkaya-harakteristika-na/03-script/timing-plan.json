@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g3-l-0021",
+  "real_lesson_number": 21,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Требование пользователя 2026-09-26 + правило «45:00 — пол».",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie", "content": "мостик от урока 20, вопрос «какие растения растут рядом с тобой»" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 180, "scene": "scene-02-chto-takoe-rasteniya-kraya", "content": "дикорастущие против посаженных; план описания из четырёх пунктов" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 185, "scene": "scene-03-bereza-i-ryabina", "content": "берёза и рябина: примета, видимая круглый год; сложный лист" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 180, "scene": "scene-04-landysh-i-zemlyanika", "content": "ландыш и земляника; ядовитые ягоды ландыша" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 165, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — узнай по примете; ловушка «клевер или земляника»" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 185, "scene": "scene-06-ivan-chay", "content": "иван-чай как растение-первопроходец; сборка плана на живом примере" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 180, "scene": "scene-07-krasnaya-kniga", "content": "Красная книга, три причины редкости, три места охраны" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 155, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — можно или нельзя и почему" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 130, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 120, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 60 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 130, "scene": "scene-11-zad1-proverka", "exercise_number": 1, "content": "решающее слово в каждом описании" },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "пять растений урока телом, сидя — шестое повторение примет" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 135, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 80 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 135, "scene": "scene-14-zad2-proverka", "exercise_number": 2, "content": "критерий «есть ли следствие»; вред отложенный" },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 175, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 90 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 155, "scene": "scene-16-zad3-proverka", "exercise_number": 3, "content": "два описания на доске: по одному узнать нельзя, по другому можно" },
+    { "block_id": "block-17", "stage": "summary", "seconds": 140, "scene": "scene-17-itog", "content": "3 главные мысли + вопрос про букет из магазина" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie", "content": "три наблюдения, ничего не рвать" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1915,
+    "student_activity_seconds": 420,
+    "worksheet_seconds": 230,
+    "transition_seconds": 135,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

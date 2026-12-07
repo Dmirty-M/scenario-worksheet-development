@@ -1,0 +1,51 @@
+{
+  "gate": "GATE_8_ANSWERS",
+  "lesson_id": "matematika-g1-l-0008",
+  "reviewer_agent": "answer-key-reviewer",
+  "author_agent": "worksheet-author/exercise-content-designer (04-worksheet/exercises.json#answer_model, 05-answers/answers.md — не эта роль, maker-checker соблюден)",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "Полнота покрытия: все 3 exercise_id из 04-worksheet/content.json (l0008-e001-odin-ili-mnogo, l0008-e002-naydi-tsifru-1, l0008-e003-napishi-tsifru-1) имеют раздел в 05-answers/answers.md (#zadanie-1, #zadanie-2, #zadanie-3), answer_ref совпадает дословно. Пропущенных заданий нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#exercises; 05-answers/answers.md"
+    },
+    {
+      "summary": "Задание 1: независимый пересчет количества предметов на 6 карточках content.json.items (строка 1: гриб×1/гриб×5, строка 2: ⭐×6/⭐×1, строка 3: 🍎×1/🍎×4) дал последовательность лево/право/лево — дословно совпадает с answers.md и exercises.json.answer_model. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#l0008-e001-odin-ili-mnogo.items; 05-answers/answers.md#zadanie-1"
+    },
+    {
+      "summary": "Задание 2: независимый пересчет позиций цифры «1» в ряду [\"О\",\"1\",\"Т\",\"1\",\"Ш\",\"Л\",\"1\"] (1-индексация) дал позиции 2, 4, 7 (3 вхождения) — совпадает с answers.md и answer_model.correct_positions. Дополнительно сверено встроенное представление данных в worksheet.html — расхождений с content.json не найдено.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#l0008-e002-naydi-tsifru-1.items; 05-answers/answers.md#zadanie-2"
+    },
+    {
+      "summary": "Задание 3: content.json.cells = [digit, digit, digit, icon(флаг цветок), digit] — 4 клетки обводки (3 подряд + 1 после иконки цветка), сверено также с встроенным JSON в worksheet.html (идентично content.json, т.е. проверено то, что реально рендерится ребенку, а не только черновая модель). Дословно совпадает с answers.md и exercises.json.answer_model (traced_digit_repetitions:3, final_trace_next_to_flower:\"1\"). Ни одна клетка не требует самостоятельного письма «с нуля» (тип empty отсутствует) — соответствует ограничению lesson.json.adaptation.supports.",
+      "severity": "note",
+      "location": "04-worksheet/content.json#l0008-e003-napishi-tsifru-1.cells; 04-worksheet/worksheet.html; 05-answers/answers.md#zadanie-3"
+    },
+    {
+      "summary": "Альтернативная форма ответа (показ/называние вместо обводки), заявленная в answers.md для Задания 1, подтверждена двумя независимыми источниками внутри пакета урока: lesson.json.adaptation.supports («Форма ответа: Задания 1-2 — устно/показ/простое отметочное действие»; «Альтернативная форма ответа показом… равноценна словесному ответу на любом задании урока») и 08-qa/methodology-qa.md (строка 39: «Требуемая форма ответа ребенка: показ/называние»). Не придуманное/непроверенное утверждение.",
+      "severity": "note",
+      "location": "05-answers/answers.md#zadanie-1; lesson.json#adaptation.supports; 08-qa/methodology-qa.md"
+    },
+    {
+      "summary": "answers.md явно фиксирует альтернативную форму ответа показом только для Задания 1, хотя lesson.json.adaptation.supports формально распространяет равноценность формы ответа показом на «любое задание урока», включая Задание 2 (устное называние/показ позиций цифры 1 тоже методически уместны). Не является ошибкой самого ответа (правильный ответ идентичен независимо от формы предъявления), не блокирует ANSWER_KEY_PASS. Рекомендация для следующей правки answers.md: добавить аналогичную оговорку к Заданию 2.",
+      "severity": "minor",
+      "location": "05-answers/answers.md#zadanie-2"
+    },
+    {
+      "summary": "Ни одно из трёх заданий урока не относится к типу open-question со свободным текстовым ответом (все закрытые: выбор из 2 картинок, выбор из фиксированного ряда знаков, обводка по образцу) — критерий «альтернативные формулировки открытого ответа учтены» не создает дополнительного риска для этого урока.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#L0008-E001,L0008-E002,L0008-E003"
+    },
+    {
+      "summary": "Честная оговорка по maker-checker: отдельная субагентная роль math-verifier не запускалась как второй независимый проход поверх этого прохода answer-key-reviewer в данной сессии. Задания урока не содержат арифметических вычислений (только подсчет количества предметов/позиций знака в фиксированном ряду), риск вычислительной ошибки минимален, но формальный второй математический проход рекомендуется как открытый пункт перед финальным закрытием GATE_8, если требуется процедурно по проекту.",
+      "severity": "minor",
+      "location": "08-qa/worksheet-qa.md#ANSWER_KEY_PASS"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z",
+  "notes": "Проверка выполнена только по зоне ответственности answer-key-reviewer (корректность ответов, полнота покрытия exercise_id, обоснованность альтернативных форм ответа) — не difficulty progression (см. exercise-difficulty-reviewer.report.json, PASS_WITH_NOTES), не diversity/novelty (см. exercise-diversity-controller раздел worksheet-qa.md и exercise-novelty-qa.md, PASSED), не subject accuracy в широком смысле формул/методики (см. mathematics-expert.report.json, PASS). Все три ответа пересчитаны независимо с нуля напрямую по content.json/worksheet.html, не процитированы вслепую из exercises.json.answer_model или черновика answers.md. Материал (exercises.json, content.json, answers.md, worksheet.html) не редактировался этой ролью — только findings в этом отчете и в 08-qa/worksheet-qa.md."
+}

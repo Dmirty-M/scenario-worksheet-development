@@ -1,0 +1,160 @@
+{
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "module": null,
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов предусмотрен только для уроков русского языка (config/lesson-structure.json -> vocabulary_forbidden_for_other_subjects)."
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z",
+  "lesson_id": "matematika-g1-l-9073",
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "lesson_number": 40,
+  "title": "Было и стало",
+  "slug": "repeat-zapis-rezultata-uvelicheniya-na-neskolko-edinits",
+  "timing": {
+    "planned_duration_seconds": 2650,
+    "calculated_duration_seconds": 2650,
+    "teacher_speech_seconds": 1645,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 405,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить находить результат увеличения по словам «было — увеличили — стало» и различать записи по тому, на сколько увеличили.",
+    "Развивающие: развитие умения проверять чужой ответ, а не только получать свой.",
+    "Коррекционные (вариант 7.2): три части условия («было», «увеличили», «стало») названы отдельными словами и стоят в строке по порядку.",
+    "Воспитательные: чужой ответ можно и нужно проверять."
+  ],
+  "planned_results": {
+    "personal": [
+      "Спокойно относится к ошибке: её можно найти и исправить."
+    ],
+    "metasubject": [
+      "Удерживает три части условия и соотносит их между собой."
+    ],
+    "subject": [
+      "Ребёнок находит, сколько стало после увеличения, раскладывает записи по величине прибавляемого числа и находит ошибку в чужом ответе."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Слова «увеличить на» и запись результата знаком + (реальный урок 72).",
+    "Сложение в пределах 10 (реальные уроки 68-71).",
+    "Проверка чужой записи по рисунку (реальный урок 71)."
+  ],
+  "new_concepts": [
+    "В условии три части: что было, на сколько увеличили, что стало.",
+    "Записи можно разложить по тому, на сколько в них увеличили.",
+    "Ошибка в ответе находится пересчётом, а не на глаз."
+  ],
+  "vocabulary": [
+    "было",
+    "стало",
+    "увеличить",
+    "проверить"
+  ],
+  "skills": [
+    "find-result-of-increase",
+    "sort-records-by-addend",
+    "find-error-in-answer"
+  ],
+  "correctional_development_focus": [
+    "Три части условия названы словами и стоят в строке в том же порядке, в каком ребёнок думает.",
+    "В задании 2 нужное число напечатано над столбиком — держать его в голове не нужно.",
+    "В задании 3 ошибка ровно одна, и она не последняя в списке.",
+    "Знак − не вводится.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 405,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие темы КТП 40. Один лист 73, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "условие разбито на три названные части",
+      "в задании 2 ориентир напечатан над столбиком",
+      "в задании 3 ошибка одна",
+      "знак − не вводится"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 40 «Запись результата увеличения на несколько единиц». ВТОРОЕ из двух прохождений: у реестровой темы одна позиция, а реальных уроков по ней два, поэтому второму присвоен новый lesson_id в блоке 9000+. Реальный номер урока в проекте — 73, рабочий лист 73. Угол занятия: тройка «было — увеличили — стало» и проверка чужого ответа.",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 72-79»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 73, 3 задания), answers.md, sources.md. Тройка «было — увеличили — стало», раскладка записей по прибавляемому числу, поиск ошибки в чужом ответе."
+    }
+  ]
+}

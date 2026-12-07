@@ -1,0 +1,80 @@
+{
+  "lesson_id": "matematika-g2-l-0042",
+  "description": "Задания основного листа 26 (реальный урок 26). Дополнительные листы уровней 26.2/26.3/26.4 в этот файл НЕ входят и в лимит заданий класса не считаются (§7.3 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md).",
+  "exercises": [
+    {
+      "exercise_id": "M0042-E001",
+      "lesson_id": "matematika-g2-l-0042",
+      "objective_id": "obj-1-zapis-stolbikom",
+      "skill_id": "write-column-addition-subtraction",
+      "pedagogical_role": "practice",
+      "exercise_type": "word-problem-grid",
+      "difficulty": "intro",
+      "cognitive_operation": "перевод записи «в строчку» в запись столбиком с выравниванием разрядов",
+      "duplication_signature": "column-layout-from-inline-expression",
+      "instruction": "Задание 1. Запиши примеры столбиком в клетках и вычисли.",
+      "task_content": {
+        "problem": "1) 34 + 25  |  2) 58 − 23  |  3) 46 + 32",
+        "outro": ["Одна цифра — одна клетка. Единицы пиши под единицами.", "Между столбиками оставь пустой столбец."],
+        "grid_rows": 7
+      },
+      "answer_model": { "34 + 25": 59, "58 − 23": 35, "46 + 32": 78 },
+      "expected_error": "Ребёнок выравнивает числа по левому краю или пишет по две цифры в клетку, и разряды не встают друг под другом.",
+      "hint": "Начни с правого столбца: единицы под единицами.",
+      "script_reference": "scene-10-zad1-popytka / scene-11-zad1-proverka",
+      "worksheet_location": "M0042-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём из поурочных разработок 2 класса (уроки о письменном сложении и вычитании двузначных чисел без перехода через десяток). Шаблон листа не печатает готовый столбик, и это не обход ограничения: САМОСТОЯТЕЛЬНАЯ запись столбика по клеткам и есть отрабатываемое умение. Оценивается прежде всего запись, потом ответ (см. разбор, сцена 11)."
+    },
+    {
+      "exercise_id": "M0042-E002",
+      "lesson_id": "matematika-g2-l-0042",
+      "objective_id": "obj-2-perehod-cherez-razryad",
+      "skill_id": "add-with-carry-over",
+      "pedagogical_role": "transfer",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "cognitive_operation": "сложение с переносом десятка, результат записывается без промежуточной записи",
+      "duplication_signature": "inline-sum-with-carry",
+      "instruction": "Задание 2. Найди сумму чисел.",
+      "task_content": {
+        "items": ["37 + 25 = ⬜", "46 + 28 = ⬜", "68 + 12 = ⬜"]
+      },
+      "answer_model": { "37 + 25": 62, "46 + 28": 74, "68 + 12": 80 },
+      "expected_error": "Ребёнок теряет перенесённый десяток и получает ответ на 10 меньше (52 вместо 62).",
+      "hint": "Сложи единицы. Если их больше девяти — десяток уходит к десяткам.",
+      "script_reference": "scene-13-zad2-popytka / scene-14-zad2-proverka",
+      "worksheet_location": "M0042-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Приём из урока «Письменное сложение двузначных чисел с переходом через десяток» поурочных разработок 2 класса. Последний пример (68 + 12 = 80) — особый случай «дополнение до круглого числа», тема донорской записи l-0041: единиц ровно десять, в ответе появляется ноль."
+    },
+    {
+      "exercise_id": "M0042-E003",
+      "lesson_id": "matematika-g2-l-0042",
+      "objective_id": "obj-3-zadacha-so-stolbikom",
+      "skill_id": "solve-word-problem-with-full-record",
+      "pedagogical_role": "check",
+      "exercise_type": "word-problem-grid",
+      "difficulty": "core",
+      "cognitive_operation": "выбор действия по вопросу задачи и полная запись решения столбиком",
+      "duplication_signature": "word-problem-full-record-grid",
+      "instruction": "Задание 3. Реши задачу.",
+      "task_content": {
+        "problem": "Тимофей собрал 28 открыток, а его брат — 35 открыток. Сколько открыток у них вместе?",
+        "outro": ["Запиши в клетках условие, решение и ответ.", "Решение удобно записать столбиком."],
+        "grid_rows": 12
+      },
+      "fill_remaining": true,
+      "answer_model": {
+        "образец записи": "Тимофей — 28 открыток. Брат — 35 открыток. 28 + 35 = 63 (столбиком). Ответ: вместе у них 63 открытки.",
+        "проверка": "63 − 35 = 28"
+      },
+      "expected_error": "Ребёнок записывает столбик, но не пишет ответ предложением, считая работу законченной на числе 63.",
+      "hint": "Слово «вместе» подсказывает сложение.",
+      "script_reference": "scene-15-zad3-popytka / scene-16-zad3-proverka",
+      "worksheet_location": "M0042-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Оформление по правилу пользователя 2026-10-20: условие карточкой + поле в клетку 5×5 мм во всю ширину листа с fill_remaining. Задание отличается от задания 1 не только содержанием: там ребёнок переводит ГОТОВЫЙ пример в столбик, здесь — сам составляет пример из текста задачи и оформляет полную запись."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9056",
+  "description": "Задания урока (task_attempt/task_review) — лист 56.1. Заглавная У: обводка обеих букв по две строки, самостоятельное письмо обеих букв по памяти, запись заглавной У по услышанному названию города.",
+  "exercises": [
+    {
+      "exercise_id": "L9056-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9056",
+      "objective_id": "obj-1-obvodka-obeih-bukv",
+      "skill_id": "trace-letter-u-both",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "обводка по пунктиру: две строки строчной, затем две строки заглавной",
+      "instruction": "Обведи буквы по пунктиру медленно и аккуратно.",
+      "task_content": {
+        "rows": [
+          { "shape": "letter-u-lower-dot", "repetitions": 6 },
+          { "shape": "letter-u-lower-dot", "repetitions": 6 },
+          { "shape": "letter-u-upper-tall-dot", "repetitions": 5, "cap_guide": true },
+          { "shape": "letter-u-upper-tall-dot", "repetitions": 5, "cap_guide": true }
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": { "критерий": ["у строчной петля уходит под строку", "заглавная достаёт до пунктира и петли внизу не имеет", "строки заглавных заметно выше строк строчных"] },
+      "expected_error": "У заглавной появляется петля — рука повторяет движение строчной.",
+      "hint": "Сравни строки между собой: большая буква выше.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9056-E001",
+      "status": "CONTENT_READY",
+      "source_note": "111/Поурочные разработки/Описание написания букв.docx, «Письмо заглавной буквы У». Две строки одной буквы подряд (а не чередование) — рука закрепляет одно движение прежде, чем переключиться."
+    },
+    {
+      "exercise_id": "L9056-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9056",
+      "objective_id": "obj-2-obe-bukvy-po-pamyati",
+      "skill_id": "write-letter-u-both",
+      "pedagogical_role": "check",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "самостоятельное письмо обеих букв по памяти, строка без обводки",
+      "instruction": "Напиши буквы самостоятельно по памяти. Если забудешь, посмотри на образец в первом задании.",
+      "task_content": {
+        "rows": [
+          { "shape": "write-kosaya", "lead_shape": "letter-u-lower-dot" },
+          { "shape": "write-kosaya", "lead_shape": "letter-u-upper-tall-dot", "cap_guide": true }
+        ],
+        "kosaya_narrow": true,
+        "sample_definition": "образец — ПЕРВЫЙ ЭЛЕМЕНТ строки, напечатанный пунктиром (уточнение пользователя 2026-11-18), а не отдельная карточка перед строкой"
+      },
+      "answer_model": { "критерий": ["рост совпадает с пунктирным образцом в начале строки", "у строчной есть петля, у заглавной её нет", "заглавная достаёт до пунктира высоты"] },
+      "expected_error": "К концу строки буквы становятся ниже; у заглавной по привычке появляется петля.",
+      "hint": "Посмотри на задание 1 — там та же буква по точкам.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9056-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0023-E001",
+        "reason": "На реальном уроке 55 обе буквы только обводились по пунктиру. Здесь они пишутся по памяти на пустой строке — это следующий шаг опоры, а не повтор того же действия.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Тот же источник."
+    },
+    {
+      "exercise_id": "L9056-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9056",
+      "objective_id": "obj-3-zaglavnaya-v-nazvanii-goroda",
+      "skill_id": "write-capital-letter-for-proper-noun",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение первого звука в услышанном названии города и запись его ЗАГЛАВНОЙ буквой",
+      "instruction": "Послушай названия четырёх городов. Запиши в каждый квадратик большую заглавную букву У.",
+      "task_content": {
+        "cells": 4,
+        "dictation": ["Ульяновск", "Уфа", "Углич", "Усмань"],
+        "answer": "У У У У"
+      },
+      "answer_model": { "клетки": ["У", "У", "У", "У"], "критерий": ["все четыре буквы ЗАГЛАВНЫЕ — это названия городов", "буква написана крупно, до верха квадратика"] },
+      "expected_error": "Пишет верную букву, но маленькую — признак «название города» теряется при переходе к письму.",
+      "hint": "Это названия городов — значит, буква большая.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9056-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Правка 2026-11-21 по запросу пользователя: имена людей заменены на названия городов (Ульяновск, Уфа, Углич, Усмань). Города подобраны так, чтобы не пересекаться с устным материалом этого же урока (в объяснении и игре звучат Москва и Казань) и с диктовкой реальных уроков 55 (улитка, утюг, удав, удочка, улей, узор) и 57 (Ульяна, Ирина, Устин, Алла)."
+    }
+  ]
+}

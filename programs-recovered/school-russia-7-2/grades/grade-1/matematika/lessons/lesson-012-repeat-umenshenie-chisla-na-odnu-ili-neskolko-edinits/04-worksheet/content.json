@@ -1,0 +1,62 @@
+{
+  "lesson_id": "matematika-g1-l-9019",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Уменьшение числа на одну или несколько единиц",
+  "student_instructions_header": "Считай внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L9019-E001",
+      "exercise_ref": "L9019-E001",
+      "type": "digit-trace-row",
+      "instruction": "Задание 1. Заполни пропуски убавляя -1 от прошлого числа.",
+      "difficulty": "intro",
+      "cells": [
+        { "cell": "digit", "value": "3" },
+        { "cell": "empty" },
+        { "cell": "empty" }
+      ],
+      "answer_ref": "L9019-E001",
+      "correctional_note": "Формат «заполни пропуски в убывающей последовательности» — другая операция относительно circle-choose урока 18."
+    },
+    {
+      "exercise_id": "L9019-E002",
+      "exercise_ref": "L9019-E002",
+      "type": "match",
+      "instruction": "Задание 2. Соедини линией пример с правильным результатом.",
+      "difficulty": "core",
+      "left": ["3 без 2", "2 без 1"],
+      "right": ["1", "1"],
+      "answer_ref": "L9019-E002",
+      "correctional_note": "Оба примера дают один и тот же результат (1) — намеренно показывает ребёнку, что разные сочетания могут давать одно число."
+    },
+    {
+      "exercise_id": "L9019-E003",
+      "exercise_ref": "L9019-E003",
+      "type": "given-find",
+      "instruction": "Задание 3. Было 3 кубика. Убрали 1. Заполни «Дано» и «Ответ».",
+      "difficulty": "challenge",
+      "given_label": "Дано",
+      "given_values": ["3", "1"],
+      "given_separator": "+",
+      "find_label": "Ответ",
+      "answer_ref": "L9019-E003",
+      "correctional_note": "Самый структурированный формат из трёх — та же схема «Дано/Надо узнать», что и в уроке 17, теперь на материале уменьшения."
+    },
+    {
+      "exercise_id": "L9019-E004",
+      "exercise_ref": "L9019-E004",
+      "type": "digit-trace-row",
+      "instruction": "Задание 4. Обведи цифры по контуру в каждой клетке по порядку: 1, 2, 3, 1, 2, 3...",
+      "difficulty": "intro",
+      "small_cells": true,
+      "cells": [
+        { "cell": "digit", "value": "1" }, { "cell": "digit", "value": "2" }, { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "1" }, { "cell": "digit", "value": "2" }, { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "1" }, { "cell": "digit", "value": "2" }, { "cell": "digit", "value": "3" },
+        { "cell": "digit", "value": "1" }, { "cell": "digit", "value": "2" }, { "cell": "digit", "value": "3" }
+      ],
+      "correctional_note": "Тренировка руки (запрос пользователя 2026-08-20): чередующаяся последовательность 1-2-3, повторённая 4 раза (12 клеток) — «123123123123», каждая цифра в своей отдельной клетке. small_cells=true, чтобы весь ряд поместился в одну строку без переноса (см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §2). Закрепляет все три уже введённые цифры сразу. Не входит в exercises.json."
+    }
+  ],
+  "assets_used": []
+}

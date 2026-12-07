@@ -1,0 +1,147 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0005",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 5,
+  "title": "Заповедники России (Остров Врангеля, Большой Арктический заповедник). Охрана природы",
+  "slug": "zapovedniki-rossii-ostrov-vrangelya-bolshoy-arkticheskiy-zapovednik-ohrana",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1128,
+    "calculated_duration_seconds": 1128,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 — честный хронометраж 1128 сек (18:48) вместо фиктивных 2700 сек. FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS/GATE_4_SUBJECT_ACCURACY требуют повторного прохождения."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Познакомить с понятиями «заповедник» и «национальный парк» (в заповеднике — строгий режим охраны, посещение регулируется и разрешено только по правилам, а не «полностью закрыто для туристов» — ИСПРАВЛЕНО 2026-08-30, правило 9 стандарта v5; национальные парки — «природные музеи под открытым небом») — учебник, с. 18–21.",
+    "Познакомить с Красной книгой России и идеей охраны редких видов животных и растений — учебник, с. 18–21, с. 24–25 (пример дальневосточного леопарда и нацпарка «Земля леопарда»).",
+    "Дать общее представление о заповеднике «Остров Врангеля» и «Большом Арктическом заповеднике» как примерах охраняемых природных территорий России."
+  ],
+  "planned_results": {
+    "personal": [
+      "бережное отношение к природе",
+      "понимание необходимости охраны редких животных и растений"
+    ],
+    "metasubject": [
+      "умение различать понятия «заповедник» и «национальный парк» по признаку строгости режима охраны (строгая охрана и правила/свободное посещение), не по абсолютному «закрыто/открыто»",
+      "умение узнать по фото/иллюстрации типичного «краснокнижного» животного из примеров урока"
+    ],
+    "subject": [
+      "знает, что такое заповедник и Красная книга",
+      "может назвать 1 заповедник России (Остров Врангеля) в качестве примера охраняемой территории"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "из уроков 3–4: Россия — большая страна с разнообразной природой (моря, горы, тайга) и знаменитыми городами",
+    "бытовое представление о том, что животных и природу нужно беречь (личный опыт/дошкольные представления)"
+  ],
+  "new_concepts": ["заповедник", "национальный парк", "Красная книга", "охрана природы"],
+  "vocabulary": ["заповедник", "национальный парк", "Красная книга", "охрана природы"],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [
+    "Последовательное (не параллельное) формирование различения понятий «заповедник» и «национальный парк» через один признак (строгость режима охраны), повторяемый в неизменной формулировке трижды за урок (объяснение → разбор задания 1 → итоги) — компенсация трудностей удержания двух близких понятий.",
+    "Снижение эмоциональной нагрузки темы «природа в опасности» через опору на один детально разбираемый пример успешной охраны (дальневосточный леопард) вместо перечисления только проблем.",
+    "Формирование доступной на уровне 2 класса модели различения источников информации через обязательный, неизменный вербальный маркер («интересный факт, не из учебника») перед каждым фактом об Острове Врангеля/Большом Арктическом заповеднике сверх материала учебника.",
+    "Поддержка долговременного удержания материала пятиурочного мини-блока через структурированное, в неизменном порядке изучения, итоговое обобщение на последнем уроке блока."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.10",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-25", "author": "production-manager", "summary": "Статус PLANNED → SOURCES_READY. Источники определены и внесены в 01-sources/sources.md на уровне структуры/темы/часов (основной source_id остаётся DRAFT; вспомогательный учебник okruzhayuschiy-mir-2-klass-1-chast — VERIFIED, покрывает тему частично). source-verifier подтвердил 2026-08-25 постраничную сверку с. 18–21 (понятия «заповедник»/«национальный парк», фото заповедника «Остров Врангеля») и достаточность источников для перехода. Фактологический пробел по «Большой Арктический заповедник» и деталям «Остров Врангеля» закрыт явным USER_APPROVED решением пользователя от 2026-08-25 (использование общеизвестных надежных фактов без строгого источника, с обязательной пометкой в сценарии/методике) — зафиксировано в 01-sources/sources.md и SOURCES_REQUIRED.md." },
+    { "version": "0.3", "date": "2026-08-25", "author": "production-manager", "summary": "Статус SOURCES_READY → BRIEF_READY. 00-brief/brief.md (world-around-us-expert) проверен на полноту и согласованность с lesson.json/01-sources/sources.md — открытый вопрос §8 (факты о Большом Арктическом заповеднике/деталях Острова Врангеля не из VERIFIED-источника, USER_APPROVED) честно и корректно перенесён из sources.md с требованием явной пометки в будущем сценарии/методике — не блокирует переход, правок не потребовалось. Поля learning_objectives, planned_results, prerequisite_knowledge, new_concepts, vocabulary перенесены из brief.md §2–5 в lesson.json. correctional_development_focus оставлен пустым (TODO для adaptation-7-2-methodologist)." },
+    { "version": "0.4", "date": "2026-08-25", "author": "adaptation-7-2-methodologist", "summary": "Заполнен раздел 3 «Коррекционно-развивающие приёмы (вариант 7.2)» в 02-methodology/methodology.md (провенанс: SOURCES_REQUIRED.md M2 — NEEDS_SOURCE; опора на docs/methodology/OVZ_CONTENT_STANDARD.md и прецедент matematika-g1-l-0003/matematika-g3-l-0007, применённый к рискам, уже зафиксированным в §2/§4 этого урока и в brief.md §8, включая специфичный именно для этого урока риск смешения по надёжности фактов VERIFIED-учебника и USER_APPROVED общеизвестных сведений). correctional_development_focus (4 пункта) перенесён из итогового списка §3 methodology.md — темп/дозировка/опоры/повтор соответствуют разрешённым для мини-блока типам заданий (соединение линией, обведение по контуру), не завышают сложность уровня 2 класса." },
+    { "version": "0.5", "date": "2026-08-25", "author": "production-manager", "summary": "Статус BRIEF_READY → METHODOLOGY_READY. Проверены 02-methodology/methodology.md (§1–5 полностью заполнены, включая обязательный вербальный маркер источника для USER_APPROVED-фактов об Острове Врангеля/Большом Арктическом заповеднике и финальное обобщение всего пятиурочного мини-блока «Россия — Родина» на последнем уроке блока), 08-qa/methodology-qa.md (OVZ Production Parameters §1–8 заполнены содержательно, включая дословно неизменную фразу-маркер источника и требование ровно тройного повтора противопоставления «заповедник закрыт/нацпарк открыт») и 03-script/timing-plan.md+.json (бюджет 45:00 = 2700 сек, в коридоре DRAFT 44:00–46:00; activity_type проставлен для каждого из 13 блоков, включая раздельные block-08a/08b для итогов урока и итогов блока; обоснование ритма объясняет намеренное совпадение activity_type=reflection для этой пары как не создающее когнитивной перегрузки, а не как непроверенную монотонность). GATE_3_METHODOLOGY=PASSED, GATE_4_SUBJECT_ACCURACY=PASSED (постраничная сверка source-verifier зафиксирована в v0.2/v0.3, world-around-us-expert), TIMING_PLAN_READY=PASSED (по docs/qa/QA_GATES.md этот под-гейт самоудостоверяется его же авторами lesson-timing-designer+script-activity-architect). Мелкий процессный пробел: чекбоксы «Согласование» для primary-school-methodologist и subject-expert в methodology.md не отмечены, хотя содержание §1–2 фактически написано и сверено с VERIFIED-учебником — не блокирует переход, рекомендуется донастроить чек-лист на будущее. GATE_5_ADAPTATION и OVZ_CONTENT_REVIEW_PASS сознательно ОСТАВЛЕНЫ NOT_STARTED: 08-qa/methodology-qa.md сам явно пишет «Вердикт: не проставляется на этом шаге... GATE_5_ADAPTATION/OVZ_CONTENT_REVIEW_PASS по факту готового сценария и рабочего листа», а docs/qa/QA_GATES.md → «Консолидация повторных ролей» прямо утверждает, что GATE_5_ADAPTATION не может закрыться раньше стадии, когда существуют И сценарий, И рабочий лист (независимый проверяющий correctional-pedagogy-reviewer, не ovz-lesson-adapter/adaptation-7-2-methodologist — авторы, а не checker). По той же логике ACTIVITY_BALANCE_PASS оставлен NOT_STARTED: его reviewer по таблице под-гейтов — cognitive-load-reviewer (не script-activity-architect, спроектировавший ритм), а 08-qa/timing-qa.md прямо помечает чекбокс невыполненным и «Вердикт: TODO» — независимое постфактум-подтверждение ещё не получено." },
+    { "version": "0.6", "date": "2026-08-25", "author": "production-manager", "summary": "Статус METHODOLOGY_READY → SCRIPT_DRAFT. Автор (script-writer) сообщил о завершении черновика 03-script (сценарий мини-блока «Россия — Родина», урок 5 из 5, финальный урок блока). Независимый аудит script-timing-auditor подтвердил FINAL_TIMING_PASS в 08-qa/timing-qa.md (итоговый прогон REVISION 4, вердикт PASS с незначительными оговорками), технические проверки scripts/check-timing.mjs и scripts/check-lesson-structure.mjs — PASS. FINAL_TIMING_PASS=PASSED, LESSON_STRUCTURE_PASS=PASSED на основании этих отчетов. GATE_6_SCRIPT сознательно ОСТАВЛЕН NOT_STARTED — по прямому указанию пользователя дальнейшие ревью-проверки сценария (child-language-editor, engagement-designer, storyboard и т.д., то есть полное содержательное ревью, покрывающее GATE_6_SCRIPT) на этом этапе пропущены, чтобы сразу перейти к производству рабочих листов по всем 5 урокам мини-блока. Это осознанный, явно запрошенный пользователем пропуск шага пайплайна, а не забытая проверка — GATE_6_SCRIPT остается открытым и должен быть закрыт до FINAL_QA/APPROVED." },
+    { "version": "0.7", "date": "2026-08-25", "author": "production-manager", "summary": "Технический production-проход по прямому срочному запросу пользователя (DOCX + рабочий лист PDF для уроков 1–5 мини-блока «Россия — Родина»): 04-worksheet/worksheet.html СОЗДАН впервые из актуального content.json (scripts/generate-worksheet-html.mjs — ранее для этого урока был только placeholder), 03-script/script.md и teleprompter.md пересобраны из script.data.json (scripts/generate-script-md.mjs), отрендерен output/pdf/.../worksheet.pdf (scripts/export-pdf.mjs) и output/docx/.../okruzhajuschij-mir-g2-l-0005.docx (scripts/export-docx.mjs). Технический QA рендера scripts/qa-pdf.mjs — PASS, 0 находок. Это МЕХАНИЧЕСКАЯ сборка уже существующих утверждённых данных (content.json/exercises.json были готовы) в производственные форматы, не новый контент. GATE_11_HTML_PDF сознательно ОСТАВЛЕН NOT_STARTED — технический скрипт не заменяет независимое ревью pdf-render-reviewer. GATE_6_SCRIPT/GATE_7_WORKSHEET/GATE_8_ANSWERS/GATE_9_ALIGNMENT/GATE_10_LANGUAGE/GATE_12_FINAL по-прежнему NOT_STARTED — содержательное ревью не запускалось, статус лесson остаётся SCRIPT_DRAFT. answers.html/PDF НЕ создавались — в проекте нет такого артефакта ни для одного урока (ответы поставляются как 05-answers/answers.md), пользовательский запрос буквально просил DOCX + рабочий лист PDF." },
+    { "version": "0.8", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Убран приём «готовая пара-образец» из ОБОИХ match-заданий урока по прямому запросу пользователя («в заданиях на соединение элементов убери «уже соединены», ребёнок должен соединять всё сам»). Задание 1 (OMG2L0005-E001): раньше 2 пары, из которых 1 решена — теперь ОБЕ пары («заповедник» ↔ «закрыт для туристов», «национальный парк» ↔ «можно приходить, природный музей») даны как derangement. Задание 3 (OMG2L0005-E003): ДОПОЛНИТЕЛЬНО убрана рамка «необязательно, для уверенных детей» — вторая пара (Арктика — Большой Арктический заповедник) стала ОБЯЗАТЕЛЬНОЙ наравне с первой (белые медведи и моржи — Остров Врангеля), answer_model теперь покрывает обе пары. Инструкции обоих заданий переформулированы без слов «уже соединены»/«если хочешь». СИНХРОНИЗАЦИЯ СО СЦЕНАРИЕМ: 03-script/script.data.json сцена scene-09-task-attempt-3 — goal/presenter_text/student_action/worksheet_link переформулированы с «по умолчанию 1 пара, для уверенных детей — 2-я» на «обе пары обязательны»; presenter_action во всех match-сценах обоих заданий заменён с показа конкретной решённой пары на нейтральное «показывает жестом, как рисовать линию, без готового ответа». Review-сцена (scene-10) не менялась — она и раньше равноценно разбирала оба факта, вопрос про первую пару остаётся корректным. Пересобраны script.md/teleprompter.md, worksheet.html, PDF, docx, komplekt. Обновлены exercises.json/content.md/answers.md." },
+    { "version": "0.9", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 2 класса окружающий мир, урок 5 из 5)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА под docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4). Старая версия сценария (12 сцен, без выделенных устных заданий) заменена на: приветствие → единое подробное объяснение (заповедник/нацпарк, Красная книга, леопард/Земля леопарда, Остров Врангеля/Большой Арктический заповедник) → устная задача 1 (что такое Красная книга) → проверка → физкультминутка → устная задача 2 (зачем медведицы приходят на Остров Врангеля) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → расширенный итог (включает обязательное обобщение всех 5 уроков мини-блока в порядке изучения — сохранена особенность последнего урока блока) → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен, сумма проверена; итог расширен до 280 сек, объяснение сокращено до 640 сек, домашнее задание до 220 сек — ради сохранения полного 5-уроков-обобщения). Факты не менялись — те же, уже VERIFIED/USER_APPROVED (см. v0.2). Рабочий лист: задание 2 заменено с draw («обведи по контуру леопарда» — несуществующее изображение dalnevostochnyy-leopard) на circle-choose («какое животное спасают в Земле леопарда?»). Задания 1 и 3 (match) не менялись. exercises.json/content.md/answers.md синхронизированы. FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS сброшены в NOT_STARTED. Пересобраны worksheet.html, PDF (проверено визуально), script.md/teleprompter.md, docx, komplekt. Статус остаётся SCRIPT_DRAFT." },
+    { "version": "0.10", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 — прямое требование пользователя, включая «20 минут реального хронометража»; ФАКТИЧЕСКАЯ ОШИБКА исправлена по прямому указанию пользователя)", "summary": "ФАКТИЧЕСКАЯ ПРАВКА: заповедник ранее описывался как «полностью закрыт для туристов» (в объяснении, устной проверке, итоге И в самом рабочем листе — задание 1) — исправлено на «строгий режим охраны, посещение регулируется/разрешено только по правилам» во ВСЕХ местах, включая content.json задания 1. Хронометраж пересчитан: честные 1128 сек (18:48) вместо фиктивных 2700 сек. Единый монолог разбит на короткие циклы наблюдение/вопрос. Физкультминутка перенесена между письменными заданиями 1 и 2. Убраны запрещённые фразы. Сохранена особенность последнего урока мини-блока — итоговое обобщение всех 5 уроков (сокращено до фразы+вопроса самопроверки вместо длинного монолога-переклички). GATE_4_SUBJECT_ACCURACY/TIMING_PLAN_READY/FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS сброшены в NOT_STARTED. Пересобраны worksheet.html, PDF, script.md/teleprompter.md, docx, komplekt." }
+  ],
+  "created_at": "2026-08-19T09:17:16.654Z",
+  "updated_at": "2026-08-30T00:00:00.000Z"
+}

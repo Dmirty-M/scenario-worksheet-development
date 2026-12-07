@@ -1,0 +1,148 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0022",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 22,
+  "title": "Считаем слоги",
+  "slug": "otrabatyvaem-umenie-opredelyat-kolichestva-slogov-v-slove",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2550,
+    "calculated_duration_seconds": 2550,
+    "teacher_speech_seconds": 1570,
+    "student_activity_seconds": 385,
+    "worksheet_seconds": 310,
+    "pause_seconds": 90,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить определять количество слогов в слове двумя способами — ладошкой под подбородком и хлопками — и записывать результат цифрой.",
+    "Развивающие: развитие слогового анализа и самопроверки через второй способ счёта.",
+    "Коррекционные (вариант 7.2): урок полностью без письма букв — после четырёх уроков прописи подряд рука отдыхает, а нагрузка переносится на слух; ответ записывается цифрой, знакомой по математике.",
+    "Воспитательные: интерес к собственному имени и именам близких как к материалу наблюдения."
+  ],
+  "planned_results": {
+    "personal": ["Считает слоги в именах своей семьи и сравнивает их по длине."],
+    "metasubject": ["Проверяет свой ответ вторым, независимым способом."],
+    "subject": ["Ребёнок определяет количество слогов в слове, находит слова с заданным числом слогов и отличает односложное слово от многосложного."]
+  },
+  "prerequisite_knowledge": [
+    "Слог как часть слова, слогообразующая роль гласных (реальные уроки 35-36).",
+    "Письмо цифр 1, 2, 3 (математика, реальные уроки 8-16).",
+    "Умение слушать слово и выделять в нём первый звук (реальные уроки 43-44)."
+  ],
+  "new_concepts": [
+    "Слоги можно сосчитать ладошкой под подбородком: сколько толчков — столько слогов.",
+    "Второй способ — хлопки; оба способа дают одинаковый ответ.",
+    "Если слогов получилось меньше, чем есть, нужно говорить медленнее."
+  ],
+  "vocabulary": ["слог", "часть слова", "хлопок"],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": ["count-syllables", "select-by-syllable-count", "judge-single-syllable"],
+  "correctional_development_focus": [
+    "Урок без письма букв: после уроков 41-44, где каждый содержал прописные строки, моторная нагрузка снимается полностью.",
+    "Два способа счёта дают ребёнку инструмент самопроверки, не требующий взрослого.",
+    "Слова задания 1 — только с открытыми слогами, без стечения согласных: ребёнок считает слоги, а не решает, куда отнести согласный.",
+    "Три формы ответа за урок (цифра, кружок, отметка Да/Нет) снижают утомление от однообразия при одном и том же навыке.",
+    "В задании 3 ответы намеренно не чередуются через один — угадать ритм нельзя, и об этом ведущая предупреждает честно.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения отбивают слоги, то есть работают на тему урока."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 310,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, отработка счёта слогов. Один лист 45.1, три задания, письма букв нет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "два телесных способа счёта",
+      "слова только с открытыми слогами в основном задании",
+      "три разные формы ответа",
+      "честное предупреждение о порядке ответов",
+      "ответ цифрой вместо буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема №22 рабочей программы — «Отрабатываем умение определять количества слогов в слове»; в title дан короткий детский вариант. Реальный номер урока в проекте — 45, рабочий лист 45.1 (запрос пользователя 2026-10-10). ПЕРВОЕ прохождение темы, пара к реальному уроку 46. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md и 111/Учебники/Азбука_1_класс_1_часть.md (деление слов на слоги, период обучения грамоте); см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-10", "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 41-46»)", "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 45.1, 3 задания), answers.md, sources.md. Реальный урок 45, первое прохождение темы 22. Урок намеренно БЕЗ письма букв — после четырёх уроков прописи подряд (41-44) рука отдыхает: ответы даются цифрой, кружком и отметкой Да/Нет. Слова задания 1 отобраны только с открытыми слогами." }
+  ],
+  "created_at": "2026-08-19T09:16:57.154Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

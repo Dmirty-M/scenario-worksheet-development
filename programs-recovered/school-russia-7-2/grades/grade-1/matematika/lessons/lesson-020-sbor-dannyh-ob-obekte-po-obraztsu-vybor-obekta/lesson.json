@@ -1,0 +1,155 @@
+{
+  "lesson_id": "matematika-g1-l-0020",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 20,
+  "title": "Описываем фигуру: форма и цвет",
+  "slug": "sbor-dannyh-ob-obekte-po-obraztsu-vybor-obekta",
+
+  "duration": 46,
+  "target_duration_minutes": 46,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2760,
+    "calculated_duration_seconds": 2760,
+    "teacher_speech_seconds": 1795,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 400,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести признаки предмета (форма, цвет, размер); научить описывать фигуру по образцу в заданном порядке «форма → цвет» и находить фигуру по описанию из двух признаков; научить делить набор фигур по выбранному признаку.",
+    "Развивающие: развитие наблюдательности и умения удерживать два условия одновременно.",
+    "Коррекционные (вариант 7.2): жёсткий порядок описания; только два надёжно различимых признака в заданиях; приём «отбрасывай по очереди»; контрастные цвета; знакомые фигуры.",
+    "Воспитательные: точность в словах — чтобы тебя поняли, нужно сказать достаточно."
+  ],
+  "planned_results": {
+    "personal": ["Понимает, зачем говорить точно: по неполному описанию предмет не найти."],
+    "metasubject": ["Удерживает два условия одновременно и проверяет их по очереди."],
+    "subject": ["Ребёнок называет признаки фигуры в порядке «форма → цвет», находит фигуру по описанию из двух признаков, соотносит описания и фигуры, делит набор фигур по форме."]
+  },
+  "prerequisite_knowledge": [
+    "Круг и квадрат как фигуры (реальные уроки 20-21).",
+    "Счёт и письмо цифр в пределах 5.",
+    "Работа с рамками-группами (реальный урок 28)."
+  ],
+  "new_concepts": [
+    "Признаки предмета: форма, цвет, размер.",
+    "Описание по порядку: сначала форма, потом цвет.",
+    "По одному признаку фигуру не найти — нужны два.",
+    "Один и тот же набор фигур делится по-разному, смотря какой признак выбран."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "name-object-features",
+    "choose-object-by-description",
+    "match-description-to-object",
+    "sort-shapes-by-one-feature",
+    "write-digit-in-cell"
+  ],
+  "correctional_development_focus": [
+    "Порядок описания жёстко задан («форма → цвет») и одинаков во всех заданиях и репликах ведущей.",
+    "В заданиях используются только два признака — форма и цвет; размер разбирается устно на реальных предметах.",
+    "Недостаточность одного признака показывается демонстрацией, а не объяснением.",
+    "Приём «отбрасывай по очереди» даёт ребёнку способ удерживать одно условие за раз.",
+    "Цвета взяты максимально контрастные (красный, синий, зелёный) — различимы при печати.",
+    "Физкультминутка использует материал урока: круг и квадрат показываются телом, цвета — сигналами."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок на признаки предметов и работу с описанием. Три задания урока + строка обводки цифр. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "жёсткий порядок описания",
+      "только два признака в заданиях",
+      "приём «отбрасывай по очереди»",
+      "контрастные цвета",
+      "только знакомые фигуры"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Первое прохождение темы 20 по списку рабочей программы («Сбор данных об объекте по образцу; выбор объекта по описанию»). Реальный номер урока в проекте — 34, рабочий лист 34.1, по запросу пользователя 2026-09-19. Второе прохождение — реальный урок 35 (matematika-g1-l-9035). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md («Предметы могут отличаться по форме, размеру и цвету»); см. 01-sources/sources.md. Заголовок для печати — «Описываем фигуру: форма и цвет»; реестровая формулировка темы сохранена в curriculum.json. Признак «размер» в задания листа не выносится (на печатных значках он одинаковый) — разбирается устно."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-19", "author": "production-manager (комплект «1 класс, математика, реальные уроки 30-35»)", "summary": "Полное производство урока: sources.md/methodology.md (признаки предмета из поурочных разработок)/script.data.json (11 сцен, 46:00)/exercises.json/content.json (лист 34.1 — 3 задания + строка обводки)/answers.md." }
+  ],
+  "created_at": "2026-08-19T09:16:56.858Z",
+  "updated_at": "2026-09-19T00:00:00.000Z"
+}

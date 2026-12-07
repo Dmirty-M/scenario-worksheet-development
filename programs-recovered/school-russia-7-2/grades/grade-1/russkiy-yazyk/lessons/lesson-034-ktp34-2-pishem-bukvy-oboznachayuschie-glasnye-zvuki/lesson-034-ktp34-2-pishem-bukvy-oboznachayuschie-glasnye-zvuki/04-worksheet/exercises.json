@@ -1,0 +1,125 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9064",
+  "description": "Задания урока (task_attempt/task_review) — лист 64.1. Чередование гласных в строке, первая буква слова на слух, гласная в середине слова.",
+  "exercises": [
+    {
+      "exercise_id": "L9064-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9064",
+      "objective_id": "obj-1-cheredovanie-glasnyh",
+      "skill_id": "write-mixed-vowel-row",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "самостоятельное письмо с удержанием заданного порядка букв",
+      "instruction": "Напиши буквы по очереди до конца строки.",
+      "task_content": {
+        "rows": [
+          "а, о",
+          "и, ы",
+          "у, а",
+          "о, и, у"
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "порядок букв повторяется до конца строки"
+        ]
+      },
+      "expected_error": "В строке из трёх букв теряет порядок после второго повтора.",
+      "hint": "Проговаривай буквы вслух, пока пишешь.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9064-E001",
+      "status": "CONTENT_READY",
+      "source_note": "В парах рядом стоят непохожие буквы — овальная и крючковая, чтобы чередование не сбивалось в одну форму."
+    },
+    {
+      "exercise_id": "L9064-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9064",
+      "objective_id": "obj-2-pervaya-glasnaya",
+      "skill_id": "write-first-vowel-by-sound",
+      "pedagogical_role": "check",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "выделение первого звука слова и выбор буквы из пяти гласных",
+      "instruction": "Послушай слова. Запиши в каждую клетку первую букву слова.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "озеро",
+          "улица",
+          "ангел",
+          "уши",
+          "окунь",
+          "искры"
+        ],
+        "answer": "о у а у о и"
+      },
+      "answer_model": {
+        "клетки": [
+          "о",
+          "у",
+          "а",
+          "у",
+          "о",
+          "и"
+        ],
+        "критерий": [
+          "все буквы строчные"
+        ]
+      },
+      "expected_error": "Исправляет верную букву, решив, что все ответы должны быть разными.",
+      "hint": "Протяни начало слова.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9064-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Буквы о и у повторяются дважды — стратегия «все ответы разные» не работает."
+    },
+    {
+      "exercise_id": "L9064-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9064",
+      "objective_id": "obj-3-glasnaya-v-seredine",
+      "skill_id": "write-middle-vowel-by-sound",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение гласного звука внутри слова приёмом протягивания",
+      "instruction": "Послушай слово. Запиши в клетку гласную, которая слышится в середине.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "кит",
+          "зуб",
+          "гол",
+          "танк",
+          "рысь",
+          "куст"
+        ],
+        "answer": "и у о а ы у",
+        "design_rule": "в каждом слове ровно одна гласная"
+      },
+      "answer_model": {
+        "клетки": [
+          "и",
+          "у",
+          "о",
+          "а",
+          "ы",
+          "у"
+        ],
+        "критерий": [
+          "записана гласная из середины слова, а не первая буква"
+        ]
+      },
+      "expected_error": "Пишет первую букву слова по привычке от предыдущего задания.",
+      "hint": "Протяни слово и положи ладонь под подбородок: на гласном он опускается.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9064-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Слова короткие, из трёх-четырёх звуков, в каждом ровно одна гласная — ответ однозначен."
+    }
+  ]
+}

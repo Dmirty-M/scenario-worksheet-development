@@ -1,0 +1,51 @@
+{
+  "lesson_id": "matematika-g3-l-0022",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Периметр — обычный уровень",
+  "student_instructions_header": "Дополнительный лист. Работай по образцу — он подскажет порядок действий.",
+  "exercises": [
+    {
+      "exercise_id": "L022-OB-E001",
+      "exercise_ref": "L022-OB-E001",
+      "type": "fill-in",
+      "instruction": "Найди периметр прямоугольника со сторонами 6 см и 4 см. Образец: у прямоугольника 5 см и 2 см периметр (5 + 2) × 2 = 14 (см).",
+      "difficulty": "intro",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "P ="
+      ],
+      "answer_ref": "L022-OB-E001",
+      "correctional_note": "Опора — готовый образец с другими числами прямо в инструкции: ребёнок видит порядок действий и переносит его на свои числа."
+    },
+    {
+      "exercise_id": "L022-OB-E002",
+      "exercise_ref": "L022-OB-E002",
+      "type": "fill-in",
+      "instruction": "Найди периметр квадрата со стороной 3 см. Подсказка: у квадрата 4 одинаковые стороны.",
+      "difficulty": "intro",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "P ="
+      ],
+      "answer_ref": "L022-OB-E002",
+      "correctional_note": "Подсказка про четыре одинаковые стороны оставлена прямо в задании — на обычном уровне выбор приёма ещё поддерживается."
+    },
+    {
+      "exercise_id": "L022-OB-E003",
+      "exercise_ref": "L022-OB-E003",
+      "type": "fill-in",
+      "instruction": "У треугольника стороны 2 см, 5 см и 6 см. Найди периметр.",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "P ="
+      ],
+      "answer_ref": "L022-OB-E003",
+      "correctional_note": "Три разные стороны — только сложение. Числа мелкие, сумма в пределах 13: вычислительная нагрузка минимальна, фокус на самом правиле."
+    }
+  ],
+  "assets_used": []
+}

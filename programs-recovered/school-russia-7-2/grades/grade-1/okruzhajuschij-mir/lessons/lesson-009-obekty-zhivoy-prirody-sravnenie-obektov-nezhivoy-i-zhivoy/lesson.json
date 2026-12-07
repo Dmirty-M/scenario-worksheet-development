@@ -1,0 +1,145 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Живое и неживое. Четыре признака живого",
+  "slug": "obekty-zhivoy-prirody-sravnenie-obektov-nezhivoy-i-zhivoy",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1865,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 320,
+    "pause_seconds": 0,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT",
+    "note": "РОВНО 45:00 (2700 сек). Требование пользователя 2026-09-26 + правило «45:00 — пол» (scripts/lib/timing.mjs DRAFT_RANGE.min = 2700). 18 сцен. Сумма timing_breakdown сходится без остатка: речь 1865 + активность ребёнка 380 + лист 320 + переходы 135 = 2700."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести четыре признака живого: растёт, питается, дышит, появляются детёныши.",
+    "Научить проверять объект по признакам, а не по внешнему сходству.",
+    "Назвать четыре группы живой природы: растения, грибы, животные, человек.",
+    "Развести ловушку «двигается — значит живое» на примерах облака и ручья."
+  ],
+  "planned_results": {
+    "personal": ["внимательное отношение к живому вокруг: растениям дома и животным во дворе"],
+    "metasubject": ["проверка по признакам вместо доверия внешнему впечатлению", "умение назвать основание своего ответа"],
+    "subject": [
+      "называет четыре признака живого",
+      "относит знакомый объект к живой или неживой природе и называет признак",
+      "находит живое в паре похожих объектов"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "природа и рукотворный мир; живая и неживая природа как названия — okruzhajuschij-mir-g1-l-0008 (реальный урок 11)",
+    "путь вещи от материала к предмету — okruzhajuschij-mir-g1-l-9012 (реальный урок 12)"
+  ],
+  "new_concepts": ["признак", "растёт", "питается", "дышит", "детёныши"],
+  "vocabulary": ["живая природа", "неживая природа", "корни", "мальки"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades); словарный блок разрешён только на русском языке." },
+  "skills": [
+    "проверка объекта по четырём признакам живого",
+    "сравнение пары «живое — неживое»",
+    "изображение признака живого рисунком"
+  ],
+  "correctional_development_focus": [
+    "Пять новых слов — в пределах нормы 1 класса (5-7). Четыре из них — это признаки, которые вводятся по одному, каждый со своим движением руками.",
+    "Признаки даются последовательно, по одному на сцену, и в конце собираются в счёт на пальцах — ребёнок получает физическую опору для запоминания.",
+    "Ловушка «двигается — значит живое» разбирается отдельно на двух примерах (облако, ручей): без этого она остаётся самой частой ошибкой.",
+    "Гриб включён во все задания намеренно: он растёт, но не бегает и не жуёт, и именно на нём проверяется, опирается ли ребёнок на признак или на внешность.",
+    "Задания листа только обведение, соединение и рисование; в задании 1 прямо сказано, что обвести нужно несколько картинок.",
+    "Ошибка в рисунке исправляется дорисовыванием, а не переделыванием."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 320,
+    "diversity_status": "AUTHORED",
+    "novelty_status": "AUTHORED",
+    "answers_status": "AUTHORED"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс — признаки по одному со своим движением, счёт на пальцах как опора, ответ рисунком вместо письма.",
+    "supports": [
+      "урок открывается наглядным противоречием: настоящий котёнок и плюшевый кот почти одинаковы",
+      "каждый признак сопровождается жестом, который ребёнок повторяет",
+      "все четыре признака собираются в счёт на четырёх пальцах и повторяются в физкультминутке",
+      "самые трудные случаи (солнце, гриб, облако) заранее проходятся устно и только потом попадают на лист"
+    ],
+    "review_status": "AUTHORED"
+  },
+  "script_worksheet_alignment": {
+    "status": "AUTHORED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Реестровая тема КТП №9: «Объекты живой природы. Сравнение объектов неживой и живой природы: выделение различий». ПЕРВОЕ прохождение; второе — okruzhajuschij-mir-g1-l-9014 (реальный урок 14). Фактическая основа — 111/Учебники/Окружающий_мир_1_класс_1_часть.md, раздел «Что относится к природе?», и 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md, урок 5 (разбор загадок: петух, ромашка, индюк, арбуз — живая природа; ручей, облако, дождь — неживая) — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-26", "author": "оркестратор (прямой запрос пользователя — уроки 11-16 окружающего мира 1 класса)", "summary": "Урок произведён полностью: сценарий 18 сцен ровно на 45:00, лист 13 из трёх заданий (обведение всего живого, соединение детёныша со взрослым, рисунок существа с его едой), ключ ответов. Реальный номер урока — 13, лист печатается как «Лист 13». Первое прохождение темы КТП №9. Новый материал относительно уроков 11-12: там живая и неживая природа только НАЗЫВАЛИСЬ, здесь вводятся четыре ПРИЗНАКА и умение проверять по ним. Отдельно разобрана ловушка «двигается — значит живое» (облако, ручей). Источники — 111/Учебники/Окружающий_мир_1_класс_1_часть.md и 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md, урок 5." }
+  ],
+  "created_at": "2026-08-19T09:17:02.330Z",
+  "updated_at": "2026-09-26T00:00:00.000Z"
+}

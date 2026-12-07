@@ -1,0 +1,7 @@
+# Раскадровка russkiy-yazyk-g1-l-0033
+
+> Автор: `storyboard-designer`, на основе `script.data.json` (поля `screen_visual`, `animation`, `demonstration`, `props`).
+
+| Сцена | Таймкод | Визуал на экране | Действие в кадре | Реквизит | Примечание |
+|---|---|---|---|---|---|
+| TODO | | | | | |

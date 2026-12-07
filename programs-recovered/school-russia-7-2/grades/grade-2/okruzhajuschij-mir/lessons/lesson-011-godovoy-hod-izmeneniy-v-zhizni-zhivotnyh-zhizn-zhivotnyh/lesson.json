@@ -1,0 +1,156 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Жизнь животных осенью и зимой",
+  "slug": "godovoy-hod-izmeneniy-v-zhizni-zhivotnyh-zhizn-zhivotnyh",
+
+  "duration": 47,
+  "target_duration_minutes": 47,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2015,
+    "student_activity_seconds": 525,
+    "worksheet_seconds": 175,
+    "pause_seconds": 40,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhajuschij-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: показать связь осенних изменений в неживой природе с исчезновением корма; научить различать перелётных и зимующих птиц по признаку питания; познакомить с тремя способами зимовки зверей (запасы, тёплая шубка, зимний сон); дать перечни осенних и зимних явлений неживой природы.",
+    "Развивающие: развитие умения строить причинную цепочку (похолодало → исчез корм → животное действует).",
+    "Коррекционные (вариант 7.2): три способа зимовки поданы как три ответа на один вопрос; каждое животное имеет один зримый признак; неверная версия «улетают от холода» названа вслух и опровергнута.",
+    "Воспитательные: бережное и грамотное отношение к зимующим птицам и к спящим зверям."
+  ],
+  "planned_results": {
+    "personal": ["Готов реально помочь зимующим птицам и понимает, чего делать нельзя."],
+    "metasubject": ["Выстраивает причинную цепочку из трёх звеньев и проверяет вывод по признаку."],
+    "subject": ["Ребёнок различает перелётных и зимующих птиц и объясняет различие через корм; называет три способа зимовки зверей; называет осенние и зимние явления неживой природы; выбирает безопасный корм для птиц."]
+  },
+  "prerequisite_knowledge": [
+    "Неживая и живая природа, явления природы, сезонные явления, зависимость живого от неживого (реальный урок 10, okruzhajuschij-mir-g2-l-0010) — прямая опора первой части урока.",
+    "Времена года и их приметы (1 класс)."
+  ],
+  "new_concepts": [
+    "Корм и его исчезновение осенью как причина изменений в жизни животных.",
+    "Перелётные птицы и сигнал к отлёту — укорочение дня.",
+    "Зимующие птицы и их корм зимой.",
+    "Три способа зимовки: запасы, густой зимний мех, зимний сон.",
+    "Осенние и зимние явления неживой природы (ледостав, оттепель, изморозь и др.)."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "classify-birds-migratory-wintering",
+    "explain-bird-migration-by-food",
+    "match-animal-to-wintering-strategy",
+    "name-seasonal-phenomena-autumn-winter",
+    "choose-safe-bird-food"
+  ],
+  "correctional_development_focus": [
+    "Причинная цепочка урока одна и повторяется в каждом блоке: похолодало → пропал корм → животное улетает, запасает или засыпает.",
+    "Каждое животное подаётся отдельным эпизодом с одним зримым признаком.",
+    "Ошибочная версия «птицы улетают от холода» проговаривается вслух и опровергается на примере сытой птицы в мороз.",
+    "Конкретика сведена к одному запоминающемуся факту (ласточки улетают в августе) — он же создаёт интригу урока.",
+    "Физкультминутка построена на материале урока, но на других птицах, чем в заданиях.",
+    "Задание 3 — практическое действие, доступное ребёнку дома.",
+    "Фактическая осторожность: сон медведя назван чутким, правило «не тревожить спящих зверей» проговаривается отдельно."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 175,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, окружающий мир. Структура по эталонным урокам предмета: 19 сцен, 46:50, объяснение эпизодами, 3 цикла «задание — проверка», официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2).",
+    "supports": [
+      "единая причинная цепочка на весь урок",
+      "один зримый признак на животное",
+      "опровержение неверной версии вслух",
+      "устная проверка памяти перед листом",
+      "три разные механики заданий"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhajuschij-mir-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись одна — okruzhajuschij-mir-g2-l-0011 (КТП 11) «Годовой ход изменений в жизни животных. Жизнь животных осенью и зимой. Явления природы»; урок не укрупнённый. Реальный номер урока в проекте — 12, рабочий лист печатается как «Лист 11» (запрос пользователя 2026-09-19). Методическая основа — учебник 2 класса (причина и сигнал отлёта птиц, перечни осенних и зимних явлений, следы на снегу), поурочные разработки 1 класса (урок «Как зимой помочь птицам?»: «птицам страшен не холод, а голод», корм для кормушки) и общий факт о способах зимовки зверей из поурочных разработок 4 класса; см. 01-sources/sources.md. Урок произведён по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-19", "author": "production-manager (комплект «2 класс, окружающий мир, реальные уроки 10-13»)", "summary": "Урок произведён целиком: sources.md, methodology.md, timing-plan.json, script.data.json (19 сцен, 46:50), exercises.json, content.json (лист 12 — 3 задания трёх уровней), answers.md. Источники — учебник 2 класса, поурочные разработки 1 и 4 классов; заяц и воробей исключены как уже использованные в уроке 5." }
+  ],
+  "created_at": "2026-08-19T09:17:00.000Z",
+  "updated_at": "2026-09-19T00:00:00.000Z"
+}

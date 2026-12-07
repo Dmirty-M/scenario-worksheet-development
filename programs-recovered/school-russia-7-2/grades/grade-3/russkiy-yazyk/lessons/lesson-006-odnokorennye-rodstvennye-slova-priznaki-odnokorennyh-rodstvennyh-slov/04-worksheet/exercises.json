@@ -1,0 +1,135 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0006",
+  "exercises": [
+    {
+      "exercise_id": "L006-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "objective_id": "obj-priznak-1-obshaya-chast",
+      "skill_id": "recognition-of-common-root",
+      "pedagogical_role": "practice",
+      "exercise_type": "circle-mark",
+      "cognitive_operation": "recognition",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Обведи одним цветом общую часть (корень) в каждом слове.",
+      "task_content": {
+        "word_group": ["лес", "лесной", "лесник", "лесок"],
+        "common_part": "лес",
+        "traps": [],
+        "picture_note": "рядом с группой — рисунок леса и человека-лесника (опредмечивание признака 2, methodology.md §3.3), рамка «семья слов» вокруг всей группы",
+        "continuity_note": "Новая группа слов, не повторяет группу «школа» из устного объяснения (scene-02) — methodology.md §1a.3 явно требует не дублировать материал объяснения в задании 1."
+      },
+      "answer_model": {
+        "correct_answer": "лес, лесной, лесник, лесок — во всех словах общая часть «лес»",
+        "distractor_objects": [],
+        "distractor_note": "Ловушек нет — задание 1 тренирует ТОЛЬКО признак 1 на явно однокоренных словах без слов-ловушек (OVZ Production Parameters п.7)."
+      },
+      "estimated_time_seconds": 75,
+      "expected_error": "Ребёнок обводит только часть общей части (например, «ле-» без «с») или выделяет лишнюю букву/слог — типовая трудность 3 класса без письменного морфемного разбора (methodology.md §4).",
+      "hint": "Сначала произнеси слова вслух. Какая часть звучит одинаково в каждом слове?",
+      "script_reference": "scene-06-zadanie-1-popytka",
+      "worksheet_location": "L006-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L006-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "objective_id": "obj-priznak-2-obshee-znachenie",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "cross-out-odd",
+      "cognitive_operation": "comparison",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Отметь родственные слова одним цветом. Слово-подделку зачеркни.",
+      "task_content": {
+        "word_group": ["вода", "водный", "водяной", "водитель"],
+        "common_part_written": "вод",
+        "related_words": ["вода", "водный", "водяной"],
+        "trap_word": "водитель",
+        "trap_reason": "«водитель» — от «водить» (управлять транспортом), значение не связано с «водой» — общей части написания недостаточно без общего значения (methodology.md §1a.2, приём «поиск чужака в семье слов», §2)",
+        "picture_note": "рисунок реки/капель воды для родственной группы; отдельная контрастная картинка — человек за рулём — для слова-ловушки «водитель», вне рамки «семья слов» (methodology.md §3.3)",
+        "continuity_note": "Новый материал относительно контрастного примера объяснения «море/морской — морж» (scene-03/04) — та же логика приёма «третий лишний»/«чужак», другой лексический набор (methodology.md §1a.3, §2)."
+      },
+      "answer_model": {
+        "correct_answer": "родственные: вода, водный, водяной (корень «вод-», общее значение — связано с водой); зачеркнуть: водитель",
+        "distractor_objects": ["водитель"],
+        "distractor_note": "«Водитель» пишется похоже («вод-»), но не проходит шаг 2 алгоритма «Проверь дважды» — значение не связано с водой."
+      },
+      "estimated_time_seconds": 75,
+      "expected_error": "Ребёнок обводит все 4 слова вместе с «водитель», опираясь только на признак 1 (похожее написание) без проверки признака 2 (methodology.md §1a.4, самая частая ошибка темы).",
+      "hint": "Примени «Проверь дважды»: у всех слов есть «вод-». А теперь проверь смысл — «водитель» это про воду?",
+      "script_reference": "scene-09-zadanie-2-popytka",
+      "worksheet_location": "L006-E002",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L006-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "objective_id": "obj-razgranichenie-so-sinonimami",
+      "skill_id": "distinguishing-related-words-from-synonyms",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "sort-into-frames",
+      "cognitive_operation": "classification",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Распредели слова по двум рамкам: «Родственные слова» и «Просто похожи по смыслу».",
+      "task_content": {
+        "word_list": ["путь", "дорожка", "картошка", "картошечка"],
+        "frame_1_label": "Родственные слова",
+        "frame_1_words": ["картошка", "картошечка"],
+        "frame_2_label": "Просто похожи по смыслу",
+        "frame_2_words": ["путь", "дорожка"],
+        "picture_note": "маленькая иллюстрация к каждой паре — тропинка (путь/дорожка) и картошка (картошка/картошечка); рамки визуально различны по цвету",
+        "continuity_note": "Реализует приём §2 «различи однокоренные и синонимы» — материал прямо назван в methodology.md §1, §2, §1a.2 как пример этого приёма, не самостоятельно придуман."
+      },
+      "answer_model": {
+        "correct_answer": "«Родственные слова»: картошка, картошечка (общий корень «картош-» + общее значение). «Просто похожи по смыслу»: путь, дорожка (синонимы, разные корни, общего корня нет)",
+        "distractor_objects": [],
+        "distractor_note": "Задание — не поиск ловушки, а разграничение двух разных явлений (однокоренные слова vs синонимы), иной тип сложности, чем задание 2 (OVZ Production Parameters п.7)."
+      },
+      "estimated_time_seconds": 90,
+      "expected_error": "Ребёнок кладёт «путь» и «дорожка» в рамку «Родственные слова», опираясь только на признак 2 (общий смысл) без проверки признака 1 — путь/дорога начинаются по-разному, общей части нет (methodology.md §1a.4, §4).",
+      "hint": "У «путь» и «дорожка» есть одинаковая часть в начале слова? Проверь на слух.",
+      "script_reference": "scene-11-zadanie-3-popytka",
+      "worksheet_location": "L006-E003",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L006-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "objective_id": "obj-priznak-1-i-2-zakreplenie",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-and-cross-out",
+      "cognitive_operation": "comparison",
+      "difficulty": "challenge",
+      "support_level": "minimal-support",
+      "visual_support": true,
+      "instruction": "Отметь родственные слова одним цветом. Слово-подделку зачеркни.",
+      "task_content": {
+        "word_group": ["гора", "горный", "пригорок", "гореть"],
+        "common_part_written": "гор",
+        "related_words": ["гора", "горный", "пригорок"],
+        "trap_word": "гореть",
+        "trap_reason": "«гореть» — про огонь, значение не связано с «горой»; классический пример омонимичного (случайно похожего) корня, зафиксированный russian-language-expert в methodology.md §1a.2",
+        "picture_note": "рисунок горы/предгорья для родственной группы; отдельная картинка костра/огня для слова-ловушки «гореть», вне рамки",
+        "continuity_note": "Новый лексический материал относительно задания 2 (вода/водитель) — не дублирует его (OVZ Production Parameters п.7); краткая пропедевтика к теме l-0009, без введения термина «омонимичные корни» (brief.md §8)."
+      },
+      "answer_model": {
+        "correct_answer": "родственные: гора, горный, пригорок (корень «гор-», общее значение — связано с горой); зачеркнуть: гореть",
+        "distractor_objects": ["гореть"],
+        "distractor_note": "«Гореть» пишется похоже («гор-»), но значение не связано с горой — не проходит шаг 2 алгоритма."
+      },
+      "estimated_time_seconds": 75,
+      "expected_error": "Ребёнок обводит «гореть» вместе с остальными по инерции похожего написания (methodology.md §1a.4).",
+      "hint": "Примени «Проверь дважды» ещё раз: сначала часть, потом смысл. Про что слово «гореть»?",
+      "script_reference": "scene-13-zadanie-4-popytka",
+      "worksheet_location": "L006-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

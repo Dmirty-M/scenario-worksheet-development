@@ -1,0 +1,133 @@
+{
+  "lesson_id": "matematika-g2-l-0015",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 15,
+  "title": "Соотношения между единицами величины (в пределах 100)",
+  "slug": "sootnosheniya-mezhdu-edinitsami-velichiny-v-predelah-100",
+
+  "duration": 50,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2980,
+    "calculated_duration_seconds": 2980,
+    "teacher_speech_seconds": 1970,
+    "student_activity_seconds": 345,
+    "worksheet_seconds": 335,
+    "pause_seconds": 155,
+    "transition_seconds": 175,
+    "timing_status": "WARNING_OVER_DRAFT_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить соотношения 1 см = 10 мм, 1 дм = 10 см = 100 мм.",
+    "Научить сравнивать длину, заданную в разных единицах — через перевод к одной единице.",
+    "Применить перевод единиц в жизненной задаче."
+  ],
+  "planned_results": {
+    "personal": ["Понимание практического смысла единиц длины при работе с реальными предметами."],
+    "metasubject": ["Умение выбирать общую единицу для сравнения величин, заданных по-разному."],
+    "subject": ["Ребёнок называет соотношения мм/см/дм, сравнивает длины в разных единицах, решает задачу с переводом единиц в ответе."]
+  },
+  "prerequisite_knowledge": ["Единицы длины см/дм/м (matematika-g2-l-0008/0009/0011/0013).", "Сложение/вычитание в пределах 100."],
+  "new_concepts": ["Соотношения между мм, см и дм как единая система измерения длины."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Перевод длины между мм/см/дм.", "Сравнение длин в разных единицах.", "Решение жизненной задачи с переводом единиц."],
+  "correctional_development_focus": [
+    "Каждое соотношение вводится через конкретный образ (линейка, чёрточки), не абстрактное число.",
+    "Задание 2 подобрано так, чтобы дать все три знака сравнения (>, =, <) — исключает угадывание по шаблону.",
+    "Задание 3 явно проговаривает, что нужно записать ОБА значения ответа (см и мм)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 335,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс — конкретный образ (линейка) для каждого соотношения, перевод единиц выполняется по единому алгоритму («перевести → сравнить»), жизненная задача с явно проговорённой двойной формой ответа.",
+    "supports": ["устный образец перевода/сравнения перед листом", "единый алгоритм «перевести → сравнить» для всех заданий", "явное указание записать оба значения ответа в задании 3"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 14.2 обычный / 14.3 средний / 14.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. Разное содержание (не дубли основного листа и друг друга, §7.4): обычный — узнавание соотношений + сравнение без перевода; средний — три перевода без образца + упорядочение трёх длин; повышенный — цепочка связанных величин (банк §7.7) + закономерность в ряду длин."
+    }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0015, точное совпадение названия с позицией 15 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил двойную нумерацию: по списку 15, реальный номер урока в проекте — 14 (одиночная тема, не объединена с соседними — см. lesson.json реальных уроков 15-17 этого же батча, где темы 16+17/18+19/20+21 объединены). Используется --real-lesson-number 14 --ktp-number 15 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (быстрый пилотный режим, реальные источники: 111/Поурочные разработки/…математика_2_класс.md + 111/Учебники/Математика_2_класс_1_часть.md)", "summary": "Полное производство: methodology.md, timing-plan.json (11 блоков), script.data.json (11 сцен: соотношения мм/см/дм, сравнение через перевод на 2 демо-примерах, жизненная задача карандаш/ластик), exercises.json+content.json (3 задания: заполнить соотношения / сравнить со знаком / жизненная задача с двойным ответом), answers.md. lesson.json заполнен. Технические проверки: check-timing.mjs, check-lesson-structure.mjs, check-duplicates.mjs --global → все PASS. worksheet.html/PDF/docx (--real-lesson-number 14 --ktp-number 15) сгенерированы и визуально проверены. status: PLANNED → WORKSHEET_DRAFT." },
+    { "version": "0.3", "date": "2026-09-07", "author": "production-manager (правка по новому правилу пользователя)", "summary": "Пользователь уточнил стандарт хронометража: урок может быть ТОЛЬКО больше 45:00, никогда меньше (память сессии aschool-lesson-min-45-not-max). Исходная версия была 44:20 (под целевым временем) — исправлено: добавлен третий демонстрационный пример в объяснение (лента 1дм5см vs верёвка 140мм, смешанная единица дм+см) и развёрнуты итоги (3 конкретных пункта вместо общей фразы), итоговая длительность 46:00 (2760 сек), check-timing.mjs → PASS (DELTA +01:00). script.md/teleprompter.md и docx перегенерированы. Задания рабочего листа не менялись (правка затронула только сценарий)." },
+    { "version": "0.4", "date": "2026-09-07", "author": "production-manager (§7.3 — пользователь напомнил про 3 уровневых листа, стандартных для всех комплектов проекта)", "summary": "Добавлены 3 дополнительных рабочих листа со звёздами сложности (§7.3-7.5): content-obychny.json/content-sredny.json/content-povyshenny.json (2 задания на уровень каждый, содержательно РАЗНЫЕ между собой и с основным листом — не дубли с заменой чисел, §7.4). worksheet-obychny.html/-sredny/-povyshenny сгенерированы (--display-lesson-number 14 --sheet-suffix .2/.3/.4 --difficulty-stars 1/2/3), PDF отрендерены и визуально проверены — 1 страница каждый, звёзды (★☆☆/★★☆/★★★) отображаются корректно. answers.md дополнен разделом «Дополнительные листы». additional_products.differentiated_worksheets добавлен. Независимая проверка дублей (check-duplicates.mjs) на content-*.json НЕ проводилась — инструмент читает только exercises.json основного листа, уровневые листы вне его текущей области действия (честно отмечено)." },
+    { "version": "0.5", "date": "2026-09-08", "author": "production-manager (запрос пользователя: физкультминутки должны быть сидячими + объяснения слишком сжаты)", "summary": "Два исправления сценария (задания рабочего листа НЕ менялись). (1) scene-04-fizminutka переписана на строго сидячую (было: шаги/жесты, подразумевающие вставание — исправлено на хлопки в ладоши, без вставания со стула), тема сохранена (мм/дм через маленькие/большие хлопки). (2) scene-02-ponyatie (объяснение) расширена с 860 до 1080 сек (+220): добавлен абзац о том, зачем нужны разные единицы измерения (сравнение «комната 3000мм» vs «комната 3м»), и 4-й демонстрационный пример — сравнение трёх лент сразу (8см=80мм, 75мм, 1дм=100мм → 75мм самая короткая). Все таймкоды сцен 03a-08 и все блоки timing-plan.json сдвинуты на +220 сек. Итоговая длительность выросла с 46:00 (2760с) до 49:40 (2980с). check-timing.mjs → RESULT: WARNING (не PASS) — превышен мягкий DRAFT_RANGE.max=48:00, но урок остаётся в пределах WARNING_RANGE (45:00–55:00), не блокирующий статус, ожидаемое и осознанное следствие явного запроса пользователя на более развёрнутое объяснение; timing_status изменён на WARNING_OVER_DRAFT_RANGE. lesson.json.timing пересчитан вручную по сумме timing_breakdown всех сцен (teacher_speech 1800→1970, student_activity 295→345, worksheet/pause/transition без изменений). check-lesson-structure.mjs перепроверен (физкультминутка по-прежнему ровно одна, строго между заданием 1 и 2) → PASS. script.md/teleprompter.md и docx перегенерированы (--real-lesson-number 14 --ktp-number 15). worksheet.html/PDF/komplekt НЕ затронуты (задания листа не менялись)." }
+  ],
+  "created_at": "2026-08-19T09:17:05.237Z",
+  "updated_at": "2026-09-08T00:00:00.000Z"
+}

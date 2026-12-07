@@ -1,0 +1,160 @@
+{
+  "lesson_id": "matematika-g1-l-9059",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 32,
+  "title": "Линейка всё расставит по порядку",
+  "slug": "repeat-edinitsy-dliny-santimetr",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 450,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: перенести измерение с отрезка на предмет; научить упорядочивать три длины по результатам измерения.",
+    "Развивающие: развитие приёма «сначала крайние, потом середина» при работе с несколькими величинами.",
+    "Коррекционные (вариант 7.2): длины в задании 3 разведены так, что порядок на листе не совпадает с порядком по величине — задание нельзя выполнить без измерения.",
+    "Воспитательные: собственное построение проверяют измерением, а не на глаз."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет свою работу тем же инструментом, которым её делал."
+    ],
+    "metasubject": [
+      "Пользуется приёмом поиска крайних значений при упорядочении."
+    ],
+    "subject": [
+      "Ребёнок измеряет длину предмета, чертит отрезки 3 и 8 см и расставляет три длины по порядку."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Сантиметр, правило прикладывания линейки к нулю (реальный урок 58).",
+    "Измерение отрезка и построение отрезка заданной длины (реальный урок 58).",
+    "Сравнение чисел в пределах десяти (реальные уроки 44-53)."
+  ],
+  "new_concepts": [
+    "Линейкой измеряют и настоящие предметы: начало и конец — это края вещи.",
+    "Три длины упорядочивают приёмом «сначала крайние, потом середина».",
+    "Мерка нужна там, где глаз ошибается."
+  ],
+  "vocabulary": [
+    "длина",
+    "по порядку",
+    "самая короткая",
+    "самая длинная",
+    "края"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": null
+  },
+  "skills": [
+    "measure-object-cm",
+    "draw-segment-cm",
+    "order-three-lengths"
+  ],
+  "correctional_development_focus": [
+    "Урок требует линейки — названа в приветствии и в шапке листа.",
+    "Длины задания 1 не повторяют длины предыдущего урока: ответ нельзя вспомнить, его надо измерить.",
+    "В задании 2 короткий и длинный отрезки проверяют разные трудности построения.",
+    "Ленты в задании 3 лежат не по возрастанию — проставить номера сверху вниз нельзя.",
+    "Самопроверка названа словами: каждый номер встречается ровно один раз.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения выстраиваются по нарастанию и по убыванию."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе прохождение темы сантиметра. Один лист 59.1, три задания. Нужна линейка. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "у каждой измеряемой линии есть картинка и название",
+      "приём упорядочения проговорён словами",
+      "проверка построения — измерением",
+      "поле черчения в клетку высотой три клетки"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №32. НЕ реестровый урок: реестровая запись одна — matematika-g1-l-0032 (реальный урок 58). Реальный номер урока в проекте — 59, рабочий лист 59.1 (запрос пользователя 2026-11-02). Методическая основа — 111/Учебники/Математика_1_класс_1_часть.md, стр. 66-69, и 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 31; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-02",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 54-59»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 59.1, 3 задания), answers.md, sources.md. Второе прохождение темы 32: измерение предметов и упорядочение трёх длин."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:51.862Z",
+  "updated_at": "2026-11-02T00:00:00.000Z"
+}

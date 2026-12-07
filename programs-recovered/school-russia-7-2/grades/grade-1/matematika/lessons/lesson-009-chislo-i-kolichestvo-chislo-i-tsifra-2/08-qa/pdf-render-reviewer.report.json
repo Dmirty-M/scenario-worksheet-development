@@ -1,0 +1,25 @@
+{
+  "gate": "GATE_11_HTML_PDF",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "pdf-render-reviewer",
+  "author_agent": "worksheet-html-engineer / print-css-engineer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "worksheet.pdf (output/pdf/school-russia-7-2/grade-1/matematika/lesson-009-chislo-i-kolichestvo-chislo-i-tsifra-2/worksheet.pdf) — ровно 1 страница A4, без горизонтального overflow. Автоматизированный npm run qa:pdf (qa/reports/pdf-qa-report.json, checkedAt 2026-08-17T10:50:55.961Z) отдал 0 findings и verdict PASS для 04-worksheet/worksheet.html этого урока. Ручной визуальный просмотр PDF (страница 1 из 1) и скриншота qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-009-chislo-i-kolichestvo-chislo-i-tsifra-2/worksheet.png подтверждает: все 3 .exercise-block (M1L9-E001/E002/E003) целиком помещаются на одной печатной странице, ни один блок не обрезан и не разорван между страницами (страница всего одна, вопрос page-break между блоками не возникает физически).",
+      "severity": "note",
+      "location": "output/pdf/school-russia-7-2/grade-1/matematika/lesson-009-chislo-i-kolichestvo-chislo-i-tsifra-2/worksheet.pdf"
+    },
+    {
+      "summary": "Печать фона/цвета (printBackground) воспроизводится корректно на всех декоративных элементах макета: градиентная плашка заголовка (розово-персиковый градиент), цветные левые акцент-полосы блоков заданий (красная/оранжевая/синяя), светло-голубые подложки под предметными карточками в заданиях 1 и 2, светло-голубые ячейки в бонусной строке задания 3, градиентная плашка футера. Ни один из этих элементов не отрендерился как пустой/белый — соответствует ожиданию print.css/PDF_OPTIONS.printBackground=true из scripts/export-pdf.mjs.",
+      "severity": "note",
+      "location": "output/pdf/school-russia-7-2/grade-1/matematika/lesson-009-chislo-i-kolichestvo-chislo-i-tsifra-2/worksheet.pdf"
+    },
+    {
+      "summary": "answers.pdf для этого урока отсутствует и не мог быть проверен по этому проходу: 05-answers/answers.html до сих пор является плейсхолдером (05-answers/answers.html.placeholder — 'answers.html создается worksheet-html-engineer по тому же макету, что и worksheet.html'), реальный answers.html не сгенерирован, соответственно scripts/qa-pdf.mjs (findLessonHtmlFiles) и output/pdf/.../lesson-009.../ не содержат answers.pdf. GATE_11_HTML_PDF для answers-версии этого урока не может считаться пройденным до генерации answers.html и его PDF-рендера — это отдельная задача для worksheet-html-engineer (не блокер для worksheet.pdf, который проверен и в порядке), но блокирует полное закрытие GATE_11 по уроку в целом.",
+      "severity": "major",
+      "location": "05-answers/answers.html.placeholder"
+    }
+  ],
+  "checked_at": "2026-08-17T12:00:00Z"
+}

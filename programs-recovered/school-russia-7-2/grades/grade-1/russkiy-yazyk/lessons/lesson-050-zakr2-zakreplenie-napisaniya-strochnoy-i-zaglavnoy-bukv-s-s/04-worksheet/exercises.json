@@ -1,0 +1,121 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9072",
+  "description": "Задания урока (task_attempt/task_review) — лист 72. Буква с без заготовки, первые целые слова (сон, усы), поиск имён среди напечатанных слов.",
+  "exercises": [
+    {
+      "exercise_id": "L9072-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9072",
+      "objective_id": "obj-1-bukva-s-bez-zagotovki",
+      "skill_id": "write-lowercase-s-unaided",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-syllable-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение буквы по памяти при опоре только на образец в начале строки",
+      "instruction": "Пропиши слоги самостоятельно.",
+      "task_content": {
+        "source": "Прописи. Часть 2, с. 32 файла — пустая строка с косой линейкой; слоги собраны из слов «нос» (ос), «сын» (сы) той же страницы и «усы» со с. 31",
+        "ruling_mm": 4,
+        "rows": 3,
+        "syllables": [
+          "ос",
+          "ус",
+          "сы"
+        ],
+        "support": "образец слога в начале строки, дальше строка пустая"
+      },
+      "answer_model": {
+        "критерий": [
+          "буквы стоят на одинаковом расстоянии друг от друга",
+          "полукруг остался открытым справа",
+          "все семь строк заполнены до конца"
+        ]
+      },
+      "expected_error": "Ставит буквы вплотную или с разными промежутками — без точек-ориентиров строка теряет ритм.",
+      "hint": "Между буквами помещается ещё одна такая же.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9072-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Высшая ступень опоры для этой буквы: образцов по строке больше нет, ребёнок держит и форму, и ритм. Правка пользователя 2026-11-27. Вместо семи строк с одной буквой — три строки со слогами ос, ус, сы."
+    },
+    {
+      "exercise_id": "L9072-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9072",
+      "objective_id": "obj-2-pervye-slova",
+      "skill_id": "write-first-words",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-word",
+      "difficulty": "core",
+      "cognitive_operation": "непрерывное письмо последовательности из трёх букв как одного слова",
+      "instruction": "Напиши слова.",
+      "task_content": {
+        "source": "Прописи. Часть 2, с. 31 файла, блок «Пишем соединение с буквой „с“», строки «сон», «сон», «усы» и ещё раз «усы»",
+        "ruling_mm": 4,
+        "rows": 4,
+        "words": [
+          "сон",
+          "сон",
+          "усы",
+          "усы"
+        ],
+        "support": "слова напечатаны бледно через всю строку — обводка"
+      },
+      "answer_model": {
+        "критерий": [
+          "буквы внутри слова соединены, слово не распадается на отдельные буквы",
+          "между словами есть промежуток",
+          "хвостик буквы у в слове «усы» уходит под строку"
+        ]
+      },
+      "expected_error": "Отрывает карандаш после каждой буквы — слово распадается на три отдельные буквы.",
+      "hint": "Слово пишется за один раз, от первой буквы до последней.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9072-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": "Слова «сон» и «усы» заданы самим пособием и встречались в корпусе как ЗВУКОВОЙ материал (пара «сом»/«сон» и диктовка на букву у). Здесь они впервые выступают как МАТЕРИАЛ ПИСЬМА — ребёнок не анализирует их, а пишет. См. 01-sources/sources.md §4.",
+      "source_note": "Две строки «сон» отличаются видом соединения (верхнее и нижнее) — так в пособии. Правка пользователя 2026-11-27. Строки 4 и 5 убраны."
+    },
+    {
+      "exercise_id": "L9072-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9072",
+      "objective_id": "obj-3-imena-sredi-slov",
+      "skill_id": "find-names-among-words",
+      "pedagogical_role": "check",
+      "exercise_type": "printed-words-circle-names",
+      "difficulty": "challenge",
+      "cognitive_operation": "различение заглавной и строчной буквы в напечатанном слове по её росту",
+      "instruction": "Обведи имена.",
+      "task_content": {
+        "items": [
+          "Сеня",
+          "совок",
+          "Серёжа",
+          "Степан",
+          "сундук",
+          "свеча"
+        ],
+        "printed_as": "слова напечатаны целиком"
+      },
+      "answer_model": {
+        "обвести": [
+          "Сеня",
+          "Серёжа",
+          "Степан"
+        ],
+        "не обводить": [
+          "совок",
+          "сундук",
+          "свеча"
+        ]
+      },
+      "expected_error": "Пытается прочитать слово целиком и теряется вместо того, чтобы посмотреть на первую букву.",
+      "hint": "Смотри только на первую букву: большая выше остальных.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9072-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Два имени стоят подряд в середине ряда — чередование через одно сломано, как и на листе 70."
+    }
+  ]
+}

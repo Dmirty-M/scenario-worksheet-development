@@ -1,0 +1,152 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0004",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 4,
+  "title": "Исторические памятники, старинные постройки. Природа и предметы, созданные человеком",
+  "slug": "istoricheskie-pamyatniki-starinnye-postroyki-priroda-i-predmety-sozdannye-chelovekom",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1202,
+    "calculated_duration_seconds": 1202,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 — честный хронометраж 1202 сек (20:02) вместо фиктивных 2700 сек. FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS требуют повторного прохождения."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Сформировать умение различать объекты природы и предметы, созданные человеком (рукотворный мир) — учебник ч.1, с. 14–17.",
+    "Познакомить с понятием «памятник культуры» на примере Покровского собора (храма Василия Блаженного), Московского Кремля и Красной площади (история строительства в ТРИ этапа: деревянная крепость → белокаменные стены при Дмитрии Донском → краснокирпичный Кремль при Иване Третьем, Спасская башня — ИСПРАВЛЕНО 2026-08-30: ранее ошибочно указывались только два этапа, без первого деревянного) — учебник ч.1, с. 14–17 и ч.2, с. 100–105.",
+    "Познакомить с историей памятника «Медный всадник» в Санкт-Петербурге (скульптор Этьен Фальконе создал БРОНЗОВУЮ фигуру всадника; камень «Гром-камень» — ОТДЕЛЬНЫЙ каменный постамент под статуей, не материал самой фигуры — ИСПРАВЛЕНО 2026-08-30: ранее формулировка ошибочно предполагала, что статуя сделана из камня; Екатерина Вторая) — учебник ч.2, с. 132–133."
+  ],
+  "planned_results": {
+    "personal": [
+      "бережное отношение к историческим памятникам и старинным постройкам как к наследию страны"
+    ],
+    "metasubject": [
+      "умение классифицировать объект как «природный» или «созданный человеком»",
+      "умение слушать короткий исторический рассказ о памятнике и выделять 1–2 факта из него"
+    ],
+    "subject": [
+      "различает природу и рукотворный мир",
+      "знает, что такое «памятник культуры»",
+      "узнаёт по изображению Московский Кремль, Красную площадь, Медный всадник"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "из урока 3: узнаёт по изображению Московский Кремль и Красную площадь, знает, что Москва и Санкт-Петербург — крупные города России",
+    "бытовое представление о разнице между природным объектом (дерево, гора) и сделанной человеком вещью (дом, игрушка)"
+  ],
+  "new_concepts": ["рукотворный мир", "памятник культуры (памятник истории)", "Кремль", "Красная площадь", "Медный всадник"],
+  "vocabulary": ["рукотворный мир", "памятник культуры (памятник истории)", "Кремль", "Красная площадь", "Медный всадник"],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [
+    "Формирование навыка классификации по признаку происхождения объекта (природа/создано человеком), а не по материалу, — многоканальное закрепление (лист + физкультминутка сразу после) одного простого противопоставления.",
+    "Предотвращение сужения понятия «памятник культуры» до статуи конкретному человеку — повторное явное проговаривание, что памятником может быть и здание, и скульптура, на двух разных примерах (Покровский собор, Медный всадник).",
+    "Формирование наглядного, доступного представления об историческом времени через приём «было — стало» на одном конкретном, дважды предъявленном примере (белокаменный → кирпичный Кремль) вместо абстрактного изложения хронологии.",
+    "Закрепление классификационного признака сразу двумя модальностями — зрительно-письменной (задание 1) и телесно-двигательной (физкультминутка «Природа — не природа», без разрыва по времени между ними)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.14",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-25", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.1", "date": "2026-08-25", "author": "production-manager", "summary": "Папка урока пересоздана 2026-08-25 под новым, одобренным пользователем названием темы («Исторические памятники, старинные постройки. Природа и предметы, созданные человеком» — из дословной формулировки КТП убрана часть «Значимые события истории родного края», у онлайн-школы нет единого «родного края» класса, см. title_override в 01-sources/sources.md и curriculum.json.provenance). Старая папка-дубликат с темой «родной край» была пустым шаблоном без контента и удалена по решению пользователя в диалоге; на диске не осталось следов дубликата (проверено)." },
+    { "version": "0.2", "date": "2026-08-25", "author": "production-manager", "summary": "Статус PLANNED → SOURCES_READY. Источники определены и внесены в 01-sources/sources.md (основной source_id остаётся DRAFT; title изменен явным USER_APPROVED решением пользователя от 2026-08-25; вспомогательные учебники okruzhayuschiy-mir-2-klass-1-chast и -2-chast — VERIFIED). source-verifier подтвердил 2026-08-25 постраничную сверку (ч.1 с. 14–17, ч.2 с. 96–108 и с. 132–133 — Кремль, Красная площадь, Медный всадник) и достаточность источников для перехода." },
+    { "version": "0.3", "date": "2026-08-25", "author": "production-manager", "summary": "Статус SOURCES_READY → BRIEF_READY. 00-brief/brief.md (world-around-us-expert) проверен на полноту и согласованность с lesson.json/01-sources/sources.md — факты (история Кремля, Медный всадник) совпадают с source-verifier сверкой дословно, правок не потребовалось. Открытый пункт §8 (памятники ограничены двумя столицами) корректно задокументирован как не блокирующий. Поля learning_objectives, planned_results, prerequisite_knowledge, new_concepts, vocabulary перенесены из brief.md §2–5 в lesson.json. correctional_development_focus оставлен пустым (TODO для adaptation-7-2-methodologist)." },
+    { "version": "0.4", "date": "2026-08-25", "author": "adaptation-7-2-methodologist", "summary": "Заполнен раздел 3 «Коррекционно-развивающие приёмы (вариант 7.2)» в 02-methodology/methodology.md (провенанс: SOURCES_REQUIRED.md M2 — NEEDS_SOURCE; опора на docs/methodology/OVZ_CONTENT_STANDARD.md и прецедент matematika-g1-l-0003/matematika-g3-l-0007, применённый к рискам, уже зафиксированным в §2/§4 этого урока — сортировка по материалу vs происхождению, сужение понятия «памятник»). correctional_development_focus (4 пункта) перенесён из итогового списка §3 methodology.md — темп/дозировка/опоры/повтор соответствуют разрешённым для мини-блока типам заданий (соединение линией, обведение по контуру), не завышают сложность уровня 2 класса." },
+    { "version": "0.5", "date": "2026-08-25", "author": "production-manager", "summary": "Статус BRIEF_READY → METHODOLOGY_READY. Проверены 02-methodology/methodology.md (§1–5 полностью заполнены; методичка покрывает первую цель урока дословно, вторая под-тема — история Кремля/Медный всадник — честно помечена как опирающаяся только на VERIFIED-учебник без топик-специфичного методического текста), 08-qa/methodology-qa.md (OVZ Production Parameters §1–8 заполнены содержательно, включая фиксированный порядок «белый камень → красный кирпич» и запрет смешения признака классификации «природа/рукотворное» с материалом объекта) и 03-script/timing-plan.md+.json (бюджет 44:20 = 2660 сек, в коридоре DRAFT 44:00–46:00; activity_type проставлен для каждого из 13 блоков; обоснование ритма разбирает 3 подряд идущих explanation-stage блока (block-02/03/04) и подтверждает, что единственный activity_type=explanation блок не граничит с другим explanation-блоком). GATE_3_METHODOLOGY=PASSED, GATE_4_SUBJECT_ACCURACY=PASSED (постраничная сверка source-verifier зафиксирована в v0.2/v0.3, world-around-us-expert), TIMING_PLAN_READY=PASSED (по docs/qa/QA_GATES.md этот под-гейт самоудостоверяется его же авторами lesson-timing-designer+script-activity-architect). Мелкий процессный пробел: чекбоксы «Согласование» для primary-school-methodologist и subject-expert в methodology.md не отмечены, хотя содержание §1–2 фактически написано и сверено с VERIFIED-учебником — не блокирует переход, рекомендуется донастроить чек-лист на будущее. GATE_5_ADAPTATION и OVZ_CONTENT_REVIEW_PASS сознательно ОСТАВЛЕНЫ NOT_STARTED: 08-qa/methodology-qa.md сам явно пишет «Вердикт: не проставляется на этом шаге... GATE_5_ADAPTATION/OVZ_CONTENT_REVIEW_PASS по факту готового сценария и рабочего листа», а docs/qa/QA_GATES.md → «Консолидация повторных ролей» прямо утверждает, что GATE_5_ADAPTATION не может закрыться раньше стадии, когда существуют И сценарий, И рабочий лист (независимый проверяющий correctional-pedagogy-reviewer, не ovz-lesson-adapter/adaptation-7-2-methodologist — авторы, а не checker). По той же логике ACTIVITY_BALANCE_PASS оставлен NOT_STARTED: его reviewer по таблице под-гейтов — cognitive-load-reviewer (не script-activity-architect, спроектировавший ритм), а 08-qa/timing-qa.md прямо помечает чекбокс невыполненным и «Вердикт: TODO» — независимое постфактум-подтверждение ещё не получено." },
+    { "version": "0.6", "date": "2026-08-25", "author": "production-manager", "summary": "Статус METHODOLOGY_READY → SCRIPT_DRAFT. Автор (script-writer) сообщил о завершении черновика 03-script (сценарий мини-блока «Россия — Родина», урок 4 из 5). Независимый аудит script-timing-auditor подтвердил FINAL_TIMING_PASS в 08-qa/timing-qa.md (итоговый прогон REVISION 4, вердикт PASS с незначительными оговорками), технические проверки scripts/check-timing.mjs и scripts/check-lesson-structure.mjs — PASS. FINAL_TIMING_PASS=PASSED, LESSON_STRUCTURE_PASS=PASSED на основании этих отчетов. GATE_6_SCRIPT сознательно ОСТАВЛЕН NOT_STARTED — по прямому указанию пользователя дальнейшие ревью-проверки сценария (child-language-editor, engagement-designer, storyboard и т.д., то есть полное содержательное ревью, покрывающее GATE_6_SCRIPT) на этом этапе пропущены, чтобы сразу перейти к производству рабочих листов по всем 5 урокам мини-блока. Это осознанный, явно запрошенный пользователем пропуск шага пайплайна, а не забытая проверка — GATE_6_SCRIPT остается открытым и должен быть закрыт до FINAL_QA/APPROVED." },
+    { "version": "0.7", "date": "2026-08-25", "author": "production-manager", "summary": "Технический production-проход по прямому срочному запросу пользователя (DOCX + рабочий лист PDF для уроков 1–5 мини-блока «Россия — Родина»): 04-worksheet/worksheet.html СОЗДАН впервые из актуального content.json (scripts/generate-worksheet-html.mjs — ранее для этого урока был только placeholder), 03-script/script.md и teleprompter.md пересобраны из script.data.json (scripts/generate-script-md.mjs), отрендерен output/pdf/.../worksheet.pdf (scripts/export-pdf.mjs) и output/docx/.../okruzhajuschij-mir-g2-l-0004.docx (scripts/export-docx.mjs). Технический QA рендера scripts/qa-pdf.mjs — PASS, 0 находок. Это МЕХАНИЧЕСКАЯ сборка уже существующих утверждённых данных (content.json/exercises.json были готовы) в производственные форматы, не новый контент. GATE_11_HTML_PDF сознательно ОСТАВЛЕН NOT_STARTED — технический скрипт не заменяет независимое ревью pdf-render-reviewer. GATE_6_SCRIPT/GATE_7_WORKSHEET/GATE_8_ANSWERS/GATE_9_ALIGNMENT/GATE_10_LANGUAGE/GATE_12_FINAL по-прежнему NOT_STARTED — содержательное ревью не запускалось, статус лесson остаётся SCRIPT_DRAFT. answers.html/PDF НЕ создавались — в проекте нет такого артефакта ни для одного урока (ответы поставляются как 05-answers/answers.md), пользовательский запрос буквально просил DOCX + рабочий лист PDF." },
+    { "version": "0.8", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Убран приём «готовая пара-образец» из ОБОИХ match-заданий урока по прямому запросу пользователя («в заданиях на соединение элементов убери «уже соединены», ребёнок должен соединять всё сам»). Задание 1 (OMG2L0004-E001, sort-classify): убрано pre_solved_pair — ребёнок распределяет все 5 картинок по столбцам сам (ранее «дерево» было дано как решённое). Задание 3 (OMG2L0004-E003): раньше было 2 пары, из которых 1 уже решена — теперь ОБЕ пары (Кремль/Покровский собор — Москва, Медный всадник — Санкт-Петербург) даны как полный derangement (правый столбец переставлен). Инструкции обоих заданий переформулированы без слов «уже соединены». СИНХРОНИЗАЦИЯ СО СЦЕНАРИЕМ: presenter_text и review-вопросы (scene-06, scene-11) уже не содержали ссылок на «готовый пример» — правок не потребовалось; только presenter_action переформулирован с показа конкретной решённой пары на нейтральное «показывает жестом, как рисовать линию, без готового ответа». Пересобраны script.md/teleprompter.md, worksheet.html, PDF, docx, komplekt. Обновлены exercises.json/content.md/answers.md." },
+    { "version": "0.9", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 2 класса окружающий мир, урок 4 из 5)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА под docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4). Старая версия сценария (13 сцен, 3 отдельных explanation-блока, без выделенных устных заданий) заменена на: приветствие → единое подробное объяснение (природа/рукотворный мир, Покровский собор, история Кремля, Медный всадник) → устная задача 1 (из чего Кремль был построен сначала) → проверка → физкультминутка (игра «Природа — не природа») → устная задача 2 (Медный всадник — здание или скульптура) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → итог → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен, сумма проверена). Факты не менялись — те же, уже VERIFIED (см. v0.2). Рабочий лист: задание 1 заменено с sort-classify (5 картинок по 2 столбцам) на circle-choose («что из этого природа?»); задание 2 заменено с draw («обведи по контуру Покровский собор» — несуществующее изображение pokrovskiy-sobor) на circle-choose («как называется собор на Красной площади?»). Задание 3 (match) не менялось. exercises.json/content.md/answers.md синхронизированы. FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS сброшены в NOT_STARTED (старые PASSED относились к прежней версии сценария). Пересобраны worksheet.html, PDF (проверено визуально), script.md/teleprompter.md, docx, komplekt. Статус остаётся SCRIPT_DRAFT." },
+    { "version": "0.10", "date": "2026-08-29", "author": "оркестратор (по прямому запросу пользователя — анализ и исправление уроков окружающего мира на основе новых источников 111/)", "summary": "Определение природы в объяснении (scene-02) уточнено: явно разделено на живую (растения/животные/грибы) и неживую (камни/вода/воздух) — точнее соответствует формулировке VERIFIED учебника (sources.md, ч.1 с.14-17). Задания/структура/тайминг не менялись. Пересобраны script.md/teleprompter.md, docx, komplekt — worksheet.html/PDF не менялись." },
+    { "version": "0.11", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 — прямое требование пользователя, включая «20 минут реального хронометража»; ДВЕ ФАКТИЧЕСКИЕ ОШИБКИ исправлены по прямому указанию пользователя)", "summary": "ФАКТИЧЕСКАЯ ПРАВКА 1: история Кремля исправлена с ошибочных ДВУХ этапов (белый камень → красный кирпич) на ПРАВИЛЬНЫЕ ТРИ (деревянная крепость → белокаменные стены при Дмитрии Донском → краснокирпичный при Иване Третьем) — первый деревянный этап отсутствовал во всех предыдущих версиях этого урока. ФАКТИЧЕСКАЯ ПРАВКА 2: описание Медного всадника исправлено — было ошибочно «Её [статую] сделал скульптор Этьен Фальконе... из огромного камня, который назвали Гром-камень» (смешивало бронзовую статую и каменный постамент в один объект из одного материала); теперь чётко разделено: сама фигура всадника — БРОНЗОВАЯ, а «Гром-камень» — отдельный каменный постамент под ней. Обе правки внесены также в устную задачу 2 (было «здание или скульптура» без уточнения материала — теперь явно проверяет понимание разницы статуя/постамент) и в itog. Хронометраж пересчитан: честные 1202 сек (20:02) вместо фиктивных 2700 сек. Единый монолог разбит на короткие циклы наблюдение/вопрос. Физкультминутка перенесена между письменными заданиями 1 и 2. Убраны запрещённые фразы. Рабочий лист не изменён. GATE_4_SUBJECT_ACCURACY/TIMING_PLAN_READY/FINAL_TIMING_PASS/LESSON_STRUCTURE_PASS сброшены в NOT_STARTED — требуют повторной независимой проверки для исправленных фактов и новой версии сценария. Пересобраны script.md/teleprompter.md, docx, komplekt." },
+    { "version": "0.12", "date": "2026-09-06", "author": "оркестратор (по прямому запросу пользователя)", "summary": "Задание 1 (OMG2L0004-E001): формулировка заменена на «Посмотри на эти слова. Найди среди них то, что создано природой, и обведи каждое такое слово», список слов расширен с 3 («Облако», «Машина», «Дом») до 9 добавлением «Луна, Подушка, Самолёт, Вилка, Цветок, Камень». Уточняющий вопрос пользователю: после расширения природных объектов стало 4 (Облако/Луна/Цветок/Камень), а не 1 — пользователь подтвердил вариант «обвести ВСЕ природные» (не единственный ответ), поэтому инструкция/answer_model/answers.md переведены на множественное число. Задание 3 (OMG2L0004-E003): левый столбец («Кремль / Покровский собор», «Медный всадник») заменён на фотографии (pokrovskiy-sobor/mednyy-vsadnik, assets/illustrations/propis/, registries/assets/assets-index.json), приведены к одинаковому пиксельному размеру (800x600, cover-crop). templates/html/worksheet-template.html дополнен новыми ключами PICTURE_IMAGE_AVAILABLE (аддитивно). Правка ТОЛЬКО в 04-worksheet/(content.json/exercises.json/content.md)/05-answers/answers.md — script.data.json/script.md/teleprompter.md не тронуты (пользователь не просил менять сценарий). Пересобраны worksheet.html и PDF, визуально проверены (Read PDF) — 9 слов легли в сетку 3×3, обе фотографии на месте и одинакового размера, обрезки нет. GATE_7_WORKSHEET/GATE_8_ANSWERS не запускались (точечная правка, не полное ревью)." },
+    { "version": "0.13", "date": "2026-09-06", "author": "оркестратор (по прямому запросу пользователя)", "summary": "МЕХАНИЧЕСКАЯ пересборка output/docx/.../okruzhajuschij-mir-g2-l-0004.docx (scripts/export-docx.mjs --real-lesson-number 4) и папки-поставки output/komplekty/.../«...(урок 4)» (scripts/export-komplekt.mjs), чтобы отразить правку рабочего листа из v0.12. Содержание script.data.json НЕ менялось (по прямому запросу пользователя «не меняй содержание docx») — раздел заданий docx собирается из уже обновлённого exercises.json (9 слов задания 1, фото задания 3 отражены текстовой подписью), раздел сценария — из неизменного script.data.json. worksheet.pdf в komplekt — уже пересобранный (v0.12)." },
+    { "version": "0.14", "date": "2026-09-06", "author": "оркестратор (по прямому запросу пользователя — «сделай их крупнее», «они должны быть видимы на листе», «не нужно обводить их отдельной линией»)", "summary": "Задание 3 (OMG2L0004-E003): фотографии увеличены с 11мм до 90мм высотой (только 2 строки — больше свободного места, чем в уроке 3) И показаны без рамки-бокса .match-box (добавлен per-ячейка флаг no_box_border, реализован в templates/html/worksheet-template.html: новый CSS-класс .match-box--plain + условная простановка класса в patternMatch — правый текстовый столбец рамку сохраняет, аддитивно, не влияет на другие уроки). Т.к. такой размер не помещался на одну страницу с заданиями 1–2 без обрезки (обнаружено визуальной проверкой PDF), рабочий лист РАЗБИТ на 2 физические страницы (worksheet.html + worksheet-p2.html, --index-offset 2, номер листа «4.2») по правилу §1.12 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md. Пересобраны оба PDF (визуально проверены — фото целиком видны, без рамки, обрезки нет), docx НЕ трогался, komplekt пересобран: старый однофайловый «Рабочий лист (урок 4).pdf» удалён, заменён на «..., часть 1.pdf» + «..., часть 2.pdf»." }
+  ],
+  "created_at": "2026-08-25T08:40:02.466Z",
+  "updated_at": "2026-09-06T00:00:00.000Z"
+}

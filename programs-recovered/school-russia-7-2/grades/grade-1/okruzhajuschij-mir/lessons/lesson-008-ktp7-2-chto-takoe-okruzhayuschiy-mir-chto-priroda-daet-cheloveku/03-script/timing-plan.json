@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9012",
+  "real_lesson_number": 12,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Требование пользователя 2026-09-26 + правило «45:00 — пол».",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie", "content": "Пик и Тиша, противоречие «дерево и книга»" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 170, "scene": "scene-02-put-derevo-kniga", "content": "путь 1 — образец структуры" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 180, "scene": "scene-03-hlopok-i-tkan", "content": "путь 2 — хлопок и футболка" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 180, "scene": "scene-04-pesok-i-steklo", "content": "путь 3 — песок и стакан, правило безопасности" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 170, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — что было в начале" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 180, "scene": "scene-06-hleb-iz-zerna", "content": "путь 4 — зерно и хлеб, труд людей" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 170, "scene": "scene-07-chto-my-mozhem-dat-prirode", "content": "пять посильных дел" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 160, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — хорошо или плохо для природы" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 130, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 110, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 50 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 110, "scene": "scene-11-zad1-proverka", "exercise_number": 1 },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "«путь хлеба», сидя, без Пика и Тиши" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 90, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 30 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 110, "scene": "scene-14-zad2-proverka", "exercise_number": 2 },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 340, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 240 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 110, "scene": "scene-16-zad3-proverka", "exercise_number": 3 },
+    { "block_id": "block-17", "stage": "summary", "seconds": 140, "scene": "scene-17-itog", "content": "3 главные мысли" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie", "content": "путь одной вещи + выбрать одно дело" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1865,
+    "student_activity_seconds": 380,
+    "worksheet_seconds": 320,
+    "transition_seconds": 135,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

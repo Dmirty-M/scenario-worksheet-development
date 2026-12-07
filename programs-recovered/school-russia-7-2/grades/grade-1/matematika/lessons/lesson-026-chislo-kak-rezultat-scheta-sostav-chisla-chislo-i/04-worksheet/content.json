@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g1-l-0026",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Число и цифра 8",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 46.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 46 --sheet-number \"46.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L0026-E001",
+      "exercise_ref": "L0026-E001",
+      "type": "trace-rows",
+      "instruction": "Задание 1. Обведи цифру 8, а потом пиши сам. Руку не отрывай.",
+      "difficulty": "intro",
+      "rows": [
+        { "caption": "Обведи две первые, дальше пиши сам.", "cells": [ { "cell": "digit", "value": "8" }, { "cell": "digit", "value": "8" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "Здесь с точками только одна.", "cells": [ { "cell": "digit", "value": "8" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Главный критерий цифры 8 — непрерывность линии: при отрыве руки получаются два отдельных кружочка. Это проверяется пальцем по контуру, а не на глаз."
+    },
+    {
+      "exercise_id": "L0026-E002",
+      "exercise_ref": "L0026-E002",
+      "type": "trace-rows",
+      "instruction": "Задание 2. Сосчитай предметы и напиши цифру в пустой клетке.",
+      "difficulty": "core",
+      "rows": [
+        { "caption": "Сколько грибов?", "cells": [ { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "icon", "icon": "🍄" }, { "cell": "empty" } ] },
+        { "caption": "А сколько морковок?", "cells": [ { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "icon", "icon": "🥕" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Ряды отличаются на один предмет (8 и 7) — образование нового числа показано длиной ряда, тем же способом, что при введении чисел 6 и 7. Узнаваемый формат освобождает внимание для нового содержания — состава числа в задании 3."
+    },
+    {
+      "exercise_id": "L0026-E003",
+      "exercise_ref": "L0026-E003",
+      "type": "trace-rows",
+      "instruction": "Задание 3. Сосчитай синие кружки и красные. Напиши обе цифры.",
+      "difficulty": "challenge",
+      "rows": [
+        { "caption": "Сколько синих?", "cells": [ { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "empty" } ] },
+        { "caption": "А сколько красных?", "cells": [ { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Первое в курсе задание на СОСТАВ числа: ребёнок считает две части (5 и 3), а вопрос о целом («сколько всего?») ведущая задаёт устно в проверке. Записи равенства нет — сложение ещё не изучено, поэтому целое остаётся устным выводом."
+    }
+  ]
+}

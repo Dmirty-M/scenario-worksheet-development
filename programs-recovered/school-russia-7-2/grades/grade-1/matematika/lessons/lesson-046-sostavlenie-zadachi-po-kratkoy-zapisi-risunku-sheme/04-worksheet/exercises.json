@@ -1,0 +1,77 @@
+{
+  "lesson_id": "matematika-g1-l-0046",
+  "description": "Задания листа 84 (реальный урок 84). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0046-E001",
+      "lesson_id": "matematika-g1-l-0046",
+      "objective_id": "obj-1-zadacha-po-risunku",
+      "skill_id": "compose-problem-from-picture",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "intro",
+      "cognitive_operation": "составление задачи по рисунку",
+      "duplication_signature": "compose-problem-numbers-from-picture",
+      "instruction": "Задание 1. Составь задачу по рисунку. Запиши решение и ответ.",
+      "answer_model": {
+        "первое число": "3",
+        "второе число": "4",
+        "решение": "3 + 4 = 7 (г.)",
+        "ответ": "7 гусениц"
+      },
+      "expected_error": "В первую клеточку вписывается общее число гусениц (семь).",
+      "hint": "Первое число — верхний ряд, второе — нижний.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0046-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Урок 43 «Составление задач по рисунку» поурочных разработок математики 1 класса. Там задачу составляют устно; печатная форма с пустыми клеточками вместо чисел — приём автора: первоклассник с ЗПР ещё не может записать задачу словами, но может взять числа из модели и прочитать получившийся текст целиком."
+    },
+    {
+      "exercise_id": "L0046-E002",
+      "lesson_id": "matematika-g1-l-0046",
+      "objective_id": "obj-2-zadacha-po-sheme",
+      "skill_id": "compose-problem-from-scheme",
+      "pedagogical_role": "practice",
+      "exercise_type": "part-whole-bar",
+      "difficulty": "core",
+      "cognitive_operation": "составление задачи по схеме",
+      "duplication_signature": "compose-problem-numbers-from-scheme",
+      "instruction": "Задание 2. Составь задачу по схеме. Запиши решение и ответ.",
+      "answer_model": {
+        "первое число": "5",
+        "второе число": "4",
+        "решение": "5 + 4 = 9 (л.)",
+        "ответ": "9 лодочек"
+      },
+      "expected_error": "Числа переставляются местами, и задача перестаёт соответствовать схеме.",
+      "hint": "Левая часть схемы — первое число задачи.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0046-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Схема «части — целое» введена на уроке 80 этого комплекта; здесь она впервые выступает не моделью готовой задачи, а источником для составления новой."
+    },
+    {
+      "exercise_id": "L0046-E003",
+      "lesson_id": "matematika-g1-l-0046",
+      "objective_id": "obj-3-svoi-chisla",
+      "skill_id": "compose-own-problem",
+      "pedagogical_role": "assessment",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "challenge",
+      "cognitive_operation": "составление задачи с собственными числами",
+      "duplication_signature": "compose-problem-own-numbers",
+      "instruction": "Задание 3. Придумай свою задачу. Возьми числа меньше пяти.",
+      "answer_model": {
+        "числа": "любые два меньше пяти",
+        "решение": "совпадает с выбранными числами",
+        "ответ": "их сумма"
+      },
+      "expected_error": "Берутся числа больше пяти, и сумма выходит за десяток.",
+      "hint": "Проверь себя: оба числа меньше пяти, ответ больше каждого из них.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0046-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Сюжет («про пуговицы») задан за ребёнка нарочно: придумывать одновременно и числа, и сюжет для первоклассника с ЗПР — две задачи сразу."
+    }
+  ]
+}

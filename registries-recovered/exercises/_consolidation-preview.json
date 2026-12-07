@@ -1,0 +1,1157 @@
+{
+  "newEntries": [
+    {
+      "exercise_id": "L006-E001",
+      "lesson_id": "matematika-g3-l-0006",
+      "exercise_type": "compute-column",
+      "cognitive_operation": "computation",
+      "skill_id": "computation-addition-subtraction-100",
+      "objective_id": "obj-computation-addition-subtraction-100",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "1ab4e003cf8dc947",
+        "structure_signature": "479d2f50090f7121",
+        "semantic_signature": "962db229e475e5af"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.621Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E002",
+      "lesson_id": "matematika-g3-l-0006",
+      "exercise_type": "compare-sign",
+      "cognitive_operation": "comparison",
+      "skill_id": "comparison-numbers-100",
+      "objective_id": "obj-comparison-numbers-expressions-100",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "886bc456f90c078d",
+        "structure_signature": "b2891fcd9fc73c6d",
+        "semantic_signature": "5ee80c06634b62dc"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E003",
+      "lesson_id": "matematika-g3-l-0006",
+      "exercise_type": "fill-in-box",
+      "cognitive_operation": "application",
+      "skill_id": "find-unknown-component",
+      "objective_id": "obj-find-unknown-component",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "2a00bb1f205a8ede",
+        "structure_signature": "1fdad16ea96160e4",
+        "semantic_signature": "feffeb72a329b33d"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E004",
+      "lesson_id": "matematika-g3-l-0006",
+      "exercise_type": "write-answer-structured",
+      "cognitive_operation": "application",
+      "skill_id": "word-problem-1-step",
+      "objective_id": "obj-word-problem-1-step",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "aae17e2b459a4a99",
+        "structure_signature": "5d28b1693a866ea1",
+        "semantic_signature": "135a995d144b847a"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E001",
+      "lesson_id": "matematika-g3-l-0007",
+      "exercise_type": "fill-in-table",
+      "cognitive_operation": "analysis",
+      "skill_id": "identify-given-and-question",
+      "objective_id": "obj-analyze-given-find",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "9dc4c9d9c18c5760",
+        "structure_signature": "5dbcb91ef330eb43",
+        "semantic_signature": "1f15c53e9a9ec765"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E002",
+      "lesson_id": "matematika-g3-l-0007",
+      "exercise_type": "fill-in-schema",
+      "cognitive_operation": "representation",
+      "skill_id": "build-part-part-whole-schema",
+      "objective_id": "obj-represent-as-model",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "4cd2f598d2adc5b0",
+        "structure_signature": "b956708ad1d84086",
+        "semantic_signature": "6c1f898c9e687401"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E003",
+      "lesson_id": "matematika-g3-l-0007",
+      "exercise_type": "write-answer-structured",
+      "cognitive_operation": "application",
+      "skill_id": "solve-word-problem-relation-more",
+      "objective_id": "obj-solve-relation-more",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "e6acb1982a12650a",
+        "structure_signature": "5d28b1693a866ea1",
+        "semantic_signature": "eddcb2337c24b830"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E004",
+      "lesson_id": "matematika-g3-l-0007",
+      "exercise_type": "true-false",
+      "cognitive_operation": "judgement",
+      "skill_id": "evaluate-relation-statement",
+      "objective_id": "obj-evaluate-truth-statement",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "42d4b67f911bb3d4",
+        "structure_signature": "b3e083f9a5999774",
+        "semantic_signature": "2d17754efffe3595"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.622Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E001",
+      "lesson_id": "matematika-g3-l-0008",
+      "exercise_type": "draw-and-label",
+      "cognitive_operation": "construction",
+      "skill_id": "draw-segment-with-ruler",
+      "objective_id": "obj-draw-segment-given-length",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "0653b53e2c9fa24c",
+        "structure_signature": "ba5d280939f32965",
+        "semantic_signature": "70c1607463fc723e"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E002",
+      "lesson_id": "matematika-g3-l-0008",
+      "exercise_type": "draw-and-label",
+      "cognitive_operation": "construction",
+      "skill_id": "draw-square-on-grid",
+      "objective_id": "obj-draw-square-given-side",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "9a05f430077afad9",
+        "structure_signature": "ba5d280939f32965",
+        "semantic_signature": "8b558d18efd0ff9b"
+      },
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Механика ответа (draw-and-label: начертить фигуру заданного размера от предзаданной точки-старт, затем подписать буквами по порядку) намеренно повторяется в заданиях 1-3 этого урока — для детей 3 класса с ОВЗ 7.2 устойчивая, уже отработанная форма ответа снижает когнитивную нагрузку на понимание ФОРМАТА задания, позволяя сосредоточиться на смене содержательного признака (отрезок → квадрат → прямоугольник, растущее число элементов построения: 1 линия → 4 равные стороны → 4 разные стороны). Тип фигуры, число сторон, наличие/отсутствие линейки (клетки для 2-3, линейка для 1) и визуальный маркер — разные (methodology.md §2/§3, OVZ Production Parameters). Соответствует принципу docs/methodology/OVZ_CONTENT_STANDARD.md 'REPETITION IS NOT AUTOMATICALLY AN ERROR'.",
+        "approved_by": "adaptation-7-2-methodologist (methodology.md §3, реальный Agent-tool проход)"
+      },
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E003",
+      "lesson_id": "matematika-g3-l-0008",
+      "exercise_type": "draw-and-label",
+      "cognitive_operation": "construction",
+      "skill_id": "draw-rectangle-on-grid",
+      "objective_id": "obj-draw-rectangle-given-sides",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "09f572c7e4f932c7",
+        "structure_signature": "ba5d280939f32965",
+        "semantic_signature": "0f7b2cb4944e41b4"
+      },
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "См. обоснование в L008-E002 (та же логика прогрессии draw-and-label). Прямоугольник добавляет содержательное усложнение — две РАЗНЫЕ длины сторон вместо равных (квадрат) или одной линии (отрезок), проверяет различение длины/ширины, не механическую копию задания 2.",
+        "approved_by": "adaptation-7-2-methodologist (methodology.md §3, реальный Agent-tool проход)"
+      },
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E004",
+      "lesson_id": "matematika-g3-l-0008",
+      "exercise_type": "read-and-write",
+      "cognitive_operation": "recognition",
+      "skill_id": "read-figure-name-from-letters",
+      "objective_id": "obj-read-labeled-figure",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "61dadda1b48b25b7",
+        "structure_signature": "4f0697a150ceee4f",
+        "semantic_signature": "d5543cb93dbb36ce"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E001",
+      "lesson_id": "matematika-g3-l-0009",
+      "exercise_type": "measure-and-record",
+      "cognitive_operation": "measurement",
+      "skill_id": "measure-length-with-ruler",
+      "objective_id": "obj-measure-length-ruler",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "d6a2f33a0783e852",
+        "structure_signature": "d95d602140070ac4",
+        "semantic_signature": "c56493365cb021bc"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E002",
+      "lesson_id": "matematika-g3-l-0009",
+      "exercise_type": "order-sequence",
+      "cognitive_operation": "comparison",
+      "skill_id": "order-by-length",
+      "objective_id": "obj-order-objects-by-length",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "dc29c67f74ce1839",
+        "structure_signature": "9c95807c62e8358a",
+        "semantic_signature": "08e89f9b7e6a13d0"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E003",
+      "lesson_id": "matematika-g3-l-0009",
+      "exercise_type": "circle-and-compute",
+      "cognitive_operation": "comparison",
+      "skill_id": "compare-length-find-difference",
+      "objective_id": "obj-compare-length-difference",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "28a425062134839f",
+        "structure_signature": "73160316b76c3c45",
+        "semantic_signature": "abf9c32b885e230b"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E004",
+      "lesson_id": "matematika-g3-l-0009",
+      "exercise_type": "write-answer-structured",
+      "cognitive_operation": "application",
+      "skill_id": "solve-word-problem-length",
+      "objective_id": "obj-solve-length-word-problem",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "f499bf6972dbc6f8",
+        "structure_signature": "5d28b1693a866ea1",
+        "semantic_signature": "516596a56bd00564"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.623Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E001",
+      "lesson_id": "matematika-g3-l-0010",
+      "exercise_type": "read-table-answer",
+      "cognitive_operation": "extraction",
+      "skill_id": "extract-data-from-table",
+      "objective_id": "obj-read-table",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "6d1a3cf43d54bbaa",
+        "structure_signature": "8b6a39df12171df9",
+        "semantic_signature": "747721fe9651bad6"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E002",
+      "lesson_id": "matematika-g3-l-0010",
+      "exercise_type": "read-diagram-answer",
+      "cognitive_operation": "extraction",
+      "skill_id": "read-bar-diagram-basic",
+      "objective_id": "obj-read-diagram-basic",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "ad542a80152b6e30",
+        "structure_signature": "9650e707a3ef488f",
+        "semantic_signature": "b40ddaee14040c19"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E003",
+      "lesson_id": "matematika-g3-l-0010",
+      "exercise_type": "read-text-compute",
+      "cognitive_operation": "application",
+      "skill_id": "extract-data-from-text-and-compute",
+      "objective_id": "obj-extract-from-text-compute",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "86ed2ebc65a87bf1",
+        "structure_signature": "b30433161b55923b",
+        "semantic_signature": "d7dd725737b0b9f9"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E004",
+      "lesson_id": "matematika-g3-l-0010",
+      "exercise_type": "compare-and-find-error",
+      "cognitive_operation": "comparison",
+      "skill_id": "compare-data-across-forms",
+      "objective_id": "obj-compare-forms-find-mismatch",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "ca262d87540f3d87",
+        "structure_signature": "eeb832d6b349e00a",
+        "semantic_signature": "ed96f77a4b6b52e9"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "exercise_type": "circle-mark",
+      "cognitive_operation": "recognition",
+      "skill_id": "recognition-of-common-root",
+      "objective_id": "obj-priznak-1-obshaya-chast",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "ebb463a6466fdbb6",
+        "structure_signature": "98ea0e3998e09cb0",
+        "semantic_signature": "e73ab10e22f62cdc"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "exercise_type": "cross-out-odd",
+      "cognitive_operation": "comparison",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "objective_id": "obj-priznak-2-obshee-znachenie",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "a66ef3b3eb964a07",
+        "structure_signature": "f1a865ba2091c50a",
+        "semantic_signature": "1ed27d08e6755ed6"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "exercise_type": "sort-into-frames",
+      "cognitive_operation": "classification",
+      "skill_id": "distinguishing-related-words-from-synonyms",
+      "objective_id": "obj-razgranichenie-so-sinonimami",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "80bf5049200b3737",
+        "structure_signature": "5b8e4f02834ef99f",
+        "semantic_signature": "de73015de9e51107"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L006-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0006",
+      "exercise_type": "circle-and-cross-out",
+      "cognitive_operation": "comparison",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "objective_id": "obj-priznak-1-i-2-zakreplenie",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "68fa98a60ad7acfa",
+        "structure_signature": "2fb0c61e05942984",
+        "semantic_signature": "e6cf5a7dc7f3b81d"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "exercise_type": "write-check-word",
+      "cognitive_operation": "application",
+      "skill_id": "checking-unstressed-vowel-in-root",
+      "objective_id": "obj-podbor-proverochnogo-slova",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "e487b8acf4952ee2",
+        "structure_signature": "282d5b3745ef2e61",
+        "semantic_signature": "4d1e46f13c19220f"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "exercise_type": "fill-letter",
+      "cognitive_operation": "application",
+      "skill_id": "checking-unstressed-vowel-in-root",
+      "objective_id": "obj-vstavit-bukvu-po-dannomu-slovu",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "65476f87806ec8da",
+        "structure_signature": "7613ec9b75431681",
+        "semantic_signature": "6c2b1571c2644e43"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "exercise_type": "choose-correct-check-word",
+      "cognitive_operation": "comparison",
+      "skill_id": "distinguishing-valid-check-word",
+      "objective_id": "obj-naiti-oshibku-v-proverke",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "0efe839c239dbf5b",
+        "structure_signature": "c571f38911d091d5",
+        "semantic_signature": "b595bd3c35563935"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L007-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "exercise_type": "write-check-word-and-letter",
+      "cognitive_operation": "application",
+      "skill_id": "checking-unstressed-vowel-in-root",
+      "objective_id": "obj-samostoyatelnaya-proverka",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "f6b61e34821ee01f",
+        "structure_signature": "eda7cda46521f1a6",
+        "semantic_signature": "9e998642ec92308a"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.624Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "recognition",
+      "skill_id": "identifying-text-type",
+      "objective_id": "obj-opredelenie-opisaniya",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "3b9ad35be38bbee9",
+        "structure_signature": "2d3ed5187587c5d0",
+        "semantic_signature": "d7005b95d0f9020d"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "recognition",
+      "skill_id": "identifying-text-type",
+      "objective_id": "obj-opredelenie-povestvovaniya",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "5563a612c2898cc5",
+        "structure_signature": "2d3ed5187587c5d0",
+        "semantic_signature": "2793779ac83e7362"
+      },
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Механика ответа (read-and-circle-card: прочитать текст, обвести одну из трёх постоянных карточек типа) намеренно повторяет задание 1 — прямое требование OVZ Production Parameters (08-qa/methodology-qa.md п.4): единый формат ответа на всех 4 заданиях снижает нагрузку на понимание формата задания для ребёнка 7.2, позволяя сосредоточиться на смене содержательного признака (тип текста), а не на новом формате ответа каждый раз. Текст, опорный вопрос и правильный ответ — разные.",
+        "approved_by": "adaptation-7-2-methodologist (methodology-qa.md п.4), production-manager при формировании exercises.json"
+      },
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "recognition",
+      "skill_id": "identifying-text-type",
+      "objective_id": "obj-opredelenie-rassuzhdeniya",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "787045e8d55f2faa",
+        "structure_signature": "2d3ed5187587c5d0",
+        "semantic_signature": "f9d8857ae6378492"
+      },
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Тот же принцип, что и в L008-E002 — единый формат ответа по прямому требованию OVZ Production Parameters п.4. Текст, опорный вопрос и правильный ответ — разные, это методически самый сложный тип текста урока.",
+        "approved_by": "adaptation-7-2-methodologist (methodology-qa.md п.4), production-manager при формировании exercises.json"
+      },
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L008-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0008",
+      "exercise_type": "read-and-circle-card",
+      "cognitive_operation": "classification",
+      "skill_id": "identifying-text-type-among-three",
+      "objective_id": "obj-primenenie-algoritma-posledovatelnogo-isklyucheniya",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "f9e3ad73d634e074",
+        "structure_signature": "15e96a5c0c173e2f",
+        "semantic_signature": "81957126ee1e263a"
+      },
+      "justified_repetition": {
+        "repeats_exercise_id": "L008-E001",
+        "reason": "Тот же формат ответа (OVZ Production Parameters п.4), но качественно другая когнитивная операция (classification вместо recognition — тип не подсказан заранее, требуется полный алгоритм последовательного исключения, а не просто узнавание по уже названному признаку). Новая тема текста (клён), не пересекается с предыдущими тремя (белка/щенок/медведь).",
+        "approved_by": "adaptation-7-2-methodologist (methodology-qa.md п.4), production-manager при формировании exercises.json"
+      },
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0009",
+      "exercise_type": "circle-choice-two-options",
+      "cognitive_operation": "recognition",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "objective_id": "obj-bazovoe-razlichenie-pary",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "3f7dee11952c1e3e",
+        "structure_signature": "428775b509599a01",
+        "semantic_signature": "1b2e43966814ed19"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0009",
+      "exercise_type": "cross-out-odd",
+      "cognitive_operation": "comparison",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "objective_id": "obj-tretiy-lishniy-omonim",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "29061018ba80cbc9",
+        "structure_signature": "f1a865ba2091c50a",
+        "semantic_signature": "287e0900fe3c899d"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0009",
+      "exercise_type": "sort-into-frames-with-checkbox",
+      "cognitive_operation": "classification",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "objective_id": "obj-sortirovka-2-gruppy",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "3759cdd41c4b057d",
+        "structure_signature": "8835c90b3185bac4",
+        "semantic_signature": "e848d00813873052"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L009-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0009",
+      "exercise_type": "sort-into-two-labeled-groups",
+      "cognitive_operation": "classification",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots",
+      "objective_id": "obj-itogovoe-zakreplenie",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "5da696b61a59a876",
+        "structure_signature": "52e6ce6fff90c176",
+        "semantic_signature": "3aa63059fd2c543c"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0010",
+      "exercise_type": "write-check-word",
+      "cognitive_operation": "application",
+      "skill_id": "checking-paired-consonant-in-root",
+      "objective_id": "obj-podbor-proverochnogo-slova-soglasnaya",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "7ec3cda09e248bbb",
+        "structure_signature": "282d5b3745ef2e61",
+        "semantic_signature": "605cfd981ab8a878"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0010",
+      "exercise_type": "fill-letter",
+      "cognitive_operation": "application",
+      "skill_id": "checking-paired-consonant-in-root",
+      "objective_id": "obj-vstavit-bukvu-po-dannomu-slovu-soglasnaya",
+      "pedagogical_role": "reinforce",
+      "signatures": {
+        "text_signature": "cb92e1df142ae869",
+        "structure_signature": "7613ec9b75431681",
+        "semantic_signature": "e49f177338b711d3"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0010",
+      "exercise_type": "choose-correct-check-word",
+      "cognitive_operation": "comparison",
+      "skill_id": "distinguishing-valid-check-word",
+      "objective_id": "obj-naiti-oshibku-v-proverke-soglasnaya",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "911f301d0b074e55",
+        "structure_signature": "c571f38911d091d5",
+        "semantic_signature": "33720e302b19abf5"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L010-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0010",
+      "exercise_type": "write-check-word-and-letter",
+      "cognitive_operation": "application",
+      "skill_id": "checking-paired-consonant-in-root",
+      "objective_id": "obj-samostoyatelnaya-proverka-soglasnaya",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "3561236908676a6a",
+        "structure_signature": "eda7cda46521f1a6",
+        "semantic_signature": "bd776703dc1f1818"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L001-E001",
+      "lesson_id": "russkiy-yazyk-g4-l-0001",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "skill_id": "recognition-of-context",
+      "objective_id": "obj-hear-russian-everywhere",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "4a54d8035ca985ad",
+        "structure_signature": "8bc273937e1567b4",
+        "semantic_signature": "bab9e8e504c6be67"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L001-E002",
+      "lesson_id": "russkiy-yazyk-g4-l-0001",
+      "exercise_type": "sort-classify",
+      "cognitive_operation": "classification",
+      "skill_id": "classification-of-terms",
+      "objective_id": "obj-peoples-of-russia",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "a32945b1e09adc2e",
+        "structure_signature": "559a0e0fe9cc3e52",
+        "semantic_signature": "1c7c56d701ac9baf"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L001-E003",
+      "lesson_id": "russkiy-yazyk-g4-l-0001",
+      "exercise_type": "open-question",
+      "cognitive_operation": "application",
+      "skill_id": "application-own-example",
+      "objective_id": "obj-apply-concept",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "6057bb73b4377efd",
+        "structure_signature": "3f7c709198a55c55",
+        "semantic_signature": "2d8b7771dcc9212a"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.625Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L002-E001",
+      "lesson_id": "russkiy-yazyk-g4-l-0002",
+      "exercise_type": "write-answer",
+      "cognitive_operation": "analysis",
+      "skill_id": "algorithm-application",
+      "objective_id": "obj-sound-letter-analysis",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "c96555cd169ded5e",
+        "structure_signature": "12d84f0f454f9dc8",
+        "semantic_signature": "8de39ec549bbf8e7"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L002-E002",
+      "lesson_id": "russkiy-yazyk-g4-l-0002",
+      "exercise_type": "match",
+      "cognitive_operation": "comparison",
+      "skill_id": "sound-property-matching",
+      "objective_id": "obj-sound-characteristics",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "8a9d4093137f6f90",
+        "structure_signature": "00b579fbcdb0e8fc",
+        "semantic_signature": "f53d611a80c28f36"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L002-E003",
+      "lesson_id": "russkiy-yazyk-g4-l-0002",
+      "exercise_type": "true-false",
+      "cognitive_operation": "recognition",
+      "skill_id": "true-false-recognition",
+      "objective_id": "obj-vowel-consonant-recognition",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "81e1ccb68cee055e",
+        "structure_signature": "c33c16e91105c2a9",
+        "semantic_signature": "8af8fef03b881f47"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L003-E001",
+      "lesson_id": "russkiy-yazyk-g4-l-0003",
+      "exercise_type": "write-answer",
+      "cognitive_operation": "analysis",
+      "skill_id": "root-identification",
+      "objective_id": "obj-find-root",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "74efc63e216f2b9e",
+        "structure_signature": "12d84f0f454f9dc8",
+        "semantic_signature": "0053c892d322200d"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L003-E002",
+      "lesson_id": "russkiy-yazyk-g4-l-0003",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "skill_id": "related-word-recognition",
+      "objective_id": "obj-recognize-related-words",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "602a10596997157f",
+        "structure_signature": "8bc273937e1567b4",
+        "semantic_signature": "51c47ba653a23939"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L003-E003",
+      "lesson_id": "russkiy-yazyk-g4-l-0003",
+      "exercise_type": "sort-classify",
+      "cognitive_operation": "classification",
+      "skill_id": "prefix-presence-classification",
+      "objective_id": "obj-classify-by-prefix",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "be22f087fefcecd2",
+        "structure_signature": "559a0e0fe9cc3e52",
+        "semantic_signature": "98a1325f3928b230"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L004-E001",
+      "lesson_id": "russkiy-yazyk-g4-l-0004",
+      "exercise_type": "write-answer",
+      "cognitive_operation": "analysis",
+      "skill_id": "stem-ending-identification",
+      "objective_id": "obj-find-stem-ending",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "f23d7b8d5d9a9abe",
+        "structure_signature": "12d84f0f454f9dc8",
+        "semantic_signature": "34fe015868ec0766"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L004-E002",
+      "lesson_id": "russkiy-yazyk-g4-l-0004",
+      "exercise_type": "sort-classify",
+      "cognitive_operation": "classification",
+      "skill_id": "zero-ending-classification",
+      "objective_id": "obj-classify-zero-ending",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "89c06524f4177058",
+        "structure_signature": "559a0e0fe9cc3e52",
+        "semantic_signature": "9e1dc0d6be4acea1"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L004-E003",
+      "lesson_id": "russkiy-yazyk-g4-l-0004",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "skill_id": "zero-ending-recognition",
+      "objective_id": "obj-recognize-zero-ending-word",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "ce38ca07f535cbeb",
+        "structure_signature": "8bc273937e1567b4",
+        "semantic_signature": "697f86dc3816aabf"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L005-E001",
+      "lesson_id": "russkiy-yazyk-g4-l-0005",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "skill_id": "invariant-word-recognition",
+      "objective_id": "obj-recognize-invariant-words",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "bfcd29a22a3fb75a",
+        "structure_signature": "8bc273937e1567b4",
+        "semantic_signature": "07ce0016880554a3"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L005-E002",
+      "lesson_id": "russkiy-yazyk-g4-l-0005",
+      "exercise_type": "true-false",
+      "cognitive_operation": "recognition",
+      "skill_id": "zero-vs-absent-ending-distinction",
+      "objective_id": "obj-distinguish-zero-vs-no-ending",
+      "pedagogical_role": "practice",
+      "signatures": {
+        "text_signature": "2c575fc896e960c8",
+        "structure_signature": "c33c16e91105c2a9",
+        "semantic_signature": "da9f73c74011c200"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    },
+    {
+      "exercise_id": "L005-E003",
+      "lesson_id": "russkiy-yazyk-g4-l-0005",
+      "exercise_type": "open-question",
+      "cognitive_operation": "application",
+      "skill_id": "own-example-application",
+      "objective_id": "obj-apply-invariant-concept",
+      "pedagogical_role": "check",
+      "signatures": {
+        "text_signature": "96ab8d28b047edfa",
+        "structure_signature": "3f7c709198a55c55",
+        "semantic_signature": "86078ada600776ee"
+      },
+      "justified_repetition": null,
+      "registered_at": "2026-08-15T16:11:30.626Z",
+      "registered_by": "exercise-novelty-auditor (consolidation pass, post-parallel-production, batch 3-класс + доранее не зарегистрированный русский 4 класс)"
+    }
+  ],
+  "unjustified": [
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "matematika-g1-l-0003:L003-E001",
+        "matematika-g1-l-0003:L003-E002",
+        "matematika-g1-l-0008:L0008-E002",
+        "matematika-g1-l-0009:M1L9-E001",
+        "matematika-g1-l-0010:L010-E001",
+        "russkiy-yazyk-g4-l-0001:L001-E001",
+        "russkiy-yazyk-g4-l-0003:L003-E002",
+        "russkiy-yazyk-g4-l-0004:L004-E003",
+        "russkiy-yazyk-g4-l-0005:L005-E001"
+      ],
+      "explained_ids": [
+        "matematika-g1-l-0003:L003-E002"
+      ],
+      "unexplained_ids": [
+        "matematika-g1-l-0003:L003-E001",
+        "matematika-g1-l-0008:L0008-E002",
+        "matematika-g1-l-0009:M1L9-E001",
+        "matematika-g1-l-0010:L010-E001",
+        "russkiy-yazyk-g4-l-0001:L001-E001",
+        "russkiy-yazyk-g4-l-0003:L003-E002",
+        "russkiy-yazyk-g4-l-0004:L004-E003",
+        "russkiy-yazyk-g4-l-0005:L005-E001"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "matematika-g1-l-0007:MG1L0007-E001",
+        "matematika-g1-l-0007:MG1L0007-E002",
+        "matematika-g1-l-0007:MG1L0007-E003",
+        "matematika-g1-l-0009:M1L9-E002"
+      ],
+      "explained_ids": [
+        "matematika-g1-l-0007:MG1L0007-E002",
+        "matematika-g1-l-0007:MG1L0007-E003"
+      ],
+      "unexplained_ids": [
+        "matematika-g1-l-0007:MG1L0007-E001",
+        "matematika-g1-l-0009:M1L9-E002"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "matematika-g1-l-0010:L010-E002",
+        "russkiy-yazyk-g4-l-0002:L002-E002"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "matematika-g1-l-0010:L010-E002",
+        "russkiy-yazyk-g4-l-0002:L002-E002"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "matematika-g3-l-0006:L006-E004",
+        "matematika-g3-l-0007:L007-E003",
+        "matematika-g3-l-0009:L009-E004"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "matematika-g3-l-0006:L006-E004",
+        "matematika-g3-l-0007:L007-E003",
+        "matematika-g3-l-0009:L009-E004"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g3-l-0006:L006-E002",
+        "russkiy-yazyk-g3-l-0009:L009-E002"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g3-l-0006:L006-E002",
+        "russkiy-yazyk-g3-l-0009:L009-E002"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E001",
+        "russkiy-yazyk-g3-l-0010:L010-E001"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E001",
+        "russkiy-yazyk-g3-l-0010:L010-E001"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E002",
+        "russkiy-yazyk-g3-l-0010:L010-E002"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E002",
+        "russkiy-yazyk-g3-l-0010:L010-E002"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E003",
+        "russkiy-yazyk-g3-l-0010:L010-E003"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E003",
+        "russkiy-yazyk-g3-l-0010:L010-E003"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E004",
+        "russkiy-yazyk-g3-l-0010:L010-E004"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g3-l-0007:L007-E004",
+        "russkiy-yazyk-g3-l-0010:L010-E004"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g4-l-0001:L001-E002",
+        "russkiy-yazyk-g4-l-0003:L003-E003",
+        "russkiy-yazyk-g4-l-0004:L004-E002"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g4-l-0001:L001-E002",
+        "russkiy-yazyk-g4-l-0003:L003-E003",
+        "russkiy-yazyk-g4-l-0004:L004-E002"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g4-l-0001:L001-E003",
+        "russkiy-yazyk-g4-l-0005:L005-E003"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g4-l-0001:L001-E003",
+        "russkiy-yazyk-g4-l-0005:L005-E003"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g4-l-0002:L002-E001",
+        "russkiy-yazyk-g4-l-0003:L003-E001",
+        "russkiy-yazyk-g4-l-0004:L004-E001"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g4-l-0002:L002-E001",
+        "russkiy-yazyk-g4-l-0003:L003-E001",
+        "russkiy-yazyk-g4-l-0004:L004-E001"
+      ],
+      "justified": false
+    },
+    {
+      "type": "MECHANICAL_DUPLICATE",
+      "exercise_ids": [
+        "russkiy-yazyk-g4-l-0002:L002-E003",
+        "russkiy-yazyk-g4-l-0005:L005-E002"
+      ],
+      "explained_ids": [],
+      "unexplained_ids": [
+        "russkiy-yazyk-g4-l-0002:L002-E003",
+        "russkiy-yazyk-g4-l-0005:L005-E002"
+      ],
+      "justified": false
+    }
+  ],
+  "crossLessonJustified": []
+}

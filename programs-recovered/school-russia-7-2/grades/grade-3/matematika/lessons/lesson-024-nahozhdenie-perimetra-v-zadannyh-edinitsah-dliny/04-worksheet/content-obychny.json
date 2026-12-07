@@ -1,0 +1,50 @@
+{
+  "lesson_id": "matematika-g3-l-0024",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Периметр в заданных единицах — обычный уровень",
+  "student_instructions_header": "Дополнительный лист. Работай по образцу — он подскажет порядок действий.",
+  "exercises": [
+    {
+      "exercise_id": "L024-OB-E001",
+      "exercise_ref": "L024-OB-E001",
+      "type": "write-answer-structured",
+      "instruction": "Переведи в другие единицы длины. Образец: 2 см = 20 мм.",
+      "difficulty": "intro",
+      "structure": [
+        "5 см = [[2]] мм",
+        "30 мм = [[1]] см",
+        "3 дм = [[2]] см"
+      ],
+      "answer_ref": "L024-OB-E001",
+      "correctional_note": "Опора — готовый образец перевода с другими числами прямо в инструкции."
+    },
+    {
+      "exercise_id": "L024-OB-E002",
+      "exercise_ref": "L024-OB-E002",
+      "type": "write-answer-structured",
+      "instruction": "Найди периметр квадрата. Подсказка: у квадрата 4 одинаковые стороны.",
+      "difficulty": "intro",
+      "structure": [
+        "Квадрат со стороной 20 мм",
+        "P = [[2]] мм",
+        "Это [[1]] см"
+      ],
+      "answer_ref": "L024-OB-E002",
+      "correctional_note": "Круглое число (20 мм) выбрано намеренно: и умножение, и перевод выполняются без перехода через разряд."
+    },
+    {
+      "exercise_id": "L024-OB-E003",
+      "exercise_ref": "L024-OB-E003",
+      "type": "write-answer-structured",
+      "instruction": "Найди периметр прямоугольника в дециметрах.",
+      "difficulty": "core",
+      "structure": [
+        "Прямоугольник: длина 4 дм, ширина 2 дм",
+        "P = [[2]] дм"
+      ],
+      "answer_ref": "L024-OB-E003",
+      "correctional_note": "Перевода здесь нет — только приём (a+b)×2 в новых единицах. На обычном уровне два требования сразу не совмещаются."
+    }
+  ],
+  "assets_used": []
+}

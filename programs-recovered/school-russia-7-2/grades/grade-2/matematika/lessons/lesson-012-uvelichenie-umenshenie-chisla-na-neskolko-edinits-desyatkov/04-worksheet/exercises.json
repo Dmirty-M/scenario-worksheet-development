@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g2-l-0012",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L012-E001", "lesson_id": "matematika-g2-l-0012", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Увеличь/уменьши на единицы: 36+3, 58−4, 24+5.",
+      "task_content": { "structure": ["36+3=?", "58−4=?", "24+5=?"] },
+      "answer_model": { "36+3": 39, "58−4": 54, "24+5": 29 },
+      "worksheet_location": "L012-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L012-E002", "lesson_id": "matematika-g2-l-0012", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Увеличь/уменьши на десятки: 45+30, 67−20, 18+40.",
+      "task_content": { "structure": ["45+30=?", "67−20=?", "18+40=?"] },
+      "answer_model": { "45+30": 75, "67−20": 47, "18+40": 58 },
+      "worksheet_location": "L012-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Та же операция, другой разряд (десятки вместо единиц).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L012-E003", "lesson_id": "matematika-g2-l-0012", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Текстовая задача: у Кати 27 наклеек, подарили ещё 10 — сколько стало?",
+      "task_content": { "structure": ["27+10=?"] },
+      "answer_model": { "27+10": 37 },
+      "worksheet_location": "L012-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L012-E001",
+        "reason": "Тот же тип, но применение в текстовой задаче (запрос пользователя 2026-08-20 — самостоятельное письмо), а не изолированный пример.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

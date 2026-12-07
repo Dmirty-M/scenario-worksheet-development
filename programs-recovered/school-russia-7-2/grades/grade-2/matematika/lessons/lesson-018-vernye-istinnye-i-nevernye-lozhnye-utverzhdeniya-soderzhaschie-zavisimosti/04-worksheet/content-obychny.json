@@ -1,0 +1,31 @@
+{
+  "lesson_id": "matematika-g2-l-0018",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Верно или неверно? — обычный уровень",
+  "student_instructions_header": "Дополнительный лист для закрепления. Работай самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L018-OB-E001",
+      "exercise_ref": "L018-OB-E001",
+      "type": "true-false",
+      "instruction": "Проверь утверждение.",
+      "difficulty": "intro",
+      "items": ["4 дм = 40 см."],
+      "answer_ref": "L018-OB-E001",
+      "correctional_note": "Обычный уровень — одно прямое утверждение без второго шага вычисления."
+    },
+    {
+      "exercise_id": "L018-OB-E002",
+      "exercise_ref": "L018-OB-E002",
+      "type": "circle-choose",
+      "instruction": "Было 7 груш, положили ещё 2. Сколько стало? Обведи выражение.",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": ["7 + 2", "7 − 2"],
+      "answer_ref": "L018-OB-E002",
+      "correctional_note": "Обычный уровень — явное слово «положили», прямая подсказка действия."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Дополнительный лист (§7.3) — обычный уровень (★☆☆)."
+}

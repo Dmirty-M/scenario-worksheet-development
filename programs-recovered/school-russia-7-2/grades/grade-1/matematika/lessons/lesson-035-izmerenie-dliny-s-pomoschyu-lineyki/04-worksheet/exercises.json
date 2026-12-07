@@ -1,0 +1,116 @@
+{
+  "lesson_id": "matematika-g1-l-0035",
+  "description": "Задания урока (task_attempt/task_review) — лист 62.1. Измерение готового отрезка, измерение предмета, разница длин «длиннее на сколько».",
+  "exercises": [
+    {
+      "exercise_id": "L0035-E001",
+      "lesson_id": "matematika-g1-l-0035",
+      "objective_id": "obj-1-izmerenie-gotovogo-otrezka",
+      "skill_id": "measure-ready-segment",
+      "pedagogical_role": "practice",
+      "exercise_type": "draw-segments-list",
+      "difficulty": "intro",
+      "cognitive_operation": "совмещение нуля линейки с первой точкой отрезка и чтение числа у второй точки",
+      "instruction": "Измерь каждый отрезок по линейке. Запиши его длину.",
+      "task_content": {
+        "items": [
+          "отрезок 6 см",
+          "отрезок 10 см",
+          "отрезок 4 см"
+        ],
+        "pre_drawn": true,
+        "point_labels": "нет — концы отмечены только точками"
+      },
+      "answer_model": {
+        "ответы": [
+          "6",
+          "10",
+          "4"
+        ],
+        "критерий": [
+          "ноль линейки совмещён с первой точкой",
+          "число прочитано у второй точки, а не раньше"
+        ]
+      },
+      "expected_error": "На отрезке 10 см получает 9: приложил линейку краем, а не нулём.",
+      "hint": "Проверь, стоит ли ноль ровно на первой точке.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0035-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Отрезки даны готовыми — обратная форма к реальным урокам 58 и 59, где ребёнок чертил их сам."
+    },
+    {
+      "exercise_id": "L0035-E002",
+      "lesson_id": "matematika-g1-l-0035",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0035-E002",
+      "status": "CONTENT_READY",
+      "objective_id": "obj-3-raznitsa-dlin",
+      "skill_id": "find-length-difference",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "cognitive_operation": "определение разницы длин шагами по делениям линейки от меньшего числа к большему",
+      "instruction": "Впиши в клетку, на сколько сантиметров один предмет длиннее другого.",
+      "task_content": {
+        "items": [
+          "свечка 8 и скрепка 3",
+          "шнурок 10 и нитка 6",
+          "палочка 7 и фантик 5",
+          "свечка 8 и нитка 6"
+        ],
+        "method": "по линейке: от меньшего числа шагами до большего, без знаков действия"
+      },
+      "answer_model": {
+        "клетки": [
+          "5",
+          "4",
+          "2",
+          "2"
+        ],
+        "критерий": [
+          "записана разница, а не большее число пары"
+        ]
+      },
+      "expected_error": "Записывает большее число пары (8 вместо 5).",
+      "hint": "Поставь палец на меньшее число линейки и шагай до большего, считая шаги.",
+      "source_note": "Знаки + и − по программе вводятся только с КТП 38, поэтому разница находится измерением, а не вычитанием. Опора на увеличение/уменьшение числа на несколько единиц (реальные уроки 16-19). Перемещено 2026-11-22 со третьего места на второе по запросу пользователя."
+    },
+    {
+      "exercise_id": "L0035-E003",
+      "lesson_id": "matematika-g1-l-0035",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0035-E003",
+      "status": "CONTENT_READY",
+      "objective_id": "obj-2-izmerenie-predmeta",
+      "skill_id": "measure-object-length",
+      "pedagogical_role": "practice",
+      "exercise_type": "measure-line-objects",
+      "difficulty": "challenge",
+      "cognitive_operation": "измерение линии с засечками линейкой и запись длины в сантиметрах",
+      "instruction": "Измерь каждый отрезок по линейке. Запиши его длину.",
+      "task_content": {
+        "items": [
+          "отрезок 80 мм",
+          "отрезок 30 мм"
+        ],
+        "design_rule": "картинок и подписей перед отрезками нет — ребёнок измеряет саму линию с засечками по краям"
+      },
+      "answer_model": {
+        "клетки": [
+          "8",
+          "3"
+        ],
+        "критерий": [
+          "ноль линейки совмещён с левой засечкой"
+        ]
+      },
+      "expected_error": "Прикладывает линейку краем, а не нулём, и получает на сантиметр меньше.",
+      "hint": "Ноль линейки — ровно на левую засечку.",
+      "source_note": "Длины этих двух предметов используются как данные первой строки задания 3 — ребёнок работает со своим результатом. Правка 2026-11-22 по запросу пользователя: картинки и подписи «Свечка»/«Скрепка» убраны, задание перемещено со второго места на третье."
+    }
+  ]
+}

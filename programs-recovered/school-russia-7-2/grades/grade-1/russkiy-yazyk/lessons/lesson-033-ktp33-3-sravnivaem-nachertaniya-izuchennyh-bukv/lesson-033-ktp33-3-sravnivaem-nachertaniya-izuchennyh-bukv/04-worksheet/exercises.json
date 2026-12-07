@@ -1,0 +1,117 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9061",
+  "description": "Задания урока (task_attempt/task_review) — лист 61.1. Сравнение начертаний изученных гласных по общему элементу: овал, крючок; запись первой буквы слова на слух.",
+  "exercises": [
+    {
+      "exercise_id": "L9061-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9061",
+      "objective_id": "obj-1-ovalnye-bukvy",
+      "skill_id": "trace-oval-and-letters",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "обнаружение общего элемента двух букв через повторение одного движения",
+      "instruction": "Обведи овал и буквы, в которых он есть.",
+      "task_content": {
+        "rows": [
+          "овал",
+          "буква о",
+          "буква а",
+          "своя строка: о и а по очереди"
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "овал закрывается",
+          "у буквы а есть крючок справа",
+          "в своей строке буквы чередуются"
+        ]
+      },
+      "expected_error": "В строке самостоятельного письма теряет очередь и пишет подряд одинаковые буквы.",
+      "hint": "Проговаривай вслух: о, а, о, а.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9061-E001",
+      "status": "CONTENT_READY",
+      "source_note": "111/Поурочные разработки/Описание написания букв.docx — состав букв о и а (овал; овал и крючок)."
+    },
+    {
+      "exercise_id": "L9061-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9061",
+      "objective_id": "obj-2-kryuchkovye-bukvy",
+      "skill_id": "trace-hook-and-letters",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "сравнение трёх букв, у которых совпадает первый элемент и различается второй",
+      "instruction": "Обведи крючок и буквы, в которых он есть.",
+      "task_content": {
+        "rows": [
+          "крючок",
+          "буква и",
+          "буква ы",
+          "буква у"
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": {
+        "критерий": [
+          "у буквы и два крючка",
+          "у буквы ы животик в середине",
+          "петля буквы у уходит ниже строки"
+        ]
+      },
+      "expected_error": "Ужимает петлю буквы у внутрь строки — получается завиток.",
+      "hint": "Петля должна выйти под строку и вернуться.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9061-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Тот же источник: буквы и, ы, у начинаются с одного элемента — крючка."
+    },
+    {
+      "exercise_id": "L9061-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9061",
+      "objective_id": "obj-3-pervaya-bukva-slova",
+      "skill_id": "write-first-letter-by-sound",
+      "pedagogical_role": "check",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение первого звука слова и выбор буквы из пяти изученных гласных",
+      "instruction": "Послушай слова. Запиши в каждую клетку первую букву слова.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "арфа",
+          "утро",
+          "окна",
+          "иглы",
+          "ужин",
+          "осень"
+        ],
+        "answer": "а у о и у о"
+      },
+      "answer_model": {
+        "клетки": [
+          "а",
+          "у",
+          "о",
+          "и",
+          "у",
+          "о"
+        ],
+        "критерий": [
+          "все буквы строчные: имён в диктовке нет"
+        ]
+      },
+      "expected_error": "Исправляет верную букву, решив, что повтор в ряду — ошибка.",
+      "hint": "Протяни начало слова.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9061-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Слова подобраны с ударным первым звуком; ни одно не встречалось в диктовках реальных уроков 37-60."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0031",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 31,
+  "title": "Пишем букву ы",
+  "slug": "pismo-strochnoy-bukvy-y",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 390,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "azbuka-1-klass-1-chast", "propisi-1kl-1ch-shkola-rossii"],
+
+  "learning_objectives": [
+    "Образовательные: ввести звук [ы] как гласный, научить писать букву ы из трёх частей и показать три её особенности — живёт только в середине и в конце слова, слов на ы нет, заглавной Ы не бывает.",
+    "Развивающие: поиск звука не в начале, а внутри и в конце слова; различение близких на слух [и] и [ы].",
+    "Коррекционные (вариант 7.2): буква из трёх частей удерживается проговариваемым счётом; строка обводки начинается со знакомого крючка, чтобы новой была одна деталь.",
+    "Воспитательные: принимать, что у правила бывают исключения, и проверять их самому."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет догадку произнесением, а не угадывает."],
+    "metasubject": ["Понимает, что у буквы может не быть заглавной пары, и объясняет почему."],
+    "subject": ["Ребёнок пишет букву ы, находит звук [ы] в середине и в конце слова и объясняет, почему заглавной Ы не бывает."]
+  },
+  "prerequisite_knowledge": [
+    "Крючок как элемент буквы (реальные уроки 29-34, 47).",
+    "Письмо букв а, о, и на косой линейке (реальные уроки 37-50).",
+    "Особенность гласных: тянутся и поются (реальные уроки 31, 32, 47).",
+    "Правило «имя — большая буква» (реальные уроки 39, 43, 49, 50) — нужно, чтобы понять, почему у ы нет заглавной."
+  ],
+  "new_concepts": [
+    "Звук [ы] — гласный.",
+    "Буква ы состоит из трёх частей: палочка, животик, крючок.",
+    "Слов, начинающихся со звука [ы], нет; буква ы живёт в середине и в конце слова.",
+    "Заглавной буквы Ы не бывает."
+  ],
+  "vocabulary": ["звук [ы]", "животик", "в середине", "в конце", "маленькая буква"],
+  "spelling_vocabulary": { "status": "SUSPENDED", "entry_id": null, "words": [], "note": "Словарные слова в 1 классе приостановлены. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["trace-letter-y", "write-letter-y", "find-sound-inside-word"],
+  "correctional_development_focus": [
+    "Самая сложная по составу буква комплекта вводится от знакомой детали: новой в ней только одна часть — животик.",
+    "Три части удерживаются счётом из трёх слов, который проговаривается перед каждой буквой и повторяется телом в физкультминутке.",
+    "Ведущая заранее предупреждает, что букве нужно больше места по ширине: иначе животик наезжает на соседнюю букву.",
+    "Отсутствие заглавной Ы не сообщается как факт, а выводится вместе с ребёнком: он сам пробует придумать слово на [ы] и не может.",
+    "Трудность различения [и] и [ы] разбирается произнесением обоих звуков подряд, а не объяснением.",
+    "Домашнее задание — ОДНО задание; слово со звуком [ы] ребёнок выбирает сам из найденных дома предметов."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 410, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, пятый урок комплекта реальных уроков 47-54. Один лист 51.1, три задания, слов ребёнок не пишет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["новая буква от знакомого крючка", "счёт из трёх слов", "предупреждение о ширине буквы", "произнесение [и] и [ы] подряд"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "azbuka-1-klass-1-chast", "propisi-1kl-1ch-shkola-rossii"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №31 «Письмо строчной буквы ы». Реальный номер урока в проекте — 51, рабочий лист 51.1 (запрос пользователя 2026-10-17). Порядок прохождения тем задан пользователем: сначала буква И (темы №32, уроки 47-50), затем ы (№31, уроки 51-52), затем повторение гласных (№33, уроки 53-54). Методическая основа — 111/Поурочные разработки/Описание написания букв.docx и 111/Учебники/Азбука_1_класс_1_часть.md; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 47-54»)", "summary": "Урок произведён целиком: script.data.json (12 сцен, 41:45), exercises.json, content.json (лист 51.1, 3 задания), answers.md, sources.md. Реальный номер 51. В шаблон листа добавлен глиф letter-y-lower (палочка, животик, крючок) по «Описанию написания букв»; парного letter-y-upper намеренно нет — заглавной Ы не существует." }
+  ],
+  "created_at": "2026-08-19T09:16:51.664Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

@@ -1,0 +1,70 @@
+{
+  "lesson_id": "matematika-g1-l-0011",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Увеличение числа на одну или несколько единиц",
+  "student_instructions_header": "Считай внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L011-E001",
+      "exercise_ref": "L011-E001",
+      "type": "circle-choose",
+      "instruction": "Задание 1. Было 1 груша. Добавили ещё 1 грушу. Сколько груш стало? Обведи верную группу.",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": [
+        { "icon": "🍐", "count": 1 },
+        { "icon": "🍐", "count": 2 },
+        { "icon": "🍐", "count": 3 }
+      ],
+      "answer_ref": "L011-E001",
+      "correctional_note": "Результат ≤ 3 — не выходит за пределы уже введённых чисел."
+    },
+    {
+      "exercise_id": "L011-E002",
+      "exercise_ref": "L011-E002",
+      "type": "circle-choose",
+      "instruction": "Задание 2. Было 1 шарик. Добавили ещё 2 шарика. Сколько шариков стало? Обведи верную группу.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": [
+        { "icon": "🎈", "count": 1 },
+        { "icon": "🎈", "count": 2 },
+        { "icon": "🎈", "count": 3 }
+      ],
+      "answer_ref": "L011-E002",
+      "correctional_note": "Увеличение НЕ на 1, а на 2 единицы — вторая, более сложная операция (тема «на одну ИЛИ НЕСКОЛЬКО единиц»)."
+    },
+    {
+      "exercise_id": "L011-E003",
+      "exercise_ref": "L011-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Было 2 рыбки. Добавили ещё 1 рыбку. Сколько рыбок стало? Обведи верную группу.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": [
+        { "icon": "🐟", "count": 1 },
+        { "icon": "🐟", "count": 2 },
+        { "icon": "🐟", "count": 3 }
+      ],
+      "answer_ref": "L011-E003",
+      "correctional_note": "Исходное число теперь 2 (не 1, как в заданиях 1-2) — тренирует применение правила к новому стартовому числу, не только заучивание одного случая."
+    },
+    {
+      "exercise_id": "L011-E004",
+      "exercise_ref": "L011-E004",
+      "type": "digit-trace-row",
+      "instruction": "Задание 4. Обведи цифру 1 по контуру в каждой клетке.",
+      "difficulty": "intro",
+      "cells": [
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" }
+      ],
+      "correctional_note": "Тренировка руки (запрос пользователя 2026-08-20) — цифра 1 уже знакома ребёнку, задача моторная, не учебная. Не входит в exercises.json — не разбирается устно с 30-секундной паузой."
+    }
+  ],
+  "assets_used": []
+}

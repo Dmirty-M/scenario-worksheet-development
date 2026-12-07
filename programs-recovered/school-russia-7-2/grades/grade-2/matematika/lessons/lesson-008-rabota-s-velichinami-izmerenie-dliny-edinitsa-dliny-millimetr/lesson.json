@@ -1,0 +1,146 @@
+{
+  "lesson_id": "matematika-g2-l-0008",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 8,
+  "title": "Работа с величинами: измерение длины (единица длины — миллиметр)",
+  "slug": "rabota-s-velichinami-izmerenie-dliny-edinitsa-dliny-millimetr",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2680,
+    "teacher_speech_seconds": 1735,
+    "student_activity_seconds": 240,
+    "worksheet_seconds": 310,
+    "pause_seconds": 145,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "m2-6-7"],
+
+  "learning_objectives": [
+    "Ввести единицу длины миллиметр (мм) как единицу для измерения маленьких предметов, где сантиметр слишком крупный.",
+    "Закрепить факт «1 см = 10 мм» через собственный подсчёт делений на линейке (не через сообщение готового факта).",
+    "Научить 4-шаговому алгоритму измерения предмета линейкой (найти 0 → приложить ровно → найти конец → посчитать полные см + остаток мм).",
+    "Применить алгоритм на практике — измерить реальный отрезок настоящей линейкой на бумаге."
+  ],
+  "planned_results": {
+    "personal": ["Не боится взять в руки реальный измерительный инструмент и получить неидеальный с первого раза результат — измерение с погрешностью в 1мм не является «ошибкой», а поводом попробовать ещё раз."],
+    "metasubject": ["Применяет один раз усвоенное правило (1см=10мм) к новым числам без повторного объяснения (перенос навыка, задание 2).", "Доводит измерение до конца по заданному алгоритму без потери промежуточного шага."],
+    "subject": ["Называет соотношение 1 см = 10 мм.", "Измеряет линейкой отрезок длиной до 10 см с точностью до миллиметра.", "Записывает результат измерения в миллиметрах."]
+  },
+  "prerequisite_knowledge": [
+    "Единица длины сантиметр (см) и умение находить число на линейке.",
+    "Счёт в пределах 100 без перехода через разряд."
+  ],
+  "new_concepts": ["Миллиметр (мм) — единица длины, в 10 раз меньше сантиметра."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов не создаётся: урок математики, не русского языка — см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects."
+  },
+  "skills": ["convert-cm-to-mm", "measure-with-ruler"],
+  "correctional_development_focus": [
+    "Явный пошаговый алгоритм вместо интуитивного измерения «на глазок»: 4 отдельных шага, каждый называется словом-командой — снижает нагрузку на удержание всей процедуры в памяти.",
+    "Реальный физический реквизит (линейка) вводится явно и заранее («приготовь такую же или посмотри на экран»), не подразумеваемым действием.",
+    "Один печатный факт вводится и сразу закрепляется, прежде чем переходить к применению: задание 1 (вывод правила) → задание 2 (перенос правила) → задание 3 (применение правила+алгоритма к реальному объекту).",
+    "Мягкое закрытие урока независимо от результата («если не получилось — не расстраивайся, у тебя ещё будет время попробовать снова») — принцип неоценочной обратной связи."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 210,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: явный пошаговый алгоритм измерения (4 словесные команды вместо интуитивного действия), правило вводится через собственное действие ребёнка (счёт делений), закрепляется на новых числах перед практическим применением, мягкая неоценочная обратная связь независимо от точности измерения (см. 02-methodology/methodology.md §3, быстрый пилотный режим — не отдельный agent-проход).",
+    "supports": [
+      "явный 4-шаговый алгоритм измерения, каждый шаг — отдельная словесная команда",
+      "физический реквизит (линейка) вводится явно и заранее, не подразумеваемым действием",
+      "правило 1см=10мм выводится действием ребёнка (счёт), не сообщается готовым",
+      "промежуточное задание-мост (перенос правила на новые числа) между выводом правила и практическим измерением",
+      "круглые числа в задании 2 (без переноса разряда) — проверяется перенос правила, не вычислительная сложность",
+      "погрешность измерения ±1мм явно называется НЕ ошибкой в разборе задания 3",
+      "мягкое неоценочное завершение урока независимо от результата"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "m2-6-7"],
+    "status": "DRAFT",
+    "note": "Место урока в программе (раздел/номер/часы) — programmy-onlayn-shkola-matematika-1-4-klass (статус узла DRAFT, не подтверждён source-verifier). Содержание урока (сценарий+рабочий лист) — m2-6-7 (конспект сотрудника, USER_APPROVED, зарегистрирован 2026-08-17). Полный текст источника («УРОК 7» внутри docx) извлечён и использован 2026-08-19 для methodology.md/timing-plan/script.data.json — расхождения с источником (сжатие ~26-минутного монолога до ~14.5 мин, восполнение пустого «Задания 2», восполнение отсутствующего домашнего задания) явно задокументированы в соответствующих correctional_note/production_note. Итоговый статус — DRAFT, наследуется от непроверенного узла программы."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-17", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-17", "author": "content-director (быстрый пилотный режим, по запросу пользователя — сделать только рабочий лист)", "summary": "04-worksheet/content.json собран напрямую из присланного сотрудником конспекта (источник m2-6-7, зарегистрирован в sources-index.json): задание 1 (запись 1см=мм), задание 2 (измерение иголки/свечки/машинки в мм). worksheet.html + PDF сгенерированы и визуально проверены (1 страница A4, футер не обрезан). «Задание 2» источника между заданиями 1 и 3 в оригинальном docx было пустым (без текста) — не восстанавливалось по догадке, пропущено честно. Числовые ответы для измерения предметов не зафиксированы (реквизит/масштаб предмета на видео ещё не определён video-director) — 05-answers/answers.md НЕ создавался, answer_key_required остаётся true. Формальный methodology/script/QA-пайплайн (GATE 1-12) НЕ пройден — честно оставлен NOT_STARTED. Статус → WORKSHEET_DRAFT (только для черновой стадии рабочего листа, не полный урок)." },
+    { "version": "0.3", "date": "2026-08-17", "author": "content-director (по запросу пользователя — реальные измеримые предметы)", "summary": "Задание 2 переделано на новый паттерн шаблона measure-line-objects: под каждой иконкой предмета печатается РЕАЛЬНАЯ измерительная линия точной физической длины (45/70/90 мм — иголка/свечка/машинка), ребёнок измеряет её настоящей линейкой на бумаге. При проверке пиксельным сканированием готового PDF обнаружен и исправлен реальный баг print-пайплайна (Chromium/Playwright печатал CSS-миллиметры короче заданного, коэффициент ~0.886) — введена калибровочная константа MM_PRINT_CALIBRATION в шаблоне, см. DECISIONS.md D43. После калибровки перепроверено: 45.04/70.19/90.09 мм фактически на бумаге (отклонение <0.2мм). 05-answers/answers.md заполнен реальными ответами (10 мм; 45/70/90 мм) — TBD снят." },
+    { "version": "0.4", "date": "2026-08-19", "author": "production-manager (быстрый пилотный режим, полный проход /plan-lesson по запросу пользователя — «сделай урок и рабочий лист», номер реестра = реальный номер = 8, подтверждено пользователем)", "summary": "Полное производство урока: 00-brief/brief.md, 02-methodology/methodology.md, 03-script/timing-plan.json+.md, 03-script/script.data.json (14 сцен, 44:40) заполнены на основе полного текста источника m2-6-7 («УРОК 7» — извлечён из docx и прочитан целиком). Восполнено «Задание 2» источника (было пустым в docx) — перенос правила 1см=10мм на новые числа; восполнено отсутствовавшее домашнее задание (источник обрывается без конкретного ДЗ). Задание 2 добавлено в content.json/exercises.json/answers.md, измерение отрезков переномеровано E002→E003 (3 задания — лимит 2 класса). Печатный оверрайд «Лист 7»/«Урок 7» (v0.3, 2026-08-18) ОТМЕНЁН по прямому запросу пользователя — теперь печатается «Лист 8»/«Урок 8» (реестр=реальный). check-timing.mjs (PASS, 44:40), check-lesson-structure.mjs (PASS, после исправления запрещённой фразы «потренируйся» в домашнем задании), check-duplicates.mjs --global (PASS, обоснованы через justified_repetition против 73 записей реестра) — все три мехпроверки пройдены. Формальные multi-agent QA-гейты (GATE 1-12, OVZ_CONTENT_REVIEW_PASS, EXERCISE_CONTENT_PASS, ANSWER_KEY_PASS, ACTIVITY_BALANCE_PASS, SCRIPT_WORKSHEET_ALIGNMENT_PASS) честно оставлены NOT_STARTED — этот проход НЕ вызывал отдельных subagent-ролей (primary-school-methodologist/mathematics-expert/adaptation-7-2-methodologist/script-writer и т.д. по отдельности), единый проход production-manager по прецеденту matematika-g3-l-0006 v0.1-0.3. Статус остаётся WORKSHEET_DRAFT (не повышен до METHODOLOGY_READY/SCRIPT_REVIEW/APPROVED — честно, несмотря на фактически полное содержание)." },
+    { "version": "0.5", "date": "2026-08-20", "author": "production-manager (разрешение коллизии реальных номеров при производстве комплекта matematika-g2 real8-13)", "summary": "Реальный номер урока изменён 8→7 по прямому запросу пользователя — реальный 8 освобождён для matematika-g2-l-0009 «Измерение величин. Решение практических задач» (реестр 9), которую пользователь хочет видеть именно восьмым реальным уроком. Печатный оверрайд «Лист 8»/«Урок 8» (снят в v0.4, реестр=реальный) ЗАМЕНЁН на явный `--display-lesson-number 7` — теперь реестр (8) и реальный номер (7) снова расходятся, оверрайд обязателен при каждой регенерации (см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §6 про эту ловушку). script.data.json.real_lesson_number обновлён 8→7, script.md/teleprompter.md перегенерированы, worksheet.html/PDF перегенерированы и визуально проверены (без обрезки), docx перегенерирован через --real-lesson-number 7 --ktp-number 8 (оба номера печатаются явно на титуле). Содержание урока (сценарий/рабочий лист/ответы) НЕ менялось этим обновлением." }
+  ],
+  "created_at": "2026-08-17T06:56:30.861Z",
+  "updated_at": "2026-08-20T09:00:00.000Z"
+}

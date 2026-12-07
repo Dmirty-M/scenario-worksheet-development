@@ -1,0 +1,160 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9074",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 46,
+  "title": "Большая буква К",
+  "slug": "ktp46-2-pismo-strochnoy-i-zaglavnoy-bukv-k-k",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2725,
+    "calculated_duration_seconds": 2725,
+    "teacher_speech_seconds": 1698,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 415,
+    "pause_seconds": 112,
+    "transition_seconds": 165,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать заглавную букву К и выбирать её там, где слово является именем.",
+    "Развивающие: развитие умения сравнивать два начертания одной буквы и выбирать нужное по смыслу слова.",
+    "Коррекционные (вариант 7.2): заглавная К описывается как «две части», а не как пять шагов речевой формулы пособия.",
+    "Воспитательные: имя человека пишется особенно — с большой буквы."
+  ],
+  "planned_results": {
+    "personal": [
+      "Понимает, что большая буква в имени — знак уважения к человеку."
+    ],
+    "metasubject": [
+      "Принимает решение по признаку, а не по порядку следования."
+    ],
+    "subject": [
+      "Ребёнок пишет заглавную букву К, отличает её от строчной к и исправляет имена, напечатанные с маленькой буквы."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной буквы к (реальный урок 73).",
+    "Правило «имя пишется с большой буквы» (реальные уроки 66, 68, 70, 72).",
+    "Письмо заглавных букв А, И, У, О, Н, С (реальные уроки 16-72)."
+  ],
+  "new_concepts": [
+    "Заглавная К пишется в две части: петля слева и знакомая к справа.",
+    "Заглавная К выше строчной к: она начинается над строкой.",
+    "Правая часть заглавной К — те же «Фонарик» и «Двойной крючок», что у маленькой буквы."
+  ],
+  "vocabulary": [
+    "заглавная буква",
+    "строчная буква",
+    "петля",
+    "имя"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-uppercase-k",
+    "distinguish-uppercase-lowercase-k",
+    "fix-name-capitalization"
+  ],
+  "correctional_development_focus": [
+    "Пятишаговая речевая формула пособия сведена к двум удерживаемым частям: «петля» и «уже знакомая к».",
+    "Опора на вчерашнее: правая часть заглавной К — это буква, которую ребёнок писал вчера.",
+    "В задании 3 все шесть слов начинаются на к — выбор буквы снят, решается только вопрос «имя или не имя».",
+    "Все строки письма взяты из пособия — почерк и разлиновка книжные.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 415,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие буквы К, к. Один лист 74, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "заглавная буква описана через уже написанную вчера строчную",
+      "в строках пособия есть дополнительная верхняя линия — она показывает высоту заглавной",
+      "в задании 3 все слова на одну букву: думать надо только про смысл слова",
+      "ни одного слова с буквой м"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 46 «Письмо строчной и заглавной букв К, к». ВТОРОЕ из двух прохождений: у реестровой темы одна позиция, а реальных уроков по ней два, поэтому второму присвоен новый lesson_id в блоке 9000+ (ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14). Реальный номер урока в проекте — 74, рабочий лист 74. Угол занятия: ЗАГЛАВНАЯ К и выбор между большой и маленькой буквой в именах.",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 73-76»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 74, 3 задания), answers.md, sources.md. Заглавная К, сравнение с строчной к, исправление имён, напечатанных со строчной буквы. Строки письма вырезаны из «Прописи. Заглавные», с. 32."
+    }
+  ],
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z"
+}

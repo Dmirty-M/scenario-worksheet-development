@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-9061",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 34,
+  "title": "Читаем схему",
+  "slug": "repeat-chtenie-risunka-shemy-s-1-2-chislovymi-dannymi",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 450,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить читать схему из синих и красных кружков — отличать подписанное целое от неподписанной части и находить целое по двум частям.",
+    "Развивающие: развитие избирательного счёта — считается только названный цвет.",
+    "Коррекционные (вариант 7.2): к каждому ответу открыты два пути (состав числа или пересчёт), поэтому забытый состав числа не останавливает работу.",
+    "Воспитательные: схему можно прочитать и тут же проверить вторым способом."
+  ],
+  "planned_results": {
+    "personal": [
+      "Не останавливается, забыв состав числа: пользуется вторым способом."
+    ],
+    "metasubject": [
+      "Проверяет полученный ответ другим способом и сравнивает результаты."
+    ],
+    "subject": [
+      "Ребёнок читает схему из кружков: считает часть при подписанном целом, сравнивает части знаком и находит целое по двум подписанным частям."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Чтение рисунка с подписанным числом (реальный урок 60).",
+    "Состав числа в пределах 10 (реальные уроки 44-49, 56, 57).",
+    "Знаки больше, меньше, равно (реальные уроки 36, 37)."
+  ],
+  "new_concepts": [
+    "Схема — это кружки и числа, а не рисунок предметов.",
+    "«Всего» на схеме относится ко всем кружкам, а не к одному цвету.",
+    "Если подписаны две части, целое находят сами — по составу числа или пересчётом."
+  ],
+  "vocabulary": [
+    "схема",
+    "всего",
+    "часть",
+    "целое"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "count-scheme-part",
+    "compare-scheme-parts",
+    "find-scheme-whole"
+  ],
+  "correctional_development_focus": [
+    "Подписанное «всего» ни в одной строке задания 1 не является ответом — ошибочная стратегия списывания обнаруживается сразу.",
+    "Приём «закрой лишний цвет пальцем» назван и показан до работы.",
+    "Для целого по двум частям открыты два пути, второй (пересчёт) проговаривается как равноправный, а не как «для тех, кто не запомнил».",
+    "Случай равенства в задании 2 разобран отдельно: это самая частая ошибка на знаках.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие по чтению числовых данных. Один лист 61.1, три задания. Нужен только карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "кружки напечатаны вместе с числами — пересчёт всегда возможен",
+      "ни одного знака действия: + и − ещё не изучены",
+      "спрашиваемый цвет чередуется, задание не превращается в один ход",
+      "числа в пределах 10"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Чтение рисунка, схемы с 1—2 числовыми данными (значениями данных величин)» (КТП 34). ВТОРОЕ из двух занятий по теме, НЕ реестровый урок: реестровая запись одна (`matematika-g1-l-0034`, реальный урок 60), второго слота в реестре нет. Реальный номер урока в проекте — 61, рабочий лист 61.1 (запрос пользователя 2026-11-20). Угол второго занятия: читается СХЕМА из синих и красных кружков, тогда как на уроке 60 читался рисунок. Методическая основа — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 60-65»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 61.1, 3 задания), answers.md, sources.md. Второе занятие темы КТП 34: схема из синих и красных кружков, часть при подписанном целом, целое по двум частям без знаков действия."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-22",
+      "author": "worksheet-author + script-writer (правки пользователя по листам)",
+      "summary": "Правки пользователя по листу 61: в задании 1 убрана подпись «всего N» после кружков; в задании 2 убраны кружки — остались только два числа и клетка; в задании 3 убраны числа у частей и слово «Всего» — ответ берётся пересчётом всего ряда. Пересобраны content.json, exercises.json, answers.md, сцены 4-5 и 7-10 сценария, worksheet.html/PDF/PNG, docx сценария и суфлёра, папка-поставка."
+    }
+  ],
+  "created_at": "2026-11-20T00:00:00.000Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

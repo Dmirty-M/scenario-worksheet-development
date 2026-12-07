@@ -1,0 +1,160 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9076",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 47,
+  "title": "Слова с буквой к",
+  "slug": "ktp47-2-zakreplenie-napisaniya-strochnoy-i-zaglavnoy-bukv-k-k",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2740,
+    "calculated_duration_seconds": 2740,
+    "teacher_speech_seconds": 1710,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 420,
+    "pause_seconds": 110,
+    "transition_seconds": 165,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать слова с буквой к и находить слова, начинающиеся на заданную букву.",
+    "Развивающие: развитие умения удерживать в строке последовательность из трёх-пяти букв.",
+    "Коррекционные (вариант 7.2): длинное слово делится на два знакомых куска — слог и слог, каждый из которых ребёнок уже писал.",
+    "Воспитательные: из слогов, которые писались вчера, получаются настоящие слова."
+  ],
+  "planned_results": {
+    "personal": [
+      "Видит итог четырёх уроков: написанное своей рукой слово с новой буквой."
+    ],
+    "metasubject": [
+      "Делит длинное действие на части и выполняет их по порядку."
+    ],
+    "subject": [
+      "Ребёнок пишет слоги ко, ок самостоятельно, пишет слова «сок» и «сынок» и находит среди напечатанных слов те, что начинаются на к."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной к и заглавной К (реальные уроки 73, 74).",
+    "Письмо слогов ки, ка, ук, ак (реальный урок 75).",
+    "Письмо первых целых слов «сон» и «усы» (реальный урок 72)."
+  ],
+  "new_concepts": [
+    "Длинное слово удобно писать по слогам: сы-нок.",
+    "Буква к может стоять и в конце слова, и в середине.",
+    "Слово пишется одним движением руки от первой буквы до последней."
+  ],
+  "vocabulary": [
+    "слово",
+    "слог",
+    "соединение",
+    "образец"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-syllables-ko-ok-unaided",
+    "write-words-with-k",
+    "find-words-starting-with-k"
+  ],
+  "correctional_development_focus": [
+    "Пятибуквенное слово «сынок» разбирается как два слога, каждый из которых ребёнок уже писал.",
+    "Оба слова урока состоят только из изученных букв.",
+    "В задании 3 решение принимается по первой букве — читать слово целиком не требуется.",
+    "Все строки письма взяты из пособия — почерк и разлиновка книжные.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 420,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, четвёртое занятие буквы К, к (второе закрепление). Один лист 76, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "образец слова стоит в начале строки",
+      "длинное слово разбито на два знакомых слога",
+      "ответ в задании 3 — обводка, писать ничего не нужно",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 47 «Закрепление написания строчной и заглавной букв К, к. Подбор слов, соответствующих заданной модели». ВТОРОЕ из двух прохождений: у реестровой темы одна позиция, а реальных уроков по ней два, поэтому второму присвоен новый lesson_id в блоке 9000+. Реальный номер урока в проекте — 76, рабочий лист 76. Угол занятия: СЛОВА с буквой к. Часть темы «подбор слов, соответствующих заданной модели» взята здесь на уровне слова: ребёнок выбирает из напечатанного ряда слова, подходящие под условие «начинается на к».",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 73-76»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 76, 3 задания), answers.md, sources.md. Слоги ко, ок самостоятельно, слова «сок» и «сынок», поиск слов на букву к. Строки слогов вырезаны из «Прописи. Часть 2», с. 48; строки слов собраны из материала того же пособия (с. 32 и с. 48) по Паттерну 13."
+    }
+  ],
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z"
+}

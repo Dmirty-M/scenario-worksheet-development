@@ -1,0 +1,157 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0010",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 10,
+  "title": "Неживая и живая природа. Явления природы",
+  "slug": "svyazi-v-prirode-zavisimost-izmeneniy-v-zhivoy-prirode",
+
+  "duration": 47,
+  "target_duration_minutes": 47,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2810,
+    "calculated_duration_seconds": 2810,
+    "teacher_speech_seconds": 2015,
+    "student_activity_seconds": 525,
+    "worksheet_seconds": 175,
+    "pause_seconds": 40,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhajuschij-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить различать объекты неживой и живой природы по трём признакам живого; ввести понятие явления природы и сезонных явлений; показать зависимость живой природы от неживой.",
+    "Развивающие: развитие умения проверять вывод по заданным признакам, а не по внешнему впечатлению.",
+    "Коррекционные (вариант 7.2): три признака живого вместо пяти; трудный случай (гриб) разбирается отдельно; связь живого и неживого подаётся через мысленный опыт, а не через определение.",
+    "Воспитательные: бережное внимание к природе, понимание, что человек — часть живой природы."
+  ],
+  "planned_results": {
+    "personal": ["Относит себя к живой природе, понимает зависимость человека от природы."],
+    "metasubject": ["Проверяет принадлежность объекта к группе по набору признаков, а не по первому впечатлению."],
+    "subject": ["Ребёнок различает объекты неживой и живой природы; отличает явление природы от действия человека; называет, что живые существа берут из неживой природы; приводит примеры сезонных явлений."]
+  },
+  "prerequisite_knowledge": [
+    "Понятие природы и рукотворного мира (1 класс, раздел «Что нас окружает»).",
+    "Времена года и их приметы (1 класс)."
+  ],
+  "new_concepts": [
+    "Неживая природа: солнце, звёзды, воздух, вода, камни.",
+    "Живая природа и живые существа: растения, грибы, животные, человек.",
+    "Три признака живого: дышит, питается, растёт.",
+    "Явление природы — изменение, которое происходит само.",
+    "Сезонные явления."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "classify-nature-objects-living-nonliving",
+    "check-living-by-three-signs",
+    "distinguish-natural-phenomenon-from-human-action",
+    "link-living-needs-to-nonliving-nature",
+    "name-seasonal-phenomena"
+  ],
+  "correctional_development_focus": [
+    "Признаков живого ровно три (дышит, питается, растёт) — размножение и смерть в этом уроке не вводятся.",
+    "Неживое опознаётся отрицанием тех же трёх признаков: ребёнок держит в памяти одну тройку, а не два списка.",
+    "Трудный случай «гриб» разбирается отдельной сценой, до того как встретится в задании.",
+    "Связь живого и неживого подаётся мысленным опытом «солнце погасло», а не определением.",
+    "Явление природы вводится через контраст с действием человека — тот же признак работает в задании 2.",
+    "Новых слов пять, каждое проговаривается ребёнком вслух.",
+    "Физкультминутка — игра «Природа — не природа» из поурочных разработок, выполняется сидя; тематическая и не повторяет физкультминутки соседних уроков.",
+    "Перед выдачей листа — устная проверка памяти тремя вопросами."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 175,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, окружающий мир. Структура по эталонным урокам предмета: 19 сцен, 46:50, объяснение эпизодами, 3 цикла «задание — проверка», официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2).",
+    "supports": [
+      "три признака живого как единственный инструмент проверки",
+      "мысленный опыт вместо определения связи",
+      "разбор трудного случая до задания",
+      "устная проверка памяти перед листом",
+      "три разные механики заданий (группировка, обведение, соединение)"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhajuschij-mir-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись одна — okruzhajuschij-mir-g2-l-0010 (КТП 10) «Связи в природе: зависимость изменений в живой природе от изменений в неживой природе. Неживая и живая природа. Явления природы»; урок не укрупнённый, все три подтемы входят в саму запись. Реальный номер урока в проекте — 11, рабочий лист печатается как «Лист 10» (запрос пользователя 2026-09-19). Методическая основа — 111/Учебники/Окружающий_мир_2_класс_1_часть.md (состав неживой и живой природы, вывод о зависимости живого от неживого, определение явлений природы) и доступный фрагмент 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_2_класс.md (определение природы и рукотворного мира, игра «Природа — не природа»); ограничение источника зафиксировано в 01-sources/sources.md. Урок произведён по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-19", "author": "production-manager (комплект «2 класс, окружающий мир, реальные уроки 10-13»)", "summary": "Урок произведён целиком: sources.md, methodology.md, timing-plan.json, script.data.json (19 сцен, 46:50), exercises.json, content.json (лист 11 — 3 задания трёх уровней), answers.md. Источники — учебник 2 класса и доступный фрагмент поурочных разработок; ограничение фрагмента зафиксировано честно." }
+  ],
+  "created_at": "2026-08-19T09:17:00.000Z",
+  "updated_at": "2026-09-19T00:00:00.000Z"
+}

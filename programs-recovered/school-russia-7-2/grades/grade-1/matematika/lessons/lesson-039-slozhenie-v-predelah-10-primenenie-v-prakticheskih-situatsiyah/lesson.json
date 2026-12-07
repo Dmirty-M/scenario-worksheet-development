@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-0039",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 39,
+  "title": "Было и стало",
+  "slug": "slozhenie-v-predelah-10-primenenie-v-prakticheskih-situatsiyah",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2506,
+    "calculated_duration_seconds": 2506,
+    "teacher_speech_seconds": 1481,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить прибавлять 1 и 2 присчитыванием и записывать равенство по ситуации «было — добавили — стало».",
+    "Развивающие: развитие умения продолжать счёт от названного числа, не начиная с единицы.",
+    "Коррекционные (вариант 7.2): приём «прибавить 1 — назвать следующее число» опирается на уже выученный ряд чисел, а не на новое правило.",
+    "Воспитательные: сложение нужно не на уроке, а там, где что-то добавили на самом деле."
+  ],
+  "planned_results": {
+    "personal": [
+      "Видит сложение в обычной домашней ситуации, а не только в тетради."
+    ],
+    "metasubject": [
+      "Продолжает начатый счёт с нужного места."
+    ],
+    "subject": [
+      "Ребёнок прибавляет 1 и 2 присчитыванием, составляет равенство по рисунку из двух групп и сравнивает сумму с числом."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Знаки плюс и равно, слова «слагаемое» и «сумма» (реальные уроки 68, 69).",
+    "Порядок чисел от 1 до 10 и соседи числа (реальный урок 66).",
+    "Знаки больше, меньше, равно (реальные уроки 36, 37, 61, 66)."
+  ],
+  "new_concepts": [
+    "Чтобы прибавить 1, надо назвать следующее число.",
+    "Чтобы прибавить 2, надо сделать два шага по одному.",
+    "По рисунку «было и ещё» можно составить равенство самому."
+  ],
+  "vocabulary": [
+    "было",
+    "добавили",
+    "стало",
+    "следующее число"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "add-one-next-number",
+    "add-two-by-steps",
+    "write-equality-from-picture"
+  ],
+  "correctional_development_focus": [
+    "Приём прибавления опирается на выученный ряд чисел: следующее число ребёнок уже умеет называть.",
+    "В задании 1 случаи +1 и +2 чередуются, поэтому ответ нельзя поставить по инерции.",
+    "В задании 2 обе группы нарисованы целиком — числа равенства находятся пересчётом, а не вспоминанием.",
+    "В задании 3 знак меняется от строки к строке, и две строки дают равенство.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое из двух занятий темы КТП 39. Один лист 70, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "приём прибавления показан на ряде чисел на доске",
+      "ответ — одна цифра или один знак в клетке",
+      "все суммы в пределах 10",
+      "знак − не используется"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Сложение в пределах 10. Применение в практических ситуациях» (КТП 39). ПЕРВОЕ из двух занятий темы, реестровый урок. Реальный номер урока в проекте — 70, рабочий лист 70. Угол первого занятия: ПРИСЧИТЫВАНИЕ — прибавить 1 (назвать следующее число) и прибавить 2 (два шага по одному), ситуация «было — добавили — стало», составление равенства по рисунку. Второе занятие (реальный урок 71) берёт другую сторону той же темы: одна и та же сумма из разных пар чисел. Увеличение на несколько единиц как отдельная тема здесь не вводится — это КТП 40."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-25",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 66-71»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 70, 3 задания), answers.md, sources.md. Присчитывание 1 и 2, составление равенства по рисунку «было и ещё», сравнение суммы с числом."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 70: новые формулировки всех трёх заданий; в задании 2 слова «и ещё» заменены крупным знаком + (флаг big_plus); в задании 3 числа справа заменены примерами — сравниваются две суммы, строк четыре. Сцены 7-10 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-25T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

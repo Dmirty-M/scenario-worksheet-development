@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g1-l-9047",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Собираем восьмёрку",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 47.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 47 --sheet-number \"47.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9047-E001",
+      "exercise_ref": "L9047-E001",
+      "type": "trace-rows",
+      "instruction": "Задание 1. Напиши цифру 8. Руку не отрывай.",
+      "difficulty": "intro",
+      "rows": [
+        { "caption": "Одна с точками — дальше сам.", "cells": [ { "cell": "digit", "value": "8" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "А эта строчка — по памяти.", "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Опора убывает до нуля. Критерий прежний — непрерывность линии; допускается, что по памяти колечки получаются одинаковыми по размеру."
+    },
+    {
+      "exercise_id": "L9047-E002",
+      "exercise_ref": "L9047-E002",
+      "type": "trace-rows",
+      "instruction": "Задание 2. Сосчитай кружки в каждой строчке и напиши цифры.",
+      "difficulty": "core",
+      "rows": [
+        { "caption": "Сколько зелёных?", "cells": [ { "cell": "icon", "icon": "🟢" }, { "cell": "icon", "icon": "🟢" }, { "cell": "icon", "icon": "🟢" }, { "cell": "icon", "icon": "🟢" }, { "cell": "empty" } ] },
+        { "caption": "А сколько жёлтых?", "cells": [ { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "icon", "icon": "🟡" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Части здесь РАВНЫЕ (4 и 4) — на реальном уроке 46 они были разными (5 и 3). Ребёнок видит, что одно и то же целое собирается по-разному; целое по-прежнему называется устно."
+    },
+    {
+      "exercise_id": "L9047-E003",
+      "exercise_ref": "L9047-E003",
+      "type": "trace-rows",
+      "instruction": "Задание 3. Дорисуй кружки так, чтобы в каждой строчке стало восемь.",
+      "difficulty": "challenge",
+      "rows": [
+        { "caption": "Здесь пять. Дорисуй до восьми.", "cells": [ { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "icon", "icon": "🔵" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+        { "caption": "А здесь шесть. Тоже до восьми.", "cells": [ { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "icon", "icon": "🔴" }, { "cell": "empty" }, { "cell": "empty" } ] }
+      ],
+      "correctional_note": "Приём дополнения ребёнок уже знает по реальному уроку 43 (до шести), здесь он работает на новое число и на состав: дорисовав, ребёнок получает ещё две пары — 5 и 3, 6 и 2. Число пустых клеток равно числу недостающих кружков."
+    }
+  ]
+}

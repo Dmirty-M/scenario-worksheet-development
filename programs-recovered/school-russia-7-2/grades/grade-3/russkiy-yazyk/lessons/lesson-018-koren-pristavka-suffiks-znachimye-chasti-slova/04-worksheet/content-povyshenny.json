@@ -1,0 +1,14 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0018",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: корень слова — корень, приставка, суффикс",
+  "student_instructions_header": "Рабочий лист 14.4 — повышенный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    { "exercise_id": "L0018-PV-E001", "exercise_ref": "L0018-PV-E001", "type": "open-question", "instruction": "Оля сказала: «В слове «пришкольный» две приставки — при- и школь-». Права ли она? Разбери слово по составу и объясни её ошибку.", "difficulty": "hard", "items": [], "answer_ref": "L0018-PV-E001", "correctional_note": "Анализ чужой ошибки — «школь-» это корень, а не приставка." },
+    { "exercise_id": "L0018-PV-E002", "exercise_ref": "L0018-PV-E002", "type": "open-question", "instruction": "Подбери своё слово с приставкой и своё слово с суффиксом. Докажи, выделив части слова.", "difficulty": "hard", "items": [], "answer_ref": "L0018-PV-E002", "correctional_note": "Перенос — самостоятельный подбор примеров." },
+    { "exercise_id": "L0018-PV-E003", "exercise_ref": "L0018-PV-E003", "type": "open-question", "instruction": "Почему суффиксы -ость- и -ов- не нужно проверять, а безударную гласную в корне нужно? Объясни разницу своими словами.", "difficulty": "hard", "items": [], "answer_ref": "L0018-PV-E003", "correctional_note": "Более глубокое рассуждение о самом правиле." },
+    { "exercise_id": "L0018-PV-E004", "exercise_ref": "L0018-PV-E004", "type": "open-question", "instruction": "Разбери по составу слова «пришкольный» и «безрукавка» — сравни, сколько значимых частей у каждого.", "difficulty": "hard", "items": ["пришкольный", "безрукавка"], "answer_ref": "L0018-PV-E004", "correctional_note": "Сравнение двух полных разборов — сложнее одного." },
+    { "exercise_id": "L0018-PV-E005", "exercise_ref": "L0018-PV-E005", "type": "open-question", "instruction": "Найди в предложении слово с приставкой и слово с суффиксом: «Дошкольник радостно перебежал через дорогу».", "difficulty": "hard", "items": ["Дошкольник радостно перебежал через дорогу."], "answer_ref": "L0018-PV-E005", "correctional_note": "Извлечение из связного текста — сложнее работы с изолированными словами." }
+  ],
+  "assets_used": []
+}

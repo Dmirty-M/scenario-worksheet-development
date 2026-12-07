@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9016",
+  "description": "Задания урока (task_attempt/task_review). Пропись-задания — только в content.json (L9016-E004/E005), см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §3.1.",
+  "exercises": [
+    {
+      "exercise_id": "L9016-E001", "lesson_id": "russkiy-yazyk-g1-l-9016", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "«Идёт бычок, качается, вздыхает на ходу...» (А. Барто). Обведи звук, который встречается чаще всех.",
+      "task_content": { "options": ["[А]", "[И]", "[У]"] },
+      "answer_model": "[А]",
+      "worksheet_location": "L9016-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L9016-E002", "lesson_id": "russkiy-yazyk-g1-l-9016", "exercise_type": "true-false", "difficulty": "core",
+      "instruction": "«Где обедал, воробей? В зоопарке у зверей.» (С. Маршак). Отметь Да/Нет.",
+      "task_content": { "options": ["Звук [Е] встречается чаще всего", "Звук [У] встречается чаще всего"] },
+      "answer_model": { "Звук [Е] встречается чаще всего": true, "Звук [У] встречается чаще всего": false },
+      "worksheet_location": "L9016-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9016-E001",
+        "reason": "Общая тема урока (самый частый звук в стихотворении) одна на все 3 задания. exercise_type РАЗНЫЙ (circle-choose vs true-false), текст стихотворения РАЗНЫЙ (Маршак вместо Барто), операция — проверка двух готовых гипотез, а не самостоятельный выбор.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L9016-E003", "lesson_id": "russkiy-yazyk-g1-l-9016", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "«Муха, Муха-Цокотуха, позолоченное брюхо!» (К. Чуковский). Обведи звук, который встречается чаще всех.",
+      "task_content": { "options": ["[О]", "[У]", "[А]"] },
+      "answer_model": "[О]",
+      "worksheet_location": "L9016-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9016-E001",
+        "reason": "Третий, самостоятельный текст (Чуковский) без пошаговой демонстрации счёта в объяснении (в отличие от Барто в задании 1) — более высокая степень самостоятельности, хотя exercise_type совпадает с E001.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

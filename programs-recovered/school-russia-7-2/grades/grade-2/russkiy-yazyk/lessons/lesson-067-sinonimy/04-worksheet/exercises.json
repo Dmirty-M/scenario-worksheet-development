@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0067",
+  "description": "Задания урока (task_attempt/task_review) — только лист 17.1 (основной). Листы 17.2/17.3/17.4 (уровни сложности) НЕ входят сюда, см. methodology.md §6 и ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.3.",
+  "exercises": [
+    {
+      "exercise_id": "L0067-E001", "lesson_id": "russkiy-yazyk-g2-l-0067", "exercise_type": "match", "difficulty": "intro",
+      "instruction": "Соедини линией каждое слово с его синонимом: смелый, грустный, быстрый.",
+      "task_content": { "left": ["смелый", "грустный", "быстрый"], "right": ["скорый", "печальный", "храбрый"] },
+      "answer_model": { "смелый": "храбрый", "грустный": "печальный", "быстрый": "скорый" },
+      "worksheet_location": "L0067-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L0067-E002", "lesson_id": "russkiy-yazyk-g2-l-0067", "exercise_type": "fill-in-box", "difficulty": "core",
+      "instruction": "Заполни пропуски синонимами слова «весёлый».",
+      "task_content": { "items": ["Наступил весёлый праздник. Дети встречали его ⬜ песнями.", "Все вокруг были ⬜ и улыбались."] },
+      "answer_model": { "пропуск 1": "бодрыми (или любой синоним «весёлого»)", "пропуск 2": "радостными (или любой синоним «весёлого»)" },
+      "worksheet_location": "L0067-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0067-E001",
+        "reason": "Общая тема (синонимы), но другая операция — замена повтора в связном тексте, а не соединение изолированных слов.",
+        "approved_by": "production-manager"
+      }
+    },
+    {
+      "exercise_id": "L0067-E003", "lesson_id": "russkiy-yazyk-g2-l-0067", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Подбери антонимы к словам «высокий»/«день» и закончи пословицу антонимом.",
+      "task_content": { "items": ["высокий", "день", "Готовь сани летом, а телегу ______"] },
+      "answer_model": { "высокий": "низкий", "день": "ночь", "Готовь сани летом, а телегу ______": "зимой" },
+      "worksheet_location": "L0067-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0067-E001",
+        "reason": "Противоположная операция — подбор АНТОНИМА, а не синонима, третий пункт закрепляет наблюдение за антонимами в пословице из блока D.",
+        "approved_by": "production-manager"
+      }
+    }
+  ]
+}

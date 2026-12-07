@@ -1,0 +1,155 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9010",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 10,
+  "title": "Отрабатываем параллельные линии",
+  "slug": "ktp10-2-otrabatyvaem-parallelnye-linii",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1830,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 315,
+    "pause_seconds": 200,
+    "transition_seconds": 200,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: показать, что буквы собираются из простых элементов, и отработать три таких элемента — прямую палочку, полуовал и зигзаг.",
+    "Развивающие: развитие двух противоположных качеств движения — плавного поворота (полуовал) и резкого излома (зигзаг).",
+    "Коррекционные (вариант 7.2): придание смысла многократной тренировке линий — ребёнок видит, в какие буквы превращаются его штрихи; опора на осязательную проверку (палец скользит или спотыкается).",
+    "Воспитательные: интерес к устройству букв, ощущение продвижения к настоящему письму."
+  ],
+  "planned_results": {
+    "personal": ["Понимает смысл тренировки линий: это детали будущих букв, а не бесполезные палочки."],
+    "metasubject": ["Узнаёт знакомый элемент внутри сложного объекта (буквы); проверяет работу осязанием."],
+    "subject": ["Ребёнок обводит прямые палочки, полуовалы в обе стороны и зигзаг; различает плавное и резкое движение; называет буквы, собираемые из этих элементов."]
+  },
+  "prerequisite_knowledge": [
+    "Наклоны вправо и влево, непрерывная линия без отрыва карандаша (реальный урок 25).",
+    "Два условия параллельности (реальный урок 24)."
+  ],
+  "new_concepts": [
+    "Элемент буквы.",
+    "Полуовал как половинка овала.",
+    "Зигзаг и его отличие от волны: острые углы вместо плавных переходов.",
+    "Сборка буквы из элементов: П/Н из палочек, О/С из полуовалов, Л/М из уголка."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "trace-straight-element",
+    "trace-half-oval",
+    "trace-zigzag",
+    "distinguish-smooth-and-sharp-movement",
+    "recognize-letter-elements"
+  ],
+  "correctional_development_focus": [
+    "Урок отвечает на вопрос «зачем», который к четвёртому уроку линий уже назрел: ребёнок видит буквы в собственных штрихах.",
+    "Каждый элемент сразу привязан к конкретной букве — абстрактная тренировка превращается в осмысленную.",
+    "Полуовал и зигзаг противопоставлены по характеру движения (плавно / резко) и отрабатываются подряд — так различие становится ощутимым.",
+    "Физкультминутка построена на том же контрасте: плавные круги руками и резкие движения локтями.",
+    "Дана осязательная самопроверка: по полуовалу палец скользит гладко, по зигзагу — спотыкается на углах.",
+    "Угловатый полуовал прямо назван нормой для этого этапа — самый трудный элемент урока."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода. Буквы НЕ пишутся — только обводятся элементы; самостоятельного письма нет. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "привязка каждого элемента к конкретной букве",
+      "отработка полуовала и зигзага в воздухе до карандаша",
+      "контраст «плавно / резко», повторённый в физкультминутке",
+      "осязательная самопроверка пальцем",
+      "прямое разрешение на угловатый полуовал"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "repeat_of_lesson_id": "russkiy-yazyk-g1-l-0010",
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ ПРОХОЖДЕНИЕ темы КТП №10 «Отрабатываем параллельные линии» по прямому запросу пользователя (2026-09-12, «урок 26 в реальности, Повтор»). Первое прохождение — russkiy-yazyk-g1-l-0010, реальный урок 25. Собственной записи в curriculum.json не создаётся, связь через repeat_of_lesson_id. Реальный номер урока в проекте — 26, рабочий лист — 26.1 (один лист, задания по ходу урока). Методическая основа — локальные источники 1 класса, см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-12", "author": "оркестратор (прямой запрос пользователя — комплекты уроков 24-28 русского языка 1 класса на локальных источниках)", "summary": "Урок создан как второе прохождение темы КТП 10 (первое — russkiy-yazyk-g1-l-0010, реальный урок 25). Полное производство: script.data.json (12 сцен, 45:00, без сцены vocabulary), рабочий лист 26.1 (3 задания: прямые палочки, полуовалы в обе стороны, зигзаг), answers.md, sources.md, methodology.md. Содержательное отличие от урока 25: там осваивались переключение направлений и непрерывная волна, здесь линии впервые поданы как ЭЛЕМЕНТЫ БУКВ (палочка → П/Н, полуовал → О/С, уголок зигзага → Л/М) и введён контраст плавного и резкого движения. Впервые использованы фигуры half-oval-missing-right/left и zigzag из SHAPE_DRAWERS — наличие ключей проверено по коду templates/html/worksheet-template.html до использования. Источник формулировок — раздел «Подготовка руки к письму» из 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md." }
+  ],
+  "created_at": "2026-09-12T00:00:00.000Z",
+  "updated_at": "2026-09-12T00:00:00.000Z"
+}

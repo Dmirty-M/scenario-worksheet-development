@@ -1,0 +1,45 @@
+{
+  "gate": "GATE_8_ANSWERS",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "answer-key-reviewer",
+  "author_agent": "worksheet-author / exercise-content-designer (05-answers/answers.md, режим прямой оркестрации)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Полнота покрытия: все 3 exercise_id из 04-worksheet/content.json (L003-E001, L003-E002, L003-E003) имеют запись в 05-answers/answers.md, без пропусков и без лишних записей. Совпадает с 04-worksheet/exercises.json (3 answer_model).",
+      "severity": "note",
+      "location": "04-worksheet/content.json exercises[]; 05-answers/answers.md таблица"
+    },
+    {
+      "summary": "Независимый пересчёт L003-E001: порядок объектов слева направо в content.json.items — кубик, мяч(anchor), мишка. Единственный объект слева от мяча — кубик. Совпадает с answers.md и с correct_answer сцены scene-06-zadanie-1-proverka в 03-script/script.data.json. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json L003-E001.items; 05-answers/answers.md; 03-script/script.data.json scene-06-zadanie-1-proverka"
+    },
+    {
+      "summary": "Независимый пересчёт L003-E002: порядок объектов сверху вниз — книга, чашка(anchor), кот-игрушка. Единственный объект сверху от чашки — книга. Совпадает с answers.md и с correct_answer сцены scene-09-zadanie-2-proverka. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json L003-E002.items; 05-answers/answers.md; 03-script/script.data.json scene-09-zadanie-2-proverka"
+    },
+    {
+      "summary": "Независимый пересчёт L003-E003: порядок объектов слева направо — ёлка, гриб, заяц, пенёк. Единственный объект в открытом сегменте между ёлкой и зайцем — гриб; пенёк расположен правее обоих ориентиров (смежен с зайцем, но вне сегмента), корректно исключён как дистрактор «рядом ≠ между». Совпадает с answers.md и с correct_answer сцены scene-11-zadanie-3-proverka. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json L003-E003.items; 05-answers/answers.md; 03-script/script.data.json scene-11-zadanie-3-proverka"
+    },
+    {
+      "summary": "Альтернативные допустимые формулировки ответа рассмотрены отдельно для каждого exercise_id: все три задания — закрытый формат circle-choose с единственным правильным предметом среди подписанных вариантов (не open-question). answers.md указывает «—» для всех трёх строк — признано корректным: у формата объективно нет пространства для альтернативной формулировки правильного ответа.",
+      "severity": "note",
+      "location": "05-answers/answers.md столбец «Альтернативные допустимые ответы»"
+    },
+    {
+      "summary": "exercises.json (L003-E003.task_content.visual_markers) и текст задания в content.json/worksheet.html прямо утверждают: «ёлка и заяц уже обведены цветом — это твои ориентиры» — помечено как обязательный параметр методологии (OVZ §3). Однако в content.json.exercises[2].items у объектов role=landmark_object_1/landmark_object_2 (ёлка, заяц) поле highlight отсутствует (проверено по всему content.json — совпадений нет), а рендерер worksheet.html (patternPicsCircle) применяет визуальное выделение только при явном item.highlight. Значит на фактически сгенерированном листе ёлка и заяц НЕ будут визуально обведены, хотя инструкция это утверждает. Не делает задание нерешаемым/двусмысленным (оба ориентира однозначно опознаются по подписи, правильный ответ «гриб» не меняется), но это несоответствие текста инструкции и фактического рендера — риск путаницы для ребёнка с ОВЗ 7.2. Не блокирует ANSWER_KEY_PASS/GATE_8 (правильность ответа не зависит от обводки), но требует правки content.json (добавить highlight объектам-ориентирам) и регенерации worksheet.html/PDF со стороны worksheet-author перед закрытием GATE_7_WORKSHEET/GATE_11_HTML_PDF. Задание НЕ признано нерешаемым/двусмысленным в терминах правила maker-checker (обязательного возврата worksheet-author с блокировкой формулировки задания) — это рекомендация по визуальному дополнению данных, а не пересмотр формулировки.",
+      "severity": "major",
+      "location": "04-worksheet/exercises.json L003-E003.task_content.visual_markers; 04-worksheet/content.json L003-E003.items (landmark_object_1, landmark_object_2); 04-worksheet/worksheet.html patternPicsCircle (~line 692-716)"
+    },
+    {
+      "summary": "08-qa/worksheet-qa.md (раздел math-verifier, добавленный до этого прохода) ссылается на companion 08-qa/math-verifier.report.json, но файл на диске отсутствует (проверено Glob). Содержательный вердикт math-verifier в .md независимо подтверждён этим проходом (тот же результат пересчёта по всем 3 заданиям), поэтому это не меняет вердикт answer-key-reviewer, но блокирует машиночитаемую агрегацию гейта до тех пор, пока math-verifier не создаст свой companion JSON по schemas/qa-report.schema.json.",
+      "severity": "minor",
+      "location": "08-qa/worksheet-qa.md раздел `ANSWER_KEY_PASS — независимый математический пересчёт (math-verifier)`; отсутствующий 08-qa/math-verifier.report.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

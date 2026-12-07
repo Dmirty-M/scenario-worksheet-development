@@ -1,0 +1,13 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0007",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Проверяемые безударные гласные в корне слова",
+  "student_instructions_header": "Прочитай слово. Выполни задание карандашом.",
+  "exercises": [
+    { "exercise_id": "L007-E001", "exercise_ref": "L007-E001", "type": "write-check-word", "instruction": "Задание 1. Подбери проверочное слово к каждому слову и запиши его.", "difficulty": "intro", "items": [ { "role": "word", "label": "пл_щадка" }, { "role": "word", "label": "д_леко" } ], "answer_ref": "L007-E001", "correctional_note": "Без ловушек, значки трёх шагов алгоритма рядом (methodology-qa.md)." },
+    { "exercise_id": "L007-E002", "exercise_ref": "L007-E002", "type": "fill-letter", "instruction": "Задание 2. Проверочное слово уже дано. Проверь его и впиши букву.", "difficulty": "core", "items": [ { "role": "word", "label": "п_сьмо" }, { "role": "given_check_word", "label": "письма" } ], "answer_ref": "L007-E002", "correctional_note": "Тренирует неотменяемость шага 3 даже при готовом слове." },
+    { "exercise_id": "L007-E003", "exercise_ref": "L007-E003", "type": "choose-correct-check-word", "instruction": "Задание 3. Обведи верное проверочное слово. Впиши букву.", "difficulty": "challenge", "items": [ { "role": "word", "label": "гр_за" }, { "role": "candidate", "label": "грозой" }, { "role": "candidate", "label": "грозы" } ], "answer_ref": "L007-E003", "correctional_note": "Единственная ловушка урока, перечёркивающий значок появляется только при разборе." },
+    { "exercise_id": "L007-E004", "exercise_ref": "L007-E004", "type": "write-check-word-and-letter", "instruction": "Задание 4. Подбери проверочные слова и впиши буквы.", "difficulty": "challenge", "items": [ { "role": "word", "label": "цв_ты" }, { "role": "word", "label": "л_сток" } ], "answer_ref": "L007-E004", "correctional_note": "Новый материал, полная самостоятельность без готовой ловушки." }
+  ],
+  "assets_used": []
+}

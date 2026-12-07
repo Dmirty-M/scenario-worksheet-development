@@ -1,0 +1,114 @@
+{
+  "lesson_id": "matematika-g2-l-0007",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 7,
+  "title": "Свойства чисел: чётные и нечётные числа, однозначные и двузначные числа",
+  "slug": "svoystva-chisel-chetnye-i-nechetnye-chisla-odnoznachnye-i",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": null,
+    "calculated_duration_seconds": null,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "NOT_STARTED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "m2-6-7"],
+
+  "learning_objectives": [],
+  "planned_results": { "personal": [], "metasubject": [], "subject": [] },
+  "prerequisite_knowledge": [],
+  "new_concepts": [],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": null },
+  "skills": [],
+  "correctional_development_focus": [],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass", "m2-6-7"],
+    "status": "DRAFT",
+    "note": "Место урока в программе (раздел/номер/часы) — programmy-onlayn-shkola-matematika-1-4-klass (статус узла DRAFT, не подтверждён source-verifier). Содержание рабочего листа (однозначные/двузначные числа) — m2-6-7 (конспект сотрудника, USER_APPROVED, зарегистрирован 2026-08-17 по решению пользователя в диалоге). ЧАСТИЧНОЕ ПОКРЫТИЕ: тема curriculum.json включает ещё «чётные и нечётные числа» — источника по этой части нет, см. SOURCES_REQUIRED.md → R4, NEEDS_SOURCE. Итоговый статус — DRAFT."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.3",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-17", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-17", "author": "content-director (быстрый пилотный режим, по запросу пользователя — сделать только рабочий лист)", "summary": "04-worksheet/content.json собран напрямую из присланного сотрудником конспекта (источник m2-6-7): задание 1 (сортировка чисел по корзинкам 0-9/10-99), задание 2 (запись чисел 5-15 в клетках + обводка/подчёркивание от руки), задание 3 (сравнение чисел). Задание 1 источника («напиши все однозначные числа») не включено — дублирует механику задания 2, лимит 2 класса — 3 задания. worksheet.html + PDF сгенерированы и визуально проверены (1 страница A4). НЕ ЗАКРЫТО: тема урока в curriculum.json требует ещё «чётные и нечётные числа» — в источнике этого материала нет, задания по нему не придуманы, см. SOURCES_REQUIRED.md → R4 (NEEDS_SOURCE). Формальный methodology/script/QA-пайплайн (GATE 1-12) НЕ пройден — честно оставлен NOT_STARTED. Статус → WORKSHEET_DRAFT (только для черновой стадии рабочего листа, не полный урок)." },
+    { "version": "0.3", "date": "2026-08-20", "author": "production-manager (разрешение коллизии реальных номеров при производстве комплекта matematika-g2 real8-13)", "summary": "Реальный номер урока изменён 7→6 по прямому запросу пользователя (l-0008 «мм» уступает дорогу l-0009 «Измерение величин. Решение практических задач», которая становится реальной 8; l-0008 сдвигается на реальную 7; l-0007 сдвигается на реальную 6; l-0006 «Входная контрольная работа» исключена из реальной нумерации — см. её собственный changelog). worksheet.html перегенерирован с --display-lesson-number 6, PDF визуально проверен (без обрезки). Содержание урока (content.json) НЕ трогалось этим обновлением — при визуальной проверке PDF обнаружено, что печатается 4 задания, хотя changelog v0.2 фиксирует «лимит 2 класса — 3 задания, задание 1 источника не включено» — расхождение НЕ являлось предметом этой правки, оставлено как есть, требует отдельной проверки content.json/exercises.json на превышение EXERCISE_COUNT_LIMIT_PASS для 2 класса (флагировано пользователю отдельно)." }
+  ],
+  "created_at": "2026-08-17T06:56:30.829Z",
+  "updated_at": "2026-08-20T09:00:00.000Z"
+}

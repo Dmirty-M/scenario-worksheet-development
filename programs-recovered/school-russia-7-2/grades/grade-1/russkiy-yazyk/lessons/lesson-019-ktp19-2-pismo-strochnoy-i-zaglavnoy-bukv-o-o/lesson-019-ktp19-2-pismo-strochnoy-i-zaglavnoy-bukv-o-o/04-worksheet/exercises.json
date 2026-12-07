@@ -1,0 +1,92 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9042",
+  "description": "Задания урока (task_attempt/task_review) — лист 42.1. Один лист на урок: все три задания графомоторные, страницы-прописи с картинкой нет (указание пользователя 2026-10-05).",
+  "exercises": [
+    {
+      "exercise_id": "L9042-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9042",
+      "objective_id": "obj-1-rost-zaglavnoy-o",
+      "skill_id": "reach-both-guide-lines",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "обводка с контролем касания двух опорных линий и сопоставление двух строк по высоте",
+      "instruction": "Обведи большую О. После каждой буквы делай мерку: пол, потолок.",
+      "task_content": {
+        "rows": [
+          { "shape": "letter-o-upper", "repetitions": 6, "caption": "Большая О. Веди медленно и доводи до обеих линий." },
+          { "shape": "letter-o-lower", "repetitions": 6, "caption": "Маленькая о — для сравнения. Она остаётся внизу строки." }
+        ]
+      },
+      "answer_model": { "критерий": "каждая большая «О» касается нижней и верхней линии рабочей строки; маленькие «о» остаются в нижней части; овалы замкнуты; разница в высоте между строками видна издалека" },
+      "expected_error": "Большая буква не достаёт до верхней линии — рука ведёт привычное мелкое движение, и заглавная становится неотличима от строчной.",
+      "hint": "Провёл пальцем снизу вверх: пола коснулась? потолка коснулась? Оба раза «да» — буква большая.",
+      "estimated_time_seconds": 110,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9042-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Заглавная «О» — 111/Поурочные разработки/Описание написания букв.docx, «Письмо заглавной буквы О»: начинаем с середины рабочей строки, ведём округлую линию вниз вправо до нижней линии; закругляя вправо вверх, ведём округлую линию, не доходя до следующей строки; плавно закругляем влево вверх, затем округлую линию вниз влево — до начала письма. Источник прямо указывает, что буква занимает рабочую строку целиком, что и стало критерием урока."
+    },
+    {
+      "exercise_id": "L9042-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9042",
+      "objective_id": "obj-2-samostoyatelnoe-pismo-zaglavnoy-o",
+      "skill_id": "write-uppercase-letter-o",
+      "pedagogical_role": "check",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "самостоятельное воспроизведение заглавной буквы с самоконтролем высоты после каждого повторения",
+      "instruction": "Теперь пиши большую О сам. После каждой буквы — мерка.",
+      "task_content": {
+        "rows": [
+          { "shape": "write-kosaya", "caption": "Пиши О до конца строчки." },
+          { "shape": "write-kosaya", "caption": "И ещё одна строчка." },
+          { "shape": "write-kosaya", "caption": "Последняя строчка — самая аккуратная." }
+        ]
+      },
+      "answer_model": { "критерий": "число написанных букв равно числу букв, коснувшихся верхней линии; овалы замкнуты; наклон совпадает с линейкой" },
+      "expected_error": "Высота теряется постепенно, к концу строки: буквы мельчают по мере усталости руки, а не сразу.",
+      "hint": "Мерку делай сразу после буквы, а не в конце строки — тогда поймаешь низкую, пока не написал ещё пять таких же.",
+      "estimated_time_seconds": 135,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9042-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9042-E001",
+        "reason": "Та же буква, но без пунктира: проверяется не точность ведения по готовой линии, а способность самостоятельно задать размах движения на всю высоту строки.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Строка самостоятельного письма — частая косая линейка (shape write-kosaya), стандарт с 2026-10-10."
+    },
+    {
+      "exercise_id": "L9042-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9042",
+      "objective_id": "obj-3-uderzhanie-rosta-pri-pereklyuchenii",
+      "skill_id": "alternate-uppercase-and-lowercase",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "переключение между двумя размерами одной формы по команде",
+      "instruction": "На первой строчке — большие О, на второй — маленькие о.",
+      "task_content": {
+        "rows": [
+          { "shape": "write-kosaya", "caption": "Только большие О." },
+          { "shape": "write-kosaya", "caption": "Только маленькие о." }
+        ]
+      },
+      "answer_model": { "критерий": "первая строка — заглавные во всю высоту, вторая — строчные в нижней части; строки отличаются по высоте при взгляде издалека; овалы замкнуты" },
+      "expected_error": "Верхняя строка написана мелко, и разница между строками исчезает: у буквы «О» форма одинаковая, поэтому отличить строки можно ТОЛЬКО по росту.",
+      "hint": "Дописал первую строчку — остановись и скажи вслух: теперь маленькая.",
+      "estimated_time_seconds": 90,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9042-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9042-E002",
+        "reason": "Снова самостоятельное письмо, но задача другая: не воспроизвести одну букву, а удержать РАЗНИЦУ между двумя размерами. У буквы «О» это сложнее, чем у «А»: там строки различались формой (перекладина и овал с крючком), здесь — только высотой.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "«Запиши заглавные буквы А, О, У, И… Запиши строчные буквы а, о, у, и» — раздельное предъявление заглавных и строчных строками, 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md, стр. 24 и 26."
+    }
+  ]
+}

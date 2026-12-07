@@ -1,0 +1,189 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0010",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-004",
+  "module": null,
+  "lesson_number": 10,
+  "title": "Повторяем правописание парных по звонкости-глухости согласных в корне слова",
+  "slug": "povtoryaem-pravopisanie-parnyh-po-zvonkosti-gluhosti-soglasnyh-v-korne",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1415,
+    "student_activity_seconds": 415,
+    "worksheet_seconds": 390,
+    "pause_seconds": 120,
+    "transition_seconds": 145,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Повторить и закрепить способ проверки парных по звонкости-глухости согласных в корне слова: подобрать проверочное слово, где сомнительный согласный звук стоит перед гласным или сонорным (л, м, н, р, й) и слышится отчётливо.",
+    "Тренировать применение способа на новом материале, используя тот же общий принцип «подобрать проверочное слово», отработанный в russkiy-yazyk-g3-l-0007 на гласных.",
+    "Явно разграничить проверку безударной гласной (условие ясности — ударение) и проверку парной согласной (условие ясности — позиция перед гласным/сонорным)."
+  ],
+  "planned_results": {
+    "personal": [
+      "Аккуратность и внимательность при письме, установка на самопроверку."
+    ],
+    "metasubject": [
+      "Применять алгоритм проверки как общий способ решения орфографической задачи; различать, какое правило нужно применить в зависимости от места сомнительной буквы."
+    ],
+    "subject": [
+      "Подбирают проверочное слово для парного по звонкости-глухости согласного в корне; правильно пишут слова с этой орфограммой на изученном материале."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "russkiy-yazyk-g2-l-0047 — правописание слов с парным по звонкости-глухости согласным в корне слова.",
+    "russkiy-yazyk-g2-l-0049 — отработка правописания слов с парным по глухости-звонкости согласным в корне слова.",
+    "russkiy-yazyk-g3-l-0006 — умение находить корень/однокоренные слова.",
+    "russkiy-yazyk-g3-l-0007 — тот же общий принцип «подобрать проверочное слово», применённый к безударным гласным."
+  ],
+  "new_concepts": [
+    "парный по звонкости-глухости согласный"
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": [
+      "картофель",
+      "квартира",
+      "коллектив"
+    ],
+    "letter_focus": [
+      { "index": 1, "type": "vowel" },
+      { "index": 2, "type": "vowel" },
+      { "index": 2, "type": "consonant" }
+    ],
+    "note": "3 слова по алгоритму lesson_number=10 → индекс 27 в russkiy-yazyk-g3-slova (101 слов всего), см. docs/production/LESSON_STRUCTURE_STANDARD.md §3. letter_focus добавлен 2026-08-23 (запрос пользователя): картофель — безударная «а» (индекс 1); квартира — безударная «а» (индекс 2); коллектив — двойная «лл» (индекс 2, согласная)."
+  },
+  "skills": [
+    "checking-paired-consonant-in-root",
+    "distinguishing-valid-check-word"
+  ],
+  "correctional_development_focus": [
+    "Коррекция операций контроля и самопроверки при решении орфографической задачи — формирование устойчивой привычки не пропускать третий, контрольный шаг алгоритма проверки парного согласного (услышать → подобрать проверочное слово → убедиться, что в проверочном слове звук стоит перед гласным или сонорным).",
+    "Развитие слухового и тактильно-вибрационного восприятия — тренировка различения звонкого и глухого согласного с опорой на тактильный канал (рука на горле, ощущение вибрации голосовых связок) и устойчивый парный графический значок «звонкий/глухой», отдельно от трудности различения ударения (russkiy-yazyk-g3-l-0007).",
+    "Предупреждение смешения двух похожих, но разных орфографических опор, пройденных подряд, — закрепление разного условия ясности звука для каждого правила через обязательную паузу-сопоставление и частично общие, но намеренно разные визуальные опоры двух уроков."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 390,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: неотменяемый трёхшаговый алгоритм «Проверь согласный трижды», тактильная опора «рука на горле» (не идентична хлопку l-0007), парный значок «звонкий/глухой» (колокольчик), карточка-стоп-сигнал перед записью буквы, единая цветовая маркировка корня (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "фиксированный неизменный трёхшаговый алгоритм",
+      "тактильная опора «рука на горле» для различения звонкости/глухости",
+      "устойчивый парный значок «звонкий/глухой»",
+      "явное разграничение с правилом l-0007 в объяснении и разборах",
+      "не более одной ловушки на весь урок (только задание 3)"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "MAPPED_NOT_REVIEWED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник USER_APPROVED на уровне реестра. Правило проверки парных согласных — общепринятая школьная орфография УМК «Школа России», подтверждена реальным Agent-tool проходом russian-language-expert (6 пар слов, 3 пары-ловушки, явное разграничение с l-0007)."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.7",
+  "changelog": [
+    { "version": "0.7", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для 3 слов (картофель/квартира/коллектив), worksheet.html/PDF пересобраны." },
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "russian-language-expert + adaptation-7-2-methodologist+ovz-lesson-adapter (реальные Agent-tool проходы, параллельно) + прямая оркестрация для остального (быстрый пилотный режим)",
+      "summary": "БЫСТРЫЙ РЕЖИМ: brief.md/methodology.md §1,2,4,5 написаны напрямую (4 задания, параллельная орфограмма к l-0007). Реальные Agent-tool проходы: russian-language-expert заполнил methodology.md §1a (правило, 6 НОВЫХ пар — гриб/рукав/флаг/лодка/нож/арбуз — проверенных на отсутствие пересечений с l-0006..l-0009, 3 пары-ловушки морковь/берёзка/сказка, явная таблица разграничения с l-0007); adaptation-7-2-methodologist+ovz-lesson-adapter заполнили methodology.md §3 + brief.md §6 + 08-qa/methodology-qa.md → OVZ Production Parameters (новая тактильная опора «рука на горле», отличная от хлопка l-0007, во избежание смешения двух правил). Далее напрямую: timing-plan.json/.md (13 блоков, 2700 сек), script.data.json (13 сцен, полный presenter_text), exercises.json (4 задания: L010-E001 рукав/гриб без ловушек; L010-E002 флаг с готовым проверочным словом; L010-E003 берёзка с ловушкой «берёзки» vs верное «берёза»; L010-E004 нож/арбуз самостоятельно), content.json/content.md, answers.md, worksheet-mapping.md, sources.md. Проверки: check-timing.mjs → PASS (45:00 точно; exercises estimate 06:30 → PASS); check-lesson-structure.mjs первый прогон нашёл HOMEWORK_MISSING_QUANTITY (домашнее задание не содержало явного числа) — ИСПРАВЛЕНО (добавлено «трём словам»/«три пары»), повторный прогон → FAIL только с честно ожидаемой VOCABULARY_MISSING; check-duplicates.mjs (local и --global) → 0 кандидатов. registries/exercises/exercises-index.json НЕ редактировался. status: PLANNED → WORKSHEET_DRAFT."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-15",
+      "author": "оркестратор, роль exercise-novelty-auditor (консолидирующий кросс-урочный проход после регистрации 15 ранее не внесённых уроков в registries/exercises/exercises-index.json)",
+      "summary": "Кросс-урочная проверка новизны (qa/reports/exercise-novelty-crosscheck-batch-2026-08-15.md) обнаружила реальное совпадение: инструкции всех 4 заданий были ДОСЛОВНО идентичны соответствующим заданиям russkiy-yazyk-g3-l-0007 (тот же алгоритм «проверочное слово», применённый к парным согласным вместо безударных гласных) — риск «задания с заменёнными только словами» (CLAUDE.md §1). ИСПРАВЛЕНО: переформулированы 4 инструкции в 04-worksheet/exercises.json и 04-worksheet/content.json (E001-E004) — смысл, числа/слова, сложность, тайминг не менялись, варьирована только словесная оболочка. 03-script/script.data.json не менялся (presenter_text уже был содержательно уникален). node scripts/check-duplicates.mjs --global после правки → 0 кандидатов. EXERCISE_NOVELTY_PASS подтверждён на кросс-урочном уровне для всех 15 уроков консолидирующего прохода (детали — в отчёте)."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-16",
+      "author": "scripts/add-vocabulary-to-lesson.mjs (детерминированный, по прямому запросу пользователя добавить словарные слова во все уроки русского языка кроме 1 класса)",
+      "summary": "Добавлен блок словарных слов: картофель, квартира, коллектив (индекс 27/101 в russkiy-yazyk-g3-slova, lesson_number=10). Вставлена сцена \"scene-vocab-slovarnye-slova\" (lesson_stage=vocabulary, 45с) между последним task_review и summary в 03-script/script.data.json, все последующие сцены сдвинуты на 45с. lesson.json.spelling_vocabulary.status: NOT_AVAILABLE → AVAILABLE. 04-worksheet/content.json не менялся — слова передаются в worksheet.html через generate-worksheet-html.mjs (meta.spelling_vocabulary_words), рендерятся ВСЕГДА отдельным блоком (.vocab-block), не заданием."
+    },
+    {
+      "version": "0.6",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.730Z",
+  "updated_at": "2026-08-16T22:47:36.093Z"
+}

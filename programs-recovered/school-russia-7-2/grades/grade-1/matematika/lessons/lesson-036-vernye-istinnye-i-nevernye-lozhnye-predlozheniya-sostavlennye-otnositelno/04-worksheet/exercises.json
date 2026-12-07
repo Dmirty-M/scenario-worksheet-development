@@ -1,0 +1,75 @@
+{
+  "lesson_id": "matematika-g1-l-0036",
+  "description": "Задания урока (task_attempt/task_review) — лист 64.1. Проверка предложений о наборе фигур, завершение предложения числом, поиск неверного предложения о числах.",
+  "exercises": [
+    {
+      "exercise_id": "L0036-E001",
+      "lesson_id": "matematika-g1-l-0036",
+      "objective_id": "obj-1-proverka-predlozheniy-o-nabore",
+      "skill_id": "judge-statement-about-set",
+      "pedagogical_role": "practice",
+      "exercise_type": "true-false",
+      "difficulty": "intro",
+      "cognitive_operation": "сравнение словесного утверждения с напечатанным набором и обозначение результата знаком",
+      "instruction": "Прочитай предложения про набор. Поставь в клетку +, если верно, или −, если неверно.",
+      "task_content": {
+        "set": "3 треугольника и 2 круга",
+        "items": ["Треугольников три.", "Кругов четыре.", "Треугольников больше, чем кругов.", "Всего фигур пять.", "Кругов два.", "Треугольник один."]
+      },
+      "answer_model": { "знаки": ["+", "−", "+", "+", "+", "−"], "критерий": ["каждое предложение проверено по набору отдельно"] },
+      "expected_error": "Ставит одинаковый знак всем предложениям про один и тот же вид фигур.",
+      "hint": "Закрой ладонью остальные предложения и проверь одно.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0036-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Форма ответа «+ или − в клетке» — стандарт 1 класса проекта (реальные уроки 23, 25, 28). Два предложения про круги с разными знаками введены специально."
+    },
+    {
+      "exercise_id": "L0036-E002",
+      "lesson_id": "matematika-g1-l-0036",
+      "objective_id": "obj-2-zavershenie-predlozheniya",
+      "skill_id": "complete-statement-with-number",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "cognitive_operation": "подбор числа, при котором предложение становится верным относительно набора",
+      "instruction": "Впиши в клетку число так, чтобы предложение стало верным.",
+      "task_content": {
+        "set": "4 круга и 2 треугольника",
+        "items": ["Кругов ?", "Треугольников ?", "Всего фигур ?", "Кругов больше, чем треугольников, на ?"]
+      },
+      "answer_model": { "клетки": ["4", "2", "6", "2"], "критерий": ["использован набор ЭТОГО задания, а не задания 1"] },
+      "expected_error": "В последней строке пишет 4 — количество кругов вместо разницы.",
+      "hint": "Сначала сосчитай по набору, потом пиши.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0036-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Набор отличается от набора задания 1, поэтому прошлые ответы не переносятся. Последняя строка опирается на разницу, введённую на реальном уроке 62."
+    },
+    {
+      "exercise_id": "L0036-E003",
+      "lesson_id": "matematika-g1-l-0036",
+      "objective_id": "obj-3-nevernoe-predlozhenie-o-chislakh",
+      "skill_id": "find-false-statement-about-numbers",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "cross-out-odd",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка истинности утверждения, все данные которого названы словами, без опоры на картинку",
+      "instruction": "Зачеркни неверное предложение.",
+      "task_content": {
+        "items": ["Число 7 больше числа 5.", "Число 3 меньше числа 8.", "Число 10 меньше числа 4.", "Число 6 больше числа 2.", "Число 9 больше числа 1.", "Число 2 меньше числа 5."],
+        "wrong_index": 3
+      },
+      "answer_model": { "зачеркнуть": ["Число 10 меньше числа 4"], "оставить": ["остальные пять предложений"] },
+      "expected_error": "Зачёркивает предложение с самыми большими числами, не сравнив их.",
+      "hint": "Покажи на пальцах оба числа и посмотри, где пальцев больше.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0036-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Сравнение чисел изучено на реальных уроках 36 и 37. Набор здесь не нужен: все данные названы внутри предложения."
+    }
+  ]
+}

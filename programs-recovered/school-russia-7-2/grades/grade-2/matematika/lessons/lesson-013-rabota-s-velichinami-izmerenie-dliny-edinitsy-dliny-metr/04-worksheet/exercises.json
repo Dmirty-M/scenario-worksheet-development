@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g2-l-0013",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L013-E001", "lesson_id": "matematika-g2-l-0013", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Заполни переводы: 1м=?см, 1дм=?см, 1см=?мм.",
+      "task_content": { "structure": ["1м=? см", "1дм=? см", "1см=? мм"] },
+      "answer_model": { "1м": 100, "1дм": 10, "1см": 10 },
+      "worksheet_location": "L013-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L013-E002", "lesson_id": "matematika-g2-l-0013", "exercise_type": "compare-sign", "difficulty": "core",
+      "instruction": "Сравни: 2дм⬜15см, 1м⬜100см, 50мм⬜6см.",
+      "task_content": { "items": ["2 дм ⬜ 15 см", "1 м ⬜ 100 см", "50 мм ⬜ 6 см"] },
+      "answer_model": { "2 дм ⬜ 15 см": ">", "1 м ⬜ 100 см": "=", "50 мм ⬜ 6 см": "<" },
+      "worksheet_location": "L013-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E001",
+        "reason": "Другая операция — сравнение величин в разных единицах, а не перевод одной величины.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L013-E003", "lesson_id": "matematika-g2-l-0013", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Текстовая задача: стол 90 см, стул на 30 см меньше — какова ширина стула?",
+      "task_content": { "structure": ["90−30=? см"] },
+      "answer_model": { "90−30": 60 },
+      "worksheet_location": "L013-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E001",
+        "reason": "Третья операция — практическая задача на вычитание (запрос пользователя 2026-08-20 — самостоятельное письмо), а не перевод/сравнение единиц.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

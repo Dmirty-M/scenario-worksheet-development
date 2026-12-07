@@ -1,0 +1,161 @@
+{
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "module": null,
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов предусмотрен только для уроков русского языка (config/lesson-structure.json -> vocabulary_forbidden_for_other_subjects)."
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "updated_at": "2026-12-01T00:00:00.000Z",
+  "lesson_id": "matematika-g1-l-9079",
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "lesson_number": 43,
+  "title": "Своя задача",
+  "slug": "repeat-tekstovaya-zadacha-strukturnye-elementy-sostavlenie-tekstovoy-zadachi-po",
+  "timing": {
+    "planned_duration_seconds": 2680,
+    "calculated_duration_seconds": 2680,
+    "teacher_speech_seconds": 1660,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 415,
+    "pause_seconds": 110,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить подбирать к задаче её решение и составлять свою задачу по образцу, доводя её до записи в клетках.",
+    "Развивающие: развитие умения видеть за разными сюжетами одну и ту же запись.",
+    "Коррекционные (вариант 7.2): сюжет задачи отделён от её записи — сначала подбирается запись, потом составляется свой сюжет.",
+    "Воспитательные: разные истории могут решаться одинаково."
+  ],
+  "planned_results": {
+    "personal": [
+      "Видит, что за разными историями стоит одна математика."
+    ],
+    "metasubject": [
+      "Соотносит текст и его краткую запись."
+    ],
+    "subject": [
+      "Ребёнок подбирает к задаче её решение, составляет свою задачу по образцу и записывает решение и ответ в клетках."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Составление задачи подстановкой чисел (реальный урок 78).",
+    "Проверка чужого ответа задачи (реальный урок 78).",
+    "Запись решения и ответа в клетках (реальные уроки 77, 78)."
+  ],
+  "new_concepts": [
+    "У задачи есть краткая запись — пример, по которому её решают.",
+    "Разные задачи могут решаться одним и тем же примером.",
+    "Числа задачи стоят в записи в том же порядке, что и в тексте."
+  ],
+  "vocabulary": [
+    "задача",
+    "условие",
+    "вопрос",
+    "решение",
+    "ответ"
+  ],
+  "skills": [
+    "match-task-to-solution",
+    "compose-task-from-template",
+    "solve-task-in-grid"
+  ],
+  "correctional_development_focus": [
+    "В задании 1 считать не надо: запись подбирается по числам текста.",
+    "Записи справа стоят в другом порядке, чем задачи слева.",
+    "Диапазон чисел для своей задачи назван прямо: от 1 до 5.",
+    "Все задачи в одно действие и решаются сложением.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 415,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие темы КТП 43. Один лист 79, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "в задании 1 считать не требуется",
+      "текст задачи готов, вставляются только числа",
+      "диапазон чисел назван прямо",
+      "знак − не вводится"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема КТП 43 «Текстовая задача: структурные элементы, составление текстовой задачи по образцу». ВТОРОЕ из двух прохождений: у реестровой темы одна позиция, а реальных уроков по ней два, поэтому второму присвоен новый lesson_id в блоке 9000+. Реальный номер урока в проекте — 79, рабочий лист 79. Угол занятия: краткая запись задачи и то, что разные задачи решаются одинаково. Завершает комплект уроков 72-79.",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-01"
+  },
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-12-01",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 72-79»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 79, 3 задания), answers.md, sources.md. Подбор решения к задаче, составление своей задачи по образцу, запись решения в клетках."
+    }
+  ]
+}

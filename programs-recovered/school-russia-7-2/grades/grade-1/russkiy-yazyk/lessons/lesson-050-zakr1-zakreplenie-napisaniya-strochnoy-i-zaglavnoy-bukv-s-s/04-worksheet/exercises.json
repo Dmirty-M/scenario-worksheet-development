@@ -1,0 +1,117 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9071",
+  "description": "Задания урока (task_attempt/task_review) — лист 71. Разогрев строчной с, слоги си/ис/сс, выбор слога по первой букве между двумя согласными.",
+  "exercises": [
+    {
+      "exercise_id": "L9071-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9071",
+      "objective_id": "obj-1-razogrev-bukvy-s",
+      "skill_id": "write-lowercase-s-row",
+      "pedagogical_role": "warm-up",
+      "exercise_type": "propis-row-letter-repeat",
+      "difficulty": "intro",
+      "cognitive_operation": "восстановление формы уже изученной буквы перед более трудной работой",
+      "instruction": "Пропиши букву с.",
+      "task_content": {
+        "source": "Прописи. Часть 2, с. 31 файла, блок «Пропиши букву „с“», 3 крупные строки",
+        "ruling_mm": 8,
+        "rows": 3,
+        "support": "образцы в начале строки и точки начала"
+      },
+      "answer_model": {
+        "критерий": [
+          "полукруг остался открытым справа",
+          "крючок внизу на месте",
+          "все шесть строк дописаны до конца"
+        ]
+      },
+      "expected_error": "После двух дней перерыва замыкает полукруг — возвращается ошибка первого урока буквы.",
+      "hint": "Буква с открыта: в неё можно положить ягодку.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9071-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Роль задания — разогрев руки, а не новая задача: следующее задание требует соединения, и форма буквы к этому моменту должна быть восстановлена. Правка пользователя 2026-11-27. Повтор тех же трёх строк убран."
+    },
+    {
+      "exercise_id": "L9071-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9071",
+      "objective_id": "obj-2-slogi-s-bukvoy-s",
+      "skill_id": "write-syllable-si-is-ss",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-row-syllable-s",
+      "difficulty": "core",
+      "cognitive_operation": "соединение буквы с с соседней буквой в трёх разных положениях",
+      "instruction": "Напиши слоги.",
+      "task_content": {
+        "source": "Прописи. Часть 2, с. 31 файла, блок «Пишем соединение с буквой „с“», строки «си», «ис», «сс», каждая вырезана отдельно и вставлена дважды",
+        "ruling_mm": 4,
+        "rows": 6,
+        "syllables": [
+          "си",
+          "си",
+          "ис",
+          "ис",
+          "сс",
+          "сс"
+        ],
+        "support": "бледные слоги через всю строку — обводка"
+      },
+      "answer_model": {
+        "критерий": [
+          "буквы в слоге соединены линией",
+          "в строке «ис» слог начинается с и, а не с с",
+          "в строке «сс» обе буквы остались открытыми справа"
+        ]
+      },
+      "expected_error": "В строке «сс» вторая буква получается у́же первой — рука не успевает развернуть второй полукруг.",
+      "hint": "Пиши медленно: в слоге сс два одинаковых полукруга.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9071-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Три разных положения согласной в одном задании: впереди (си), в конце (ис), удвоенная (сс). Пособие даёт их подряд, одной линейкой. Правка пользователя 2026-11-27. Порядок строк — си, си, ис, ис, сс, сс; каждая строка вырезана отдельно, поэтому все шесть одной разлиновки."
+    },
+    {
+      "exercise_id": "L9071-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9071",
+      "objective_id": "obj-3-vybor-mezhdu-s-i-n",
+      "skill_id": "choose-first-consonant",
+      "pedagogical_role": "check",
+      "exercise_type": "printed-syllable-circle",
+      "difficulty": "challenge",
+      "cognitive_operation": "различение двух согласных букв в начале напечатанного слога",
+      "instruction": "Обведи слоги, которые начинаются с буквы с.",
+      "task_content": {
+        "items": [
+          "си",
+          "со",
+          "ни",
+          "ну",
+          "су",
+          "но"
+        ],
+        "printed_as": "слоги напечатаны целиком"
+      },
+      "answer_model": {
+        "обвести": [
+          "си",
+          "со",
+          "су"
+        ],
+        "не обводить": [
+          "ни",
+          "ну",
+          "но"
+        ]
+      },
+      "expected_error": "Обводит слоги через один, заметив порядок, вместо того чтобы смотреть на первую букву каждого.",
+      "hint": "Смотри только на первую букву слога.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9071-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Первое задание корпуса, где конкурируют две согласные буквы: до сих пор согласная в задании всегда была одна. Слоги идут не строго через одно — две пары подряд в начале ряда."
+    }
+  ]
+}

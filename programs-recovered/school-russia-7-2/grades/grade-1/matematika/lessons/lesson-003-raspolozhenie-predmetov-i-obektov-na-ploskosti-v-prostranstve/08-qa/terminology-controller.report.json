@@ -1,0 +1,25 @@
+{
+  "gate": "GATE_6_SCRIPT",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "terminology-controller",
+  "author_agent": "script-writer, worksheet-instructional-designer, exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Внутри урока script.data.json ↔ content.json: термины «слева», «справа», «сверху», «снизу», «между» используются единообразно и дословно совпадают между формулировкой вопроса в сценарии (student_question сцен scene-05/08/10) и инструкцией задания в рабочем листе (instruction L003-E001..E003). Синонимы-заместители («над», «под», «левее», «правее», «выше», «ниже») в тексте, обращённом к ребёнку, не встречаются.",
+      "severity": "note",
+      "location": "03-script/script.data.json (scene-05, scene-08, scene-10); 04-worksheet/content.json (L003-E001, L003-E002, L003-E003)"
+    },
+    {
+      "summary": "Краткие формы «лево»/«право»/«верх»/«низ» и направленные формы «влево»/«вправо» встречаются в приветствии, переходных репликах-маркерах и физкультминутке. Это не терминологический дрейф, а задокументированное производственное решение (02-methodology/methodology.md §3.1 предписывает маркер «сейчас мы ищем не лево-право, а верх-низ»; §3.2 предписывает движения «вверх/вниз/влево/вправо» в физкультминутке). Во всех точках, где ребёнок должен дать ответ (вопрос задания, разбор, итоги, домашнее задание), используется исключительно полная форма термина.",
+      "severity": "note",
+      "location": "03-script/script.data.json (scene-01 presenter_text, scene-02 student_question, scene-03 presenter_text, scene-07 presenter_text)"
+    },
+    {
+      "summary": "Соседний урок раздела matematika-g1-sec-001 — matematika-g1-l-0007 — заявляет в собственных learning_objectives и prerequisite_knowledge, что matematika-g1-l-0003 ввёл термины «вверху»/«внизу», и последовательно использует эти термины в своём 03-script/script.data.json (student_action, transition, screen_visual) как продолжение темы l-0003. Фактически l-0003 вводит и everywhere использует «сверху»/«снизу» (lesson.json.new_concepts, script.data.json scene-03, content.json L003-E002, согласовано с title урока и первичным источником программы programmy-onlayn-shkola-matematika-1-4-klass, USER_APPROVED). Термин «вверху»/«внизу» в l-0003 не встречается ни разу. Это дефект l-0007 (смешение первичного источника программы с вспомогательной методичкой «Поурочные разработки», где урок 3 в её собственной нумерации называется «Вверху. Внизу.»), не дефект проверяемых файлов l-0003 — требует отдельного исправления в l-0007.",
+      "severity": "major",
+      "location": "matematika-g1-l-0007/lesson.json (learning_objectives, prerequisite_knowledge); matematika-g1-l-0007/03-script/script.data.json (student_action, transition, screen_visual) — сосед по разделу matematika-g1-sec-001, вне scope прямой правки этого прохода"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

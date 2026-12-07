@@ -1,0 +1,42 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9012",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Пишем элементы букв (закрепление)",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "exercises": [
+    {
+      "exercise_id": "L9012-E001",
+      "exercise_ref": "L9012-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Обведи петли.",
+      "difficulty": "intro",
+      "rows": [
+        { "shape": "loop-bottom-on-line", "repetitions": 6 }
+      ],
+      "correctional_note": "Самый длинный элемент письма. Петля намеренно уходит ниже строки — так пишется буква «у», и в проверке прямо сказано, что это не ошибка. Оценивается плавность петельки и одинаковая глубина; мерка — карандаш, положенный ПОД строкой."
+    },
+    {
+      "exercise_id": "L9012-E002",
+      "exercise_ref": "L9012-E002",
+      "type": "shape-trace-row",
+      "instruction": "Задание 2. Обведи овалы.",
+      "difficulty": "core",
+      "rows": [
+        { "shape": "half-oval-left-on-line", "repetitions": 8 },
+        { "shape": "half-oval-right-on-line", "repetitions": 8 }
+      ],
+      "correctional_note": "Главный критерий урока — ОДИНАКОВЫЙ размер элементов в строке (на уроке 29 критерием была форма отдельного элемента). Мерка — карандаш, положенный сверху на верхушки дуг: щель под ним показывает элемент, выбившийся из ряда. Вторая строка зеркальная — проверяется ещё и направление."
+    },
+    {
+      "exercise_id": "L9012-E003",
+      "exercise_ref": "L9012-E003",
+      "type": "trace-and-color-picture",
+      "instruction": "Задание 3. Обведи собаку по контуру и раскрась её.",
+      "difficulty": "intro",
+      "picture": "dog",
+      "correctional_note": "Смена вида работы после двух строчек. В рисунке видны элементы урока: уши — два полуовала, открытые в разные стороны, хвост — линия, похожая на петлю. В проверке ребёнок находит их сам."
+    }
+  ],
+  "assets_used": ["propis-dog"],
+  "production_note": "НЕ реестровый урок. Печатается как «Лист 30.1» — один лист на урок. По КТП — тема №12 (второе прохождение), реальный номер урока в проекте — 30, пара к реальному уроку 29 (russkiy-yazyk-g1-l-0012). Генерация: --display-lesson-number 30 --sheet-number 30.1; экспорт: --real-lesson-number 30 --ktp-number 12."
+}

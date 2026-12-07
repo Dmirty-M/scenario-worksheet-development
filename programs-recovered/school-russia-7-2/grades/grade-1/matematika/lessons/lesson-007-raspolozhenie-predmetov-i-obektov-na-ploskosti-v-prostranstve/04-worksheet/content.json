@@ -1,0 +1,55 @@
+{
+  "lesson_id": "matematika-g1-l-0007",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Где находится предмет",
+  "student_instructions_header": "Рассмотри картинку и схему. Обведи нужный предмет карандашом.",
+  "exercises": [
+    {
+      "exercise_id": "MG1L0007-E001",
+      "exercise_ref": "MG1L0007-E001",
+      "type": "circle-choose",
+      "instruction": "Найди на картинке чашку — она уже обведена кружком. Что находится слева от неё? Обведи этот предмет.",
+      "difficulty": "core",
+      "items": [
+        { "role": "decoy_object", "label": "📕 книга" },
+        { "role": "decoy_object", "label": "⚽ мяч" },
+        { "role": "left_object", "label": "🎲 кубик" },
+        { "role": "answer_object", "label": "🌼 цветок" },
+        { "role": "anchor_object", "label": "☕ чашка", "highlight": "red-ring" }
+      ],
+      "answer_ref": "MG1L0007-E001",
+      "correctional_note": "Книга и мяч — намеренные отвлекающие предметы (расположены отдельно от чашки), чтобы ребёнок ориентировался именно от названного предмета, а не от всей картинки (перенос стереотипа «от себя»/«от листа» из matematika-g1-l-0003, methodology.md)."
+    },
+    {
+      "exercise_id": "MG1L0007-E002",
+      "exercise_ref": "MG1L0007-E002",
+      "type": "circle-choose",
+      "instruction": "Найди на картинке цветок. Сначала обведи предмет справа от цветка. Потом обведи предмет слева от цветка.",
+      "difficulty": "core",
+      "items": [
+        { "role": "step2_left_of_flower", "label": "🎲 кубик" },
+        { "role": "anchor_object", "label": "🌼 цветок", "highlight": "red-ring" },
+        { "role": "step1_right_of_flower", "label": "☕ чашка" },
+        { "role": "decoy_object", "label": "📕 книга" },
+        { "role": "decoy_object", "label": "⚽ мяч" }
+      ],
+      "answer_ref": "MG1L0007-E002",
+      "correctional_note": "Та же композиция предметов, что в задании 1 (единый формат ответа — circle-choose — по всему листу снижает нагрузку на переключение способа реакции, OVZ Production Parameters п.6). Правка 2026-08-17 (FAIL answer-key-reviewer, `08-qa/worksheet-qa.md`): порядок items изменён — кубик/цветок/чашка теперь идут ПОДРЯД в одном ряду (сетка repeat(3,1fr) кладёт первые 3 элемента в первую строку), так что кубик реально оказывается СЛЕВА от цветка, а чашка — СПРАВА, что соответствует ключу ответа. Прежний порядок разбивал их на 2 строки (чашка в первой, цветок+кубик — во второй в обратном порядке), из-за чего напечатанный лист визуально не подтверждал правильный ответ."
+    },
+    {
+      "exercise_id": "MG1L0007-E003",
+      "exercise_ref": "MG1L0007-E003",
+      "type": "circle-choose",
+      "instruction": "Посмотри на схему комнаты. Кровать — главный значок. Что нарисовано справа от кровати? Обведи этот значок.",
+      "difficulty": "challenge",
+      "items": [
+        { "role": "left_object", "icon": "wardrobe", "label": "шкаф" },
+        { "role": "anchor_object", "icon": "🛏️", "label": "кровать", "highlight": "red-ring" },
+        { "role": "answer_object", "icon": "table", "label": "стол" }
+      ],
+      "answer_ref": "MG1L0007-E003",
+      "correctional_note": "Перенос уже отработанных направлений на условно-графическую схему — первый и единственный новый формат материала урока (methodology.md §0). Правка 2026-08-17 (находки fact-checker, `08-qa/script-qa.md`): emoji 🗄️ (офисная картотека) и 🍽️ (сервировка) заменены на кастомные SVG-иконки `wardrobe`/`table` (templates/html/worksheet-template.html → ICON_SVG) — точнее изображают бытовую мебель, критично для цели задания «значок = реальный предмет». Кровать получила `highlight: red-ring` (тот же способ подсветки опорного предмета, что в Заданиях 1–2) — соответствует `script.data.json`, который дважды описывает кровать как визуально подсвеченную."
+    }
+  ],
+  "assets_used": []
+}

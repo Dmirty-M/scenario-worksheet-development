@@ -1,0 +1,164 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9070",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 50,
+  "title": "Большая буква С",
+  "slug": "ktp50-2-pismo-strochnoy-i-zaglavnoy-bukv-s-s",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2674,
+    "calculated_duration_seconds": 2674,
+    "teacher_speech_seconds": 1644,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать заглавную букву С и выбирать рост буквы в зависимости от того, имя это или нет.",
+    "Развивающие: развитие слухового различения — одно и то же начало слова требует разной буквы по росту.",
+    "Коррекционные (вариант 7.2): выбор буквы снят — все слова на один звук, решается только рост.",
+    "Воспитательные: имя человека пишется с большой буквы."
+  ],
+  "planned_results": {
+    "personal": [
+      "Принимает решение о росте буквы осознанно, а не по инерции."
+    ],
+    "metasubject": [
+      "Применяет одно правило к ряду разных слов."
+    ],
+    "subject": [
+      "Ребёнок пишет заглавную С по заготовке и между наклонными и выбирает на слух, какой буквой — большой или маленькой — начать слово."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной буквы с (реальный урок 69).",
+    "Правило «имя пишется с большой буквы» (реальные уроки 39, 49, 62, 66, 68).",
+    "Письмо заглавной буквы между наклонными (реальный урок 68)."
+  ],
+  "new_concepts": [
+    "Заглавная С — тот же полукруг, только высокий: от верхней дополнительной строки до нижней линии.",
+    "У большой и маленькой с форма одинаковая — различает их только рост.",
+    "Рост буквы зависит от того, имя это или обычное слово."
+  ],
+  "vocabulary": [
+    "заглавная",
+    "имя",
+    "рост буквы",
+    "полукруг"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-capital-s-guided",
+    "write-capital-s-unaided",
+    "choose-letter-height-s"
+  ],
+  "correctional_development_focus": [
+    "Форма буквы не меняется — меняется только её рост, то есть новой моторной задачи урок не ставит.",
+    "В задании 3 все слова начинаются на один и тот же звук [с]: выбор буквы снят, решается только рост.",
+    "Имена и обычные слова идут не строго через одно — ответ по инерции не проходит.",
+    "Количество клеток в задании 3 видно заранее.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе занятие буквы С, с. Один лист 70, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "форма буквы уже знакома с прошлого урока",
+      "в задании 1 опора убывает от строки к строке",
+      "все слова задания 3 на один звук",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Письмо строчной и заглавной букв С, с» (КТП 50). ВТОРОЕ из двух занятий, НЕ реестровый урок: реестровая запись одна (`russkiy-yazyk-g1-l-0050`, реальный урок 69). Реальный номер урока в проекте — 70, рабочий лист 70. Угол второго занятия: заглавная С и выбор роста буквы на слух. Строки письма — «Прописи. Заглавные», с. 26, задания ① и ②."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 70, 3 задания), answers.md, sources.md. Заглавная С по заготовке и между наклонными, выбор роста первой буквы на слух."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 70: в задании 2 оставлены первые четыре строки (из семи), в задании 3 убрана подпись «Слова» над клетками. Сцена 7 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

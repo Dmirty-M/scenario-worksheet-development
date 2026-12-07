@@ -1,0 +1,145 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0015",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g2-sec-001",
+  "module": null,
+  "lesson_number": 15,
+  "title": "Звёздное небо. Созвездия и планеты",
+  "slug": "zvezdnoe-nebo-zvezdy-i-sozvezdiya-solnechnaya-sistema-planety",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1920,
+    "student_activity_seconds": 405,
+    "worksheet_seconds": 240,
+    "pause_seconds": 0,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT",
+    "note": "РОВНО 45:00 (2700 сек) — требование пользователя 2026-09-26 «укладываться в таймер 45 минут» + прежнее правило «45:00 — пол» (scripts/lib/timing.mjs DRAFT_RANGE.min = 2700). 18 сцен. Сумма timing_breakdown сходится без остатка: речь 1920 + активность ребёнка 405 + лист 240 + переходы 135 = 2700. Объём заданий 2 и 3 подобран по факту рендера PDF (6 пар и 7 утверждений), чтобы лист заполнял страницу A4 целиком при лимите в 3 задания."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести различитель «звезда светит сама — планета отражает свет Солнца» и закрепить его на спорных случаях (Луна, костёр, Солнце).",
+    "Ввести понятие созвездия и научить находить созвездие по его примете, а не по отдельным звёздам.",
+    "Дать порядок планет от Солнца (первые пять — наизусть) и по одной яркой примете для Земли, Марса, Юпитера, Сатурна.",
+    "Дать практический способ наблюдения ночного неба и изготовления модели созвездия."
+  ],
+  "planned_results": {
+    "personal": ["интерес к наблюдению за природой; понимание, что вечерние наблюдения проводятся только со взрослым"],
+    "metasubject": ["умение различать объекты по функциональному признаку, а не по внешнему виду", "умение восстановить порядок по одному основанию"],
+    "subject": [
+      "объясняет разницу между звездой и планетой и применяет её к Луне и Солнцу",
+      "называет четыре созвездия и их приметы",
+      "расставляет первые пять планет по порядку от Солнца и называет примету каждой"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Солнце, Луна, ковш Большой Медведицы — из курса 1 класса, тема «Что у нас над головой»",
+    "неживая природа и её объекты (солнце, звёзды) — okruzhajuschij-mir-g2-l-0010 (реальный урок 10)"
+  ],
+  "new_concepts": ["созвездие", "планета", "обращаться вокруг Солнца", "отражённый свет", "спутник"],
+  "vocabulary": ["Кассиопея", "Орион", "Лебедь", "Меркурий", "Венера", "Марс", "Юпитер", "Сатурн"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова — только предмет «русский язык» (config/lesson-structure.json)." },
+  "skills": [
+    "различение объектов по признаку «свой свет / отражённый»",
+    "поиск созвездия по примете-фигуре",
+    "восстановление порядка планет по расстоянию от Солнца",
+    "проверка утверждения с вниманием к формулировке"
+  ],
+  "correctional_development_focus": [
+    "Пять новых понятий — ниже нормы 2 класса (7-10). Имена собственные (названия созвездий и планет) вынесены в поддерживающий словарь и НЕ считаются новыми понятиями: они узнаются по примете, а не заучиваются списком.",
+    "У каждого созвездия и каждой планеты ровно ОДНА примета — перечня сведений нет ни у одного объекта.",
+    "Абстрактное «отражённый свет» объясняется через физический показ (зеркальце и фонарик в затемнённом кадре), а не определением.",
+    "Порядок планет проговаривается хором трижды (сцены 6, 9 и задание 1) — многократное повторение вместо однократного заучивания.",
+    "В задании 1 дан приём решения («начни с краёв»), а не только требование ответа."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 240,
+    "diversity_status": "AUTHORED",
+    "novelty_status": "AUTHORED",
+    "answers_status": "AUTHORED"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс — один признак за эпизод, абстрактное через показ, многократное проговаривание порядка вместо заучивания списка.",
+    "supports": [
+      "главный вопрос урока задан в начале и отвечен ровно в середине — ребёнок знает, чего ждать",
+      "сквозное правило «звезда светит своим, планета — чужим» повторяется в каждом эпизоде, в обоих устных заданиях и в итоге",
+      "в устном задании 1 последний пункт (костёр) показывает, что признак нельзя читать наполовину",
+      "домашнее задание имеет запасной вариант на случай пасмурной погоды и замену пластилина подручными материалами"
+    ],
+    "review_status": "AUTHORED"
+  },
+  "script_worksheet_alignment": {
+    "status": "AUTHORED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Реестровая тема КТП №15 целиком: «Звёздное небо: звёзды и созвездия. Солнечная система: планеты (название, расположение от Солнца, краткая характеристика)». В lesson.json.title оставлена сокращённая формулировка — из title строится имя папки-поставки и имена файлов docx/PDF. Фактическое содержание — 111/Учебники/Окружающий_мир_2_класс_1_часть.md, раздел «Звёздное небо. Планеты», и 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md, уроки 6 и 19 — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-26", "author": "оркестратор (прямой запрос пользователя — следующие 5 уроков окружающего мира 2 класса)", "summary": "Урок произведён полностью: сценарий 18 сцен ровно на 45:00, лист 16 из трёх заданий (нумерация по порядку, соединение, «да/нет»), ключ ответов. Реальный номер урока — 16, лист печатается как «Лист 15». 2 устных задания + 3 письменных, без проверочной работы и листов по уровням. Тема в комплекте 2 класса встречается впервые, опора на 1 класс (Солнце, Луна, ковш Большой Медведицы) названа явно. Источник — 111/Учебники/Окружающий_мир_2_класс_1_часть.md, раздел «Звёздное небо. Планеты»." }
+  ],
+  "created_at": "2026-08-19T09:17:02.330Z",
+  "updated_at": "2026-09-26T00:00:00.000Z"
+}

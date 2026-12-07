@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0016",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса), 2 на тему А (круглые числа), 2 на тему Б (сумма на число).",
+  "exercises": [
+    {
+      "exercise_id": "L016-E001", "lesson_id": "matematika-g3-l-0016", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Реши примеры на умножение круглых чисел.",
+      "task_content": { "structure": ["10×2=?", "3×10=?", "20×2=?"] },
+      "answer_model": { "10×2": 20, "3×10": 30, "20×2": 40 },
+      "worksheet_location": "L016-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L016-E002", "lesson_id": "matematika-g3-l-0016", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши примеры на деление круглых чисел.",
+      "task_content": { "structure": ["40:2=?", "30:10=?", "40:20=?"] },
+      "answer_model": { "40:2": 20, "30:10": 3, "40:20": 2 },
+      "worksheet_location": "L016-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L016-E001",
+        "reason": "Тот же приём (счёт десятками) и та же тема (круглые числа), но другое действие — деление вместо умножения, включая круглое-на-круглое (40:20), которого не было в E1.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L016-E003", "lesson_id": "matematika-g3-l-0016", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Заполни схему разложения: умножение суммы на число.",
+      "task_content": { "structure": ["32×3=(30+2)×3=30×3+2×3=?+?=?"] },
+      "answer_model": { "30×3": 90, "2×3": 6, "итог": 96 },
+      "worksheet_location": "L016-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L016-E001",
+        "reason": "Тот же exercise_type (write-answer-structured) и формально та же схема (умножение), но другая тема и другой вычислительный приём: E001 — круглые числа (считаем десятки), E003 — сумма на число (разложение на разрядные слагаемые с полной схемой), результат выходит за пределы 50 (96), чего не было в E001.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L016-E004", "lesson_id": "matematika-g3-l-0016", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Текстовая задача: раздели способом суммы 84 книги поровну на 4 полки.",
+      "task_content": { "structure": ["84:4=(80+4):4=80:4+4:4=?+?=?"] },
+      "answer_model": { "80:4": 20, "4:4": 1, "итог": 21 },
+      "worksheet_location": "L016-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L016-E003",
+        "reason": "Тот же приём (сумма на число) и та же подробность схемы, но другое действие (деление вместо умножения) и текстовая задача вместо изолированного примера.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    }
+  ]
+}

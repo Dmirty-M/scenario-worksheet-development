@@ -1,0 +1,40 @@
+{
+  "gate": "ANSWER_KEY_PASS",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "math-verifier",
+  "author_agent": "worksheet-author / exercise-content-designer (04-worksheet/content.json, 04-worksheet/exercises.json, 05-answers/answers.md)",
+  "verdict": "PASS",
+  "findings": [
+    {
+      "summary": "L003-E001 («слева от мяча»): раскладка content.json/exercises.json задаёт строгий горизонтальный порядок слева направо кубик → мяч (анкер) → мишка. Независимый пересчёт (единственный объект левее анкера) даёт «кубик». Совпадает с предложенным ответом answers.md и с correct_answer сцены scene-06-zadanie-1-proverka в script.data.json. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json L003-E001.items; 04-worksheet/exercises.json L003-E001.task_content/answer_model; 05-answers/answers.md строка L003-E001; 03-script/script.data.json scene-06-zadanie-1-proverka.correct_answer"
+    },
+    {
+      "summary": "L003-E002 («сверху от чашки»): раскладка задаёт строгий вертикальный порядок сверху вниз книга → чашка (анкер) → кот-игрушка. Независимый пересчёт (единственный объект выше анкера) даёт «книга». Совпадает с предложенным ответом answers.md и с correct_answer сцены scene-09-zadanie-2-proverka. Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json L003-E002.items; 04-worksheet/exercises.json L003-E002.task_content/answer_model; 05-answers/answers.md строка L003-E002; 03-script/script.data.json scene-09-zadanie-2-proverka.correct_answer"
+    },
+    {
+      "summary": "L003-E003 («между ёлкой и зайцем»): раскладка задаёт строгий коллинеарный порядок ёлка (ориентир 1) → гриб → заяц (ориентир 2) → пенёк (обманка). Независимый пересчёт (единственный элемент строго в открытом сегменте между двумя ориентирами) даёт «гриб»; пенёк находится за пределами сегмента (правее обоих ориентиров, смежен только с зайцем) и корректно не засчитывается, несмотря на визуальную близость к одному из ориентиров — это методологически верное разграничение тернарного «между» и бинарного «рядом». Совпадает с предложенным ответом answers.md и с correct_answer сцены scene-11-zadanie-3-proverka (включая обоснование про пенёк). Расхождений нет.",
+      "severity": "note",
+      "location": "04-worksheet/content.json L003-E003.items; 04-worksheet/exercises.json L003-E003.task_content/answer_model; 05-answers/answers.md строка L003-E003; 03-script/script.data.json scene-11-zadanie-3-proverka.correct_answer"
+    },
+    {
+      "summary": "Во всех трёх заданиях ровно один correct_object и ровно один distractor_objects (не более одного дистрактора на задание) — раскладка не создаёт формальной неоднозначности (нет второго объекта, одновременно удовлетворяющего условию отношения). Названия объектов идентичны во всех трёх файлах (content.json, exercises.json, answers.md) без опечаток/расхождений в написании.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json answer_model всех трёх заданий; 05-answers/answers.md"
+    },
+    {
+      "summary": "Урок не содержит числовых вычислений (счёт/арифметика) — все 3 задания являются определением пространственного отношения (recognition/comparison) на явно заданной координатной раскладке предметов. Пересчёт проведён как детерминированная логическая функция от заданных ролей объектов (left_object/top_object/landmark_objects/decoy_object) к единственно верному ответу, независимо от текста answers.md, а затем сверен с ним и с третьим независимым источником (correct_answer сцен task_review в script.data.json).",
+      "severity": "note",
+      "location": "04-worksheet/content.json; 04-worksheet/exercises.json; 03-script/script.data.json"
+    },
+    {
+      "summary": "Формулировка в 05-answers/answers.md («Независимая содержательная перепроверка... не проводилась в рамках этого прохода, ANSWER_KEY_PASS = NOT_STARTED») устарела по состоянию на текущий QA-проход: независимая проверка math-verifier выполнена в этом отчёте. Не блокер — фактическое исправление текста answers.md (не редактируется этим агентом, maker-checker) должно быть сделано автором при следующей правке файла; production-manager может пометить ANSWER_KEY_PASS = PASS в lesson.json на основании этого отчёта.",
+      "severity": "minor",
+      "location": "05-answers/answers.md строка 3 и раздел «Примечание по математической корректности»"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

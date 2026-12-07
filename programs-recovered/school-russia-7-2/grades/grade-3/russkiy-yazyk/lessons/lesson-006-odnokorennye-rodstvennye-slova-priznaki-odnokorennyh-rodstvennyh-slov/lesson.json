@@ -1,0 +1,193 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0006",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-003",
+  "module": null,
+  "lesson_number": 6,
+  "title": "Однокоренные (родственные) слова; признаки однокоренных (родственных) слов",
+  "slug": "odnokorennye-rodstvennye-slova-priznaki-odnokorennyh-rodstvennyh-slov",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1400,
+    "student_activity_seconds": 495,
+    "worksheet_seconds": 310,
+    "pause_seconds": 255,
+    "transition_seconds": 240,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass",
+    "pourochnye-razrabotki-po-russkomu-yazyku-3-klass-dmitrieva-o-i-2014"
+  ],
+  "learning_objectives": [
+    "Закрепить и обобщить представление ребёнка об однокоренных (родственных) словах — тема углубляет материал 1-2 класса, не вводится впервые.",
+    "Сформировать чёткое представление о ДВУХ обязательных признаках однокоренных слов одновременно: (а) общая часть — корень; (б) общее (близкое) значение — и научить проверять оба признака вместе, а не только внешнее сходство написания.",
+    "Совершенствовать умение находить, подбирать и группировать однокоренные слова, выделять в них общую часть (без разбора слова по составу — приставка/суффикс/окончание не входят в эту тему).",
+    "Дать пропедевтическое представление о том, что внешне похожий корень не всегда означает родство слов по смыслу (слова с омонимичным корнем) — коротким контрастным примером, без углублённого разбора (тема урока russkiy-yazyk-g3-l-0009)."
+  ],
+  "planned_results": {
+    "personal": [
+      "Интерес к слову и его строению, языковая наблюдательность; готовность доказывать свой ответ конкретным примером, а не только «да/нет»."
+    ],
+    "metasubject": [
+      "Умение сравнивать слова по двум признакам одновременно и делать вывод; классифицировать (группировать) слова по общему признаку; находить в группе слов «лишнее» слово и обосновывать выбор."
+    ],
+    "subject": [
+      "Повторяют и закрепляют, что такое однокоренные (родственные) слова; называют и применяют оба признака однокоренных слов.",
+      "Находят и подбирают однокоренные слова к данному слову; выделяют в однокоренных словах общую часть (корень) на уровне узнавания, без разбора слова по составу."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "russkiy-yazyk-g1-l-0106 — общее представление о родственных словах (первое знакомство, 1 класс).",
+    "russkiy-yazyk-g2-l-0032 — однокоренные (родственные) слова, корень слова (2 класс).",
+    "russkiy-yazyk-g2-l-0033 — признаки однокоренных (родственных) слов, корень слова (2 класс) — та же тема «признаки», урок 3 класса углубляет и закрепляет.",
+    "russkiy-yazyk-g2-l-0035 — корень как общая часть родственных слов (2 класс).",
+    "russkiy-yazyk-g3-l-0003 — слово «корень» уже встречалось процедурно в орфографическом контексте (безударные гласные в корне)."
+  ],
+  "new_concepts": [
+    "однокоренные (родственные) слова",
+    "корень слова",
+    "признаки однокоренных слов"
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": [
+      "горох",
+      "горячий",
+      "дорога"
+    ],
+    "letter_focus": [
+      { "index": 1, "type": "vowel" },
+      { "index": 1, "type": "vowel" },
+      { "index": 1, "type": "vowel" }
+    ],
+    "note": "3 слова по алгоритму lesson_number=6 → индекс 15 в russkiy-yazyk-g3-slova (101 слов всего), см. docs/production/LESSON_STRUCTURE_STANDARD.md §3. letter_focus добавлен 2026-08-23 (запрос пользователя): все три слова — безударная «о» в первом слоге (индекс 1)."
+  },
+  "skills": [
+    "recognition-of-common-root",
+    "distinguishing-related-words-from-homonymous-roots",
+    "distinguishing-related-words-from-synonyms"
+  ],
+  "correctional_development_focus": [
+    "Коррекция мыслительных операций анализа и синтеза при работе с языковым материалом — формирование умения последовательно (не одновременно) применять оба существенных признака понятия «однокоренные слова» (общая часть — корень; общее значение) через фиксированный пошаговый алгоритм проверки «Проверь дважды», а не интуитивное узнавание слов только по одному признаку.",
+    "Развитие словесно-логического мышления и связной объяснительной речи — формирование умения не только узнать/показать однокоренные слова, но и словесно доказать смысловую связь («можно ли объяснить одно слово через другое»), с опорой на конкретный наглядный материал (картинки-иллюстрации, жест сближения/разведения ладоней) как промежуточное звено между конкретно-образным и словесно-логическим уровнем обобщения.",
+    "Коррекция дифференцированного восприятия и предупреждение смешения близких, но качественно различных языковых явлений (однокоренные слова / формы одного слова / слова со случайно похожим «омонимичным» корнем / синонимы) через приёмы точечного сравнения и противопоставления, применяемые как мягкая коррекция при возникающей путанице."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: последовательное (не одновременное) применение двух признаков понятия через фиксированный алгоритм «Проверь дважды» (шаг 1 — общая часть, пауза-переключение, шаг 2 — значение), жест-опора (сближение/разведение ладоней) для абстрактного признака «значение», единая цветовая маркировка корня, картинки-иллюстрации к каждой группе слов, рамка «семья слов» со словом-ловушкой снаружи, перечёркивающий значок на ловушке только после ответа ребёнка (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "фиксированный неизменный алгоритм «Проверь дважды» (2 шага, повторяется без парафраза 5+ раз за урок)",
+      "жест-опора для семантической проверки (сближение/разведение ладоней)",
+      "единая цветовая маркировка корня во всех словах группы",
+      "картинки-иллюстрации к каждой группе однокоренных слов",
+      "не более одного слова-ловушки на группу",
+      "укороченная формулировка инструкции для заданий 2 и 4",
+      "пауза-переключение перед методически более сложным заданием 2"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "MAPPED_NOT_REVIEWED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass",
+      "pourochnye-razrabotki-po-russkomu-yazyku-3-klass-dmitrieva-o-i-2014"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник programmy-onlayn-shkola-russkiy-yazyk-1-4-klass подтверждён USER_APPROVED пользователем Aschool 2026-08-13 на уровне registries/sources/sources-index.json — это же решение покрывает и данный урок по названию раздела/предмета (аналогично прецеденту matematika-g1-l-0003). Методический источник pourochnye-razrabotki-po-russkomu-yazyku-3-klass-dmitrieva-o-i-2014 — статус VERIFIED (найдено точное совпадение темы — «Урок 28. Однокоренные слова», с.86-89 — russian-language-expert проверил лингвистическую точность §1a). Дословная сверка формулировок из ВАРИАНТ 2 самой программы (.docx) НЕ проведена программно (бинарный файл, нет инструмента экстракции в этой среде для этого конкретного документа) — зафиксировано как открытый момент в 00-brief/brief.md §2/§8, не блокирует производство (аналогично тому, как это решено для остальных уже произведённых пилотов проекта)."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "PASSED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.6",
+  "changelog": [
+    { "version": "0.6", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для 3 слов (горох/горячий/дорога), worksheet.html/PDF пересобраны." },
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "primary-school-methodologist + russian-language-expert + adaptation-7-2-methodologist + ovz-lesson-adapter + lesson-timing-designer + script-activity-architect (реальные независимые Agent-tool проходы, /plan-lesson) + lesson-script-architect (реальный Agent-tool проход, скелет script.data.json) → далее по решению координатора переход в быстрый режим (script-writer/presenter-speech-editor/script-timing-auditor/worksheet-instructional-designer/exercise-content-designer/exercise-diversity-controller выполнены НАПРЯМУЮ оркестрацией, без отдельных Agent-tool проходов, замена независимого содержательного аудита — детерминированные scripts/check-timing.mjs, scripts/check-lesson-structure.mjs, scripts/check-duplicates.mjs) + production-manager (напрямую)",
+      "summary": "ЭТАЛОННЫЙ урок батча (полный процесс по цепочке /plan-lesson реальными Agent-tool проходами: primary-school-methodologist заполнил brief.md + methodology.md §1/2/4/5 на основе найденного VERIFIED методического источника pourochnye-razrabotki-po-russkomu-yazyku-3-klass-dmitrieva-o-i-2014 (Урок 28 «Однокоренные слова», с.86-89); russian-language-expert заполнил methodology.md §1a (два обязательных признака — общая часть+общее значение, разграничение с формами слова и с омонимичными корнями, 4 гнезда однокоренных слов); adaptation-7-2-methodologist заполнил methodology.md §3 + brief.md §6 (алгоритм «Проверь дважды», жест-опора, картинки-иллюстрации, рамка «семья слов»); ovz-lesson-adapter заполнил 08-qa/methodology-qa.md → OVZ Production Parameters (длина инструкций, темп, форма ответа по 4 заданиям, визуальные опоры); lesson-timing-designer создал 03-script/timing-plan.json/.md (14 блоков, 2700 сек, точно 45:00); script-activity-architect проверил ритм activity_type, обнаружил и исправил риск 13 минут подряд одного типа блока (block-02a+02b), дал обязательную рекомендацию разбить block-02b на 3 сцены; lesson-script-architect создал скелет 03-script/script.data.json (16 сцен) по этой рекомендации. ДАЛЕЕ по решению координатора (ускорение батча) — presenter_text всех 16 сцен, 04-worksheet/exercises.json (4 задания: L006-E001 лес/лесной/лесник/лесок без ловушек; L006-E002 вода/водный/водяной+ловушка «водитель»; L006-E003 путь/дорожка vs картошка/картошечка — разграничение с синонимами; L006-E004 гора/горный/пригорок+ловушка «гореть» — канонический пример омонимичного корня из §1a.2), content.json/content.md, 05-answers/answers.md (ответы сверены построчно против script.data.json — расхождений нет), 03-script/worksheet-mapping.md — написаны НАПРЯМУЮ оркестрацией (быстрый режим, без отдельных Agent-tool проходов для этих ролей). Технические проверки: node scripts/check-timing.mjs → PASS (45:00 точно, DELTA +00:00; WORKSHEET exercises estimate 05:15 → PASS); node scripts/check-lesson-structure.mjs → FAIL с единственной ошибкой VOCABULARY_MISSING (честно ожидаемо — registries/vocabulary/ пуст для 3 класса, spelling_vocabulary.status=NOT_AVAILABLE, VOCABULARY_BLOCK_PASS=FAILED зафиksировано как в russkiy-yazyk-g4-l-0001..0005; остальная структура — этапы, 4 паузы 30 сек, физкультминутка между заданием 1 и 2, лимит 4 заданий для 3 класса — без ошибок, LESSON_STRUCTURE_PASS=PASSED как отдельный от VOCABULARY_BLOCK_PASS гейт); node scripts/check-duplicates.mjs (local и --global, сопоставлено с 19 записями глобального реестра) → 0 кандидатов в дубли, EXERCISE_DIVERSITY_PASS/EXERCISE_NOVELTY_PASS=PASSED без необходимости отдельного exercise-diversity-controller прохода. SOURCES_REQUIRED.md пункт T-слов обновлён — формулировка расширена с «5 пилотных уроков русского языка 4 класса» на также «и 3 класса» (тот же блокер). registries/exercises/exercises-index.json НЕ редактировался напрямую (общий реестр — единый проход оркестратора после всех 5 уроков батча). ANSWER_KEY_PASS, GATE_1..GATE_12 (кроме GATE_2_SOURCES) честно NOT_STARTED — независимый content-QA не проводился в рамках этого прохода. status: PLANNED → WORKSHEET_DRAFT."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-16",
+      "author": "scripts/add-vocabulary-to-lesson.mjs (детерминированный, по прямому запросу пользователя добавить словарные слова во все уроки русского языка кроме 1 класса)",
+      "summary": "Добавлен блок словарных слов: горох, горячий, дорога (индекс 15/101 в russkiy-yazyk-g3-slova, lesson_number=6). Вставлена сцена \"scene-vocab-slovarnye-slova\" (lesson_stage=vocabulary, 45с) между последним task_review и summary в 03-script/script.data.json, все последующие сцены сдвинуты на 45с. lesson.json.spelling_vocabulary.status: NOT_AVAILABLE → AVAILABLE. 04-worksheet/content.json не менялся — слова передаются в worksheet.html через generate-worksheet-html.mjs (meta.spelling_vocabulary_words), рендерятся ВСЕГДА отдельным блоком (.vocab-block), не заданием."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-17",
+      "author": "content-director (fix: Пик/Тиша не говорят от своего лица — D38)",
+      "summary": "Исправлено нарушение правила «единственный голос — ведущая» (DECISIONS.md D38): в script.data.json переписаны реплики/действия, где Пик и/или Тиша говорили от своего лица, вели диалог друг с другом, или им делегировалась роль ведущей (объяснение/похвала/передача хода урока). Педагогическое содержание, числа, примеры, [Пауза N сек]-маркеры, duration_seconds и порядок сцен не менялись. script.md/teleprompter.md регенерированы (scripts/generate-script-md.mjs). check-timing.mjs и check-lesson-structure.mjs — оба PASS. Независимый ревью (GATE_6_SCRIPT и др.) не проводился — требуется отдельным проходом."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.730Z",
+  "updated_at": "2026-08-16T22:47:36.086Z"
+}

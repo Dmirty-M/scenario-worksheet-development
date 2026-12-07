@@ -1,0 +1,40 @@
+{
+  "lesson_id": "matematika-g3-l-0025",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса): 2 на таблицы с 6 и 7, 1 на конструирование фигур, 1 текстовая задача на смысл умножения.",
+  "exercises": [
+    {
+      "exercise_id": "L025-E001", "lesson_id": "matematika-g3-l-0025", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Реши примеры с числом 6.",
+      "task_content": { "structure": ["6×4=?", "6×9=?", "42:6=?", "24:6=?"] },
+      "answer_model": { "6×4": 24, "6×9": 54, "42:6": 7, "24:6": 4 },
+      "worksheet_location": "L025-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L025-E002", "lesson_id": "matematika-g3-l-0025", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши примеры с числом 7.",
+      "task_content": { "structure": ["7×4=?", "7×6=?", "56:7=?", "21:7=?"] },
+      "answer_model": { "7×4": 28, "7×6": 42, "56:7": 8, "21:7": 3 },
+      "worksheet_location": "L025-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L025-E001",
+        "reason": "Тот же формат, но другая таблица (7 вместо 6) и другой ведущий приём: в E001 — «иди от соседнего примера», в E002 — перестановка множителей. Число 42 повторяется намеренно: 42:6 в E001 и 7×6 в E002 — это одна тройка чисел 6, 7, 42, и связь четырёх примеров разбирается в проверке как содержательный вывод урока.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L025-E003", "lesson_id": "matematika-g3-l-0025", "exercise_type": "blank-grid", "difficulty": "core",
+      "instruction": "Начерти прямоугольник 8×2 клетки и раздели его на квадраты 2×2.",
+      "task_content": { "figure": "прямоугольник 8×2 клетки", "task": "разделить на квадраты 2×2 и сосчитать" },
+      "answer_model": { "количество квадратов": 4, "вычисление": "8 : 2 = 4" },
+      "worksheet_location": "L025-E003", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L025-E004", "lesson_id": "matematika-g3-l-0025", "exercise_type": "word-problem-grid", "difficulty": "challenge",
+      "instruction": "Реши текстовую задачу про наборы шаров.",
+      "task_content": { "problem": "Для украшения зала купили 7 наборов шаров. В каждом наборе по 8 шаров. Сколько всего шаров купили?" },
+      "answer_model": { "решение": "8×7=56", "ответ": "56 шаров" },
+      "worksheet_location": "L025-E004", "status": "CONTENT_READY"
+    }
+  ],
+  "level_sheets_note": "Три уровневых листа (§7.3) в лимит max_exercises_by_grade НЕ входят: 19.2 обычный (примеры по образцу, простое разбиение квадрата), 19.3 средний (пропущенный множитель, сравнение произведений, два типа разбиения в одном чертеже), 19.4 повышенный (задача-ловушка про Петю и Машу с ответом «поровну», подсчёт всех квадратов на чертеже, задача в два действия)."
+}

@@ -1,0 +1,51 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9042",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Пишем большую букву О",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 42.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 42 --sheet-number \"42.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9042-E001",
+      "exercise_ref": "L9042-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Обведи заглавную букву О и маленькую.",
+      "difficulty": "intro",
+      "rows": [
+        { "shape": "letter-o-upper-tall-dot", "repetitions": 6, "kosaya_ruling": true, "kosaya_narrow": true, "cap_guide": true },
+        { "shape": "letter-o-lower-dot", "repetitions": 7, "kosaya_ruling": true, "kosaya_narrow": true },
+        { "shape": "letter-o-upper-tall-dot", "repetitions": 6, "kosaya_ruling": true, "kosaya_narrow": true, "cap_guide": true },
+        { "shape": "letter-o-lower-dot", "repetitions": 7, "kosaya_ruling": true, "kosaya_narrow": true }
+      ],
+      "correctional_note": "Форма буквы ребёнку уже знакома с реального урока 41, поэтому обводка здесь нужна не для освоения движения, а для настройки РАЗМАХА. Строка маленьких букв стоит сразу под большими: разницу в росте видно только при сопоставлении, по одной строке она не читается. Правки 2026-11-01 по замечаниям пользователя: (1) подписи над строками удалены — формулировка задания называет обе буквы, подпись их дублировала; (2) строки на ЧАСТОЙ косой с узким шагом; (3) у каждой буквы стоит жирная опорная точка начала письма в правом верхнем секторе; (4) заглавная выходит ВЫШЕ рабочей строки и упирается в пунктир высоты — именно этим она теперь отличается от строчной, а не просто размером глифа внутри строки."
+    },
+    {
+      "exercise_id": "L9042-E002",
+      "exercise_ref": "L9042-E002",
+      "type": "shape-trace-row",
+      "instruction": "Задание 2. Напиши самостоятельно заглавные буквы О.",
+      "difficulty": "core",
+      "rows": [
+        { "shape": "write-kosaya", "kosaya_narrow": true, "cap_guide": true, "lead_shape": "letter-o-upper-tall-dot" },
+        { "shape": "write-kosaya", "kosaya_narrow": true, "cap_guide": true, "lead_shape": "letter-o-upper-tall-dot" },
+        { "shape": "write-kosaya", "kosaya_narrow": true, "cap_guide": true, "lead_shape": "letter-o-upper-tall-dot" },
+        { "shape": "write-kosaya", "kosaya_narrow": true, "cap_guide": true, "lead_shape": "letter-o-upper-tall-dot" }
+      ],
+      "correctional_note": "Главное задание урока. Правки 2026-11-01 по замечаниям пользователя: подписи над строками удалены; косая с узким шагом; над каждой строкой идёт пунктир высоты заглавной — ребёнок видит потолок и не теряет рост к концу строки (прежняя «мерка после каждой буквы» требовала от ребёнка с ЗПР самому помнить про проверку, пунктир делает ту же работу сам); в начале каждой строки стоит готовый образец буквы с опорной точкой."
+    },
+    {
+      "exercise_id": "L9042-E003",
+      "exercise_ref": "L9042-E003",
+      "type": "shape-trace-row",
+      "instruction": "Задание 3. Напиши самостоятельно заглавную и маленькие буквы о.",
+      "difficulty": "challenge",
+      "rows": [
+        { "shape": "write-kosaya", "kosaya_narrow": true, "cap_guide": true, "lead_shape": "letter-o-upper-tall-dot" },
+        { "shape": "write-kosaya", "kosaya_narrow": true, "lead_shape": "letter-o-lower-dot" },
+        { "shape": "write-kosaya", "kosaya_narrow": true, "cap_guide": true, "lead_shape": "letter-o-upper-tall-dot" },
+        { "shape": "write-kosaya", "kosaya_narrow": true, "lead_shape": "letter-o-lower-dot" }
+      ],
+      "correctional_note": "Трудность задания — не форма (она одна), а удержание роста при переключении. Буквы разведены по разным строкам: чередование внутри одной строки для ЗПР на этом этапе ещё рано, оно вынесено на реальный урок 43. Правки 2026-11-01 по замечаниям пользователя: подписи удалены; строка заглавной идёт с пунктиром высоты и образцом О, строка строчной — БЕЗ пунктира и с образцом о с опорной точкой. Пунктир здесь работает как признак: он есть ровно там, где буква должна быть высокой, и исчезает там, где нет."
+    }
+  ]
+}

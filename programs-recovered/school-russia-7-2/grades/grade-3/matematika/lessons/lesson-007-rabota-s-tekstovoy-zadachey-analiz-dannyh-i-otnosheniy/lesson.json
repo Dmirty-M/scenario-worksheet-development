@@ -1,0 +1,175 @@
+{
+  "lesson_id": "matematika-g3-l-0007",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "matematika",
+  "section": "matematika-g3-sec-001",
+  "module": null,
+  "lesson_number": 7,
+  "title": "Работа с текстовой задачей: анализ данных и отношений, представление текста на модели",
+  "slug": "rabota-s-tekstovoy-zadachey-analiz-dannyh-i-otnosheniy",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1620,
+    "student_activity_seconds": 310,
+    "worksheet_seconds": 350,
+    "pause_seconds": 185,
+    "transition_seconds": 235,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Научить ребёнка выделять в тексте задачи известные данные («Дано») и то, что нужно найти («Надо узнать»), прежде чем приступать к вычислению.",
+    "Научить представлять текст задачи в виде модели (схемы) — переносить словесное отношение между величинами (часть-часть-целое) в зрительную схему через пошаговое заполнение готового шаблона.",
+    "Тренировать смысловое (не формальное) различение отношения «на … больше» в тексте задачи и проверку понимания этого отношения через оценку истинности готовых утверждений."
+  ],
+  "planned_results": {
+    "personal": [
+      "Готовность внимательно читать условие задачи перед тем, как начинать считать.",
+      "Аккуратность при заполнении таблицы «Дано/Надо узнать» и схемы на листе."
+    ],
+    "metasubject": [
+      "Анализ текста — выделение данного и искомого в задаче.",
+      "Представление информации в виде схемы (модели) — навык, прямо продолженный из 2 класса (matematika-g2-l-0017, matematika-g2-l-0019)."
+    ],
+    "subject": [
+      "Решает текстовую задачу на основе анализа данных и отношений между величинами («на … больше/меньше»).",
+      "Строит и читает простую схему (модель) задачи типа «часть-часть-целое».",
+      "Определяет истинность утверждения о зависимости между величинами (matematika-g2-l-0018)."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Решение текстовых задач на смысл арифметического действия сложения/вычитания — matematika-g2-l-0016.",
+    "Чтение и построение простой схемы задачи — matematika-g2-l-0017, matematika-g2-l-0019.",
+    "Формулирование и проверка ответа задачи — matematika-g2-l-0021.",
+    "Вычисления в пределах 100 — навык подтверждён входной диагностикой matematika-g3-l-0006."
+  ],
+  "new_concepts": [
+    "«Дано» и «Надо узнать» — явные термины структуры текстовой задачи (практически знакомо с grade-2, впервые вводится как явный термин анализа текста в 3 классе).",
+    "«Схема (модель) задачи» — зрительное представление отношения между величинами по типу «часть-часть-целое».",
+    "Отношение «на … больше» между двумя величинами (только «на …», без «в … раз» — материал старших классов не затрагивается)."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов не создаётся: урок математики, не русского языка — см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects."
+  },
+  "skills": [
+    "identify-given-and-question",
+    "build-part-part-whole-schema",
+    "solve-word-problem-relation-more",
+    "evaluate-relation-statement"
+  ],
+  "correctional_development_focus": [
+    "Формирование алгоритма пошагового анализа текстовой задачи через материализованную внешнюю опору (таблица «Дано / Надо узнать») вместо удержания условия в уме — компенсация трудностей произвольного внимания и вербально-логической памяти, типичных для варианта 7.2.",
+    "Развитие умения переводить словесно заданное отношение между величинами в зрительную схему через пошаговое заполнение готового шаблона с «окошками» (не самостоятельное схематизирование с нуля) — снижение нагрузки на одновременное удержание нескольких операций построения модели.",
+    "Тренировка смыслового (не формального) различения словесного сигнала «на … больше/меньше» и направления арифметического действия — профилактика стереотипной реакции «слово → действие» без понимания отношения между величинами.",
+    "Формирование навыка проверки собственного понимания через оценку готового утверждения на соответствие тексту задачи (а не угадывание) — развитие произвольной регуляции и самоконтроля деятельности."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 350,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2, обучающий (не диагностический) урок с более абстрактной темой (анализ текста задачи и построение схемы), чем прямое вычисление: пошаговое дробление каждой из 4 инструкций на отдельные короткие шаги (задание 1 — 4-5 шагов, задание 2 — 6 шагов по окошкам схемы, задание 3 — разделение называния отношения и вычисления, задание 4 — строго по одному утверждению за раз), готовая двухколоночная таблица «Дано/Надо узнать» вместо свободного выделения в тексте, частично заполненная схема-шаблон с окошками, где место «?» физически предусмотрено только над целым, единообразный цвет-маркер между числами таблицы и окошками схемы, обязательный устный образец перед КАЖДЫМ из 4 заданий на других числах/сюжетах, приём «сначала отношение, потом действие» и контроль правдоподобия результата для отношения «на … больше», особая пауза-переориентация (5-7 сек с явным словесным напоминанием) после физкультминутки перед заданием 2, т.к. задания 1 и 2 работают с одной и той же задачей A (см. 02-methodology/methodology.md §2-3 и 08-qa/methodology-qa.md → OVZ Production Parameters).",
+    "supports": [
+      "1 действие за раз, каждая из 4 инструкций раздроблена на отдельные короткие шаги с микропаузами",
+      "готовая двухколоночная таблица «Дано / Надо узнать» вместо свободного выделения данных в тексте (задание 1)",
+      "частично заполненная схема-шаблон с готовыми окошками; место для «?» физически предусмотрено только над целым (задание 2)",
+      "единообразный цвет-маркер, связывающий числа в таблице задания 1 и окошки схемы задания 2",
+      "переход от текста к схеме только через промежуточный шаг Дано/Надо узнать (не напрямую из текста)",
+      "приём «сначала отношение, потом действие» и контрольная фраза правдоподобия результата для отношения «на … больше» (задание 3)",
+      "обязательный устный образец перед КАЖДЫМ из 4 заданий на других числах и сюжетах, не совпадающих буквально с заданием",
+      "особая пауза-переориентация (5-7 сек, явное словесное напоминание) после физкультминутки перед заданием 2",
+      "единая, не меняющаяся словесная форма терминов «Дано», «Надо узнать», «на … больше» на протяжении всего урока",
+      "фиксированная краткая форма ответа под каждое задание (короткая запись в графу / число или «?» в окошко / «Действие+Ответ» / обводка «Верно»-«Неверно»), без требования развёрнутого устного объяснения как условия зачёта"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник programmy-onlayn-shkola-matematika-1-4-klass подтверждён USER_APPROVED пользователем Aschool 2026-08-14 на уровне registries/curriculum/curriculum.json (узлы grade-3→matematika и matematika-g3-sec-001, verified_by: curriculum-architect по решению пользователя Aschool, 2026-08-14) — примечание этих узлов явно фиксирует, что решение разблокировало производство уроков matematika-g3-l-0006..0010. Запись самого урока matematika-g3-l-0007 внутри curriculum.json унаследовала DRAFT по умолчанию от статуса документа-источника в sources-index.json и не была точечно переведена в USER_APPROVED отдельной правкой узла урока — тот же паттерн, что уже применён к matematika-g1-l-0003 и к matematika-g3-l-0006 (см. lesson.json этих уроков, provenance.note): подтверждение на уровне раздела/предмета явно и по имени покрывает урок. Вспомогательные материалы (учебник matematika-3-klass-1-chast/-compressed, VERIFIED; методический референс pourochnye-razrabotki-matematika-3-klass, DRAFT, только стилистический референс) — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "PASSED",
+      "GATE_5_ADAPTATION": "PASSED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "PASSED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "production-manager (первое обновление lesson.json после старта БЫСТРОГО ПИЛОТНОГО РЕЖИМА, начиная с этого урока)",
+      "summary": "Честная сводка процесса. Это второй урок батча matematika-g3-l-0006..0010 (после matematika-g3-l-0006, который прошёл полный процесс с отдельными реальными Agent-tool проходами на каждую роль). Начиная С ЭТОГО УРОКА координатор переключил процесс в быстрый пилотный режим (прецедент — russkiy-yazyk-g4-l-0001..0005 v0.2): все следующие уроки батча по умолчанию будут производиться в этом же режиме, если координатор явно не укажет иное. РЕАЛЬНЫЕ независимые Agent-tool проходы для ЭТОГО урока: mathematics-expert (проверка/уточнение §1a methodology.md — подтвердил без правок арифметическую верность и однозначность задач A и B, демо-примеров и домашнего задания, все числа в пределах 100, отношение «на … больше» не подменено «в … раз»), adaptation-7-2-methodologist + ovz-lesson-adapter (СОВМЕЩЁННЫЙ реальный Agent-tool проход — §3 methodology.md, коррекционно-развивающее обоснование, и 08-qa/methodology-qa.md → OVZ Production Parameters, 8 пунктов производственных параметров: дробление инструкций по шагам для каждого из 4 заданий, обязательные визуальные опоры включая физическое ограничение места «?» только над целым в схеме, обязательный устный образец перед каждым заданием на других числах, особая пауза-переориентация после физкультминутки перед заданием 2), math-verifier (08-qa/math-verification.md — независимый пересчёт всех 7 вычислений/сравнений урока: 12+8, 24+15, 10+4, 18+6, 24>18, 24=18, 16+9 — все верны, verdict PASS, согласованность чисел между script.data.json/exercises.json/content.json/content.md/answers.md подтверждена без расхождений). ВСЁ ОСТАЛЬНОЕ сделано НАПРЯМУЮ координатором (без отдельных Agent-tool вызовов): 00-brief/brief.md, 01-sources/sources.md, 02-methodology/methodology.md §1/§2/§4/§5, 03-script/timing-plan.json/.md (14 блоков, 2700с), script.data.json, script.md, worksheet-mapping.md, 04-worksheet/exercise-plan.md, exercises.json, content.json, content.md, 05-answers/answers.md — вместо lesson-timing-designer/script-activity-architect/lesson-script-architect/script-writer/presenter-speech-editor/script-timing-auditor/worksheet-instructional-designer/exercise-content-designer/exercise-diversity-controller. Вместо script-timing-auditor — node scripts/check-timing.mjs (RESULT: PASS, расчётная длительность 2700 сек = 45:00 ровно, WORKSHEET_TIMING_RESULT: PASS, коридор DRAFT 2640-2760с соблюдён). Вместо check-lesson-structure субагента — node scripts/check-lesson-structure.mjs (PASS: обязательная 11-шаговая структура соблюдена, физкультминутка строго между заданием 1 и 2, блок vocabulary корректно отсутствует для математики, 4 задания = лимит 3 класса, не превышен). Вместо exercise-diversity-controller — node scripts/check-duplicates.mjs (local и --global против глобального реестра registries/exercises/exercises-index.json, 19 записей на момент проверки) — дублей не найдено; 4 задания используют 4 разных exercise_type и 4 разные cognitive_operation, задания 1-2 работают с одной задачей A по содержанию, но с разной механикой и целью (анализ vs модель) — не MECHANICAL_DUPLICATE. Novelty: сверено вручную с уже готовым matematika-g3-l-0006 (входная контрольная — механика вычисление/сравнение/уравнения/задача-в-1-действие, не пересекается с анализом текста/схемой часть-часть-целое/оценкой истинности утверждений этого урока) — пересечений не найдено; дополнительно подтверждено global-проверкой check-duplicates.mjs. registries/exercises/exercises-index.json НЕ редактировался (единый проход после производства всех 5 уроков батча 6-10, по решению координатора). templates/html/ и HTML/PDF-стадия НЕ начаты (известный блокер проекта, вне scope этого прохода). Честно оставлены NOT_STARTED: ANSWER_KEY_PASS (math-verifier подтвердил математическую и структурную согласованность ответов, но независимая формальная проверка answer-key-reviewer по чек-листу 08-qa/worksheet-qa.md не проводилась), SCRIPT_WORKSHEET_ALIGNMENT_PASS (worksheet-mapping.md написан напрямую координатором как рабочая таблица соответствия, независимый script-worksheet-alignment-reviewer не проводился), OVZ_CONTENT_REVIEW_PASS (correctional-pedagogy-reviewer/cognitive-load-reviewer финальный проход по уже готовому сценарию и рабочему листу не проводился — только методическое планирование adaptation-7-2-methodologist/ovz-lesson-adapter на этапе ДО написания сценария, см. явную оговорку в конце 08-qa/methodology-qa.md: «Вердикт: не проставляется на этом шаге»), GATE_1_CURRICULUM (отдельный curriculum-alignment-reviewer проход не проводился, хотя содержание соответствует записи реестра и prerequisite-связям с grade-2), GATE_6/7/8/9/10/11/12 (соответствующие стадии/проверки ещё не пройдены). Провенанс: provenance.status переведён NEEDS_SOURCE → USER_APPROVED на основании подтверждения источника programmy-onlayn-shkola-matematika-1-4-klass на уровне узлов grade-3→matematika и matematika-g3-sec-001 в registries/curriculum/curriculum.json (2026-08-14, разблокировало производство уроков 6-10), по аналогии с уже принятым решением для matematika-g1-l-0003 и matematika-g3-l-0006. Статус: PLANNED → WORKSHEET_DRAFT (переход через фактически пройденные, хотя не зафиксированные отдельными промежуточными записями lesson.json, стадии SOURCES_READY → BRIEF_READY → METHODOLOGY_READY, подтверждённые готовыми 01-sources/sources.md, 00-brief/brief.md, 02-methodology/methodology.md §1-§5 — тот же паттерн одного катч-ап обновления, что уже применён в matematika-g1-l-0003 и matematika-g3-l-0006; конечный статус WORKSHEET_DRAFT валиден как следующий узел графа от METHODOLOGY_READY по config/statuses.json). templates/html/, registries/curriculum/curriculum.json и registries/exercises/exercises-index.json этим обновлением не затронуты."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.528Z",
+  "updated_at": "2026-08-15T21:22:13.204Z"
+}

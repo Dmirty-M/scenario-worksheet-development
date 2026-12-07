@@ -1,0 +1,101 @@
+{
+  "lesson_id": "matematika-g1-l-0044",
+  "description": "Задания листа 80 (реальный урок 80). Заданий ровно 3 — лимит 1 класса (config/lesson-structure.json → max_exercises_by_grade).",
+  "exercises": [
+    {
+      "exercise_id": "L0044-E001",
+      "lesson_id": "matematika-g1-l-0044",
+      "objective_id": "obj-1-risunok-kak-model",
+      "skill_id": "read-task-from-picture",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "intro",
+      "cognitive_operation": "перевод рисунка в числа краткой записи и в решение",
+      "duplication_signature": "picture-to-brief-record-and-solution",
+      "instruction": "Задание 1. Посмотри на рисунок. Заполни краткую запись, запиши решение и ответ.",
+      "answer_model": {
+        "Было": "5",
+        "Нашла": "3",
+        "решение": "5 + 3 = 8 (р.)",
+        "ответ": "8 ракушек"
+      },
+      "expected_error": "В строчку «Было» записывается общее число ракушек на листе (восемь): ребёнок считает оба ряда сразу, не разделяя их.",
+      "hint": "Считай ряды по отдельности: верхний — это «Было», нижний — «Нашла».",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0044-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Рисунок как модель задачи — из урока 43 «Составление задач по рисунку» поурочных разработок математики 1 класса. Там же дословно перечислены части задачи (условие, вопрос, решение, ответ), на которых стоят уроки 76-79. Числа на листе НЕ напечатаны намеренно: ребёнок получает их счётом, иначе рисунок становится украшением, а не моделью.",
+      "task_content": {
+        "picture_rows": [
+          { "label": "Было", "icon": "🐚", "count": 5 },
+          { "label": "Нашла", "icon": "🐚", "count": 3 }
+        ],
+        "brief": {
+          "rows": [
+            { "label": "Было", "value": "⬜ р." },
+            { "label": "Нашла", "value": "⬜ р." },
+            { "label": "Стало", "value": "? р." }
+          ]
+        },
+        "lines": ["Решение: ⬜ + ⬜ = ⬜ (р.)", "Ответ: ⬜ ракушек."]
+      }
+    },
+    {
+      "exercise_id": "L0044-E002",
+      "lesson_id": "matematika-g1-l-0044",
+      "objective_id": "obj-2-shema-chasti-tseloe",
+      "skill_id": "fill-part-whole-scheme",
+      "pedagogical_role": "practice",
+      "exercise_type": "part-whole-bar",
+      "difficulty": "core",
+      "cognitive_operation": "перевод текста задачи в схему частей и целого",
+      "duplication_signature": "text-to-part-whole-scheme",
+      "instruction": "Задание 2. Прочитай задачу. Заполни схему, запиши решение и ответ.",
+      "answer_model": {
+        "левая часть": "4",
+        "правая часть": "2",
+        "целое": "? (6)",
+        "решение": "4 + 2 = 6 (ж.)",
+        "ответ": "6 жёлудей"
+      },
+      "expected_error": "В левую часть схемы вписывается ответ (шесть), а не первое число условия: ребёнок воспринимает полоску как место для результата.",
+      "hint": "В части схемы идут те числа, которые УЖЕ известны. Ответ стоит под скобкой.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0044-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Схема «части — целое» названа в формулировке реестровой записи КТП 44 третьей моделью задачи наряду с краткой записью и рисунком. Форма (полоса из двух частей и скобка со знаком вопроса под ней) составлена автором: она показывает то, чего не показывает краткая запись, — что две строки не просто стоят рядом, а складываются в одно целое.",
+      "task_content": {
+        "problem": "У Миши было 4 жёлудя. Он нашёл ещё 2 жёлудя. Сколько жёлудей стало у Миши?",
+        "parts": ["⬜", "⬜"],
+        "whole": "? ж.",
+        "lines": ["Решение: ⬜ + ⬜ = ⬜ (ж.)", "Ответ: ⬜ жёлудей."]
+      }
+    },
+    {
+      "exercise_id": "L0044-E003",
+      "lesson_id": "matematika-g1-l-0044",
+      "objective_id": "obj-3-bez-modeli",
+      "skill_id": "solve-one-step-problem-unaided",
+      "pedagogical_role": "assessment",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "challenge",
+      "cognitive_operation": "решение задачи без готовой опоры, с правом построить модель самому",
+      "duplication_signature": "one-step-problem-no-model-given",
+      "instruction": "Задание 3. Прочитай задачу. Запиши решение и ответ.",
+      "answer_model": {
+        "решение": "3 + 4 = 7 (к.)",
+        "ответ": "7 корабликов"
+      },
+      "expected_error": "В строчку ответа записывается только число, без слова «корабликов», — задача спрашивала про предметы, а не про число.",
+      "hint": "Если трудно — нарисуй модель сам на полях: кружочки или полоску со скобкой.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0044-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Задание составлено автором как замыкающее: модель на листе не дана вовсе. Смысл — показать, что модель является помощником, а не частью задачи; в разборе ведущая прямо разрешает нарисовать её на полях и хвалит за это.",
+      "task_content": {
+        "problem": "На полке стояло 3 кораблика. Поставили ещё 4 кораблика. Сколько корабликов стало на полке?",
+        "lines": ["Решение: ⬜ + ⬜ = ⬜ (к.)", "Ответ: ⬜ корабликов."]
+      }
+    }
+  ]
+}

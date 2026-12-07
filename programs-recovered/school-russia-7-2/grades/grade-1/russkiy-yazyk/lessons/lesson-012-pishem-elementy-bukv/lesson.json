@@ -1,0 +1,171 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0012",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 12,
+  "title": "Пишем элементы букв",
+  "slug": "pishem-elementy-bukv",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1825,
+    "student_activity_seconds": 345,
+    "worksheet_seconds": 315,
+    "pause_seconds": 0,
+    "transition_seconds": 215,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести понятие элемента буквы — буква собирается из нескольких простых деталей; научить писать (обводить) три элемента: наклонную палочку, крючок с закруглением внизу и овал.",
+    "Развивающие: развитие мелкой моторики и зрительного анализа — умение увидеть в целом объекте его части.",
+    "Коррекционные (вариант 7.2): каждый элемент назван бытовым словом (палочка, крючок, овал); движение проговаривается тремя словами-опорами «вниз — поворот — вверх»; элемент сначала пишется пальцем в воздухе, потом карандашом; самостоятельного письма букв нет; в проверке достаточно заметить отклонение, исправлять не требуется.",
+    "Воспитательные: интерес к письму как к посильному делу — деталей мало, они повторяются, значит, научиться можно."
+  ],
+  "planned_results": {
+    "personal": [
+      "Понимает, что буквы не нужно запоминать целиком: они собраны из немногих повторяющихся деталей."
+    ],
+    "metasubject": [
+      "Видит в целом объекте (букве, рисунке) знакомые части; сравнивает начало и конец собственной строки."
+    ],
+    "subject": [
+      "Ребёнок обводит наклонные палочки с одинаковым наклоном, крючок с плавным поворотом внизу, замкнутый овал без отрыва карандаша; называет три элемента и находит их в буквах «и», «ш», «о» и в рисунке."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Виды линий, наклон, непрерывное ведение линии (реальные уроки 23-26).",
+    "Устройство рабочей строки: потолок, пол, середина, направление (реальные уроки 27-28)."
+  ],
+  "new_concepts": [
+    "Элемент буквы — деталь, из которых собрана буква.",
+    "Наклонная палочка — прямая линия с наклоном вправо.",
+    "Крючок — палочка с плавным закруглением внизу (движение «вниз — поворот — вверх»).",
+    "Овал — замкнутая линия, которую ведут не отрывая карандаш.",
+    "Деталей мало, а букв из них получается много."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "write-slanted-stroke",
+    "write-hook-and-oval",
+    "keep-same-slant-along-row",
+    "close-oval-without-lifting-pencil",
+    "find-elements-in-letter",
+    "trace-picture-outline"
+  ],
+  "correctional_development_focus": [
+    "Абстрактное понятие «элемент буквы» названо бытовыми словами — палочка, крючок, овал.",
+    "Движение крючка задано речевой опорой из трёх слов («вниз — поворот — вверх»), которую ребёнок проговаривает во время письма.",
+    "Все три элемента сначала прописываются пальцем в воздухе (отдельная сцена), только потом карандашом на листе.",
+    "Разрешено остановиться и потрясти кистью в середине строки — усталость названа прямо и не считается ошибкой.",
+    "Проверка идёт от успеха: ребёнок ищет свой самый удачный крючок и овал, а не свои ошибки.",
+    "Третье задание меняет вид работы и связывает строку со свободным рисунком через общие элементы (овал — туловище кота, плавный поворот — хвост)."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, графомоторный урок добукварного периода. Самостоятельного письма букв нет — только обводка по пунктиру и раскрашивание. Одна официальная физкультминутка строго между заданием 1 и заданием 2 (пальчиковая гимнастика).",
+    "supports": [
+      "бытовые названия элементов вместо терминов",
+      "речевая опора «вниз — поворот — вверх»",
+      "письмо в воздухе до работы карандашом",
+      "разрешённый отдых в середине строки",
+      "проверка без требования исправлять"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Первое прохождение темы КТП №12 «Пишем элементы букв». Реальный номер урока в проекте — 29, рабочий лист 29.1 (один лист, задания по ходу урока), по запросу пользователя 2026-09-19. Второе прохождение этой же темы — реальный урок 30 (russkiy-yazyk-g1-l-9012). Методическая основа — локальные источники 1 класса (Тест №1 и Тест №5 в 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md), см. 01-sources/sources.md. Буквы на уроке только показываются как целое — письмо букв начинается с реестровой позиции 15."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-09-19",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 29-34»)",
+      "summary": "Полное производство урока: sources.md/methodology.md (Тест №1 и Тест №5 из 111/Рабочие тетради- задания)/script.data.json (12 сцен, 45:00, montage_visuals заполнены)/exercises.json/content.json (лист 29.1, 3 задания)/answers.md. В шаблон добавлены элементы прописи hook-bottom и loop-bottom."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-10-27",
+      "author": "worksheet-author",
+      "summary": "Лист 29.1: задание 1 — формулировка сокращена («наклонные линии» вместо «палочки», второе предложение снято); задание 2 — подсказки движения перенесены в формулировку, крючки на частой косой линейке с образцом «точка + стрелка», овалы вписаны в рабочую строку с образцом, подписи над строками убраны."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:56.858Z",
+  "updated_at": "2026-10-27T00:00:00.000Z"
+}

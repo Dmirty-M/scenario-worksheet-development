@@ -1,0 +1,87 @@
+[
+  {
+    "gate": "EXERCISE_DIVERSITY_PASS",
+    "lesson_id": "matematika-g1-l-0003",
+    "reviewer_agent": "exercise-diversity-controller",
+    "author_agent": "exercise-content-designer",
+    "verdict": "PASS",
+    "findings": [
+      {
+        "summary": "Bash-инструмент недоступен в этой сессии, поэтому node scripts/check-duplicates.mjs <lesson-dir> не был запущен напрямую. Алгоритм scripts/lib/duplication.mjs (text_signature/structure_signature/semantic_signature + правило оправданности по justified_repetition, unexplained.length<=1) воспроизведен вручную по фактическому содержимому 04-worksheet/exercises.json. Рекомендуется подтвердить фактическим запуском скрипта при следующей технической сессии.",
+        "severity": "minor",
+        "location": "04-worksheet/exercises.json"
+      },
+      {
+        "summary": "text_signature (instruction+task_content, числа/слова нормализованы) у всех трёх заданий (L003-E001, L003-E002, L003-E003) различны — разные объекты, отношения и раскладки. EXACT_DUPLICATE не обнаружен.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json → exercises[*].instruction, exercises[*].task_content"
+      },
+      {
+        "summary": "structure_signature (exercise_type|cognitive_operation) совпадает у L003-E001 и L003-E002 (оба circle-choose|recognition) — единственный кандидат MECHANICAL_DUPLICATE. L003-E003 отдельно (circle-choose|comparison).",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json → exercises[0].exercise_type/cognitive_operation, exercises[1].exercise_type/cognitive_operation"
+      },
+      {
+        "summary": "semantic_signature (skill_id|objective_id|pedagogical_role) различна для всех трёх заданий: L003-E001 и L003-E002 делят skill_id/objective_id, но pedagogical_role различается (practice vs reinforce), поэтому хэш не совпадает; L003-E003 имеет другой objective_id (obj-between). SEMANTIC_DUPLICATE не обнаружен.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json → exercises[*].skill_id/objective_id/pedagogical_role"
+      },
+      {
+        "summary": "MECHANICAL_DUPLICATE L003-E001↔L003-E002 (идентичная форма ответа: circle-choose, 3 предмета в ряд, один ориентир в центре, один дистрактор, 'обведи карандашом') оценен как PEDAGOGICALLY_JUSTIFIED_REPETITION, не ACCIDENTAL_DUPLICATION. Содержательный признак меняется (слева/справа → сверху/снизу), ориентация раскладки меняется (horizontal-row-3 → vertical-column-3), визуальный маркер меняется (цвет/символ браслета → вертикальная стрелка), объекты не пересекаются (кубик/мяч/мишка vs книга/чашка/кот-игрушка), pedagogical_role меняется (practice → reinforce). Повтор формы ответа осознанно снижает нагрузку на понимание формата задания у ребёнка 1 класса АООП 7.2 в момент смены содержательного признака — соответствует принципу OVZ_CONTENT_STANDARD.md 'REPETITION IS NOT AUTOMATICALLY AN ERROR'. Обоснование зафиксировано явно в exercises.json (justified_repetition.reason/approved_by), не пропущено молча.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json → exercises[1].justified_repetition"
+      },
+      {
+        "summary": "L003-E003 содержательно независим от E001/E002: cognitive_operation меняется на comparison (удержание двух ориентиров одновременно, тернарное отношение 'между' против бинарного 'рядом'), раскладка из 4 предметов вместо 3, обязательный дистрактор-'обманка' (пенёк), difficulty=challenge — высшая точка сложности листа. Объекты (ёлка/гриб/заяц/пенёк) не пересекаются ни с одним объектом E001/E002.",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json → exercises[2]"
+      },
+      {
+        "summary": "Ни один целевой объект (кубик, книга, гриб) и ни один дистрактор (мишка, кот-игрушка, пенёк) не повторяется между тремя заданиями — исключен паттерн 'то же задание с заменёнными числами/словами' (ключевой риск, отмеченный в CLAUDE.md §1).",
+        "severity": "note",
+        "location": "04-worksheet/exercises.json → exercises[*].task_content, 04-worksheet/content.json → exercises[*].items"
+      },
+      {
+        "summary": "04-worksheet/content.json содержит те же 3 exercise_id в том же порядке (L003-E001, L003-E002, L003-E003), что и exercises.json — расхождений в наборе/порядке заданий между планировочным и содержательным артефактами рабочего листа нет.",
+        "severity": "note",
+        "location": "04-worksheet/content.json"
+      },
+      {
+        "summary": "08-qa/exercise-novelty-qa.md (роль exercise-novelty-auditor, вне зоны этого отчета) в разделе локального прогона check-duplicates.mjs указывает 'Кандидатов в дубли не найдено', что не совпадает с фактическим наличием технического MECHANICAL_DUPLICATE кандидата L003-E001↔L003-E002 (зафиксировано также в lesson.json.changelog v0.3 от production-manager: '1 найденный MECHANICAL_DUPLICATE ... зафиксирован как justified_repetition'). Похоже на шаблонный текст, скопированный по всем 5 урокам раздела matematika-g1-sec-001 без индивидуального перезапуска. Итоговое решение (PASS, дубль оправдан) в обоих местах совпадает, поэтому вердикт EXERCISE_DIVERSITY_PASS не меняется, но формулировку в exercise-novelty-qa.md стоит поправить при следующем проходе exercise-novelty-auditor.",
+        "severity": "minor",
+        "location": "08-qa/exercise-novelty-qa.md"
+      }
+    ],
+    "checked_at": "2026-08-17T00:00:00Z"
+  },
+  {
+    "gate": "EXERCISE_COUNT_LIMIT_PASS",
+    "lesson_id": "matematika-g1-l-0003",
+    "reviewer_agent": "exercise-diversity-controller",
+    "author_agent": "exercise-content-designer",
+    "verdict": "PASS",
+    "findings": [
+      {
+        "summary": "Bash-инструмент недоступен в этой сессии, поэтому node scripts/check-lesson-structure.mjs <lesson-dir> не был запущен напрямую. Проверка выполнена вручную по config/lesson-structure.json, lesson.json, 04-worksheet/exercises.json, 04-worksheet/content.json и 03-script/script.data.json.",
+        "severity": "minor",
+        "location": "config/lesson-structure.json, lesson.json"
+      },
+      {
+        "summary": "grade=1 (lesson.json) → max_exercises_by_grade['1']=3 (config/lesson-structure.json). 04-worksheet/exercises.json содержит ровно 3 задания (L003-E001, L003-E002, L003-E003) — равно лимиту, не превышен.",
+        "severity": "note",
+        "location": "config/lesson-structure.json → max_exercises_by_grade, 04-worksheet/exercises.json"
+      },
+      {
+        "summary": "04-worksheet/content.json содержит те же 3 exercise_id — совпадает с exercises.json, расхождений нет.",
+        "severity": "note",
+        "location": "04-worksheet/content.json"
+      },
+      {
+        "summary": "03-script/script.data.json содержит ровно 3 пары task_attempt/task_review: scene-05/scene-06 (exercise_number 1), scene-08/scene-09 (exercise_number 2), scene-10/scene-11 (exercise_number 3). Каждый task_review имеет непустой correct_answer и presenter_text (требование config/lesson-structure.json). worksheet_link каждой пары 1:1 соответствует exercise_id (L003-E001/E002/E003) — число заданий совпадает с числом пар task_attempt/task_review сценария.",
+        "severity": "note",
+        "location": "03-script/script.data.json → scenes[4..9]"
+      }
+    ],
+    "checked_at": "2026-08-17T00:00:00Z"
+  }
+]

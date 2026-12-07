@@ -1,0 +1,52 @@
+{
+  "lesson_id": "matematika-g1-l-0008",
+  "template_id": "PENDING_NO_TEMPLATE_YET",
+  "title": "Число и цифра 1",
+  "student_instructions_header": "Рабочий лист к уроку 8. Число и цифра 1",
+  "exercises": [
+    {
+      "exercise_id": "l0008-e001-odin-ili-mnogo",
+      "exercise_ref": "L0008-E001",
+      "type": "circle-choose",
+      "instruction": "Обведи картинку, где предмет ОДИН.",
+      "difficulty": "intro",
+      "group_by_row": true,
+      "items": [
+        { "row": 1, "icon": "mushroom", "count": 1 },
+        { "row": 1, "icon": "mushroom", "count": 5 },
+        { "row": 2, "icon": "⭐", "count": 6 },
+        { "row": 2, "icon": "⭐", "count": 1 },
+        { "row": 3, "icon": "🍎", "count": 1 },
+        { "row": 3, "icon": "🍎", "count": 4 }
+      ],
+      "answer_ref": "05-answers/answers.md#zadanie-1",
+      "correctional_note": "Без подписей под картинками — ребёнок ориентируется только на количество нарисованных предметов (запрос пользователя 2026-08-17). Гриб — обычный, с коричневой шляпкой (своя SVG-иконка ICON_SVG.mushroom), не мухомор из emoji 🍄, у которого шляпка красная в крапинку. Правка 2026-08-19 (запрос пользователя): добавлен `group_by_row:true` — раньше поле `item.row` уже было в данных, но рендер его игнорировал и раскладывал все 6 карточек в общую 3-в-ряд сетку (грибы/звёзды/яблоки перемешивались между строками). Теперь каждая строка — отдельная группа: грибочки в 1-й строке, звёздочки во 2-й, яблочки в 3-й."
+    },
+    {
+      "exercise_id": "l0008-e002-naydi-tsifru-1",
+      "exercise_ref": "L0008-E002",
+      "type": "circle-choose",
+      "instruction": "Обведи цифру 1. Буквы не обводи.",
+      "difficulty": "intro",
+      "items": ["О", "1", "Т", "1", "Ш", "Л", "1"],
+      "answer_ref": "05-answers/answers.md#zadanie-2"
+    },
+    {
+      "exercise_id": "l0008-e003-napishi-tsifru-1",
+      "exercise_ref": "L0008-E003",
+      "type": "digit-trace-row",
+      "instruction": "Обведи цифру 1 по пунктиру три раза, начиная от точки. Потом посмотри на цветок и обведи цифру 1 ещё раз рядом с ним.",
+      "difficulty": "core",
+      "cells": [
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" },
+        { "cell": "digit", "value": "1" },
+        { "cell": "icon", "icon": "🌼" },
+        { "cell": "digit", "value": "1" }
+      ],
+      "answer_ref": "05-answers/answers.md#zadanie-3",
+      "correctional_note": "Правка 2026-08-17 после FAIL `mathematics-expert` (`08-qa/script-qa.md`): было 1 клетка обводки + 1 пустая клетка для самостоятельного письма «с нуля» — не решаемо (сценарий/exercises.json требуют 3 повтора обводки) и прямо запрещено `lesson.json → adaptation.supports` («Задание 3 — только обводка по пунктиру..., без самостоятельного письма «с нуля» ни на одном уровне дифференциации»). Теперь 5 клеток: 3 обводки подряд (как требует сценарий, scene-11) + иконка цветка + ещё одна обводка вместо свободного письма — количество повторов соответствует `exercises.json` (`tracing.repetitions: 3`) плюс финальное закрепление рядом с предметом. Цифра 1 — одна непрерывная тонкая линия из точки в центре клетки (DIGIT_PATHS['1'])."
+    }
+  ],
+  "assets_used": []
+}

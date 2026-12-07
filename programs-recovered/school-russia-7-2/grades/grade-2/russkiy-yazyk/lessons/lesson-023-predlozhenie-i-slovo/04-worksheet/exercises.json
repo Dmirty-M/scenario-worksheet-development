@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0023",
+  "description": "Задания урока (task_attempt/task_review) — только лист 15.1 (основной). Листы 15.2/15.3/15.4 (уровни сложности) НЕ входят сюда — не разбираются устно с 30-секундной паузой в основном сценарии, см. methodology.md §6 и ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.3.",
+  "exercises": [
+    {
+      "exercise_id": "L0023-E001", "lesson_id": "russkiy-yazyk-g2-l-0023", "exercise_type": "fill-in", "difficulty": "intro",
+      "instruction": "Собери предложение из слов «рыбу, ловит, папа», определи вид по цели высказывания.",
+      "task_content": { "words": ["рыбу", "ловит", "папа"] },
+      "answer_model": { "предложение": "Папа ловит рыбу.", "вид": "повествовательное" },
+      "worksheet_location": "L0023-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L0023-E002", "lesson_id": "russkiy-yazyk-g2-l-0023", "exercise_type": "fill-in-box", "difficulty": "core",
+      "instruction": "Поставь знак препинания по подсказанному виду: «Где живёт бабушка» (вопр.), «Закрой окно» (побуд.), «Мы идём в парк» (повеств.).",
+      "task_content": { "items": ["Где живёт бабушка (вопросительное)", "Закрой окно (побудительное)", "Мы идём в парк (повествовательное)"] },
+      "answer_model": { "Где живёт бабушка": "?", "Закрой окно": ".", "Мы идём в парк": "." },
+      "worksheet_location": "L0023-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0023-E001",
+        "reason": "Общая тема (предложение), но другая операция — применение готового правила «вид→знак», а не сборка предложения из слов.",
+        "approved_by": "production-manager (быстрый пилотный режим, тестовый прогон §7)"
+      }
+    },
+    {
+      "exercise_id": "L0023-E003", "lesson_id": "russkiy-yazyk-g2-l-0023", "exercise_type": "open-question", "difficulty": "core",
+      "instruction": "Переписать предложение, отметив ЗАГЛАВНЫМИ БУКВАМИ слово для логического ударения по вопросу «Кто испёк пирог?» в предложении «Мама испекла пирог.».",
+      "task_content": { "example_given": "Мама испекла пирог." },
+      "answer_model": "Мама",
+      "worksheet_location": "L0023-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0023-E001",
+        "reason": "Третья операция — логическое ударение (устный/слуховой навык, перенесённый на письмо через подчёркивание), не связана со сборкой предложения или пунктуацией.",
+        "approved_by": "production-manager (быстрый пилотный режим, тестовый прогон §7)"
+      }
+    }
+  ]
+}

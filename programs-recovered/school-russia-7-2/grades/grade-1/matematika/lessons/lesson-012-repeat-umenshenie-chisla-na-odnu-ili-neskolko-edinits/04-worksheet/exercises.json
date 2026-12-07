@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g1-l-9019",
+  "description": "Задания урока (task_attempt/task_review). Строка обводки 1-2-3 повторяющаяся — только в content.json (L9019-E004), НЕ разбирается устно.",
+  "exercises": [
+    {
+      "exercise_id": "L9019-E001", "lesson_id": "matematika-g1-l-9019", "exercise_type": "digit-trace-row", "difficulty": "intro",
+      "instruction": "Заполни пропуски убавляя -1 от прошлого числа: 3, …, …",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "3, 2, 1",
+      "worksheet_location": "L9019-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L9019-E002", "lesson_id": "matematika-g1-l-9019", "exercise_type": "match", "difficulty": "core",
+      "instruction": "Соедини линией пример с правильным результатом: «3 без 2», «2 без 1».",
+      "task_content": { "left": ["3 без 2", "2 без 1"], "right": ["1", "1"] },
+      "answer_model": { "3 без 2": "1", "2 без 1": "1" },
+      "worksheet_location": "L9019-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9019-E001",
+        "reason": "Общая тема (уменьшение числа) и те же числовые факты, что уже были на уроке 18, но exercise_type другой (match вместо circle-choose) и операция другая.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L9019-E003", "lesson_id": "matematika-g1-l-9019", "exercise_type": "given-find", "difficulty": "challenge",
+      "instruction": "Было 3 кубика. Убрали 1. Заполни «Дано» и «Ответ».",
+      "task_content": { "given": ["3", "1"], "given_separator": "+", "find": "?" },
+      "answer_model": "2",
+      "worksheet_location": "L9019-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9019-E001",
+        "reason": "Третий, самый структурированный формат (Дано/Надо узнать) — не встречался в задании 1-2 этого урока и не был использован в уроке 18.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

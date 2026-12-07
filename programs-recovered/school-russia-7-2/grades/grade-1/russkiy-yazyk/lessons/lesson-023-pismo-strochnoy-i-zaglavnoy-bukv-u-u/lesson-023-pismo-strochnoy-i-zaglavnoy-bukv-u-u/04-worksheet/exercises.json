@@ -1,0 +1,81 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0023",
+  "description": "Задания урока (task_attempt/task_review) — лист 55.1. Звук [у] и буква У, у: обводка элементов и обеих букв, диктовка первой буквы слова, поиск звука [у] в названиях картинок.",
+  "exercises": [
+    {
+      "exercise_id": "L0023-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0023",
+      "objective_id": "obj-1-obvodka-elementov-i-bukv-u",
+      "skill_id": "trace-letter-u-both",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение траектории по пунктиру: сначала элементы буквы по отдельности, затем вся буква целиком",
+      "instruction": "Обведи по точкам.",
+      "task_content": {
+        "rows": [
+          { "shape": "hook-on-line", "repetitions": 8, "sample_shape": "hook-on-line-start" },
+          { "shape": "loop-bottom-on-line", "repetitions": 6, "sample_shape": "loop-bottom-on-line-start" },
+          { "shape": "letter-u-lower-dot", "repetitions": 6 },
+          { "shape": "letter-u-upper-tall-dot", "repetitions": 5, "cap_guide": true }
+        ],
+        "kosaya_narrow": true
+      },
+      "answer_model": { "критерий": ["крючок доведён до нижней линии и закруглён", "петля уходит ниже строки и замыкается", "у строчной буквы петля на месте, вторая часть не оторвана от первой", "заглавная достаёт до пунктира и петли внизу не имеет"] },
+      "expected_error": "Останавливает длинную палочку на нижней линии и не делает петлю; дорисовывает петлю заглавной букве.",
+      "hint": "Проговаривай: палочка, длинная палочка, петля.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0023-E001",
+      "status": "CONTENT_READY",
+      "source_note": "111/Поурочные разработки/Описание написания букв.docx, «Письмо строчной буквы у» и «Письмо заглавной буквы У». Порядок «элемент → элемент → буква» — стандарт прописи проекта (§3.2 журнала)."
+    },
+    {
+      "exercise_id": "L0023-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0023",
+      "objective_id": "obj-2-pervaya-bukva-slova-na-sluh",
+      "skill_id": "write-first-letter-by-sound",
+      "pedagogical_role": "check",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "выделение первого звука в услышанном слове и запись его буквой",
+      "instruction": "Послушай слова. Запиши в каждую клетку первую букву слова.",
+      "task_content": {
+        "cells": 6,
+        "dictation": ["улитка", "утюг", "удав", "удочка", "улей", "узор"],
+        "answer": "у у у у у у"
+      },
+      "answer_model": { "клетки": ["у", "у", "у", "у", "у", "у"], "критерий": ["буква строчная — имён в диктовке нет", "клетки заполнены по порядку, пропусков нет"] },
+      "expected_error": "Пропускает клетку, если не успел за диктовкой, и дальше пишет со сдвигом.",
+      "hint": "Скажи слово медленно вслух и послушай самое его начало.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0023-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Слова подобраны по теме урока: все начинаются на ударный [у], форма записи — один ответ на клетку (сверено с корпусом 1 класса на неповторяемость)."
+    },
+    {
+      "exercise_id": "L0023-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0023",
+      "objective_id": "obj-3-zvuk-u-vnutri-slova",
+      "skill_id": "find-sound-u-in-word",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "звуковой анализ названия картинки: есть ли в слове звук [у], независимо от его места",
+      "instruction": "Обведи картинки, в названии которых есть звук [у].",
+      "task_content": {
+        "items": ["🪲 жук", "🐱 кот", "🌙 луна", "🎈 шар", "🍉 арбуз", "🏠 дом"],
+        "printed_as": "только картинки, без подписей"
+      },
+      "answer_model": { "обвести": ["жук", "луна", "арбуз"], "не обводить": ["кот", "шар", "дом"] },
+      "expected_error": "Обводит только те картинки, где [у] стоит в начале слова, и пропускает жука, луну, арбуз.",
+      "hint": "Назови картинку вслух и потяни каждый звук.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0023-E003",
+      "status": "CONTENT_READY",
+      "source_note": "111/Учебники/Азбука_1_класс_1_часть.md, стр. 38-40 — звук [у] отрабатывается в разных позициях слова, не только в начале. Названия картинок ведущая проговаривает вслух (сцена 9), поэтому подписи на листе не нужны."
+    }
+  ]
+}

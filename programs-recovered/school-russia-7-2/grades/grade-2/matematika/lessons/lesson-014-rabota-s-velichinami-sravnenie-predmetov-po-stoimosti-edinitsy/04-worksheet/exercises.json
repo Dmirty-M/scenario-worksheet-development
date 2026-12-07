@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g2-l-0014",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L014-E001", "lesson_id": "matematika-g2-l-0014", "exercise_type": "compare-sign", "difficulty": "intro",
+      "instruction": "Сравни: 30руб⬜45руб, 1рубль⬜100копеек, 150копеек⬜1рубль.",
+      "task_content": { "items": ["30 руб ⬜ 45 руб", "1 рубль ⬜ 100 копеек", "150 копеек ⬜ 1 рубль"] },
+      "answer_model": { "30 руб ⬜ 45 руб": "<", "1 рубль ⬜ 100 копеек": "=", "150 копеек ⬜ 1 рубль": ">" },
+      "worksheet_location": "L014-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L014-E002", "lesson_id": "matematika-g2-l-0014", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Практическая задача: у Оли 50 руб, купила ручку за 20 руб — сколько осталось?",
+      "task_content": { "structure": ["50−20=? руб"] },
+      "answer_model": { "50−20": 30 },
+      "worksheet_location": "L014-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L014-E001",
+        "reason": "Другая операция — решение текстовой задачи вычитанием, а не сравнение готовых величин.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L014-E003", "lesson_id": "matematika-g2-l-0014", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Самостоятельное составление и решение задачи про покупку (вычитание).",
+      "task_content": { "structure": ["Товар стоит ? руб. У меня было ? руб. Осталось ? руб."] },
+      "answer_model": "Открытый ответ — любые числа, где «товар» ≤ «было», верно посчитанная разность.",
+      "worksheet_location": "L014-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L014-E002",
+        "reason": "Тот же тип задачи, но открытое самостоятельное составление (запрос пользователя 2026-08-20) вместо решения готовой.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

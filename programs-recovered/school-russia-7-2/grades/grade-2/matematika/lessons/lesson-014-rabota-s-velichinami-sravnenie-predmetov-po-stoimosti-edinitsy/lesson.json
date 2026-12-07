@@ -1,0 +1,126 @@
+{
+  "lesson_id": "matematika-g2-l-0014",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-001",
+  "module": null,
+  "lesson_number": 14,
+  "title": "Работа с величинами. Сравнение предметов по стоимости (единицы стоимости – рубль, копейка)",
+  "slug": "rabota-s-velichinami-sravnenie-predmetov-po-stoimosti-edinitsy",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1735,
+    "student_activity_seconds": 305,
+    "worksheet_seconds": 290,
+    "pause_seconds": 195,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести единицы стоимости — рубль и копейка (1 рубль = 100 копеек).",
+    "Перенести уже освоенный алгоритм сравнения величин (перевод в одну единицу → сравнение) с длины на стоимость.",
+    "Тренировать решение и самостоятельное составление практических задач о покупках (без умножения)."
+  ],
+  "planned_results": {
+    "personal": ["Понимание практического смысла денежных единиц в повседневной жизни."],
+    "metasubject": ["Перенос уже освоенного алгоритма сравнения величин на новый тип величины (стоимость вместо длины)."],
+    "subject": ["Ребёнок называет соотношение 1 рубль=100 копеек, сравнивает цены, решает и самостоятельно составляет задачи о покупках."]
+  },
+  "prerequisite_knowledge": ["Работа с величинами: единицы длины м/дм/см/мм (matematika-g2-l-0009/0011/0013).", "Сложение/вычитание в пределах 100."],
+  "new_concepts": ["Рубль и копейка как единицы стоимости (1 рубль = 100 копеек)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Сравнение величин стоимости.", "Решение практической задачи о покупке.", "Самостоятельное составление задачи."],
+  "correctional_development_focus": [
+    "Полный разбор слов рубль/копейка через смысл (крупная/мелкая единица) — по аналогии с разбором единиц длины real8.",
+    "Перенос уже освоенного алгоритма («перевести → сравнить») на новый тип величины — не изобретение заново.",
+    "Задание 1 подобрано так, чтобы получить все три знака (<, =, >).",
+    "Задание 3 — самостоятельное письмо (запрос пользователя 2026-08-20) с явным правилом самопроверки («товар» ≤ «было»)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 290,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс — перенос уже освоенного алгоритма сравнения величин на новый тип (стоимость); полный разбор слов рубль/копейка; постепенный переход к самостоятельному составлению задачи.",
+    "supports": ["перенос алгоритма «перевести → сравнить» с длины на стоимость", "1 устный пример-задача перед листом", "словесный маркер смены типа перед каждым заданием", "физкультминутка строго сидячая, тематически связана со счётом монет", "явное правило самопроверки для открытого задания 3"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0014, точное совпадение названия с позицией 14 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил двойную нумерацию: по списку 14, реальный номер урока в проекте — 13 (--real-lesson-number 13 при экспорте docx/komplekt)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-20", "author": "production-manager (комплект 5 из 5, реальный урок 13)", "summary": "Полное производство: methodology/timing-plan/script.data.json (1 устный пример перед листом, физкультминутка строго сидячая, Пик/Тиша — немые визуальные спутники, полный разбор слов рубль/копейка)/content.json+exercises.json (3 задания: сравнение цен, практическая задача, самостоятельное составление задачи — все БЕЗ умножения)/answers.md. exercises.total=3 (лимит 2 класса), provenance с двойной нумерацией (список 14 / реальный 13)." }
+  ],
+  "created_at": "2026-08-19T09:17:05.011Z",
+  "updated_at": "2026-08-20T10:40:00.000Z"
+}

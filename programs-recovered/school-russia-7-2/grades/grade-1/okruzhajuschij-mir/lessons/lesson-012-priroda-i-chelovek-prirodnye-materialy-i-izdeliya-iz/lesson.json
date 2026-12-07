@@ -1,0 +1,114 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0012",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 12,
+  "title": "Что можно взять в природе",
+  "slug": "priroda-i-chelovek-prirodnye-materialy-i-izdeliya-iz",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2375,
+    "calculated_duration_seconds": 2375,
+    "teacher_speech_seconds": 1570,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 320,
+    "pause_seconds": 0,
+    "transition_seconds": 130,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: ввести понятие «природный материал» как то, что природа уронила сама; отделить его от вещей, сделанных человеком; задать правило сбора «упало — можно, растёт или живёт — нельзя»; научить узнавать дерево по его находке и сохранять находки (сушка, раскладка).",
+    "Развивающие: применение одного правила к разным случаям; узнавание целого (дерева) по его части (находке).",
+    "Коррекционные (вариант 7.2): правило сформулировано одной короткой парой «упало — растёт» и повторено в каждом задании; трудный случай в каждом задании ровно один и разбирается вслух заранее.",
+    "Воспитательные: бережное отношение к живому; запрет трогать птичьи гнёзда; живое насекомое можно рассмотреть и отпустить, но не уносить."
+  ],
+  "planned_results": {
+    "personal": ["Отказывается взять красивое, если это нарушит правило."],
+    "metasubject": ["По части (шишка, жёлудь, лист) определяет целое (дерево), которого не видит."],
+    "subject": ["Ребёнок называет природные материалы, которые можно собрать самому, применяет правило сбора, связывает находку с деревом и знает, как сохранить находки."]
+  },
+  "prerequisite_knowledge": [
+    "Деление природы на живое и неживое (реальные уроки 13, 14 реестровой нумерации — фактически пройдено ранее).",
+    "Явления природы, в том числе листопад (реальный урок 18).",
+    "Знакомство с деревьями ближайшего окружения на бытовом уровне."
+  ],
+  "new_concepts": [
+    "Природный материал — то, что природа уронила сама и что можно поднять.",
+    "Главное правило сбора: упало — можно, растёт или живёт — нельзя.",
+    "Птичье гнездо не трогают никогда.",
+    "Находка рассказывает о дереве: шишка — ель, жёлудь — дуб, резной лист — клён.",
+    "Находки сушат (шишки на подоконнике, листья в книге), потом раскладывают по отделениям."
+  ],
+  "vocabulary": ["природный материал", "жёлудь", "шишка", "клён", "дуб"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["apply-collecting-rule", "identify-tree-by-find", "plan-own-collection"],
+  "correctional_development_focus": [
+    "Правило сбора сведено к одной паре слов «упало — растёт» и повторяется в каждом задании и в итоге — ребёнок удерживает одно условие, а не список запретов.",
+    "В каждом задании ровно один трудный случай, и он назван заранее: божья коровка в устном задании 1, пёрышко в задании 1, камешек без дерева-хозяина в устном задании 2.",
+    "В задании 2 деревья подписаны словами без картинок: значок дублировал бы подсказку из левого столбца.",
+    "Задание 3 проверяется двумя отдельными вопросами, ошибка исправляется дорисовыванием или крестиком — рисунок не переделывается.",
+    "Физкультминутка выполняется сидя и повторяет содержание урока: наклониться за шишкой, поймать листок, убрать руки от гнезда.",
+    "Домашнее задание без письма и с заранее названной заменой, если прогулка не состоится.",
+    "Объём речи ведущей удержан в пределах 4 страниц Word (требование пользователя 2026-10-17)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 320, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, третий урок комплекта реальных уроков 17-22. Один лист 19, три задания без самостоятельного письма: зачёркивание, соединение, рисование. Два устных задания. Одна физкультминутка строго между проверкой задания 1 и заданием 2.",
+    "supports": ["правило из двух слов «упало — растёт»", "один трудный случай на задание", "разбор трудного случая до письменной работы", "замена домашнего задания, если прогулки не будет"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №12 — «Природа и человек. Природные материалы и изделия из них. Наше творчество» (title урока сокращён до «Что можно взять в природе», потому что из него строится имя папки-поставки и docx). Первое прохождение темы, реальный номер урока в проекте — 19, рабочий лист 19 (запрос пользователя 2026-10-17). Тема разделена по смыслу на два урока: 19 — ЧТО и КАК собирают, 20 — что из этого делают. Угол урока выбран так, чтобы не повторять реальные уроки 11-12, где уже прошли путь «дерево → бумага», «песок → стекло», «зерно → хлеб». См. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, окружающий мир, реальные уроки 17-22»)", "summary": "Урок произведён целиком: script.data.json (17 сцен, 39:35), exercises.json, content.json (лист 19, 3 задания), answers.md, sources.md. Содержание: природный материал, который ребёнок собирает сам, правило «упало — можно, растёт или живёт — нельзя», узнавание дерева по находке, сушка и раскладка находок. Title сокращён для имени папки-поставки, полная реестровая тема — в provenance.note." }
+  ],
+  "created_at": "2026-08-19T09:17:02.482Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

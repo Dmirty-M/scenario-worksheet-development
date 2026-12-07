@@ -1,0 +1,110 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0007",
+  "exercises": [
+    {
+      "exercise_id": "L007-E001",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "objective_id": "obj-podbor-proverochnogo-slova",
+      "skill_id": "checking-unstressed-vowel-in-root",
+      "pedagogical_role": "practice",
+      "exercise_type": "write-check-word",
+      "cognitive_operation": "application",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Подбери проверочное слово к каждому слову и запиши его.",
+      "task_content": {
+        "words": ["пл_щадка", "д_леко"],
+        "correct_check_words": { "площадка": "площадь", "далеко": "даль" },
+        "traps": [],
+        "picture_note": "значки трёх шагов алгоритма рядом с заданием"
+      },
+      "answer_model": { "correct_answer": "площадка → площадь; далеко → даль", "distractor_objects": [], "distractor_note": "Без ловушек — тренирует полный цикл на знакомом материале." },
+      "estimated_time_seconds": 90,
+      "expected_error": "Ребёнок пропускает шаг 3 (не проверяет ударение в подобранном слове).",
+      "hint": "Подобрал слово? А теперь прохлопай его — где ударение?",
+      "script_reference": "scene-03-zadanie-1-popytka",
+      "worksheet_location": "L007-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L007-E002",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "objective_id": "obj-vstavit-bukvu-po-dannomu-slovu",
+      "skill_id": "checking-unstressed-vowel-in-root",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "fill-letter",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Проверочное слово уже дано. Проверь его и впиши букву.",
+      "task_content": {
+        "word": "п_сьмо",
+        "given_check_word": "письма",
+        "correct_letter": "и",
+        "traps": []
+      },
+      "answer_model": { "correct_answer": "письмо (проверочное слово: письма)", "distractor_objects": [], "distractor_note": "Проверочное слово дано верно — тренирует именно неотменяемость шага 3, а не подбор." },
+      "estimated_time_seconds": 100,
+      "expected_error": "Ребёнок вписывает букву, не проверив шаг 3 (полагаясь на то, что слово уже дано).",
+      "hint": "Слово дано — но всё равно прохлопай его: ударение точно на этом месте?",
+      "script_reference": "scene-06-zadanie-2-popytka",
+      "worksheet_location": "L007-E002",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L007-E003",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "objective_id": "obj-naiti-oshibku-v-proverke",
+      "skill_id": "distinguishing-valid-check-word",
+      "pedagogical_role": "check",
+      "exercise_type": "choose-correct-check-word",
+      "cognitive_operation": "comparison",
+      "difficulty": "challenge",
+      "support_level": "full-scaffold",
+      "visual_support": true,
+      "instruction": "Обведи верное проверочное слово. Впиши букву.",
+      "task_content": {
+        "word": "гр_за",
+        "candidate_words": ["грозой", "грозы"],
+        "correct_check_word": "грозы",
+        "wrong_check_word": "грозой",
+        "wrong_reason": "«грозой» — ударение на «ой», гласная «о» в начале остаётся безударной — проверка не годится (methodology-qa.md п.7, приём-ловушка из объяснения «весна→весной/вёсны»)",
+        "correct_letter": "о"
+      },
+      "answer_model": { "correct_answer": "гроза (верное проверочное слово: грозы; неверное: грозой)", "distractor_objects": ["грозой"], "distractor_note": "Единственная ловушка урока (methodology-qa.md п.7 — не более 1 ловушки на задание)." },
+      "estimated_time_seconds": 90,
+      "expected_error": "Ребёнок выбирает «грозой», не проверив, действительно ли гласная там под ударением.",
+      "hint": "Прохлопай оба слова — в каком из них гласная «о» под ударением?",
+      "script_reference": "scene-08-zadanie-3-popytka",
+      "worksheet_location": "L007-E003",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L007-E004",
+      "lesson_id": "russkiy-yazyk-g3-l-0007",
+      "objective_id": "obj-samostoyatelnaya-proverka",
+      "skill_id": "checking-unstressed-vowel-in-root",
+      "pedagogical_role": "check",
+      "exercise_type": "write-check-word-and-letter",
+      "cognitive_operation": "application",
+      "difficulty": "challenge",
+      "support_level": "minimal-support",
+      "visual_support": true,
+      "instruction": "Подбери проверочные слова и впиши буквы.",
+      "task_content": {
+        "words": ["цв_ты", "л_сток"],
+        "correct_check_words": { "цветы": "цвет", "листок": "лист" },
+        "traps": []
+      },
+      "answer_model": { "correct_answer": "цветы → цвет; листок → лист", "distractor_objects": [], "distractor_note": "Новый материал, без ловушек — итоговое закрепление самостоятельности (не сложности ловушки)." },
+      "estimated_time_seconds": 110,
+      "expected_error": "Ребёнок подбирает похожее по звучанию, но не однокоренное слово.",
+      "hint": "А подобранное слово — точно родственник, или только звучит похоже?",
+      "script_reference": "scene-10-zadanie-4-popytka",
+      "worksheet_location": "L007-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

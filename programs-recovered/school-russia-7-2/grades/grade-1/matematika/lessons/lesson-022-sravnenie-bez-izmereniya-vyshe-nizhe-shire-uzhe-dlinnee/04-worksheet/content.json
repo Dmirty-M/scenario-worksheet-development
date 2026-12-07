@@ -1,0 +1,72 @@
+{
+  "lesson_id": "matematika-g1-l-0022",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Сравниваем по высоте: выше — ниже",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L022-E001",
+      "exercise_ref": "L022-E001",
+      "type": "example-figures",
+      "instruction": "Задание 1. Обведи башню, которая ВЫШЕ.",
+      "difficulty": "intro",
+      "width_mm": 150,
+      "height_mm": 40,
+      "figures": [
+        { "kind": "rectangle", "x_mm": 30, "y_mm": 10, "width_mm": 10, "height_mm": 25, "labels": ["1", "", "", ""] },
+        { "kind": "rectangle", "x_mm": 80, "y_mm": 25, "width_mm": 10, "height_mm": 10, "labels": ["2", "", "", ""] }
+      ],
+      "answer_ref": "L022-E001",
+      "correctional_note": "Обе башни стоят НА ОДНОЙ линии (нижний край на y=35мм) — правило урока «сначала поставь на одну линию» видно на самом рисунке. Ширина у обеих одинаковая (2 клетки), различает только высота: 5 клеток против 2. Это исключает подмену признака шириной, которая будет темой реального урока 39."
+    },
+    {
+      "exercise_id": "L022-E002",
+      "exercise_ref": "L022-E002",
+      "type": "example-figures",
+      "instruction": "Задание 2. Найди самое низкое дерево и впиши его номер в клетку.",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "blank_cells": 1,
+      "width_mm": 150,
+      "height_mm": 45,
+      "figures": [
+        { "kind": "rectangle", "x_mm": 25, "y_mm": 20, "width_mm": 10, "height_mm": 20, "labels": ["1", "", "", ""] },
+        { "kind": "rectangle", "x_mm": 70, "y_mm": 30, "width_mm": 10, "height_mm": 10, "labels": ["2", "", "", ""] },
+        { "kind": "rectangle", "x_mm": 110, "y_mm": 10, "width_mm": 10, "height_mm": 30, "labels": ["3", "", "", ""] }
+      ],
+      "sentence": "Самое низкое дерево — ⬜.",
+      "answer_ref": "L022-E002",
+      "correctional_note": "Самое низкое дерево стоит ВТОРЫМ, не крайним в ряду, — иначе ответ угадывался бы по положению. Высоты 4, 2 и 6 клеток; ширина у всех трёх одинаковая. Ответ — цифра в клетке, писать слова не нужно."
+    },
+    {
+      "exercise_id": "L022-E003",
+      "exercise_ref": "L022-E003",
+      "type": "example-figures",
+      "instruction": "Задание 3. Прочитай утверждение. Обведи ДА, если верно, или НЕТ, если неверно.",
+      "difficulty": "challenge",
+      "width_mm": 150,
+      "height_mm": 40,
+      "figures": [
+        { "kind": "rectangle", "x_mm": 30, "y_mm": 15, "width_mm": 10, "height_mm": 20, "labels": ["1", "", "", ""] },
+        { "kind": "rectangle", "x_mm": 70, "y_mm": 25, "width_mm": 10, "height_mm": 10, "labels": ["2", "", "", ""] },
+        { "kind": "rectangle", "x_mm": 110, "y_mm": 10, "width_mm": 10, "height_mm": 25, "labels": ["3", "", "", ""] }
+      ],
+      "sentence": "Столбик 2 выше столбика 3.  —  обведи:  ДА  /  НЕТ",
+      "answer_ref": "L022-E003",
+      "correctional_note": "Утверждение намеренно ЛОЖНОЕ: столбик 2 — 2 клетки, столбик 3 — 5 клеток. Названы столбики 2 и 3, а не крайние по высоте, — ребёнок вынужден реально сравнить пару, а не ответить по общему впечатлению от рисунка. Слова ДА и НЕТ разделены косой чертой: подряд идущие пробелы в HTML схлопываются, и без разделителя варианты слипались бы в «ДА НЕТ»."
+    },
+    {
+      "exercise_id": "L022-E004",
+      "exercise_ref": "L022-E004",
+      "type": "shape-trace-row",
+      "instruction": "Задание 4. Обведи высокие столбики по пунктиру до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        { "shape": "rect-tall", "repetitions": 9 }
+      ],
+      "correctional_note": "Строка обводки закрепляет зрительный образ «высокий» — фигура заметно вытянута вверх. Отличается от строк обводки уроков 36 и 37 (там знаки сравнения) и уроков 33-35 (там цифры). Не входит в exercises.json."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Реестровый урок. Печатается как «Лист 38.1». По списку рабочей программы — тема 22, реальный номер урока в проекте — 38 (первое прохождение, пара к реальному 39 = matematika-g1-l-9039). Генерация: --display-lesson-number 38 --sheet-number 38.1; экспорт: --real-lesson-number 38 --ktp-number 22."
+}

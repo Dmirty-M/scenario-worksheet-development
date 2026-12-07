@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0003",
+  "reviewer_agent": "instruction-consistency-reviewer",
+  "author_agent": "worksheet-author + exercise-content-designer + worksheet-html-engineer",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "summary": "L003-E002: instruction requires finding the object 'сверху от чашки' (above the cup — vertical top/bottom relation), and exercises.json.task_content explicitly specifies objects_layout=vertical-column-3 plus a dedicated vertical arrow marker distinct from exercise 1's horizontal marker. However the actual 04-worksheet/content.json items carry no orientation field (unlike E003's single_row flag), and worksheet.html's default circle-choose pattern (.pics{grid-template-columns:repeat(3,1fr)}) renders all three items (книга/чашка/кот-игрушка) in a single horizontal row left-to-right, visually identical to the left/right layout of exercise 1 — confirmed on qa/screenshots/.../worksheet.png. There is no visual top/bottom distinction on the actual page, so the child cannot determine which object is 'сверху' from the given layout; the instruction's premise is not met by the actual items/rendered task. 05-answers/answers.md and the math-verifier pass in worksheet-qa.md both assumed the vertical layout exists without checking the rendered output.",
+      "severity": "blocker",
+      "location": "04-worksheet/content.json exercises[1] (L003-E002); 04-worksheet/worksheet.html (.pics CSS ~line 219, patternPicsCircle ~line 692); qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-003-raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve/worksheet.png (задание 2)"
+    },
+    {
+      "summary": "L003-E003: instruction states 'Ёлка и заяц уже обведены цветом — это твои ориентиры', but items landmark_object_1 (ёлка) and landmark_object_2 (заяц) in 04-worksheet/content.json have no highlight field, and worksheet.html only applies the pre-marked visual ring (.pic-item--red-ring, driven by item.highlight) when that field is explicitly set. Confirmed via qa/screenshots/.../worksheet.png: all 4 cards in exercise 3 (ёлка, гриб, заяц, пенёк) look identical, no colored ring present. The instruction refers to a visual marking that does not exist on the actual sheet. Independently corroborated by answer-key-reviewer finding 4 in 08-qa/worksheet-qa.md (same root cause, found via a different check).",
+      "severity": "major",
+      "location": "04-worksheet/content.json exercises[2].items (L003-E003, roles landmark_object_1/landmark_object_2); 04-worksheet/worksheet.html (.pic-item--red-ring ~line 233, patternPicsCircle ~line 706); qa/screenshots/.../worksheet.png (задание 3)"
+    },
+    {
+      "summary": "content.json.student_instructions_header ('Рассмотри картинку. Обведи нужный предмет карандашом.') is internally consistent with all three exercises (all circle-choose), but is never read/rendered by renderWorksheet() in worksheet.html (only data.title and data.exercises are used) — confirmed by grep across the template and by absence of this text on the rendered screenshot. Not lesson-specific — appears to be a template-wide defect (templates/html/worksheet-template.html) worth flagging to worksheet-html-engineer/pdf-render-reviewer, not a content authoring error.",
+      "severity": "note",
+      "location": "04-worksheet/content.json (student_instructions_header); 04-worksheet/worksheet.html (renderWorksheet, ~line 1172)"
+    },
+    {
+      "summary": "Проверены и подтверждены как согласованные: L003-E001 (instruction 'слева от мяча' ↔ единственный кандидат left_object, горизонтальный рендер соответствует семантике 'слева'); L003-E003 (количество items=4, коллинеарная горизонтальная раскладка через single_row=true соответствует требованию 'между двумя ориентирами', подтверждено скриншотом, кроме находки про highlight выше); все три instruction используют глагол 'Обведи', совпадающий с type=circle-choose и фактическим паттерном рендера; количество item-кандидатов, объективно удовлетворяющих условию, равно 1 в каждом задании — совпадает с формулировкой 'найди предмет' (ед. число).",
+      "severity": "note",
+      "location": "04-worksheet/content.json exercises[0] (L003-E001), exercises[2] (L003-E003)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

@@ -1,0 +1,192 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0003",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-002",
+  "module": null,
+  "lesson_number": 3,
+  "title": "Блок твёрдые и мягкие согласные — мягкость и звук Й (1 часть)",
+  "slug": "parnye-i-neparnye-po-tverdosti-myagkosti-soglasnye-zvuki",
+
+  "duration": 52,
+  "target_duration_minutes": 52,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 0,
+    "calculated_duration_seconds": 0,
+    "teacher_speech_seconds": 0,
+    "student_activity_seconds": 0,
+    "worksheet_seconds": 350,
+    "pause_seconds": 95,
+    "transition_seconds": 265,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести различение твёрдых и мягких согласных звуков и смыслоразличительную роль мягкости; показать гласные-указатели (а, о, у, ы / я, ё, ю, и, е); ввести парные и непарные по твёрдости-мягкости согласные; ввести звук [й'] и букву «и краткое».",
+    "Развивающие: фонематический слух; опора на видимый признак вместо угадывания; преобразование слова заменой одной буквы.",
+    "Коррекционные (вариант 7.2): мягкость сначала слышится в минимальных парах, затем получает ВИДИМЫЙ признак — следующую гласную букву; непарные согласные даются не списком, а через невозможность произнести (попробуй сказать ЖУК мягко); звук [й'] отделяется от буквы И приёмом «потяни звук».",
+    "Воспитательные: внимание к точности речи — одна буква меняет слово, поэтому говорить и писать нужно аккуратно."
+  ],
+
+  "planned_results": {
+    "personal": ["Замечает разницу в звучании слов и не торопится писать наугад."],
+    "metasubject": ["Опирается на видимый признак при решении; проверяет вывод произнесением."],
+    "subject": [
+      "Ребёнок различает твёрдые и мягкие согласные по следующей гласной; называет всегда твёрдые (ж, ш, ц) и всегда мягкие (ч, щ, й) звуки; находит звук [й'] в слове; преобразует слово заменой гласной."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Гласные и согласные буквы, деление слова на слоги (реальный урок 24).",
+    "Ударение и безударные гласные (реальные уроки 26–27) — используется только как знакомый материал в словарном блоке.",
+    "Буква Й как часть слова при переносе (реальный урок 25): «Й не отрывается от гласной» — теперь объясняется, почему."
+  ],
+
+  "new_concepts": [
+    "Твёрдые и мягкие согласные звуки; мягкость меняет смысл слова.",
+    "Гласные-указатели: а, о, у, ы — твёрдость; я, ё, ю, и, е — мягкость.",
+    "Парные по твёрдости-мягкости согласные.",
+    "Всегда твёрдые [ж], [ш], [ц] и всегда мягкие [ч'], [щ'], [й'].",
+    "Звук [й'] и буква «и краткое»; отличие Й от И."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g2-slova",
+    "words": ["варежки", "вдруг", "ветер"],
+    "letter_focus": [
+      { "index": 3, "type": "vowel" },
+      { "index": 4, "type": "consonant" },
+      { "index": 3, "type": "vowel" }
+    ],
+    "note": "Окно по формуле §3 LESSON_STRUCTURE_STANDARD.md: ((3−1)×3) mod 94 = 6 → индексы 6–8 списка russkiy-yazyk-g2-slova (варежки, вдруг, ветер). letter_focus: «варежки» — безударная «е» (индекс 3, зелёный); «вдруг» — оглушаемая согласная «г» на конце (индекс 4, синий); «ветер» — вторая безударная «е» (индекс 3, зелёный). Связь с темой урока: слово ВЕТЕР прямо используется в сцене как пример мягкого первого согласного (после В стоит Е)."
+  },
+
+  "skills": [
+    "classify-consonant-hardness-by-next-vowel",
+    "name-unpaired-consonants",
+    "find-sound-y-in-word",
+    "distinguish-letter-y-from-i",
+    "transform-word-by-softening-consonant"
+  ],
+
+  "correctional_development_focus": [
+    "Мягкость вводится через минимальные пары (вол — вёл), где слышна и видна одновременно.",
+    "Главный признак решения — ВИДИМЫЙ: следующая гласная буква, а не ощущение на слух.",
+    "Непарные согласные показаны через невозможность: ребёнок сам пробует сказать ЖУК мягко и ЧАС твёрдо.",
+    "Отличие Й от И проверяется действием — звук тянут голосом.",
+    "Мягкий знак как показатель мягкости в этом уроке НЕ вводится: он целиком отдан следующему уроку блока, иначе на одном уроке оказалось бы два разных способа обозначения мягкости.",
+    "Пауза посреди урока — артикуляционная (губы, щёки): она продолжает тему звуков, а не уводит от неё.",
+    "Физкультминутка использует новые движения относительно уроков 24–28 (столбик / травинка)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 350,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — первая часть блока «Твёрдые и мягкие согласные». Анкер l-0003; вторая тема урока (звук [й']) реестровой записи не имеет и зафиксирована как безреестровая. Официальная физкультминутка ровно одна (между проверкой задания 1 и заданием 2 листа 28.1), после темы непарных согласных — дополнительная короткая артикуляционная пауза вне машинной схемы.",
+    "supports": [
+      "минимальные пары слов",
+      "две строки гласных-указателей на экране",
+      "проба произнесения для непарных согласных",
+      "приём «потяни звук» для различения Й и И",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 28.2 обычный / 28.3 средний / 28.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g2-l-0003", "ktp_number": 3, "title": "Парные и непарные по твердости-мягкости согласные звуки" },
+    { "lesson_id": null, "ktp_number": null, "title": "Согласный звук [й'] и буква «и краткое» (темы нет в реестре программы 2 класса, см. 01-sources/sources.md §1)" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 29 БЛОК „Твёрдые и мягкие согласные\" (1/2): Парные и непарные по твёрдости-мягкости + Звук [й'] (+ листы)». Анкер — реестровая запись l-0003. Тема «звук [й'] и буква и краткое» отдельной записи в реестре программы 2 класса НЕ имеет: она присутствует в поурочных разработках 2 класса как отдельный урок, но рабочая программа включает её в общий раздел «Фонетика». Запись зафиксирована в merged_ktp_lessons с lesson_id = null и ktp_number = null — правило .claude/rules/no-invent-curriculum.md не нарушается: тема явно помечена как безреестровая, новых реестровых записей не создаётся. Реальный номер урока в проекте — 29, рабочие листы 28.1 (основной) / 28.2 / 28.3 / 28.4 (уровни); печатный номер листа на 1 меньше номера урока по §5 «2026-08-27»."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 2 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «2 класс, реальные уроки 24-30», запрос пользователя 2026-10-20)", "summary": "Урок произведён как первая часть блока «Твёрдые и мягкие согласные» (реальный номер 29, анкер l-0003 + безреестровая тема «звук [й']»): sources.md, methodology.md, script.data.json (19 сцен), основной лист 28.1 (сортировка по твёрдости, поиск звука [й'], преобразование слова), листы уровней 28.2/28.3/28.4, answers.md. Словарные слова — варежки, вдруг, ветер (формула по lesson_number 3). Мягкий знак сознательно оставлен следующему уроку блока. Словесный материал сверен на неповторяемость с уроками 10–28 второго класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:04.972Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

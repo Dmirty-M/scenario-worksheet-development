@@ -1,0 +1,105 @@
+{
+  "lesson_id": "matematika-g1-l-0009",
+  "description": "Массив педагогических записей заданий по схеме schemas/exercise.schema.json. Source of truth для СОДЕРЖАНИЯ задания. 04-worksheet/content.md ссылается сюда через exercise_ref для верстки. Содержание согласовано с 03-script/script.data.json (сцены scene-09..scene-15) — числа/предметы совпадают дословно.",
+  "exercises": [
+    {
+      "exercise_id": "M1L9-E001",
+      "lesson_id": "matematika-g1-l-0009",
+      "objective_id": "lo-4-razlichat-gruppy-1-2",
+      "skill_id": "schitat-predmety-v-predelah-2",
+      "pedagogical_role": "introduce",
+      "exercise_type": "circle-choose",
+      "cognitive_operation": "recognition",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Посчитай предметы в каждой группе пальчиком. Обведи те группы, где ровно два предмета.",
+      "task_content": {
+        "groups": [
+          { "id": "a", "emoji": "🍄", "count": 1, "label": "грибочек" },
+          { "id": "b", "emoji": "🍁", "count": 2, "label": "листочки" },
+          { "id": "c", "emoji": "🍎", "count": 2, "label": "яблоки" },
+          { "id": "d", "emoji": "🥕", "count": 1, "label": "морковка" }
+        ],
+        "layout_note": "Предметы внутри одной группы расположены не слишком плотно (не сливаются в пятно) и не слишком разрозненно (не читаются как разные группы) — см. methodology.md §3.3."
+      },
+      "answer_model": { "circle": ["b", "c"] },
+      "estimated_time_seconds": 30,
+      "expected_error": "Ребёнок обводит группу с одним предметом, потому что рядом на листе есть похожий предмет из другой группы, и путает границы групп.",
+      "hint": "Считай пальчиком каждый предмет по одному: один… два.",
+      "script_reference": "scene-09-zadanie-1-popytka",
+      "worksheet_location": "M1L9-E001",
+      "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "M1L9-E002",
+      "lesson_id": "matematika-g1-l-0009",
+      "objective_id": "lo-3-sootnesti-kolichestvo-s-cifroy",
+      "skill_id": "sootnosit-kolichestvo-s-cifroy",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "full-scaffold",
+      "visual_support": true,
+      "instruction": "Посчитай предметы в каждой группе. Обведи цифру рядом по пунктиру — она уже показывает правильный ответ.",
+      "task_content": {
+        "groups": [
+          { "id": "a", "emoji": "⚽", "count": 1, "label": "мяч", "traced_digit": 1 },
+          { "id": "b", "emoji": "✏️", "count": 2, "label": "карандаши", "traced_digit": 2 },
+          { "id": "c", "emoji": "⭐", "count": 1, "label": "звёздочка", "traced_digit": 1 }
+        ],
+        "layout_note": "Правка 2026-08-17 после FAIL `mathematics-expert` (`08-qa/script-qa.md`): исходный дизайн («обведи одну из двух печатных цифр 1/2», `digit_choices`/`correct_digit`) требовал компонент «выбор 1 из 2 цифр», которого нет в `templates/html/worksheet-template.html` — фактически реализовано через обводку по пунктиру уже показанной верной цифры (`DIGIT_PATHS['1']`/`['2']` шаблона, тип `trace-rows`), см. `04-worksheet/content.json` correctional_note M1L9-E002. Ребёнок по-прежнему обязан сначала пересчитать предметы, чтобы понять, какую цифру обводить. Правка 2026-08-17 #2 (находка `exercise-difficulty-reviewer`, `08-qa/worksheet-qa.md`, major): без дистрактора (одна печатная цифра, а не выбор из двух) письменная часть задания больше НЕ фиксирует ошибку сопоставления «количество→цифра» — ребёнок физически не может обвести неверную цифру, только пропустить пересчёт. `support_level` повышен до `full-scaffold`, честно отражая это ограничение. Фактическая проверка сопоставления перенесена на устный разбор (`03-script/script.data.json`, scene-13-zadanie-2-proverka: «Первая группа — мячик. Считаем: один. Один предмет — обводим цифру один» и т.д. по каждой группе) — там ошибка сопоставления действительно проверяется и разбирается вслух, просто не письменно на листе."
+      },
+      "answer_model": { "a": 1, "b": 2, "c": 1 },
+      "estimated_time_seconds": 30,
+      "expected_error": "Ребёнок обводит цифру механически, не пересчитав предметы — при разборе стоит спросить «сколько здесь предметов?» до похвалы за обводку.",
+      "hint": "Сначала посчитай предметы, потом обводи цифру — не наоборот.",
+      "script_reference": "scene-12-zadanie-2-popytka",
+      "worksheet_location": "M1L9-E002",
+      "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "M1L9-E003",
+      "lesson_id": "matematika-g1-l-0009",
+      "objective_id": "lo-2-sostav-chisla-2",
+      "skill_id": "modelirovat-sostav-chisla-2",
+      "pedagogical_role": "check",
+      "exercise_type": "draw",
+      "cognitive_operation": "synthesis",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Дорисуй рядом ещё один такой же предмет, чтобы стало два. Кто справится быстро — обведи варежку, у которой нет пары (задание со звёздочкой).",
+      "task_content": {
+        "main_items": [
+          { "id": "a", "emoji": "🎈", "count": 1, "label": "шарик", "target_count": 2 },
+          { "id": "b", "emoji": "🍁", "count": 1, "label": "кленовый лист", "target_count": 2 }
+        ],
+        "bonus_item": {
+          "id": "bonus",
+          "label": "варежки без пары",
+          "cells": [
+            { "icon": "🧤", "count": 2 },
+            { "icon": "🧤", "count": 2 },
+            { "icon": "🧤", "count": 1 }
+          ],
+          "unpaired_cell_index": 2,
+          "note": "Дополнительный уровень дифференциации (methodology.md §5) — по желанию, не в ущерб базовому объёму. Правка 2026-08-17: перестроено с 5 отдельных одиночных иконок на 3 ячейки (2 пары + 1 одиночная) — пара показана двумя иконками РЯДОМ В ОДНОЙ ячейке, иначе задание «найди варежку без пары» визуально нерешаемо (одиночная иконка неотличима от иконки внутри пары при одинаковом размере). См. `04-worksheet/content.json` correctional_note M1L9-E003, `ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md`."
+        }
+      },
+      "answer_model": { "a": "дорисован ещё 1 шарик (стало 2)", "b": "дорисован ещё 1 листочек (стало 2)", "bonus": "обведена одиночная варежка в 3-й ячейке (без пары)" },
+      "estimated_time_seconds": 30,
+      "expected_error": "Ребёнок дорисовывает не тот предмет по виду (например, вместо второго шарика рисует звёздочку) или добавляет сразу два предмета вместо одного.",
+      "hint": "Вспомни: два — это один и ещё один. Дорисуй только ОДИН такой же предмет.",
+      "script_reference": "scene-14-zadanie-3-popytka",
+      "worksheet_location": "M1L9-E003",
+      "justified_repetition": {
+        "repeats_exercise_id": "M1L9-E001",
+        "reason": "Механика «дострой/найди по количеству» частично перекликается с заданием 1 (различение групп 1/2), но когнитивная операция другая (synthesis — дорисовать недостающее, а не recognition — узнать готовую группу) и это финальный, самый сложный аспект темы (состав числа), намеренно завершающий прогрессию заданий 1→2→3 по возрастанию сложности (methodology.md §5). Не механический повтор ради количества.",
+        "approved_by": "exercise-content-designer (оркестрация, 2026-08-14)"
+      },
+      "status": "CONTENT_READY"
+    }
+  ]
+}

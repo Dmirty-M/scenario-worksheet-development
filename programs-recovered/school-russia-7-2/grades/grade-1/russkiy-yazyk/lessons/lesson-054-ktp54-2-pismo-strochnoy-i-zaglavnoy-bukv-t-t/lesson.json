@@ -1,0 +1,157 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9078",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 54,
+  "title": "Большая буква Т",
+  "slug": "pismo-strochnoy-i-zaglavnoy-bukv-t-t",
+  "duration": 46,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2730,
+    "calculated_duration_seconds": 2730,
+    "teacher_speech_seconds": 1646,
+    "student_activity_seconds": 530,
+    "worksheet_seconds": 600,
+    "pause_seconds": 143,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать заглавную Т по точкам и между наклонными; закрепить правило «имена пишут с большой буквы»; научить отличать имя от нарицательного слова.",
+    "Развивающие: удержание высоты буквы относительно рабочей строки.",
+    "Коррекционные (вариант 7.2): высота заглавной показана самой разлиновкой пособия (дополнительная строка сверху), а не нашим пунктиром; в задании 3 все слова начинаются на т, поэтому выбор буквы снят и остаётся одно решение — имя или не имя.",
+    "Воспитательные: внимание к имени человека как к особому слову."
+  ],
+  "planned_results": {
+    "personal": [
+      "Не боится переписать строку, если она не получилась."
+    ],
+    "metasubject": [
+      "Выполняет письмо по образцу, сверяя результат с ним."
+    ],
+    "subject": [
+      "Ребёнок умеет: научить писать заглавную Т по точкам и между наклонными; закрепить правило «имена пишут с большой буквы»; научить отличать имя от нарицательного слова."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо изученных букв по строкам прописи (реальные уроки 65-76).",
+    "Различение гласных и согласных звуков.",
+    "Правило «имена пишут с большой буквы» (реальный урок 74)."
+  ],
+  "new_concepts": [
+    "Заглавная Т выше строчной и со шляпкой сверху.",
+    "Имена пишут с большой буквы.",
+    "Большая буква стоит и в начале предложения."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_APPLICABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "В 1 классе словарные слова не вводятся."
+  },
+  "skills": [
+    "write-capital-t-dotted",
+    "write-capital-t-free",
+    "capitalize-names"
+  ],
+  "correctional_development_focus": [
+    "Высоту заглавной показывает сама разлиновка книги заглавных: рабочая строка плюс дополнительная сверху. Наш пунктир cap_guide с такой вставкой не нужен.",
+    "Самая частая ошибка темы (буква вышла низкой) названа вслух на проверке и проверяется по росту, а не «на глаз».",
+    "В задании 3 все шесть слов начинаются на т — выбор буквы снят полностью, работает только решение «имя или не имя».",
+    "Имена стоят на позициях 1, 3 и 5, но на проверке прямо сказано, что порядок «через одно» вышел случайно.",
+    "Над каждым словом оставлено 6 мм, чтобы заглавная Т поместилась целиком.",
+    "Ни одного слова с буквой м."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 600,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, буква Т, т. Заданий ровно 3 — лимит 1 класса. Лист 78 одностраничный: Т по точкам (4 строки), Т между наклонными (3 строки), шесть слов.",
+    "supports": [
+      "строки письма вырезаны из пособия, опора в них убывает сама",
+      "счётный признак правильной буквы",
+      "проговаривание ожидаемой ошибки до работы",
+      "разминка для кисти в середине урока"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass",
+      "propisi-lysenko-use-approval"
+    ],
+    "status": "USER_APPROVED",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-02",
+    "note": "Запрос пользователя 2026-12-02: «Русский язык: Урок 77 Письмо строчной и заглавной букв Т, т, Урок 78 Письмо строчной и заглавной букв Т, т, Урок 79 Закрепление написания, Урок 80 Закрепление написания». У темы КТП 54 одна реестровая позиция, отдельной записи «Закрепление» у буквы Т нет, поэтому применён порядок буквы С (реальные уроки 69-72): одна запись реестра → четыре урока, второму, третьему и четвёртому присвоены lesson_id в блоке 9000+. Реальный номер этого урока — 78, печатный номер листа — 78. Строки письма вырезаны из 111/Прописи/ (права подтверждены 2026-11-22), страницы и кропы записаны в registries/assets/assets-index.json и docs/production/PROPISI_INSERT_PATTERNS.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.2",
+      "date": "2026-12-02",
+      "author": "production-manager (запрос пользователя 2026-12-02: комплекты 1 класса, математика уроки 80-87 и русский язык 77-80)",
+      "summary": "Урок произведён (реальный номер 78): sources.md, script.data.json (12 сцен, 45:30), лист 78 с тремя заданиями, exercises.json, answers.md. Все строки письма вырезаны из пособия 111/Прописи/ и зарегистрированы в registries/assets/assets-index.json; ключи добавлены в PICTURE_IMAGE_AVAILABLE шаблона. Ни одного слова с буквой м. Словарных слов нет."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:58.502Z",
+  "updated_at": "2026-12-02T00:00:00.000Z"
+}

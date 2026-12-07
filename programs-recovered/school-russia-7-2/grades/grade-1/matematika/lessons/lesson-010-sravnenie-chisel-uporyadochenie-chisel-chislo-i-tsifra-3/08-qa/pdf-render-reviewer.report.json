@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_11_HTML_PDF",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "pdf-render-reviewer",
+  "author_agent": "worksheet-html-engineer (04-worksheet/worksheet.html, общий шаблон templates/html/worksheet-template.html)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "output/pdf/.../worksheet.pdf свежесгенерирован из 04-worksheet/worksheet.html (npm run pdf:all / export-pdf.mjs, PDF_OPTIONS: format A4, printBackground:true, margin 12mm, preferCSSPageSize:true). Проверено: ровно 1 печатная страница (запрошена страница 2 — вне диапазона документа), горизонтального overflow нет, все 3 .task-блока (L010-E001/E002/E003) и футер (имя/дата, героя-маскоты) полностью помещаются на странице без обрезки и без разрыва между страницами (в листе всего 1 страница, разрывать нечему). Автоматический прогон scripts/qa-pdf.mjs (qa/reports/pdf-qa-report.json, checkedAt 2026-08-17T10:50:55.961Z) для этого HTML вернул findings: [] и verdict: PASS (0 находок по эвристикам overflow/.exercise-block-выше-страницы/отсутствие print.css).",
+      "severity": "note",
+      "location": "output/pdf/school-russia-7-2/grade-1/matematika/lesson-010-sravnenie-chisel-uporyadochenie-chisel-chislo-i-tsifra-3/worksheet.pdf; qa/reports/pdf-qa-report.json"
+    },
+    {
+      "summary": "Визуальное сравнение qa/screenshots/.../worksheet.png (print-media скриншот, viewport 794x1123px) и фактического рендера output/pdf/.../worksheet.pdf — макет идентичен: шапка (лист 10, тема, метаданные), 3 карточки заданий с цветовым кодированием (t1 красный/t2 оранжевый/t3 синий) и героями-маскотами, футер с полями «Имя»/«Дата». Фон/градиенты Aschool видны на печатном рендере — printBackground работает как задумано (не пустой белый лист).",
+      "severity": "note",
+      "location": "qa/screenshots/school-russia-7-2/grade-1/matematika/lesson-010-sravnenie-chisel-uporyadochenie-chisel-chislo-i-tsifra-3/worksheet.png"
+    },
+    {
+      "summary": "05-answers/answers.html для этого урока НЕ сгенерирован (в 05-answers/ присутствует только answers.html.placeholder + answers.md; answers.html и, соответственно, output/pdf/.../answers.pdf отсутствуют). Этот проход GATE_11 покрывает только worksheet.pdf — часть проверки, касающаяся answers.pdf (A4/page-breaks/обрезка), НЕ выполнена, т.к. артефакта не существует, а не потому что он провалил проверку. Это не является следствием текущей сессии рендера worksheet.pdf и не блокирует worksheet.pdf как таковой, но GATE_11_HTML_PDF в целом для урока не может быть закрыт как полный PASS, пока не сгенерирован и не проверен answers.html/answers.pdf.",
+      "severity": "major",
+      "location": "05-answers/answers.html (отсутствует), 05-answers/answers.html.placeholder, output/pdf/school-russia-7-2/grade-1/matematika/lesson-010-.../answers.pdf (отсутствует)"
+    },
+    {
+      "summary": "Второстепенное наблюдение, переданное из 08-qa/worksheet-qa.md (раздел «Instruction Consistency QA», §3, instruction-consistency-reviewer) и подтверждённое визуально в этом проходе: exercises.json.L010-E002.task_content.layout_note заявляет, что пары зайцы/морковки должны быть расположены НЕ строго друг напротив друга («в разнобой по вертикали», чтобы линию нужно было провести осознанно), но фактический общий компонент .match-grid (templates/html/worksheet-template.html → patternMatch()) рендерит left[i]/right[i] строго в одной строке 2-колоночной сетки — визуально пары расположены точно друг напротив друга, не «в разнобой». Подтверждено на самом PDF-рендере (output/pdf/.../worksheet.pdf, задание 2): зайцы и морковки выровнены по горизонтали построчно. Это поведение общего HTML-компонента templates/html/worksheet-template.html, используемого ВСЕМИ уроками (не специфично для лестрока-010) — не редактирую шаблон в рамках этой роли (см. CLAUDE.md п.11: правки общего шаблона требуют regression-qa по всем урокам). Не блокирует GATE_11 (это не overflow/обрезка/несоответствие A4), но методический эффект приёма layout_note фактически не реализован ни в одном уроке, использующем этот компонент — передаю дальше как finding для worksheet-html-engineer/print-css-engineer на предмет добавления поддержки офсета пар в общем шаблоне (отдельная задача вне мандата рендер-QA конкретного урока).",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json (L010-E002.task_content.layout_note); templates/html/worksheet-template.html (patternMatch/.match-grid); output/pdf/.../worksheet.pdf (задание 2)"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

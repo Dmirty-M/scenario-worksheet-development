@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0015",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json.",
+  "exercises": [
+    {
+      "exercise_id": "L015-E001", "lesson_id": "matematika-g3-l-0015", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Заполни схему разложения: 14×3=(10+4)×3=10×3+4×3=?+?=?",
+      "task_content": { "structure": ["14×3=(10+4)×3=10×3+4×3=?+?=?"] },
+      "answer_model": { "10×3": 30, "4×3": 12, "итог": 42 },
+      "worksheet_location": "L015-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L015-E002", "lesson_id": "matematika-g3-l-0015", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши способом разложения: 12×4 и 13×3.",
+      "task_content": { "structure": ["12×4=?", "13×3=?"] },
+      "answer_model": { "12×4": 48, "13×3": 39 },
+      "worksheet_location": "L015-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L015-E001",
+        "reason": "Тот же способ решения, но без расписанных промежуточных шагов.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L015-E003", "lesson_id": "matematika-g3-l-0015", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Заполни схему разложения: 45÷3=(30+15)÷3=?+?=?",
+      "task_content": { "structure": ["45÷3=(30+15)÷3=?+?=?"] },
+      "answer_model": { "30÷3": 10, "15÷3": 5, "итог": 15 },
+      "worksheet_location": "L015-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L015-E001",
+        "reason": "Та же подробная схема разложения, другое действие (деление).",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L015-E004", "lesson_id": "matematika-g3-l-0015", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Текстовая задача: 4 ряда по 11 карандашей — сколько всего?",
+      "task_content": { "structure": ["11×4=?"] },
+      "answer_model": { "11×4": 44 },
+      "worksheet_location": "L015-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L015-E002",
+        "reason": "Тот же уровень подробности (без схемы), но применение в текстовой задаче (запрос пользователя 2026-08-20 — самостоятельное письмо), а не изолированные примеры.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

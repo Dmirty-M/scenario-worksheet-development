@@ -1,0 +1,69 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0024",
+  "template_id": "worksheet-template",
+  "title": "Большая У и маленькая у",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 57.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 57 --sheet-number \"57.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L0024-E001",
+      "exercise_ref": "L0024-E001",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Пропиши самостоятельно до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "above_caption": "Заглавная У, маленькая у, заглавная У",
+          "lead_shapes": ["letter-u-upper-tall-dot", "letter-u-lower-dot", "letter-u-upper-tall-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": ["letter-u-upper-tall-dot", "letter-u-lower-dot", "letter-u-upper-tall-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "above_caption": "Маленькая у, заглавная У, маленькая у",
+          "lead_shapes": ["letter-u-lower-dot", "letter-u-upper-tall-dot", "letter-u-lower-dot"]
+        },
+        {
+          "shape": "write-kosaya",
+          "kosaya_narrow": true,
+          "cap_guide": true,
+          "lead_shapes": ["letter-u-lower-dot", "letter-u-upper-tall-dot", "letter-u-lower-dot"]
+        }
+      ],
+      "correctional_note": "Чередование внутри ОДНОЙ строки — следующий шаг после реального урока 56, где заглавные и строчные стояли на разных строках. Порядок напечатан дважды: словами над строками 1 и 3 и готовым образцом в начале каждой строки. Словесная разметка — единственный разрешённый вид подписи над строкой: она называет не действие (оно уже в инструкции), а ПОРЯДОК чередования, который из одного образца не выводится."
+    },
+    {
+      "exercise_id": "L0024-E002",
+      "exercise_ref": "L0024-E002",
+      "type": "digit-trace-row",
+      "instruction": "Задание 2. Послушай внимательно слова. Запиши в каждую ячейку первую букву слова.",
+      "difficulty": "core",
+      "cells": [
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" },
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+      ],
+      "correctional_note": "Строка СЧЁТНАЯ: одна клетка на одно продиктованное слово, поэтому взята клеточная разлиновка, а не сплошная косая. Ребёнок не теряет место в диктовке и после проверки видит, в каком именно слове ошибся. Все буквы строчные: выбор роста буквы вынесен в задание 3, чтобы на одно слово приходилось одно решение."
+    },
+    {
+      "exercise_id": "L0024-E003",
+      "exercise_ref": "L0024-E003",
+      "type": "digit-trace-row",
+      "instruction": "Задание 3. Послушай внимательно имена. Запиши в каждую ячейку первую букву имени. Помни, что имена пишутся с большой буквы!",
+      "difficulty": "challenge",
+      "cells": [
+        { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+      ],
+      "correctional_note": "Самое трудное задание урока: ребёнок принимает ДВА решения на каждое слово — какая буква (по первому звуку) и какого она роста (имя человека). Имён четыре, а не шесть: два решения на элемент вместо одного, и объём снижен соответственно. Правило про большую букву стоит прямо в инструкции — ребёнок, вернувшийся к листу без ведущей, видит его на месте задания."
+    }
+  ],
+  "assets_used": []
+}

@@ -1,0 +1,140 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0082",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-007",
+  "module": null,
+  "lesson_number": 82,
+  "title": "Отработка умения корректировать тексты с нарушенным порядком абзацев",
+  "slug": "otrabotka-umeniya-korrektirovat-teksty-s-narushennym-poryadkom-abzatsev",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": null,
+    "calculated_duration_seconds": null,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "NOT_STARTED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "ktp-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Перенести уже знакомую стратегию восстановления порядка (что первое/что в конце/середина) с уровня ПРЕДЛОЖЕНИЙ на уровень АБЗАЦЕВ (частей текста).",
+    "Показать, что абзац — это несколько предложений на одну мысль, а не одно предложение (опора на уже известное понятие «абзац»/«красная строка», КТП урок 11).",
+    "Потренироваться на 3 коротких текстах из 3 абзацев."
+  ],
+  "planned_results": {
+    "personal": ["Не путается от того, что «кусок» текста теперь больше (несколько предложений), а не одно предложение — применяет уже знакомую стратегию уверенно."],
+    "metasubject": ["Удерживает смысл целого абзаца (2 предложения), а не одного предложения, при определении порядка."],
+    "subject": ["Восстанавливает верный порядок 3 абзацев текста."]
+  },
+  "prerequisite_knowledge": [
+    "Стратегия «что первое/что в конце/середина» (russkiy-yazyk-g2-l-0079/0080).",
+    "Понятие «абзац», «красная строка» (КТП урок 11)."
+  ],
+  "new_concepts": ["Порядок абзацев в тексте (перенос стратегии с уровня предложений на уровень абзацев)"],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "slovarnye-slova-russkiy-yazyk-grade-2",
+    "words": ["платок", "пожалуйста", "помощь"],
+    "letter_focus": [
+      { "index": 4, "type": "vowel" },
+      { "index": 1, "type": "vowel" },
+      { "index": 3, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((82−1)×3) mod 94=55. letter_focus добавлен 2026-08-23 (запрос пользователя): платок — безударная «о» (индекс 4); пожалуйста — безударная «о» (индекс 1); помощь — безударная «о» (индекс 3)."
+  },
+  "skills": ["restore-paragraph-order-in-text"],
+  "correctional_development_focus": [
+    "Явный мостик от уже знакомого («предложение» → «абзац», та же стратегия) — не новое правило с нуля, а перенос уже освоенного на больший «кусок» текста.",
+    "Абзацы состоят РОВНО из 2 коротких предложений (не длиннее) — контролируемый переход от 1 предложения к нескольким.",
+    "Короткие тексты (3 абзаца) — тот же объём, что и на предыдущих уроках (не увеличивать количество частей одновременно с увеличением размера части)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "ktp-russkiy-yazyk-1-4-klass"],
+    "status": "DRAFT",
+    "note": "Место/номер в рабочей программе — lesson_number=82 (внутренняя группировка). Подтверждено по теме с ktp-russkiy-yazyk-1-4-klass, урок №14 раздела «2 КЛАСС» (первый урок по абзацам — в КТП идёт ПЕРЕД уроком №15 «Корректирование...абзацев», порядок пользователя сохранён как есть). РЕАЛЬНЫЙ номер урока в проекте — 12 (пользователь, диалог 2026-08-19, комплект 3 из 5)."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.4",
+  "changelog": [
+    { "version": "0.4", "date": "2026-08-23", "author": "production-manager (запрос пользователя: ретроактивный letter_focus для словарных слов)", "summary": "spelling_vocabulary.letter_focus добавлен для 3 слов (платок/пожалуйста/помощь), worksheet.html/PDF пересобраны." },
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-19", "author": "production-manager (комплект 3 из 5, реальный урок 12)", "summary": "Заполнены цели/результаты/словарные слова, exercises.total=3, provenance с двойной нумерацией (реестр 82 / КТП 14 / реальный 12)." },
+    { "version": "0.3", "date": "2026-08-22", "author": "production-manager (прямой запрос пользователя — нумерация рабочих листов по русскому языку 2 класс)", "summary": "Печатный номер САМОГО ЛИСТА («Лист 11») теперь ОТДЕЛЁН от номера урока («Урок 12», без изменений) — новый флаг --sheet-number. docx перегенерирован с --worksheet-number 11. Содержание урока не менялось." }
+  ],
+  "created_at": "2026-08-19T09:17:14.065Z",
+  "updated_at": "2026-08-22T00:00:00.000Z"
+}

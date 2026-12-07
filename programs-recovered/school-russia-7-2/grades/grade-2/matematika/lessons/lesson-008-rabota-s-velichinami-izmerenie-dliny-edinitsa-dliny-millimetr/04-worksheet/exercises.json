@@ -1,0 +1,39 @@
+{
+  "lesson_id": "matematika-g2-l-0008",
+  "description": "Массив педагогических записей заданий по схеме schemas/exercise.schema.json. Source of truth для СОДЕРЖАНИЯ задания. 04-worksheet/content.json ссылается сюда через exercise_ref для верстки. Автор: exercise-content-designer. Правка 2026-08-19: добавлена запись E002 (восполнение пропуска источника m2-6-7, повтор правила 1см=10мм на новых числах), измерение отрезков переномеровано E002→E003, добавлен justified_repetition (найдено check-duplicates.mjs — все 3 задания одной темы «мм», обоснование прогрессии ниже).",
+  "exercises": [
+    { "exercise_id": "MG2L0008-E001", "lesson_id": "matematika-g2-l-0008", "exercise_type": "fill-in-box", "difficulty": "intro", "instruction": "Возьми линейку. Посчитай, сколько маленьких миллиметровых чёрточек помещается в одном сантиметре.", "task_content": { "options": ["1 см = ⬜ мм"] }, "answer_model": "10", "worksheet_location": "MG2L0008-E001", "status": "CONTENT_READY" },
+    {
+      "exercise_id": "MG2L0008-E002",
+      "lesson_id": "matematika-g2-l-0008",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "instruction": "Сколько это миллиметров? Пользуйся правилом: в 1 см — 10 мм.",
+      "task_content": { "options": ["2 см = ⬜ мм", "5 см = ⬜ мм", "8 см = ⬜ мм"] },
+      "answer_model": { "2 см": "20 мм", "5 см": "50 мм", "8 см": "80 мм" },
+      "worksheet_location": "MG2L0008-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "MG2L0008-E001",
+        "reason": "Одинаковый exercise_type (fill-in-box) и тема (соотношение см/мм) — намеренная прогрессия одного навыка, не механический дубль. E001 — СЧЁТ делений (ребёнок сам выводит правило действием), E002 — ПРИМЕНЕНИЕ уже выведенного правила на НОВЫХ числах БЕЗ повторного счёта (перенос навыка — другая когнитивная операция: recall+count vs apply-rule). Восполняет пропуск источника m2-6-7, где это место было буквально пустым (см. content.json → production_note).",
+        "approved_by": "production-manager (быстрый пилотный режим, единый проход методики/заданий, см. 02-methodology/methodology.md §2)"
+      }
+    },
+    {
+      "exercise_id": "MG2L0008-E003",
+      "lesson_id": "matematika-g2-l-0008",
+      "exercise_type": "measure-line-objects",
+      "difficulty": "challenge",
+      "instruction": "Измерь линейкой отрезки.",
+      "task_content": { "options": ["Отрезок 1 — измерить линейкой (ответ: 45 мм)", "Отрезок 2 — измерить линейкой (ответ: 70 мм)", "Отрезок 3 — измерить линейкой (ответ: 90 мм)"] },
+      "answer_model": { "Отрезок 1": "45 мм", "Отрезок 2": "70 мм", "Отрезок 3": "90 мм" },
+      "worksheet_location": "MG2L0008-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "MG2L0008-E001",
+        "reason": "Тема урока едина (измерение в мм) — E003 ДРУГОЙ exercise_type (measure-line-objects, не fill-in-box) и другая когнитивная операция (apply+measure — реальное физическое измерение настоящей линейкой на бумаге, не запись готового вычисления). Завершает прогрессию урока: E001 вывести правило → E002 применить правило к числам → E003 применить правило+алгоритм к реальному объекту. Это заявленная цель урока (00-brief/brief.md §2), не побочный повтор.",
+        "approved_by": "production-manager (быстрый пилотный режим, единый проход методики/заданий)"
+      }
+    }
+  ]
+}

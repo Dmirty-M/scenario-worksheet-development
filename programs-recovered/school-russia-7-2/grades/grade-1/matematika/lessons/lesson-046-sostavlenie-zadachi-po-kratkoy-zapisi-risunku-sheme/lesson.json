@@ -1,0 +1,159 @@
+{
+  "lesson_id": "matematika-g1-l-0046",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 46,
+  "title": "Задача по модели",
+  "slug": "sostavlenie-zadachi-po-kratkoy-zapisi-risunku-sheme",
+  "duration": 43,
+  "target_duration_minutes": 43,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2560,
+    "calculated_duration_seconds": 2560,
+    "teacher_speech_seconds": 1644,
+    "student_activity_seconds": 421,
+    "worksheet_seconds": 365,
+    "pause_seconds": 90,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить составлять задачу по рисунку, по схеме и по краткой записи; закрепить запись решения и ответа; научить придумывать собственные числа для задачи.",
+    "Развивающие: движение от формы к содержанию — по короткой модели восстановить целую задачу.",
+    "Коррекционные (вариант 7.2): текст задачи напечатан, пустыми оставлены только числа — так «составление» становится посильным; ряды рисунка подписаны теми же словами, что стоят в тексте задачи; сюжет третьего задания задан за ребёнка, придумываются только числа.",
+    "Воспитательные: уверенность в роли автора задачи, а не только исполнителя."
+  ],
+  "planned_results": {
+    "personal": [
+      "Соглашается быть автором задачи, а не только решателем."
+    ],
+    "metasubject": [
+      "Восстанавливает целое содержание по его краткой форме."
+    ],
+    "subject": [
+      "Ребёнок берёт числа из рисунка, схемы и краткой записи и получает готовую задачу; читает её целиком; записывает решение и ответ; придумывает собственные числа в заданных границах."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Три модели задачи (реальные уроки 80–81).",
+    "Задачи на увеличение (реальные уроки 82–83).",
+    "Сложение в пределах десяти (реальные уроки 70–75)."
+  ],
+  "new_concepts": [
+    "Задачу можно не только решать, но и составлять.",
+    "Модель даёт числа и действие, а слова подбирает человек.",
+    "Знак вопроса в модели превращается в вопрос задачи.",
+    "Числа для своей задачи можно придумать самому."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": null
+  },
+  "skills": [
+    "compose-problem-from-picture",
+    "compose-problem-from-scheme",
+    "compose-own-problem"
+  ],
+  "correctional_development_focus": [
+    "Текст задачи напечатан, пустыми оставлены ТОЛЬКО числа. Записать задачу словами первоклассник с ЗПР ещё не может; взять числа из модели и прочитать получившийся текст — может. Это и есть посильная форма составления.",
+    "Ряды рисунка подписаны теми же словами, что стоят в тексте задачи («Было», «Приползли»), поэтому число переносится строка в строку.",
+    "На проверке задание 1 обязательно читается вслух целиком — иначе ребёнок не услышит, что задачу составил он.",
+    "В третьем задании сюжет задан за ребёнка («про пуговицы»): придумывать одновременно и числа, и сюжет — две задачи сразу.",
+    "Ограничение «числа меньше пяти» напечатано в инструкции как условие: без него сумма выходит за десяток.",
+    "Проверка третьего задания идёт по трём named пунктам, а не по совпадению с ответом ведущей: у каждого ребёнка он свой."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 365,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое из двух прохождений темы КТП 46. Заданий ровно 3 — лимит 1 класса. Лист 84 одностраничный.",
+    "supports": [
+      "напечатанный текст задачи с пустыми числами",
+      "подписи рядов, совпадающие со словами задачи",
+      "чтение получившейся задачи вслух",
+      "заданный сюжет в третьем задании",
+      "ограничение чисел",
+      "проверка по трём пунктам"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-02",
+    "note": "Запрос пользователя 2026-12-02: «Урок 84 Составление задачи по краткой записи, рисунку, схеме». Реестровая тема КТП 46 с этой же формулировкой. ПЕРВОЕ из двух прохождений (реальные уроки 84 и 85), второму присвоен lesson_id matematika-g1-l-9085 в блоке 9000+. Реальный номер урока — 84, печатный номер листа — 84. Методическая основа — урок 43 «Составление задач по рисунку» из 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.2",
+      "date": "2026-12-02",
+      "author": "production-manager (запрос пользователя 2026-12-02: комплекты 1 класса, математика уроки 80-87 и русский язык 77-80)",
+      "summary": "Урок произведён как первое прохождение темы КТП 46 (реальный номер 84): sources.md, script.data.json (12 сцен, 42:40), лист 84 с тремя заданиями (задача по рисунку, по схеме, со своими числами), exercises.json, answers.md. Имён на листе нет, сюжеты (гусеницы, лодочки, пуговицы) в корпусе математики 1 класса отсутствуют. Словарных слов нет — в 1 классе они не вводятся."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:52.672Z",
+  "updated_at": "2026-12-02T00:00:00.000Z"
+}

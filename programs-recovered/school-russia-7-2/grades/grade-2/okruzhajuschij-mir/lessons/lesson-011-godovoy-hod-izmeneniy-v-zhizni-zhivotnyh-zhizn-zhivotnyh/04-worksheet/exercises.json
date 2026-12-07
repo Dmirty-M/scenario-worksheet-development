@@ -1,0 +1,63 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0011",
+  "description": "Задания основного рабочего листа 11 (реальный урок 11). Три уровня по стандарту окружающего мира v5: узнавание → связь по признаку → применение в жизненной ситуации.",
+  "exercises": [
+    {
+      "exercise_id": "OMG2L0011-E001",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0011",
+      "objective_id": "obj-1-pereletnye-i-zimuyuschie",
+      "skill_id": "classify-birds-migratory-wintering",
+      "pedagogical_role": "practice",
+      "exercise_type": "sort-classify",
+      "difficulty": "intro",
+      "cognitive_operation": "отнесение птицы к группе по признаку «чем питается»",
+      "instruction": "Раздели птиц на две группы.",
+      "task_content": { "items": ["ласточка", "синица", "грач", "снегирь", "стриж", "сорока"], "columns": ["Улетают на юг", "Остаются зимовать"] },
+      "answer_model": { "Улетают на юг": ["ласточка", "грач", "стриж"], "Остаются зимовать": ["синица", "снегирь", "сорока"] },
+      "expected_error": "Ребёнок делит птиц по размеру или по тому, какая «красивее», а не по корму.",
+      "hint": "Вспомни, чем питается птица. Кто ест только насекомых — тому зимой нечего есть.",
+      "script_reference": "scene-11-zad1-popytka / scene-12-zad1-proverka",
+      "worksheet_location": "OMG2L0011-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Причина отлёта — учебник 2 класса («насекомые исчезают, травянистые растения увядают… птицы улетают в тёплые края, где корма достаточно»). Заяц и воробей не используются: были материалом урока 5 этого класса."
+    },
+    {
+      "exercise_id": "OMG2L0011-E002",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0011",
+      "objective_id": "obj-2-sposoby-zimovki-zverey",
+      "skill_id": "match-animal-to-wintering-strategy",
+      "pedagogical_role": "check",
+      "exercise_type": "match",
+      "difficulty": "core",
+      "cognitive_operation": "соотнесение животного со способом зимовки по признаку питания",
+      "instruction": "Соедини линией животное и то, как оно проводит зиму.",
+      "task_content": { "left": ["Белка", "Ёж", "Лиса"], "right": ["спит всю зиму в гнезде из листьев", "ходит по снегу в густой тёплой шубе", "ест свои запасы: орехи и грибы"] },
+      "answer_model": { "Белка": "ест свои запасы: орехи и грибы", "Ёж": "спит всю зиму в гнезде из листьев", "Лиса": "ходит по снегу в густой тёплой шубе" },
+      "expected_error": "Ребёнок приписывает спячку белке (она тоже живёт в лесу и зимой её редко видно).",
+      "hint": "Спит тот, кто зимой точно не найдёт свою еду. Ёж ест жуков — а их под снегом нет.",
+      "script_reference": "scene-14-zad2-popytka / scene-15-zad2-proverka",
+      "worksheet_location": "OMG2L0011-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Способы зимовки — 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_4_класс.md («одни животные впадают в спячку — ежи, медведи, другие делают запасы»). Правый столбец перемешан относительно левого."
+    },
+    {
+      "exercise_id": "OMG2L0011-E003",
+      "lesson_id": "okruzhajuschij-mir-g2-l-0011",
+      "objective_id": "obj-3-pomosch-zimuyuschim-ptitsam",
+      "skill_id": "choose-safe-bird-food",
+      "pedagogical_role": "transfer",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "выбор безопасного корма — перенос знания в бытовое действие",
+      "instruction": "Чем можно покормить синиц зимой? Обведи.",
+      "task_content": { "items": ["Несолёные семечки", "Солёные чипсы", "Конфеты"] },
+      "answer_model": { "обвести": "Несолёные семечки" },
+      "expected_error": "Ребёнок выбирает то, что любит сам (конфеты, чипсы), а не то, что полезно птице.",
+      "hint": "Птицам нельзя солёное и сладкое. Подумай, что птица нашла бы в природе.",
+      "script_reference": "scene-16-zad3-popytka / scene-17-zad3-proverka",
+      "worksheet_location": "OMG2L0011-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Корм для кормушки — 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md, урок «Как зимой помочь птицам?» («в кормушках любят несолёное сало», семена деревьев и кустарников). Верный ответ стоит первым, чтобы его не искали по привычке в конце."
+    }
+  ]
+}

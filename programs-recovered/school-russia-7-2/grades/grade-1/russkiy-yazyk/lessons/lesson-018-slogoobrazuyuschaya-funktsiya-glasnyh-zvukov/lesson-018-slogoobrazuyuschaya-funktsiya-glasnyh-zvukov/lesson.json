@@ -1,0 +1,175 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0018",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 18,
+  "title": "Слог и гласный звук",
+  "slug": "slogoobrazuyuschaya-funktsiya-glasnyh-zvukov",
+  "duration": 48,
+  "target_duration_minutes": 48,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2880,
+    "calculated_duration_seconds": 2880,
+    "teacher_speech_seconds": 1910,
+    "student_activity_seconds": 285,
+    "worksheet_seconds": 390,
+    "pause_seconds": 125,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести понятие слога как части слова через приём «ладошка ко рту»; научить считать слоги тремя способами (толчки воздуха, шаги, число гласных); ввести правило «в слове столько слогов, сколько в нём гласных звуков»; ввести слоговую схему слова.",
+    "Развивающие: развитие речевого слуха и умения соотносить слово с его моделью.",
+    "Коррекционные (вариант 7.2): телесная опора (ладошка, шаги) предшествует правилу; термин «слог» всегда идёт с детским пояснением «часть слова»; на листе нет ни одной буквы — ребёнок ещё не читает.",
+    "Воспитательные: интерес к собственной речи — своё имя тоже можно разделить на части."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет себя вторым способом, если первый дал неуверенный ответ."
+    ],
+    "metasubject": [
+      "Соотносит объект (слово) с его схематической моделью."
+    ],
+    "subject": [
+      "Ребёнок делит слово на слоги на слух, называет количество слогов, соотносит слово со слоговой схемой и сравнивает слова по числу слогов."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Гласные звуки и их особенность — тянутся и поются (реальные уроки 31–32).",
+    "Выделение звуков в слове и их последовательность (реальные уроки 19–22).",
+    "Письмо цифр 1–5 (математика, реальные уроки 24–39)."
+  ],
+  "new_concepts": [
+    "Слог — часть слова, порция воздуха за один толчок.",
+    "В слове столько слогов, сколько в нём гласных звуков.",
+    "В каждом слоге обязательно есть гласный; без гласного слога не бывает.",
+    "Слоговая схема слова: один слог — один квадратик.",
+    "Число слогов не зависит ни от длины слова, ни от размера предмета."
+  ],
+  "vocabulary": [
+    "слог",
+    "часть слова",
+    "схема слова"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "count-syllables-by-air-pushes",
+    "match-word-to-syllable-model",
+    "compare-words-by-syllable-count",
+    "trace-arc-shapes",
+    "trace-and-color-picture"
+  ],
+  "correctional_development_focus": [
+    "Телесная опора предшествует правилу: сначала ладошка чувствует толчки, потом появляется формулировка про гласные.",
+    "Две независимые опоры на один счёт (ладошка и шаги) — если одна не сработала, есть вторая.",
+    "Термин «слог» всегда сопровождается пояснением «часть слова».",
+    "На листе нет ни одной буквы как учебного материала: слова напечатаны для взрослого, их зачитывает ведущая; слоговая схема — квадратики, а не буквы.",
+    "Все слова урока подобраны так, что число слогов точно равно числу гласных — ни одного исключения из правила.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движение («шагаем слово по слогам») обслуживает тему и отличается от уроков 31–34."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 370,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок введения слога, первое прохождение темы 18. Три задания урока на листе 35.1 + пропись на листе 35.2. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "ладошка у рта как телесная опора",
+      "шаги как вторая опора на тот же счёт",
+      "нечитаемая слоговая схема из квадратиков",
+      "слова зачитывает ведущая",
+      "только слова, где слоги = гласные"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Реестровый урок. Полная реестровая тема — «Слогообразующая функция гласных звуков» (позиция 18 рабочей программы); в lesson.json.title дан короткий детский вариант, из которого строится имя папки-поставки и docx. ПЕРВОЕ прохождение темы, реальный номер урока в проекте — 35, листы 35.1 и 35.2 (решение пользователя 2026-09-30). Порядок «слогообразующая функция перед письмом буквы А» задан пользователем и соответствует чередованию фонетика/письмо, сложившемуся в проекте (реальные 31-32 фонетика, 33-34 письмо), хотя расходится с порядком записей в реестре. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_по_русскому_языку_1_класс.md, урок «Слог как минимальная произносительная единица»; см. 01-sources/sources.md. Первый урок комплекта реальных уроков 35-38."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-09-30",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 35-38»)",
+      "summary": "Урок произведён целиком: sources.md/methodology.md/script.data.json (12 сцен, 48:00)/exercises.json/content.json (лист 35.1 — 3 задания, лист 35.2 — пропись)/answers.md. Первое прохождение темы 18, пара к реальному уроку 36."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-10-27",
+      "author": "worksheet-author",
+      "summary": "Лист 35.1: задание 1 и 3 — новые формулировки; задание 2 переработано — вместо слоговых квадратиков звуковые схемы (клеточки с цветами и знаком ударения), слова «бабочка» и «телевизор» заменены на «йод» и «яма», схемы перемешаны. Лист 35.2: элементы посажены на строки, подписи убраны."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.119Z",
+  "updated_at": "2026-10-27T00:00:00.000Z"
+}

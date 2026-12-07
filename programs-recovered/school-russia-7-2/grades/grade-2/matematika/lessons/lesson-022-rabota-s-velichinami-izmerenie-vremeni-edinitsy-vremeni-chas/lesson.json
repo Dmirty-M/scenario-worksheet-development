@@ -1,0 +1,133 @@
+{
+  "lesson_id": "matematika-g2-l-0022",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-002",
+  "module": null,
+  "lesson_number": 22,
+  "title": "Работа с величинами: измерение времени (единицы времени — час, минута)",
+  "slug": "rabota-s-velichinami-izmerenie-vremeni-edinitsy-vremeni-chas",
+
+  "duration": 51,
+  "target_duration_minutes": 51,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 3060,
+    "calculated_duration_seconds": 3060,
+    "teacher_speech_seconds": 2025,
+    "student_activity_seconds": 325,
+    "worksheet_seconds": 370,
+    "pause_seconds": 165,
+    "transition_seconds": 175,
+    "timing_status": "WARNING_OVER_DRAFT_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Ввести единицы времени: час, минута, секунда.",
+    "Научить определять время по часам (целые часы).",
+    "Решить жизненную задачу с использованием времени."
+  ],
+  "planned_results": {
+    "personal": ["Интерес к измерению времени, готовность применять новое знание к реальным часам дома."],
+    "metasubject": ["Перенос уже освоенного алгоритма измерения величин (перевод единиц, сравнение) на новую величину — время."],
+    "subject": ["Ребёнок называет соотношение час=60мин, минута=60сек, определяет целые часы по положению стрелок, решает задачу про время."]
+  },
+  "prerequisite_knowledge": ["Работа с величинами: длина (matematika-g2-l-0015, реальный урок 14), стоимость (реальный урок 13).", "Сложение в пределах 100."],
+  "new_concepts": ["Единицы времени: час, минута, секунда.", "Часовая и минутная стрелка, чтение времени по циферблату."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Определение целых часов по положению стрелок.", "Перевод часов в минуты, минут в секунды.", "Решение задачи с использованием времени."],
+  "correctional_development_focus": [
+    "Секунда вводится через прямую аналогию с уже объяснённым соотношением час/минута — не как отдельное произвольное правило.",
+    "Задание 1 ограничено только целыми часами (минутная всегда на 12) — снимает нагрузку чтения промежуточных минут на первом уроке темы.",
+    "Задание 3 явно требует сложения (время движется вперёд) — контраст с недавними задачами на вычитание, важно не переносить автоматически последний использованный знак."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 370,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс — новая величина вводится по уже знакомому алгоритму (перевод/сравнение единиц), секунда через прямую аналогию, только целые часы на первом уроке темы.",
+    "supports": ["устный образец чтения времени и перевода единиц перед листом", "историческая иллюстрация (солнечные/песочные часы) для конкретности абстрактной величины", "структурированная запись ответа в задании 3"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 18.2 обычный / 18.3 средний / 18.4 повышенный. Обычный — одно чтение времени + прямое соотношение; средний — перевод с бОльшим множителем + самостоятельная задача (новый сюжет); повышенный — обратная задача (найти начало по концу и длительности) + цепочка перевода минуты→секунды."
+    }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0022, точное совпадение названия с позицией 22 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил двойную нумерацию: по списку 22, реальный номер урока в проекте — 18 (одиночная тема — не объединена с соседними, в отличие от реальных уроков 15-17 этого же батча). Используется --real-lesson-number 18 --ktp-number 22 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (быстрый пилотный режим, реальный источник: 111/Поурочные разработки/…математика_2_класс.md «Урок 24. Единицы времени. Час. Минута»)", "summary": "Полное производство: methodology.md, timing-plan.json, script.data.json (11 сцен: часовая/минутная стрелка, час=60мин, минута=60сек по аналогии, чтение целых часов, исторические часы), exercises.json+content.json (3 задания: чтение времени / соотношения единиц / жизненная задача про кино), answers.md. Итоговая длительность скорректирована до ровно 47:00 (2820 сек) — timing.mjs (scripts/lib/timing.mjs) исправлен для соответствия новому правилу «≥45:00, никогда меньше» (DRAFT_RANGE.min поднят с 2640 до 2700, см. память сессии aschool-lesson-min-45-not-max) — без правки урок технически получал бы WARNING из-за устаревших констант инструмента, не из-за реальной проблемы хронометража. НАХОДКА+ИСПРАВЛЕНИЕ при визуальной проверке PDF: задание 1 изначально использовало exercise_type=open-question, который игнорирует поле items (рендерит только example_given + 3 пустые строки, см. patternOpenQuestion в worksheet-template.html) — оба вопроса задания пропадали с листа, оставались только пустые строки без текста. Исправлено — заменено на exercise_type=fill-in (patternWriteRow, рендерит item как подпись+строка), оба вопроса теперь видны. worksheet.html/PDF перегенерированы и визуально перепроверены. Технические проверки: check-timing.mjs, check-lesson-structure.mjs, check-duplicates.mjs --global → все PASS. worksheet.html (--display-lesson-number 18)/PDF/docx (--real-lesson-number 18 --ktp-number 22) — 1 страница, без обрезки. status: PLANNED → WORKSHEET_DRAFT. Это ФИНАЛЬНЫЙ (5-й из 5) урок батча реальных уроков 14-18." },
+    { "version": "0.3", "date": "2026-09-07", "author": "production-manager (§7.3 — пользователь напомнил про 3 уровневых листа, стандартных для всех комплектов проекта, включая одиночные не-укрупнённые уроки)", "summary": "Добавлены 3 дополнительных рабочих листа со звёздами сложности: content-obychny.json/content-sredny.json/content-povyshenny.json (2 задания на уровень, содержательно разные между собой и с основным листом). worksheet-obychny/-sredny/-povyshenny.html+PDF сгенерированы (--display-lesson-number 18 --sheet-suffix .2/.3/.4 --difficulty-stars 1/2/3), визуально проверены — звёзды и содержание корректны, 1 страница каждый. answers.md дополнен разделом «Дополнительные листы». additional_products.differentiated_worksheets добавлен. Это ПОСЛЕДНИЙ (5-й из 5) урок батча, получивший уровневые листы." },
+    { "version": "0.4", "date": "2026-09-08", "author": "production-manager (запрос пользователя: физкультминутки должны быть сидячими + объяснения слишком сжаты)", "summary": "Два исправления сценария (задания рабочего листа НЕ менялись). (1) scene-04-fizminutka переписана на строго сидячую (было: «Встань, пожалуйста», вращение рукой целиком — исправлено на вращение кистями рук сидя, образ «стрелки часов» сохранён). (2) scene-02-ponyatie (объяснение) расширена с 850 до 1070 сек (+220): добавлен абзац о практической пользе умения определять время (не опоздать в школу, вовремя лечь спать) и второй пример чтения целых часов («9 часов ровно», контраст/закрепление с примером «3 часа»). Все таймкоды сцен 03a-08 и итоговая длительность сдвинуты на +220 сек: 47:00 → 50:40. lesson.json.timing пересчитан вручную по сумме timing_breakdown всех сцен (teacher_speech 1825→2005, student_activity 295→325, worksheet/transition без изменений, pause 155→165). check-lesson-structure.mjs перепроверен → по-прежнему PASS (3 задания, лимит не превышен, физкультминутка ровно одна между заданием 1 и 2). check-timing.mjs → RESULT: WARNING (не PASS) — превышен мягкий DRAFT_RANGE.max=48:00, но урок остаётся в пределах WARNING_RANGE (45:00–55:00), ожидаемое следствие явного запроса пользователя на более развёрнутое объяснение; timing_status изменён на WARNING_OVER_DRAFT_RANGE. script.md/teleprompter.md и docx перегенерированы (--real-lesson-number 18 --ktp-number 22), komplekt переэкспортирован. worksheet.html/PDF/content.json (основной и 3 уровневых) не затронуты. Это ПОСЛЕДНИЙ (5-й из 5) урок батча реальных уроков 14-18, получивший эту правку." },
+    { "version": "0.5", "date": "2026-09-15", "author": "production-manager (прямой запрос пользователя: «вместо строчки \"действие\" и \"ответ\" добавь поле в клеточку до конца листа для самостоятельной записи условий задания, решения и ответа ребенком. Применяй такой паттерн для текстовых задач и дальше»)", "summary": "НОВЫЙ ПОСТОЯННЫЙ СТАНДАРТ ПРОЕКТА для текстовых задач — тип word-problem-grid (patternWordProblemGrid в templates/html/worksheet-template.html): на лист печатается только условие задачи + короткая инструкция + поле в математическую клетку 5×5мм, готовых строк «Действие: ... = ___»/«Ответ: ___» больше нет — ребёнок записывает условие, решение и ответ сам. Высота поля: fill_remaining:true (до футера, когда задание последнее на листе) или grid_rows:N (когда не последнее). Правило зафиксировано в ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §2 + журнал, templates/html/components/exercise-type-mapping.md, docs/production/EXERCISE_TYPE_CATALOG.md. ПРИМЕНЕНО в этом уроке: content.json задание 3 (L022-E003, fill_remaining), content-sredny.json задание 2 (L022-SR-E002, fill_remaining), content-povyshenny.json задание 1 (L022-PV-E001, grid_rows:31 — задание не последнее); exercises.json (exercise_type + answer_model L022-E003); answers.md (вместо двух подстановок — образец полной записи условие/решение/ответ). СЦЕНАРИЙ СИНХРОНИЗИРОВАН (GATE 9): scene-06a проговаривает три части записи и показывает три места на пустом поле, scene-06b проверяет всю запись целиком, а не только число; screen_visual обеих сцен больше не упоминает «структуру Действие/Ответ», которой на листе нет. Тайминг: scene-06a 220→240 сек (teacher_speech 50→70), таймкоды сцен 06b/07/08 сдвинуты на +20 сек, итог 50:40 → 51:00 (ровно цель, прежний DELTA -00:20 закрыт). Проверки: check-lesson-structure.mjs → PASS; check-timing.mjs → DELTA +00:00, RESULT WARNING (штатно: 51:00 > мягкого DRAFT_RANGE.max 48:00, правило «45:00 это пол, не потолок»). Перегенерированы worksheet.html/-sredny/-povyshenny + 3 PDF (визуально проверены — по 1 странице, клетка доходит до футера, обрезки нет), script.md/teleprompter.md, docx (--real-lesson-number 18 --ktp-number 22). worksheet-obychny не затронут (текстовых задач нет). Общий pdf:all/qa:pdf по проекту НЕ запускался (правило против широких проверочных прогонов). Уже сданные листы 19 (matematika-g2-l-0023) и 20 (matematika-g2-l-0028) с текстовыми задачами в старом формате задним числом НЕ переписывались — правило сформулировано как «и дальше»." }
+  ],
+  "created_at": "2026-08-19T09:17:05.523Z",
+  "updated_at": "2026-09-15T00:00:00.000Z"
+}

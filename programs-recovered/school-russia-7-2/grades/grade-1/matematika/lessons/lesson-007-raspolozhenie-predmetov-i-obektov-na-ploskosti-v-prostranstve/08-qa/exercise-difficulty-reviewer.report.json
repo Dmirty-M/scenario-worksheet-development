@@ -1,0 +1,25 @@
+{
+  "gate": "GATE_7_WORKSHEET",
+  "lesson_id": "matematika-g1-l-0007",
+  "reviewer_agent": "exercise-difficulty-reviewer",
+  "author_agent": "exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "estimated_time_seconds не монотонно растёт с difficulty: E003 (challenge, 110с) короче, чем E001/E002 (core, 120с/130с). Объяснимо содержанием задания (1 шаг, 3 объекта без отвлекателей против визуального поиска среди 5 предметов в E001/E002), но changelog lesson.json v0.3 указывает, что времена заданий были откалиброваны под общий script.worksheet_seconds=360 — рекомендуется, чтобы проверяющий WORKSHEET_TIMING_PASS отдельно подтвердил реалистичность каждой отдельной оценки, а не только суммы.",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json → E001/E002/E003.estimated_time_seconds"
+    },
+    {
+      "summary": "exercise_type (circle-choose) и cognitive_operation (application) идентичны во всех трёх заданиях по намеренному дизайну (единый формат ответа для варианта 7.2, зафиксировано justified_repetition в exercises.json, согласовано adaptation-7-2-methodologist). Это не мешает реальной прогрессии сложности между заданиями, т.к. skill_id/objective_id различны (direction-relative-to-object → two-step-instruction-with-direction → reading-simple-scheme). Фиксирую как информацию для exercise-diversity-controller, не как отдельную проблему прогрессии сложности.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json → duplication_signature/justified_repetition всех трёх заданий"
+    },
+    {
+      "summary": "Перенос отработанного навыка на новый формат материала (условная схема комнаты, E003) явно назван в methodology.md §0 «единственным полностью новым форматом урока», но lesson.json.new_concepts пуст. Расхождение не искажает саму прогрессию (опора example-provided + сниженное число объектов компенсируют новизну формата, знания не выходят за пределы l-0003), но для консистентности документации имеет смысл явно отразить это либо в new_concepts, либо отдельной пометкой формата (не понятия).",
+      "severity": "note",
+      "location": "lesson.json → new_concepts; 02-methodology/methodology.md §0"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

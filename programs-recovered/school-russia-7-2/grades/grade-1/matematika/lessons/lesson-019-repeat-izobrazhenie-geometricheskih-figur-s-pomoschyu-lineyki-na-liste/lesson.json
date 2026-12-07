@@ -1,0 +1,154 @@
+{
+  "lesson_id": "matematika-g1-l-9033",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 19,
+  "title": "Чертим по линейке на листе в клетку",
+  "slug": "repeat-izobrazhenie-geometricheskih-figur-s-pomoschyu-lineyki-na-liste",
+
+  "duration": 46,
+  "target_duration_minutes": 46,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2760,
+    "calculated_duration_seconds": 2760,
+    "teacher_speech_seconds": 1795,
+    "student_activity_seconds": 260,
+    "worksheet_seconds": 400,
+    "pause_seconds": 135,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить строить замкнутую фигуру соединением точек по порядку и открытую фигуру из отрезков разной длины; научить считать отрезки в собственном чертеже и записывать их число.",
+    "Развивающие: развитие точности построения и самоконтроля; различение точек и отрезков при счёте.",
+    "Коррекционные (вариант 7.2): порядок соединения записан буквами с повтором первой в конце; построение разбито на отдельные шаги; счёт выполняется пальцем по собственному чертежу; число записывается цифрой в клетку.",
+    "Воспитательные: аккуратность и доведение работы до конца (фигура должна закрыться)."
+  ],
+  "planned_results": {
+    "personal": ["Доводит работу до конца: проверяет, замкнулась ли фигура, и дочерчивает недостающую линию."],
+    "metasubject": ["Различает похожие величины (число точек и число отрезков) и выбирает нужную."],
+    "subject": ["Ребёнок соединяет четыре точки по порядку и получает замкнутый прямоугольник, чертит два отрезка разной длины по клеткам, считает отрезки в своих чертежах и записывает числа 4 и 2."]
+  },
+  "prerequisite_knowledge": [
+    "Три правила работы с линейкой, черчение по клеткам (реальный урок 32).",
+    "Точка, отрезок, счёт длины в клетках (реальные уроки 30-31).",
+    "Прямоугольник как фигура (реальный урок 21)."
+  ],
+  "new_concepts": [
+    "Фигура закрывается, когда последняя линия возвращается в первую точку.",
+    "Открытая фигура — та, где возврата нет (уголок).",
+    "Отрезки в фигуре можно сосчитать и записать число.",
+    "Считаем дорожки между точками, а не сами точки."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_forbidden_for_other_subjects). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "close-figure-by-connecting-points",
+    "draw-segments-of-different-length",
+    "count-segments-in-own-drawing",
+    "use-ruler-for-drawing",
+    "write-digit-in-cell"
+  ],
+  "correctional_development_focus": [
+    "Порядок соединения точек записан целиком, последняя буква повторяет первую — подсказка встроена в саму инструкцию.",
+    "Построение уголка разбито на два отдельных шага с разными длинами.",
+    "Счёт отрезков выполняется пальцем по собственному чертежу, а не по образцу на экране.",
+    "Ловушка «точки вместо отрезков» проявляется только на открытой фигуре — именно там она и разбирается.",
+    "Число записывается цифрой в клетку (правило «цифровой ответ = клетка»).",
+    "Физкультминутка отличается от урока 32: длинные и короткие движения руками вместо шагов по квадрату."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 400,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, урок черчения с линейкой, второе прохождение темы 19. Три задания урока + строка обводки цифр. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "порядок соединения в инструкции",
+      "построение по шагам",
+      "счёт пальцем по собственному чертежу",
+      "запись числа цифрой в клетку",
+      "прямой контраст закрытой и открытой фигуры"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы 19 по списку рабочей программы. НЕ реестровый урок (§1 п.13/14 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): реестровая запись одна — matematika-g1-l-0019 (реальный урок 32). Реальный номер урока в проекте — 33, рабочий лист 33.1, по запросу пользователя 2026-09-19. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, уроки 18-19, и рабочая тетрадь 1 класса; см. 01-sources/sources.md. Термин «ломаная» не вводится. Материал разведён с уроком 32 — см. 02-methodology/methodology.md §2."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "PASS",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": []
+  },
+
+  "version": "0.1",
+  "changelog": [
+    { "version": "0.1", "date": "2026-09-19", "author": "production-manager (комплект «1 класс, математика, реальные уроки 30-35»)", "summary": "Урок создан и произведён целиком: sources.md/methodology.md/script.data.json (11 сцен, 46:00)/exercises.json/content.json (лист 33.1 — 3 задания + строка обводки)/answers.md. НЕ реестровый урок — второе прохождение темы 19, пара к реальному уроку 32." }
+  ],
+  "created_at": "2026-09-19T00:00:00.000Z",
+  "updated_at": "2026-09-19T00:00:00.000Z"
+}

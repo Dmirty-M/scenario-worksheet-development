@@ -1,0 +1,35 @@
+{
+  "gate": "FINAL_TIMING_PASS",
+  "lesson_id": "okruzhajuschij-mir-g2-l-0002",
+  "reviewer_agent": "script-timing-auditor",
+  "author_agent": "script-writer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Полный независимый пересчет слов по всем 12 сценам с нуля: средний темп повествовательных сцен вырос с 59.0 сл/мин (REVISION 3) до 62.1 сл/мин. Все 8 «весомых» сцен теперь ≥60.2 сл/мин — ни одна не ниже границы 60 (в R3 таких было 5).",
+      "severity": "note",
+      "location": "03-script/script.data.json (все сцены)"
+    },
+    {
+      "summary": "scene-01-greeting расширена с 93 до 129 слов (+38.7%), темп вырос с 48.5 до 67.3 сл/мин — главная слабость предыдущего раунда устранена.",
+      "severity": "note",
+      "location": "03-script/script.data.json scene-01-greeting"
+    },
+    {
+      "summary": "Темп scene-01-greeting (67.3 сл/мин) на 0.7 сл/мин ниже самооценки автора (заявленный диапазон 68–94) — расхождение в пределах погрешности округления, не содержательная проблема.",
+      "severity": "minor",
+      "location": "03-script/script.data.json scene-01-greeting"
+    },
+    {
+      "summary": "Большинство повествовательных сцен (60.2–64.0 сл/мин) лежит в нижней части диапазона «погранично-нормально» (60–70), а не в целевой зоне 90–110/приемлемой 70–120 — системная характеристика всего урока. По заданным критериям не блокирует PASS.",
+      "severity": "minor",
+      "location": "03-script/script.data.json (scene-02, scene-03, scene-11, scene-12)"
+    },
+    {
+      "summary": "Бюджет времени сходится: сумма duration_seconds по всем 12 сценам = 2700s (45:00), в пределах целевого диапазона.",
+      "severity": "note",
+      "location": "03-script/script.data.json (сумма duration_seconds)"
+    }
+  ],
+  "checked_at": "2026-08-25T00:00:00Z"
+}

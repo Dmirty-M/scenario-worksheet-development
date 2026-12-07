@@ -1,0 +1,84 @@
+{
+  "lesson_id": "matematika-g1-l-9057",
+  "description": "Задания урока (task_attempt/task_review) — лист 57.1. Состав чисел 6-9: вторая часть при меняющемся целом, проверка готовой пары, полный перебор пар числа семь.",
+  "exercises": [
+    {
+      "exercise_id": "L9057-E001",
+      "lesson_id": "matematika-g1-l-9057",
+      "objective_id": "obj-1-vtoraya-chast-raznyh-chisel",
+      "skill_id": "find-second-part",
+      "pedagogical_role": "practice",
+      "exercise_type": "fill-in-box",
+      "difficulty": "intro",
+      "cognitive_operation": "нахождение второй части при целом, которое меняется от строки к строке",
+      "instruction": "Впиши вторую часть.",
+      "task_content": {
+        "numeric_blanks": true,
+        "blank_cells": 1,
+        "items": ["7 — это 5 и ⬜", "8 — это 6 и ⬜", "9 — это 4 и ⬜", "6 — это 2 и ⬜", "8 — это 3 и ⬜"]
+      },
+      "answer_model": { "ответ": [2, 2, 5, 4, 5], "наблюдение": "две строки про восемь дают разные пары" },
+      "expected_error": "Дополняет до десяти по привычке реального урока 56.",
+      "hint": "Прочитай первое число строчки вслух, прежде чем считать.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9057-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0031-E002",
+        "reason": "Форма записи та же, но на уроке 56 целое было одно (десять) и ответ запоминался; здесь целое меняется в каждой строке, и задание проверяет именно чтение целого, а не память пар.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, уроки 77-78."
+    },
+    {
+      "exercise_id": "L9057-E002",
+      "lesson_id": "matematika-g1-l-9057",
+      "objective_id": "obj-2-proverka-pary",
+      "skill_id": "verify-number-pair",
+      "pedagogical_role": "check",
+      "exercise_type": "fill-in-box",
+      "difficulty": "core",
+      "cognitive_operation": "проверка готовой пары вычислением и обнаружение единственной неверной",
+      "instruction": "Зачеркни пару, которая не даёт восемь.",
+      "task_content": { "items": ["5 и 3", "6 и 2", "4 и 5", "7 и 1"], "target": 8 },
+      "answer_model": { "зачеркнуть": "4 и 5 (даёт девять)", "верные": ["5 и 3", "6 и 2", "7 и 1"] },
+      "expected_error": "Зачёркивает 7 и 1 — числа в паре самые непохожие, и она «выглядит» лишней.",
+      "hint": "Посчитай каждую пару на пальцах и скажи вслух, что получилось.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9057-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Тот же источник, уроки 77-78; формат устной проверки пар — 111/Рабочие тетради- задания/Устные_упражнения_математика.md."
+    },
+    {
+      "exercise_id": "L9057-E003",
+      "lesson_id": "matematika-g1-l-9057",
+      "objective_id": "obj-3-polnyy-perebor",
+      "skill_id": "list-all-pairs",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "fill-in-box",
+      "difficulty": "challenge",
+      "cognitive_operation": "полный перебор состава числа и обнаружение закономерности в столбце ответов",
+      "instruction": "Напиши все пары для числа семь.",
+      "task_content": {
+        "numeric_blanks": true,
+        "blank_cells": 1,
+        "items": ["1 и ⬜", "2 и ⬜", "3 и ⬜", "4 и ⬜", "5 и ⬜", "6 и ⬜"],
+        "target": 7
+      },
+      "answer_model": {
+        "ответ": [6, 5, 4, 3, 2, 1],
+        "закономерность": "столбик ответов читается как ряд 6, 5, 4, 3, 2, 1 — назад с шагом один",
+        "самопроверка": "сбой в ряду сразу показывает ошибку"
+      },
+      "expected_error": "Теряет строчку в середине и дальше пишет ответы со сдвигом.",
+      "hint": "Иди сверху вниз, не перескакивай.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9057-E003",
+      "status": "CONTENT_READY",
+      "source_note": "«Как можно разными способами рассадить 5 девочек на две скамейки» — тот же источник, урок 16; число изменено с пяти на семь, чтобы не повторять уже разобранный корпусом состав пятёрки."
+    }
+  ]
+}

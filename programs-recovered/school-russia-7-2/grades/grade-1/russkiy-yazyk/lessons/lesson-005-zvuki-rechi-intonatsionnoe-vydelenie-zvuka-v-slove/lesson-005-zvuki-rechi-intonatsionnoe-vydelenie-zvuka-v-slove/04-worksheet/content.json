@@ -1,0 +1,68 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0005",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Звуки речи. Интонационное выделение звука в слове",
+  "student_instructions_header": "Слушай внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L005-E001",
+      "exercise_ref": "L005-E001",
+      "type": "circle-choose",
+      "instruction": "Задание 1. Обведи картинки, в названии которых слышится звук [С].",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": [
+        { "icon": "🐟", "label": "сом" },
+        { "icon": "🧅", "label": "лук" },
+        { "icon": "🎒", "label": "сумка" },
+        { "icon": "⚽", "label": "мяч" }
+      ],
+      "answer_ref": "L005-E001",
+      "correctional_note": "Наглядное узнавание звука по картинке-опоре, без чтения — ребёнок ещё не знает букв."
+    },
+    {
+      "exercise_id": "L005-E002",
+      "exercise_ref": "L005-E002",
+      "type": "true-false",
+      "instruction": "Задание 2. Послушай слово. Отметь Да, если слышишь звук [С], и Нет — если не слышишь.",
+      "difficulty": "core",
+      "items": ["сад", "дом", "нос"],
+      "answer_ref": "L005-E002",
+      "correctional_note": "Звук в разных позициях слова (начало/середина/конец) — другая когнитивная операция, чем узнавание по картинке в задании 1."
+    },
+    {
+      "exercise_id": "L005-E003",
+      "exercise_ref": "L005-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Сколько раз слышится звук [С] в слове «миска»? Обведи число.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": ["1", "2", "3"],
+      "answer_ref": "L005-E003",
+      "correctional_note": "Счёт звуков в слове — третья, самая сложная операция (не узнавание и не да/нет, а количественный анализ)."
+    },
+    {
+      "exercise_id": "L005-E004",
+      "exercise_ref": "L005-E004",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Обведи фигуры по пунктиру, не отрывая карандаш, до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        { "shape": "square", "caption": "Квадраты" },
+        { "shape": "triangle", "caption": "Треугольники" }
+      ],
+      "correctional_note": "Пропись — подготовка руки к письму (не часть устного сценария урока, отдельная практическая страница)."
+    },
+    {
+      "exercise_id": "L005-E005",
+      "exercise_ref": "L005-E005",
+      "type": "trace-and-color-picture",
+      "instruction": "Задание 2. Обведи картинку по контуру и раскрась её.",
+      "difficulty": "intro",
+      "picture": "cat",
+      "correctional_note": "Крупная картинка для обводки и раскрашивания — развитие моторики и удержания линии."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Печатается как «Лист 14.1» (--display-lesson-number 14 --sheet-suffix \".1\", задания E001-E003) + «Лист 14.2» — ПРОПИСЬ (--sheet-suffix \".2\", задания E004-E005, --index-offset 0, отдельная нумерация). Реестровая позиция урока — №5, номер по КТП — 8, реальный номер в проекте — 14 (первое из двух прохождений темы, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14)."
+}

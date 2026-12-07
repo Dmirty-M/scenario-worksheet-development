@@ -1,0 +1,139 @@
+{
+  "lesson_id": "matematika-g1-l-9067",
+  "description": "Задания урока (task_attempt/task_review) — лист 67. Счёт предметов и запись числа, деление чисел на группы «меньше пяти» и «больше пяти», проверка готовой записи.",
+  "exercises": [
+    {
+      "exercise_id": "L9067-E001",
+      "lesson_id": "matematika-g1-l-9067",
+      "objective_id": "obj-1-schet-predmetov",
+      "skill_id": "count-objects-to-ten",
+      "pedagogical_role": "practice",
+      "exercise_type": "count-row-write-number",
+      "difficulty": "intro",
+      "cognitive_operation": "пересчёт одинаковых предметов в ряду и запись результата цифрой",
+      "instruction": "Посчитай предметы и впиши число в клетку.",
+      "task_content": {
+        "rows": [
+          "уточки — 7",
+          "подсолнухи — 4",
+          "пингвины — 9",
+          "кепки — 6",
+          "барабаны — 3",
+          "пазлы — 8"
+        ]
+      },
+      "answer_model": {
+        "клетки": [
+          "7",
+          "4",
+          "9",
+          "6",
+          "3",
+          "8"
+        ],
+        "критерий": [
+          "каждый предмет посчитан ровно один раз"
+        ]
+      },
+      "expected_error": "Считает глазами и сбивается на длинном ряду — одна картинка пропущена или посчитана дважды.",
+      "hint": "Веди пальцем по ряду и считай вслух.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9067-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Количества не идут по возрастанию: ряд нельзя пройти по инерции."
+    },
+    {
+      "exercise_id": "L9067-E002",
+      "lesson_id": "matematika-g1-l-9067",
+      "objective_id": "obj-2-dve-gruppy",
+      "skill_id": "group-numbers-by-five",
+      "pedagogical_role": "practice",
+      "exercise_type": "sort-numbers-two-columns",
+      "difficulty": "core",
+      "cognitive_operation": "отнесение числа к одной из двух групп по сравнению с пятёркой",
+      "instruction": "Запиши числа в два столбика.",
+      "task_content": {
+        "columns": [
+          "Меньше 5",
+          "Больше 5"
+        ],
+        "given": [
+          "8",
+          "2",
+          "6",
+          "4",
+          "9",
+          "3",
+          "7",
+          "1"
+        ],
+        "answer": "Меньше 5: 2, 4, 3, 1 · Больше 5: 8, 6, 9, 7"
+      },
+      "answer_model": {
+        "Меньше 5": [
+          "2",
+          "4",
+          "3",
+          "1"
+        ],
+        "Больше 5": [
+          "8",
+          "6",
+          "9",
+          "7"
+        ],
+        "критерий": [
+          "в каждом столбике по четыре числа"
+        ]
+      },
+      "expected_error": "Раскладывает числа подряд, не сравнивая каждое с пятёркой, и в одном столбике оказывается больше чисел.",
+      "hint": "Сравни число с пятёркой: оно до неё или после неё?",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9067-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Число 5 в наборе отсутствует намеренно: граница группы не должна совпадать с самим числом."
+    },
+    {
+      "exercise_id": "L9067-E003",
+      "lesson_id": "matematika-g1-l-9067",
+      "objective_id": "obj-3-proverka-zapisi",
+      "skill_id": "check-written-number",
+      "pedagogical_role": "check",
+      "exercise_type": "find-and-fix-wrong-count-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка готовой записи числа пересчётом картинок",
+      "instruction": "Найди ошибки. Зачеркни неверное число и напиши рядом верное.",
+      "task_content": {
+        "rows": [
+          "4 божьи коровки — 4 (верно)",
+          "7 подарков — 7 (верно)",
+          "5 вёдер — 6 (НЕВЕРНО)",
+          "8 матрёшек — 8 (верно)"
+        ],
+        "answer": "в третьей строке 6 зачёркнуто, в клетке рядом написано 5"
+      },
+      "answer_model": {
+        "зачеркнуть": [
+          "число 6 в третьей строке — вёдер пять"
+        ],
+        "вписать в клетку": [
+          "5 в третьей строке"
+        ],
+        "не трогать": [
+          "первую",
+          "вторую",
+          "четвёртую — их клетки остаются пустыми"
+        ]
+      },
+      "expected_error": "Зачёркивает число в последней строке, не считая: привычка искать ошибку в конце.",
+      "hint": "Пересчитай картинки в каждой строчке и сравни с числом; верное число пиши в клетке рядом.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9067-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Неверная строка отличается на единицу и стоит третьей — по той же логике, что и на листе 57."
+    }
+  ]
+}

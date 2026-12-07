@@ -1,0 +1,30 @@
+{
+  "gate": "GATE_8_ANSWERS",
+  "lesson_id": "matematika-g1-l-0009",
+  "reviewer_agent": "answer-key-reviewer",
+  "author_agent": "worksheet-author / exercise-content-designer",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Независимый пересчёт всех 3 exercise_id (M1L9-E001, M1L9-E002, M1L9-E003) по 04-worksheet/content.json и 04-worksheet/exercises.json (answer_model) подтверждает: ответы в 05-answers/answers.md математически и логически верны, полностью соответствуют исходным данным задания, ни один exercise_id из content.json не пропущен. M1L9-E001: обведены группы b (2 листочка) и c (2 яблока), не обведены a/d (по 1 предмету) — совпадает с answer_model.circle=[b,c]. M1L9-E002: 1 мяч->цифра1, 2 карандаша->цифра2, 1 звёздочка->цифра1 — совпадает с answer_model={a:1,b:2,c:1}. M1L9-E003: 1+1=2 для шарика и кленового листа, бонус — одиночная варежка в 3-й ячейке (unpaired_cell_index:2, 0-индексация) — совпадает с answer_model.",
+      "severity": "note",
+      "location": "05-answers/answers.md; 04-worksheet/content.json; 04-worksheet/exercises.json"
+    },
+    {
+      "summary": "05-answers/answers.md (шапка, строка 3) по-прежнему буквально утверждает, что независимая перепроверка НЕ проводилась и ANSWER_KEY_PASS=NOT_STARTED — это верно описывало состояние ДО данного QA-прохода. Файл не редактировался этим ревью (maker-checker: reviewer не правит материал автора напрямую, только пишет отчёт). Рекомендуется worksheet-author/exercise-content-designer обновить эту фразу при следующей правке answers.md, чтобы не вводить в заблуждение читателей файла вне 08-qa/.",
+      "severity": "minor",
+      "location": "05-answers/answers.md:3"
+    },
+    {
+      "summary": "Cross-reference (не блокирует ANSWER_KEY_PASS): exercise-difficulty-reviewer уже зафиксировал (08-qa/exercise-difficulty-reviewer.report.json, major) дизайнерскую проблему M1L9-E002 — задание без дистрактора (только одна, всегда верная, печатная цифра для обводки) не проверяет реальное сопоставление 'количество -> цифра' на письме. Это вопрос GATE_7_WORKSHEET (качество/дизайн задания), не корректности самого ответа: при фактической механике задания (обводка по пунктиру уже показанной верной цифры) значение в answer_model и answers.md — единственно возможное и указано верно.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json#M1L9-E002"
+    },
+    {
+      "summary": "Ни одно задание не найдено нерешаемым или двусмысленным по формулировке (проверено на предмет необходимости возврата worksheet-author по правилу роли answer-key-reviewer) — оснований для возврата на доработку формулировки задания нет.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json; 04-worksheet/content.json"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00Z"
+}

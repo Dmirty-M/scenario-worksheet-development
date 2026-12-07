@@ -1,0 +1,68 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9015",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Звуки речи. Интонационное выделение звука в слове",
+  "student_instructions_header": "Слушай внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L9015-E001",
+      "exercise_ref": "L9015-E001",
+      "type": "circle-choose",
+      "instruction": "Задание 1. Обведи картинки, в названии которых слышится звук [М].",
+      "difficulty": "intro",
+      "single_row": true,
+      "items": [
+        { "icon": "🌺", "label": "мак" },
+        { "icon": "🎈", "label": "шар" },
+        { "icon": "🐭", "label": "мышь" },
+        { "icon": "🐱", "label": "кот" }
+      ],
+      "answer_ref": "L9015-E001",
+      "correctional_note": "Наглядное узнавание звука по картинке-опоре, без чтения."
+    },
+    {
+      "exercise_id": "L9015-E002",
+      "exercise_ref": "L9015-E002",
+      "type": "true-false",
+      "instruction": "Задание 2. Послушай слово. Отметь Да, если слышишь звук [М], и Нет — если не слышишь.",
+      "difficulty": "core",
+      "items": ["мама", "рыба", "дом"],
+      "answer_ref": "L9015-E002",
+      "correctional_note": "Звук в разных позициях слова — другая операция, чем узнавание по картинке в задании 1."
+    },
+    {
+      "exercise_id": "L9015-E003",
+      "exercise_ref": "L9015-E003",
+      "type": "circle-choose",
+      "instruction": "Задание 3. Сколько раз слышится звук [М] в слове «мама»? Обведи число.",
+      "difficulty": "core",
+      "single_row": true,
+      "items": ["1", "2", "3"],
+      "answer_ref": "L9015-E003",
+      "correctional_note": "Счёт звуков в слове — количественный анализ."
+    },
+    {
+      "exercise_id": "L9015-E004",
+      "exercise_ref": "L9015-E004",
+      "type": "shape-trace-row",
+      "instruction": "Задание 1. Обведи фигуры по пунктиру, не отрывая карандаш, до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        { "shape": "circle", "caption": "Круги" },
+        { "shape": "oval", "caption": "Овалы" }
+      ],
+      "correctional_note": "Пропись — подготовка руки к письму."
+    },
+    {
+      "exercise_id": "L9015-E005",
+      "exercise_ref": "L9015-E005",
+      "type": "trace-and-color-picture",
+      "instruction": "Задание 2. Обведи картинку по контуру и раскрась её.",
+      "difficulty": "intro",
+      "picture": "dog",
+      "correctional_note": "Крупная картинка для обводки и раскрашивания — развитие моторики."
+    }
+  ],
+  "assets_used": [],
+  "production_note": "Печатается как «Лист 15.1» (E001-E003) + «Лист 15.2» — ПРОПИСЬ (E004-E005). НЕ реестровый урок (нет позиции в curriculum.json) — КТП8, реальный номер в проекте 15 (второе из двух прохождений темы, первое — russkiy-yazyk-g1-l-0005/реальный 14)."
+}

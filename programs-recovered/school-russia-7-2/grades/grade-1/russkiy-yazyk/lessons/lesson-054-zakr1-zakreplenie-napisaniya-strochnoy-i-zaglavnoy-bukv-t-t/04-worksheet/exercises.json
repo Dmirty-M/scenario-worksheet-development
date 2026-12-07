@@ -1,0 +1,69 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9079",
+  "description": "Задания листа 79 (реальный урок 79). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L9079-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9079",
+      "objective_id": "obj-1-t-v-uzkoy-stroke",
+      "skill_id": "write-lowercase-t-narrow",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-strip",
+      "difficulty": "intro",
+      "cognitive_operation": "перенос письма буквы с крупной строки на узкую",
+      "duplication_signature": "propis-letter-t-narrow-self",
+      "instruction": "Задание 1. Пропиши букву т самостоятельно.",
+      "answer_model": {
+        "пять строк": "буква т в узкой строке"
+      },
+      "expected_error": "Буквы слипаются между собой в узкой строке.",
+      "hint": "Оставляй между буквами промежуток в палец.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9079-E001",
+      "status": "CONTENT_READY",
+      "source_note": "«Прописи. Часть 2», с. 43 файла, задание ①, строки с образцами по краям."
+    },
+    {
+      "exercise_id": "L9079-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9079",
+      "objective_id": "obj-2-slogi-s-t",
+      "skill_id": "write-syllables-with-t",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-strip",
+      "difficulty": "core",
+      "cognitive_operation": "письмо слога без отрыва карандаша",
+      "duplication_signature": "propis-syllables-t-slanted",
+      "instruction": "Задание 2. Напиши слоги.",
+      "answer_model": {
+        "слоги": "та, то, ти, ат — по одной строке"
+      },
+      "expected_error": "Пишет буквы по отдельности, без соединительной линии.",
+      "hint": "Смотри, где кончается первая буква, — оттуда и веди линию.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9079-E002",
+      "status": "CONTENT_READY",
+      "source_note": "«Прописи. Часть 2», с. 43 файла, блок соединений. Взяты только строки с косой разметкой; строки без неё ушли на лист 80."
+    },
+    {
+      "exercise_id": "L9079-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9079",
+      "objective_id": "obj-3-glasnaya-na-sluh",
+      "skill_id": "hear-vowel-in-syllable",
+      "pedagogical_role": "assessment",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "выделение гласного звука из слога на слух",
+      "duplication_signature": "hear-vowel-in-syllable-t",
+      "instruction": "Задание 3. Послушай слоги. Запиши в каждую клетку гласную букву.",
+      "answer_model": {
+        "ответы": "а, о, и, у, а, у"
+      },
+      "expected_error": "В последних клетках пишет согласную, потому что ждёт гласную на втором месте.",
+      "hint": "Слушай, какой звук тянется.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9079-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Слог «ту» в заданиях 1 и 2 не писался: задание проверяет слух, а не память о строках."
+    }
+  ]
+}

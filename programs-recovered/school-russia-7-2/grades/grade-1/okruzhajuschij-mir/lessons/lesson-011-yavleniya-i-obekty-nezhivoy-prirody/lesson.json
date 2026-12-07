@@ -1,0 +1,114 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Неживая природа вокруг нас",
+  "slug": "yavleniya-i-obekty-nezhivoy-prirody",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2450,
+    "calculated_duration_seconds": 2450,
+    "teacher_speech_seconds": 1645,
+    "student_activity_seconds": 465,
+    "worksheet_seconds": 320,
+    "pause_seconds": 0,
+    "transition_seconds": 120,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+
+  "learning_objectives": [
+    "Образовательные: назвать объекты неживой природы (солнце, звёзды, воздух, вода, камни, песок) и дать ребёнку проверяемый способ отличить живое от неживого — четыре вопроса.",
+    "Развивающие: отделение признака «движется» от признака «живое»; перенос способа проверки на новый объект.",
+    "Коррекционные (вариант 7.2): критерий разложен на четыре отдельных вопроса, которые задаются по одному; трудный случай в каждом задании ровно один.",
+    "Воспитательные: понимание, что без солнца, воды и воздуха живое жить не может."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет догадку вопросами, а не угадывает."],
+    "metasubject": ["Применяет один и тот же способ проверки к разным объектам."],
+    "subject": ["Ребёнок называет объекты неживой природы, объясняет по четырём признакам, почему предмет неживой, и собирает сцену, где есть и живое, и неживое."]
+  },
+  "prerequisite_knowledge": [
+    "Что такое природа и чем она отличается от рукотворного (реальный урок 11).",
+    "Четыре признака живого (реальный урок 13).",
+    "Где живёт живое (реальный урок 14).",
+    "Путь вещи от природного материала к предмету (реальный урок 12) — нужен для устного задания 2."
+  ],
+  "new_concepts": [
+    "Неживая природа: солнце, звёзды, луна, воздух, вода, камни, песок.",
+    "Способ проверки — четыре вопроса: растёт? ест? дышит? есть ли детки?",
+    "Движение не признак жизни: река течёт, но неживая; дерево стоит, но живое.",
+    "Живое не может жить без солнца, воды и воздуха."
+  ],
+  "vocabulary": ["неживая природа", "живая природа", "признак", "воздух", "рукотворное"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка (config/lesson-structure.json). Сцены lesson_stage=vocabulary в уроке нет." },
+  "skills": ["recognise-nonliving", "apply-four-signs", "compose-nature-scene"],
+  "correctional_development_focus": [
+    "Критерий «живое» не повторяется определением, а превращается в четыре отдельных вопроса, которые ведущая задаёт по одному и загибает пальцы.",
+    "Главная ошибка возраста (движение = жизнь) вынесена в отдельную сцену и разобрана на двух противоположных примерах: река и дерево.",
+    "В каждом задании ровно один трудный объект: вода в задании 1, ель в задании 2 — вся нагрузка сосредоточена в одном месте.",
+    "В устных заданиях трудный случай стоит последним (сосулька, снеговик), когда приём уже отработан на лёгких.",
+    "В задании 3 минимальный вариант назван прямо («солнце, камень, дерево»), чтобы снять страх «не знаю, что рисовать», но набор остаётся на выбор ребёнка.",
+    "Физкультминутка сидя и по теме: ребёнок телом показывает разницу между замершим камнем и тянущимся деревом.",
+    "Объём речи ведущей сокращён до 3,5 страниц Word по требованию пользователя 2026-10-17 — вдвое меньше, чем в реальных уроках 11-16."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 320, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первый урок комплекта реальных уроков 17-22. Один лист 17, три задания без самостоятельного письма: обведение, зачёркивание, рисование. Два устных задания. Одна физкультминутка строго между проверкой задания 1 и заданием 2.",
+    "supports": ["четыре вопроса вместо одного определения", "один трудный объект на задание", "трудный случай последним в устных заданиях", "названный минимальный вариант рисунка"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass", "pourochnye-razrabotki-okruzhayuschiy-mir-1-klass", "okruzhayuschiy-mir-1-klass-1-chast"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая тема №11 «Явления и объекты неживой природы», первое прохождение: здесь ОБЪЕКТЫ, явления вынесены на реальный урок 18. Реальный номер урока в проекте — 17, рабочий лист 17 (запрос пользователя 2026-10-17). Методическая основа — 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md, уроки 5 и 6; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-17", "author": "production-manager (комплект «1 класс, окружающий мир, реальные уроки 17-22»)", "summary": "Урок произведён целиком: script.data.json (17 сцен, 40:50), exercises.json, content.json (лист 17, 3 задания), answers.md, sources.md. Реальный номер 17. Объём речи ведущей сокращён до 3,5 страниц Word по требованию пользователя — структура 17 сцен вместо 18, объяснения короче, детское время сохранено." }
+  ],
+  "created_at": "2026-08-19T09:16:51.664Z",
+  "updated_at": "2026-10-17T00:00:00.000Z"
+}

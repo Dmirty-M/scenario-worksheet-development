@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g2-l-0017",
+  "real_lesson_number": 18,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Требование пользователя 2026-09-26 + правило «45:00 — пол».",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie", "content": "ответ на открытый вопрос урока 16" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 190, "scene": "scene-02-forma-zemli-i-globus", "content": "форма Земли, глобус как модель" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 185, "scene": "scene-03-chto-na-globuse", "content": "суша и вода, воды больше" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 195, "scene": "scene-04-usloviya-zhizni", "content": "пять условий жизни, удобное место Земли" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 165, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — чего не хватает на планете" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 200, "scene": "scene-06-den-i-noch", "content": "вращение вокруг себя (сутки) и вокруг Солнца (год)" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 160, "scene": "scene-07-zhivaya-planeta", "content": "почему планета «живая»; переход к разделу «Человек и природа»" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 155, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — цепочка последствий" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 130, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 125, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 70 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 125, "scene": "scene-11-zad1-proverka", "exercise_number": 1 },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "«движения Земли», сидя" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 125, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 65 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 135, "scene": "scene-14-zad2-proverka", "exercise_number": 2 },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 160, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 90 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 150, "scene": "scene-16-zad3-proverka", "exercise_number": 3 },
+    { "block_id": "block-17", "stage": "summary", "seconds": 150, "scene": "scene-17-itog", "content": "3 главные мысли + вопрос, открывающий раздел" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1935,
+    "student_activity_seconds": 405,
+    "worksheet_seconds": 225,
+    "transition_seconds": 135,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

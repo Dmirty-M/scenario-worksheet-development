@@ -1,0 +1,73 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0024",
+  "description": "Задания урока (task_attempt/task_review) — лист 57.1. Чередование У/у в строке, диктовка слов и диктовка имён.",
+  "exercises": [
+    {
+      "exercise_id": "L0024-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0024",
+      "objective_id": "obj-1-cheredovanie-v-stroke",
+      "skill_id": "alternate-letter-height",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "удержание порядка чередования двух букв разного роста внутри одной строки",
+      "instruction": "Пропиши самостоятельно до конца строки.",
+      "task_content": {
+        "rows": 4,
+        "order_rows_1_2": ["upper", "lower", "upper"],
+        "order_rows_3_4": ["lower", "upper", "lower"],
+        "above_caption_rows": [1, 3],
+        "kosaya_narrow": true,
+        "cap_guide": true
+      },
+      "answer_model": { "критерий": "в строке нет двух одинаковых букв подряд; третья строка начинается с маленькой буквы" },
+      "expected_error": "Сбой в конце строки; третья строка начата с большой буквы по привычке.",
+      "hint": "Говори вслух перед каждой буквой: большая, маленькая.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0024-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Траектории букв — 111/Поурочные разработки/Описание написания букв.docx."
+    },
+    {
+      "exercise_id": "L0024-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0024",
+      "objective_id": "obj-2-diktovka-slov",
+      "skill_id": "write-first-letter",
+      "pedagogical_role": "check",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "выделение первого звука слова на слух и запись соответствующей строчной буквы",
+      "instruction": "Послушай внимательно слова. Запиши в каждую ячейку первую букву слова.",
+      "task_content": { "cells": 6, "words": ["УЛЕЙ", "ИГЛЫ", "АРФА", "УСЫ", "ИНДЕЙКА", "УГОЛЬ"] },
+      "answer_model": { "ответ": ["у", "и", "а", "у", "и", "у"], "проверка": "буква у встречается ровно три раза" },
+      "expected_error": "Пишет у там, где слышится и или а — ориентируется на «букву урока».",
+      "hint": "Скажи слово медленно и послушай самое начало.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0024-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Формат слуховой работы — 111/Учебники/Азбука_1_класс_1_часть.md, стр. 39."
+    },
+    {
+      "exercise_id": "L0024-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0024",
+      "objective_id": "obj-3-diktovka-imen",
+      "skill_id": "write-capital-first-letter",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "двойное решение: какая буква и какого она роста",
+      "instruction": "Послушай внимательно имена. Запиши в каждую ячейку первую букву имени. Помни, что имена пишутся с большой буквы!",
+      "task_content": { "cells": 4, "names": ["УЛЬЯНА", "ИРИНА", "УСТИН", "АЛЛА"] },
+      "answer_model": { "ответ": ["У", "И", "У", "А"], "критерий": "все буквы заглавные и заметно выше букв задания 2" },
+      "expected_error": "Буква выбрана верно, но написана строчной.",
+      "hint": "Сравни свою букву с буквами из задания 2 — здесь она должна быть выше.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0024-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Правило большой буквы в именах — Азбука, общее правило оформления."
+    }
+  ]
+}

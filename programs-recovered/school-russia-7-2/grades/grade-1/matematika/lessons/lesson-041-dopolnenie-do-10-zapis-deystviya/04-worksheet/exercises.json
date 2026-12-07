@@ -1,0 +1,138 @@
+{
+  "lesson_id": "matematika-g1-l-0041",
+  "description": "Задания урока (task_attempt/task_review) — лист 74. Дополнение до 10 по картинкам, равенство с пропущенным вторым слагаемым, пары чисел до 10.",
+  "exercises": [
+    {
+      "exercise_id": "L0041-E001",
+      "lesson_id": "matematika-g1-l-0041",
+      "objective_id": "obj-1-ne-hvataet-po-kartinkam",
+      "skill_id": "complete-to-ten-by-picture",
+      "pedagogical_role": "intro",
+      "exercise_type": "count-and-complete-to-ten",
+      "difficulty": "intro",
+      "cognitive_operation": "нахождение недостающей части целого при наглядной опоре",
+      "instruction": "Посчитай предметы и запиши в клетку, сколько не хватает до 10.",
+      "task_content": {
+        "rows": [
+          {
+            "icon": "зонт",
+            "count": 7,
+            "answer": 3
+          },
+          {
+            "icon": "клевер",
+            "count": 4,
+            "answer": 6
+          },
+          {
+            "icon": "мишень",
+            "count": 8,
+            "answer": 2
+          },
+          {
+            "icon": "овечка",
+            "count": 6,
+            "answer": 4
+          },
+          {
+            "icon": "йо-йо",
+            "count": 9,
+            "answer": 1
+          }
+        ]
+      },
+      "answer_model": {
+        "по строкам": [
+          3,
+          6,
+          2,
+          4,
+          1
+        ]
+      },
+      "expected_error": "Записывает в клетку количество картинок вместо того, чего не хватает.",
+      "hint": "Считай от своего числа дальше до десяти и загибай пальцы.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0041-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Самое наглядное задание листа: количество видно глазами, искать надо только дополнение. Количества идут не по возрастанию (7, 4, 8, 6, 9), чтобы ответ нельзя было угадать по порядку. Способ самопроверки, который даёт ведущая: два числа строки вместе всегда дают 10."
+    },
+    {
+      "exercise_id": "L0041-E002",
+      "lesson_id": "matematika-g1-l-0041",
+      "objective_id": "obj-2-propuschennoe-slagaemoe",
+      "skill_id": "fill-missing-addend",
+      "pedagogical_role": "practice",
+      "exercise_type": "missing-addend-to-ten",
+      "difficulty": "core",
+      "cognitive_operation": "нахождение неизвестного слагаемого при известной сумме",
+      "instruction": "Впиши пропущенное число.",
+      "task_content": {
+        "items": [
+          "7 + ⬜ = 10",
+          "4 + ⬜ = 10",
+          "8 + ⬜ = 10",
+          "6 + ⬜ = 10",
+          "2 + ⬜ = 10"
+        ]
+      },
+      "answer_model": {
+        "по строкам": [
+          3,
+          6,
+          2,
+          4,
+          8
+        ]
+      },
+      "expected_error": "Пишет в окошко десятку, потому что привык, что в окошко идёт ответ.",
+      "hint": "В окошко никогда не попадёт число больше девяти.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0041-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Главная трудность — место пропуска: впервые в корпусе окошко стоит НЕ после знака равно. Чтобы это не превратилось во вторую трудность сразу, пропуск во всех пяти записях стоит на одном и том же месте. Первые числа 7, 4, 8, 6 повторяют задание 1 — это сознательная опора: ребёнок уже нашёл эти дополнения по картинкам и теперь переносит их в запись. Пары «8 + 2» и «2 + 8», «4 + 6» и «6 + 4» дают наблюдение для проверки."
+    },
+    {
+      "exercise_id": "L0041-E003",
+      "lesson_id": "matematika-g1-l-0041",
+      "objective_id": "obj-3-pary-do-10",
+      "skill_id": "match-pairs-to-ten",
+      "pedagogical_role": "check",
+      "exercise_type": "match-pairs-sum-ten",
+      "difficulty": "challenge",
+      "cognitive_operation": "подбор пары к числу по заданной сумме",
+      "instruction": "Соедини числа, которые вместе дают 10.",
+      "task_content": {
+        "left": [
+          "3",
+          "6",
+          "2",
+          "9"
+        ],
+        "right": [
+          "4",
+          "8",
+          "7",
+          "1"
+        ]
+      },
+      "answer_model": {
+        "пары": [
+          "3 — 7",
+          "6 — 4",
+          "2 — 8",
+          "9 — 1"
+        ]
+      },
+      "expected_error": "Соединяет одинаковые числа или числа, стоящие рядом по порядку.",
+      "hint": "Досчитай от числа слева до десяти и найди получившееся число справа.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0041-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Записей со знаками здесь нет вовсе — только числа: это самая свёрнутая форма дополнения и потому самая трудная. Правые числа стоят не в порядке ответов (4, 8, 7, 1 при ответах 7, 4, 8, 1), поэтому пары нельзя соединить «сверху вниз». У каждого числа ровно одна пара — ошибиться похожестью нельзя."
+    }
+  ]
+}

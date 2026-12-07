@@ -1,0 +1,58 @@
+{
+  "lesson_id": "russkiy-yazyk-g4-l-0003",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Повторяем состав слова",
+  "student_instructions_header": "Реши задания. После каждого — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L003-E001",
+      "exercise_ref": "L003-E001",
+      "type": "write-answer",
+      "instruction": "Прочитай слова: сад, садик, садовник, посадка. Найди и запиши общую часть — корень.",
+      "difficulty": "core",
+      "items": [
+        "сад",
+        "садик",
+        "садовник",
+        "посадка"
+      ],
+      "answer_ref": "L003-E001"
+    },
+    {
+      "exercise_id": "L003-E002",
+      "exercise_ref": "L003-E002",
+      "type": "circle-choose",
+      "instruction": "Обведи кружком слова, которые являются однокоренными к слову «лес».",
+      "difficulty": "core",
+      "items": [
+        "лесной",
+        "лесть",
+        "лесник",
+        "лестница",
+        "перелесок"
+      ],
+      "answer_ref": "L003-E002"
+    },
+    {
+      "exercise_id": "L003-E003",
+      "exercise_ref": "L003-E003",
+      "type": "sort-classify",
+      "instruction": "Раздели слова на две группы: «Есть приставка» и «Нет приставки».",
+      "difficulty": "core",
+      "items": [
+        "полёт",
+        "перелёт",
+        "стол",
+        "подстолье",
+        "мороз",
+        "заморозки"
+      ],
+      "columns": [
+        "Есть приставка",
+        "Нет приставки"
+      ],
+      "answer_ref": "L003-E003"
+    }
+  ],
+  "assets_used": []
+}

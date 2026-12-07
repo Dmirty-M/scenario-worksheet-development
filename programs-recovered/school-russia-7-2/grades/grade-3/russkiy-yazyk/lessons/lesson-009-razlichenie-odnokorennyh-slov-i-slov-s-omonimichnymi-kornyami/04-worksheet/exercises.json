@@ -1,0 +1,45 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0009",
+  "exercises": [
+    {
+      "exercise_id": "L009-E001", "lesson_id": "russkiy-yazyk-g3-l-0009", "objective_id": "obj-bazovoe-razlichenie-pary",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots", "pedagogical_role": "practice", "exercise_type": "circle-choice-two-options",
+      "cognitive_operation": "recognition", "difficulty": "intro", "support_level": "example-provided", "visual_support": true,
+      "instruction": "Проверь дважды. Обведи верный ответ: «родственные» или «только похожи».",
+      "task_content": { "pair": ["кот", "котёнок"], "options": ["родственные", "только похожи"] },
+      "answer_model": { "correct_answer": "родственные", "distractor_objects": ["только похожи"], "distractor_note": "Одна явная пара, минимальная операциональная нагрузка (OVZ п.7)." },
+      "estimated_time_seconds": 90, "expected_error": "Ребёнок не проверяет второй признак и отвечает интуитивно.",
+      "hint": "Котёнок — это детёныш кота? Про одно ли дело?", "script_reference": "scene-03-zadanie-1-popytka", "worksheet_location": "L009-E001", "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L009-E002", "lesson_id": "russkiy-yazyk-g3-l-0009", "objective_id": "obj-tretiy-lishniy-omonim",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots", "pedagogical_role": "reinforce", "exercise_type": "cross-out-odd",
+      "cognitive_operation": "comparison", "difficulty": "core", "support_level": "visual-support", "visual_support": true,
+      "instruction": "Зачеркни лишнее слово.",
+      "task_content": { "word_group": ["сок", "сочный", "соковыжималка", "сокол"], "related_words": ["сок", "сочный", "соковыжималка"], "trap_word": "сокол" },
+      "answer_model": { "correct_answer": "сокол (лишнее)", "distractor_objects": ["сокол"], "distractor_note": "Максимум 1 ловушка на группу (без увеличения против l-0006)." },
+      "estimated_time_seconds": 100, "expected_error": "Ребёнок зачёркивает «соковыжималка» как самое длинное слово, не применив алгоритм.",
+      "hint": "Сокол — это про сок, или про что-то другое?", "script_reference": "scene-06-zadanie-2-popytka", "worksheet_location": "L009-E002", "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L009-E003", "lesson_id": "russkiy-yazyk-g3-l-0009", "objective_id": "obj-sortirovka-2-gruppy",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots", "pedagogical_role": "reinforce", "exercise_type": "sort-into-frames-with-checkbox",
+      "cognitive_operation": "classification", "difficulty": "challenge", "support_level": "full-scaffold", "visual_support": true,
+      "instruction": "Собери слова в две рамки: «Родственники» и «Только похожи». Отмечай галочку у каждого слова.",
+      "task_content": { "word_list": ["пять", "пятно", "пятый", "пятёрка"], "frame_1_label": "Родственники", "frame_1_words": ["пять", "пятый", "пятёрка"], "frame_2_label": "Только похожи", "frame_2_words": ["пятно"] },
+      "answer_model": { "correct_answer": "Родственники: пять, пятый, пятёрка. Только похожи: пятно.", "distractor_objects": [], "distractor_note": "Новый тип операции — активная сортировка, не узнавание готовой пары (OVZ п.7). Правка 2026-08-20 (запрос пользователя): слова «пятнистый»/«пятнышко» убраны из задания." },
+      "estimated_time_seconds": 130, "expected_error": "Ребёнок кладёт «пятно»/«пятнистый»/«пятнышко» в рамку «Родственники» по созвучию с «пять», не проверив значение.",
+      "hint": "Пятно — это про число пять, или про грязное место?", "script_reference": "scene-08-zadanie-3-popytka", "worksheet_location": "L009-E003", "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L009-E004", "lesson_id": "russkiy-yazyk-g3-l-0009", "objective_id": "obj-itogovoe-zakreplenie",
+      "skill_id": "distinguishing-related-words-from-homonymous-roots", "pedagogical_role": "check", "exercise_type": "sort-into-two-labeled-groups",
+      "cognitive_operation": "classification", "difficulty": "challenge", "support_level": "minimal-support", "visual_support": true,
+      "instruction": "Раздели слова на две группы: родственники слова НОС и родственники слова НОСИТЬ.",
+      "task_content": { "word_list": ["нос", "носик", "переносица", "носатый", "носить", "поднос", "носильщик"], "group_1_label": "НОС", "group_1_words": ["нос", "носик", "переносица", "носатый"], "group_2_label": "НОСИТЬ", "group_2_words": ["носить", "поднос", "носильщик"] },
+      "answer_model": { "correct_answer": "НОС: нос, носик, переносица, носатый. НОСИТЬ: носить, поднос, носильщик.", "distractor_objects": [], "distractor_note": "Возврат к материалу приветствия (слова «нос» и «носить») — максимальная самостоятельность." },
+      "estimated_time_seconds": 110, "expected_error": "Ребёнок относит «поднос» к группе НОС по созвучию.",
+      "hint": "Поднос — это то, на чём НОСЯТ еду, или часть лица?", "script_reference": "scene-10-zadanie-4-popytka", "worksheet_location": "L009-E004", "status": "DRAFT"
+    }
+  ]
+}

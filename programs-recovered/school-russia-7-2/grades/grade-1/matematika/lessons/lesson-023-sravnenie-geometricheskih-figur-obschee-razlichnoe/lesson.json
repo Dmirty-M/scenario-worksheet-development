@@ -1,0 +1,149 @@
+{
+  "lesson_id": "matematika-g1-l-0023",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 23,
+  "title": "Сравниваем фигуры",
+  "slug": "sravnenie-geometricheskih-figur-obschee-razlichnoe",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2525,
+    "calculated_duration_seconds": 2525,
+    "teacher_speech_seconds": 1560,
+    "student_activity_seconds": 370,
+    "worksheet_seconds": 315,
+    "pause_seconds": 90,
+    "transition_seconds": 160,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить сравнивать геометрические фигуры по признакам (форма, число углов, размер), называя сначала общее, потом различное.",
+    "Развивающие: развитие анализа — выделение одного признака и удержание его на протяжении задания.",
+    "Коррекционные (вариант 7.2): сравнение идёт ПО ОДНОМУ признаку за раз; каждый признак проверяется физическим действием (палец ведёт по контуру, считает углы).",
+    "Воспитательные: аккуратность при обводке и доведение контура до конца."
+  ],
+  "planned_results": {
+    "personal": ["Доводит обводку фигуры до замкнутого контура, а не бросает на середине."],
+    "metasubject": ["Удерживает один признак сравнения и не смешивает его с другими."],
+    "subject": ["Ребёнок называет общее и различное у двух фигур, считает углы и записывает их число цифрой."]
+  },
+  "prerequisite_knowledge": [
+    "Распознавание круга, квадрата, треугольника, многоугольника (реальные уроки по геометрическим фигурам).",
+    "Письмо цифр 1-5 (реальные уроки с числами 1-5).",
+    "Работа с линейкой и проведение линий (реальные уроки по изображению фигур)."
+  ],
+  "new_concepts": [
+    "Сравнение начинается с общего, потом ищут различное.",
+    "Признаки сравнения: форма, число углов, размер.",
+    "Сравнивать нужно по одному признаку за раз.",
+    "Число углов спрятано в названии фигуры: треугольник — три, пятиугольник — пять."
+  ],
+  "vocabulary": ["общее", "различное", "угол", "признак"],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова предусмотрены только для русского языка (config/lesson-structure.json → vocabulary_required_subjects). Сцены lesson_stage=vocabulary в уроке математики нет."
+  },
+  "skills": ["trace-figure-and-count-corners", "classify-by-corners", "count-corners-write-digit"],
+  "correctional_development_focus": [
+    "Каждый признак сравнения проверяется действием, а не на глаз: палец ведёт по контуру и либо поворачивает, либо нет.",
+    "Порядок сравнения задан жёстко (сначала общее, потом различное) и проговаривается ребёнком вслух.",
+    "В задании 3 фигура стоит рядом со своей клеткой — ребёнок не удерживает в памяти, к чему относится ответ.",
+    "Числа ответов ограничены теми, которые ребёнок умеет писать (3, 4, 5); число углов круга называется словом, а не цифрой, потому что цифра 0 ещё не изучена.",
+    "Пара «квадрат — ромб» даёт одинаковое число углов: ребёнок обнаруживает, что одного признака бывает недостаточно, на конкретном случае, а не из объяснения.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения изображают фигуры руками."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 315,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, сравнение фигур. Один лист 40.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "признак проверяется пальцем, а не на глаз",
+      "жёсткий порядок сравнения",
+      "фигура рядом со своей клеткой ответа",
+      "ответы только из знакомых цифр",
+      "значки фигур проверены на однозначность чтения"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема №23 рабочей программы — «Сравнение геометрических фигур: общее, различное»; в title дан короткий детский вариант, из которого строится имя папки-поставки и docx. Реальный номер урока в проекте — 40, рабочий лист 40.1 (запрос пользователя 2026-10-10: комплект реальных уроков 40-47 математики). ПЕРВОЕ прохождение темы, пара к реальному уроку 41. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md (урок 23 «Многоугольник») и 111/Учебники/Математика_1_класс_1_часть.md; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-10", "author": "production-manager (комплект «1 класс, математика, реальные уроки 40-47»)", "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 40.1, 3 задания), answers.md, sources.md. Реальный урок 40, первое прохождение темы 23. Главное содержание: порядок сравнения (сначала общее, потом различное) и три признака. По итогам рендера листа набор фигур задания 2 сокращён до четырёх: значки овала и прямоугольника печатались как «яйцо» и как мелкий символ." }
+  ],
+  "created_at": "2026-08-19T09:16:57.154Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

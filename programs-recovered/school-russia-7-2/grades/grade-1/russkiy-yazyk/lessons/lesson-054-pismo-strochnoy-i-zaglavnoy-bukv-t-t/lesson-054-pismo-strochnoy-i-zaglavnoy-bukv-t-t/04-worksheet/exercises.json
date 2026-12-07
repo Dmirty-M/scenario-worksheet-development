@@ -1,0 +1,69 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0054",
+  "description": "Задания листа 77 (реальный урок 77). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0054-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-0054",
+      "objective_id": "obj-1-element-fonarik",
+      "skill_id": "write-propis-element",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-strip",
+      "difficulty": "intro",
+      "cognitive_operation": "письмо элемента буквы по строке прописи",
+      "duplication_signature": "propis-element-fonarik-t",
+      "instruction": "Задание 1. Пропиши элемент «Фонарик».",
+      "answer_model": {
+        "три строки": "элемент «Фонарик» прописан до конца строки"
+      },
+      "expected_error": "Наклонная стоит прямо, без наклона вправо.",
+      "hint": "Наклонная вниз, вверх по ней же, поворот.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0054-E001",
+      "status": "CONTENT_READY",
+      "source_note": "«Прописи. Часть 2», с. 42 файла, задание ①. Буква разбирается по частям ДО того, как появляется целиком, — так устроено само пособие."
+    },
+    {
+      "exercise_id": "L0054-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-0054",
+      "objective_id": "obj-2-strochnaya-t",
+      "skill_id": "write-lowercase-t",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-strip",
+      "difficulty": "core",
+      "cognitive_operation": "письмо строчной буквы по строкам с убывающей опорой",
+      "duplication_signature": "propis-letter-t-lower",
+      "instruction": "Задание 2. Пропиши букву т.",
+      "answer_model": {
+        "три строки": "буква т, три палочки в каждой"
+      },
+      "expected_error": "Пишет две палочки вместо трёх — получается буква п.",
+      "hint": "Считай палочки: их три.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0054-E002",
+      "status": "CONTENT_READY",
+      "source_note": "«Прописи. Часть 2», с. 42 файла, нижний блок. Готовая методическая прогрессия пособия: бледная буква → точки → образец в начале строки."
+    },
+    {
+      "exercise_id": "L0054-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-0054",
+      "objective_id": "obj-3-zvuk-t-v-slove",
+      "skill_id": "hear-sound-in-word",
+      "pedagogical_role": "assessment",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "различение наличия звука в слове независимо от его позиции",
+      "duplication_signature": "find-sound-t-in-pictures",
+      "instruction": "Задание 3. Обведи картинки, в названии которых есть звук [т].",
+      "answer_model": {
+        "обвести": "тигр, торт, кактус"
+      },
+      "expected_error": "Обводит только слова, которые начинаются со звука [т].",
+      "hint": "Произнеси слово целиком и дослушай до конца.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0054-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Позиции звука подобраны автором: начало (тигр), середина (кактус), начало и конец (торт)."
+    }
+  ]
+}

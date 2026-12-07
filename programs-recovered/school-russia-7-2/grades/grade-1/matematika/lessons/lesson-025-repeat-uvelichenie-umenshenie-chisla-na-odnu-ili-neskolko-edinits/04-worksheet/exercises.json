@@ -1,0 +1,82 @@
+{
+  "lesson_id": "matematika-g1-l-9045",
+  "description": "Задания урока (task_attempt/task_review) — лист 45.1. Обратное действие к реальному уроку 44: уменьшение на один.",
+  "exercises": [
+    {
+      "exercise_id": "L9045-E001",
+      "lesson_id": "matematika-g1-l-9045",
+      "objective_id": "obj-1-tsifra-7-po-pamyati",
+      "skill_id": "write-digit-7",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение цифры при минимальной опоре и без неё",
+      "instruction": "Напиши цифру 7. Считай: раз — крыша, два — ножка, три — перекладина.",
+      "task_content": {
+        "rows": [
+          { "caption": "Одна с точками — дальше сам.", "cells": [ { "cell": "digit", "value": "7" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+          { "caption": "А эта строчка — по памяти.", "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "критерий": "число цифр равно числу перекладин; перекладина посередине ножки" },
+      "expected_error": "По памяти перекладина уезжает вверх или исчезает.",
+      "hint": "Считай до трёх — перекладина третья и последняя.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9045-E001",
+      "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0025-E001", "reason": "Та же цифра при меньшей опоре: вторая строка пишется полностью по памяти. Это проверка усвоения, а не отработка движения.", "approved_by": "production-manager" },
+      "source_note": "Письмо цифры 7 — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 25."
+    },
+    {
+      "exercise_id": "L9045-E002",
+      "lesson_id": "matematika-g1-l-9045",
+      "objective_id": "obj-2-umenshit-na-odin",
+      "skill_id": "decrease-by-one",
+      "pedagogical_role": "check",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "действие с числом: назвать и записать предыдущее",
+      "instruction": "Я назову число — напиши число на один меньше.",
+      "task_content": {
+        "caption": "Пять чисел. Пиши то, которое стоит перед названным.",
+        "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ],
+        "dictation": [4, 7, 3, 6, 2]
+      },
+      "answer_model": { "ответ": [3, 6, 2, 5, 1], "критерий": "записано число, предшествующее названному" },
+      "expected_error": "Пишет число БОЛЬШЕ названного — действует по привычке реального урока 44, не дослушав слово «уменьши».",
+      "hint": "Покажи число на пальцах и загни один.",
+      "estimated_time_seconds": 85,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9045-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": { "repeats_exercise_id": "L0025-E003", "reason": "Формат диктовки тот же, но действие ОБРАТНОЕ. Именно одинаковый формат делает видимой разницу в слове: ребёнок не может решить задание по внешнему виду, он обязан услышать команду.", "approved_by": "production-manager" },
+      "source_note": "«Уменьшить на...» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 32 «Увеличить на... Уменьшить на...». Все ответы в пределах 1-6, то есть внутри изученного; ответа «ноль» нет, потому что цифра 0 ещё не изучена — поэтому в диктовке нет числа 1."
+    },
+    {
+      "exercise_id": "L9045-E003",
+      "lesson_id": "matematika-g1-l-9045",
+      "objective_id": "obj-3-zacherkni-odin",
+      "skill_id": "decrease-by-one-objects",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "trace-rows",
+      "difficulty": "challenge",
+      "cognitive_operation": "предметное выполнение уменьшения и запись результата",
+      "instruction": "Зачеркни один предмет и напиши, сколько осталось.",
+      "task_content": {
+        "rows": [
+          { "caption": "Зачеркни одну звёздочку.", "cells": [ { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "empty" } ] },
+          { "caption": "А здесь — один листочек.", "cells": [ { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "ответ": [6, 4], "критерий": "зачёркнут ровно один предмет в каждой строке; записано число оставшихся" },
+      "expected_error": "Зачёркивает больше одного предмета; пишет число, которое БЫЛО, а не сколько осталось.",
+      "hint": "Сначала сосчитай все, потом зачеркни один, потом сосчитай оставшиеся.",
+      "estimated_time_seconds": 95,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9045-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Предметное выполнение уменьшения — 111/Учебники/Математика_1_класс_1_часть.md (убрать один предмет из группы и пересчитать). Соединение предметного действия с числовым проговаривается в проверке: результат совпадает с заданием 2."
+    }
+  ]
+}

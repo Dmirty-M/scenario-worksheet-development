@@ -1,0 +1,159 @@
+{
+  "lesson_id": "matematika-g1-l-0036",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 36,
+  "title": "Верно или неверно",
+  "slug": "vernye-istinnye-i-nevernye-lozhnye-predlozheniya-sostavlennye-otnositelno",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: ввести понятие верного и неверного предложения о наборе фигур и о числах; научить проверять предложение по набору.",
+    "Развивающие: развитие умения удерживать предложение целиком и сверять его с тем, что видно.",
+    "Коррекционные (вариант 7.2): набор напечатан рядом с предложениями, память не нагружается; ответ — один знак в клетке.",
+    "Воспитательные: сказанное можно проверить, а не принимать на веру."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проверяет каждое предложение отдельно, не ставя подряд одинаковые знаки."
+    ],
+    "metasubject": [
+      "Сверяет словесное утверждение с наглядными данными."
+    ],
+    "subject": [
+      "Ребёнок определяет, верное предложение или неверное, делает предложение верным числом и находит неверное предложение о числах."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Счёт предметов и фигур в пределах 10 (реальные уроки 13-53).",
+    "Знаки больше, меньше, равно и сравнение чисел (реальные уроки 36, 37).",
+    "Разница «больше на сколько» (реальный урок 62).",
+    "Проверка готовой записи (реальные уроки 60, 63)."
+  ],
+  "new_concepts": [
+    "Предложение бывает верным и неверным.",
+    "Верность предложения проверяют по набору, а не угадывают.",
+    "Неверное предложение можно сделать верным, если изменить число."
+  ],
+  "vocabulary": [
+    "верно",
+    "неверно",
+    "предложение",
+    "проверить"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "judge-statement-about-set",
+    "complete-statement-with-number",
+    "find-false-statement-about-numbers"
+  ],
+  "correctional_development_focus": [
+    "Набор напечатан прямо над предложениями — проверка идёт глазами, а не по памяти.",
+    "В задании 1 первое предложение верное: стратегия «ставить везде минус» ломается сразу.",
+    "Ответ — знак «+» или «−» в клетке, одна и та же форма, что на реальных уроках 23, 25 и 28.",
+    "В задании 3 набора нет: все данные названы словами внутри предложения — подготовка к работе с утверждением без картинки.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое занятие о верных и неверных предложениях. Один лист 64.1, три задания. Нужен только карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "набор всегда виден рядом с предложениями",
+      "неверное предложение в каждом задании только одно",
+      "ответ одним знаком, без письма слов",
+      "числа в пределах 10"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Верные (истинные) и неверные (ложные) предложения, составленные относительно заданного набора математических объектов» (КТП 36). ПЕРВОЕ из двух занятий: здесь предложения ПРОВЕРЯЮТ, на реальном уроке 65 их ИСПРАВЛЯЮТ и подбирают набор под предложение. Реальный номер урока в проекте — 64, рабочий лист 64.1 (запрос пользователя 2026-11-20). Методическая основа — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 60-65»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 64.1, 3 задания), answers.md, sources.md. Первое занятие темы КТП 36: проверка предложений о наборе фигур и о числах."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.300Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

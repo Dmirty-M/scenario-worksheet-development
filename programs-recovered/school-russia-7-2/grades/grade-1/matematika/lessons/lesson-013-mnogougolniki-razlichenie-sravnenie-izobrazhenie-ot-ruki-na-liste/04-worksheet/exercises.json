@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g1-l-0013",
+  "description": "Задания урока (task_attempt/task_review). Строка обводки цифры 4 — только в content.json (L013-E004), НЕ разбирается устно.",
+  "exercises": [
+    {
+      "exercise_id": "L013-E001", "lesson_id": "matematika-g1-l-0013", "exercise_type": "cross-out-odd", "difficulty": "intro",
+      "instruction": "Три фигуры — многоугольники (есть углы), одна — нет. Зачеркни фигуру без углов.",
+      "task_content": { "options": ["треугольник", "круг", "квадрат", "ромб"] },
+      "answer_model": { "треугольник": true, "круг": false, "квадрат": true, "ромб": true },
+      "worksheet_location": "L013-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L013-E002", "lesson_id": "matematika-g1-l-0013", "exercise_type": "draw", "difficulty": "core",
+      "instruction": "От точки А начерти квадрат. Все стороны — по 3 клетки.",
+      "task_content": { "example_given": "точка А, квадрат 3×3 клетки" },
+      "answer_model": "Квадрат со стороной 3 клетки (15мм), все углы прямые.",
+      "worksheet_location": "L013-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E001",
+        "reason": "Общая тема урока (многоугольники) одна на все 3 задания, но exercise_type РАЗНЫЙ (cross-out-odd vs draw) и операция принципиально другая — не узнавание готовой фигуры, а самостоятельное черчение.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L013-E003", "lesson_id": "matematika-g1-l-0013", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Сколько углов у треугольника? Обведи число.",
+      "task_content": { "options": ["2", "3", "4"] },
+      "answer_model": "3",
+      "worksheet_location": "L013-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L013-E001",
+        "reason": "Третья операция — количественное сравнение углов у многоугольников (треугольник vs квадрат), не узнавание и не черчение.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

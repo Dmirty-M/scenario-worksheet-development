@@ -1,0 +1,166 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g3-l-0020",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g3-sec-001",
+  "module": null,
+  "lesson_number": 20,
+  "title": "Разнообразие растений",
+  "slug": "raznoobrazie-rasteniy-zavisimost-vneshnego-vida-ot-usloviy-i",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1935,
+    "student_activity_seconds": 395,
+    "worksheet_seconds": 230,
+    "pause_seconds": 0,
+    "transition_seconds": 140,
+    "timing_status": "DRAFT",
+    "note": "РОВНО 45:00 (2700 сек) — требование пользователя 2026-09-26 + правило «45:00 — пол» (scripts/lib/timing.mjs DRAFT_RANGE.min = 2700). 18 сцен. Сумма timing_breakdown сходится без остатка: речь 1935 + активность ребёнка 395 + лист 230 + переходы 140 = 2700."
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Ввести ботанику и деление царства растений на пять групп.",
+    "Дать по одному существенному признаку каждой группы, связав его с местом обитания.",
+    "Показать на цветковых, что внешний вид растения зависит от условий (кактус, кувшинка, одуванчик).",
+    "Ввести понятие вида и объяснить, почему цветковых видов во много раз больше, чем хвойных."
+  ],
+  "planned_results": {
+    "personal": [
+      "внимательное отношение к растениям рядом с домом; наблюдение без срывания и выкапывания"
+    ],
+    "metasubject": [
+      "классификация по существенному признаку вопреки привычному внешнему",
+      "объяснение устройства объекта условиями его существования"
+    ],
+    "subject": [
+      "называет пять групп растений и признак каждой",
+      "делит растения по наличию цветков и плодов, не опираясь на «дерево или трава»",
+      "объясняет колючки кактуса, плавающий лист кувшинки и узкую хвоинку условиями обитания"
+    ]
+  },
+  "prerequisite_knowledge": [
+    "почва как источник питания растений — okruzhajuschij-mir-g3-l-0019 (реальный урок 19)",
+    "испарение воды и потеря её через поверхность — okruzhajuschij-mir-g3-l-0017 (реальный урок 17); нужны для объяснения колючек и хвоинок",
+    "приём деления на группы по существенному признаку — из курса"
+  ],
+  "new_concepts": [
+    "ботаника",
+    "водоросли",
+    "мхи",
+    "папоротники",
+    "хвойные",
+    "цветковые",
+    "вид"
+  ],
+  "vocabulary": [
+    "морская капуста",
+    "можжевельник",
+    "лиственница",
+    "кувшинка"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только предмет «русский язык» (config/lesson-structure.json)."
+  },
+  "skills": [
+    "соотнесение группы растений с существенным признаком",
+    "классификация по строению вопреки привычному делению",
+    "письменное объяснение признака условиями обитания"
+  ],
+  "correctional_development_focus": [
+    "Семь новых понятий — больше обычного, но пять из них это НАЗВАНИЯ ГРУПП, которые вводятся одним списком и затем разбираются по одной с опорой на место обитания. Ребёнок запоминает не семь независимых слов, а одну схему «где живёт → как выглядит».",
+    "Ни один признак не подаётся как то, что надо зазубрить: каждый объясняется условиями. В проверке задания 1 это названо прямо.",
+    "Две устойчивые детские ошибки разбираются явно: «цветок папоротника» (сказка) и «лиственница — лиственное дерево» (название обманывает).",
+    "В задании 2 привычное деление «дерево или трава» намеренно обезврежено подбором объектов, и ловушка названа ребёнку ДО паузы.",
+    "Домашнее задание требует только смотреть: прямо сказано ничего не рвать и не выкапывать."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 230,
+    "diversity_status": "AUTHORED",
+    "novelty_status": "AUTHORED",
+    "answers_status": "AUTHORED"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс — одна сквозная схема «место объясняет вид» вместо списка признаков, явный разбор двух устойчивых заблуждений.",
+    "supports": [
+      "урок открывается наглядным противоречием (четыре непохожих растения) и закрывается его объяснением",
+      "сквозной вопрос «где растёт — и почему оно поэтому такое?» повторяется для каждой группы",
+      "ловушки заданий названы до паузы, а не после",
+      "в устном задании 1 два последних пункта (клён, лиственница) специально показывают, что внешность и название обманывают"
+    ],
+    "review_status": "AUTHORED"
+  },
+  "script_worksheet_alignment": {
+    "status": "AUTHORED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"
+    ],
+    "status": "NEEDS_SOURCE",
+    "note": "Реестровая тема КТП №20: «Разнообразие растений: зависимость внешнего вида от условий и места обитания». Фактическая основа — 111/Учебники/Окружающий_мир_3_класс_1_часть.md, раздел «Разнообразие растений» — см. 01-sources/sources.md. Часть про зависимость внешнего вида от условий (кактус, кувшинка) в этом разделе учебника прямо не разобрана — она добавлена как выполнение реестровой формулировки темы и опирается на общеизвестные примеры; это честно отмечено в sources.md §3."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-09-26",
+      "author": "оркестратор (прямой запрос пользователя — следующие 5 уроков окружающего мира 3 класса)",
+      "summary": "Урок произведён полностью: сценарий 18 сцен ровно на 45:00, лист 20 из трёх заданий (соединение группы с признаком, группировка по наличию цветков и плодов, письменное объяснение через условия), ключ ответов. 2 устных задания + 3 письменных, без проверочной работы и листов по уровням. Реестровая формулировка темы требует ЗАВИСИМОСТИ внешнего вида от условий, поэтому каждая группа подаётся связкой «где живёт → поэтому так выглядит», а не списком признаков. Явно разобраны два устойчивых заблуждения: «цветок папоротника» и «лиственница — лиственное дерево». Источник — 111/Учебники/Окружающий_мир_3_класс_1_часть.md, раздел «Разнообразие растений»."
+    }
+  ],
+  "created_at": "2026-08-19T09:17:02.330Z",
+  "updated_at": "2026-09-26T00:00:00.000Z"
+}

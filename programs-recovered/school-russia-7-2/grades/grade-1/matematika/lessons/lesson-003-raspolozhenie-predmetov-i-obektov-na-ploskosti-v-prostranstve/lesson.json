@@ -1,0 +1,155 @@
+{
+  "lesson_id": "matematika-g1-l-0003",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 3,
+  "title": "Расположение предметов и объектов на плоскости, в пространстве: слева/справа, сверху/снизу, между; установление пространственных отношений",
+  "slug": "raspolozhenie-predmetov-i-obektov-na-ploskosti-v-prostranstve",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1260,
+    "student_activity_seconds": 235,
+    "worksheet_seconds": 200,
+    "pause_seconds": 185,
+    "transition_seconds": 235,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить определять и называть расположение предмета относительно другого: слева, справа, сверху, снизу.",
+    "Научить определять и называть расположение предмета МЕЖДУ двумя другими предметами.",
+    "Тренировать описание положения предмета связной фразой (не только показом)."
+  ],
+  "planned_results": {
+    "personal": [
+      "Проявляет готовность выполнять задания вместе с ведущим, не боится ошибиться при определении направления."
+    ],
+    "metasubject": [
+      "Описывать своими словами положение предмета в пространстве (источник: programmy-onlayn-shkola-matematika-1-4-klass, формулировка планируемых результатов)."
+    ],
+    "subject": [
+      "Устанавливать между объектами пространственные отношения «слева-справа», «сверху-снизу», «между» (источник: programmy-onlayn-shkola-matematika-1-4-klass, предметные результаты).",
+      "Правильно показывать и называть место предмета на плоскости листа и среди реальных предметов."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Счёт предметов в пределах 3 и порядковый счёт (первый/второй/третий) — из урока matematika-g1-l-0002.",
+    "Узнавание и называние простых бытовых предметов и геометрических фигур."
+  ],
+  "new_concepts": ["слева", "справа", "сверху", "снизу", "между"],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Блок словарных слов не создаётся: урок математики, не русского языка — см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects." },
+  "skills": [
+    "recognition-of-spatial-position",
+    "description-of-spatial-position-in-words"
+  ],
+  "correctional_development_focus": [
+    "Коррекция и развитие пространственных представлений и пространственной ориентировки (слева/справа относительно себя и объекта, сверху/снизу, между) через опору на практическое действие и устойчивый телесный ориентир (одна и та же рука ребёнка на весь урок).",
+    "Развитие произвольной регуляции деятельности и речевого опосредования практического действия — умение не только показать, но и словесно назвать положение предмета, с постепенным переходом от жеста к развёрнутой фразе.",
+    "Коррекция зрительного восприятия и дифференциации внешне похожих, но качественно различных пространственных отношений («между» — отношение к двум ориентирам одновременно, «рядом/около» — к одному) на основе сравнения и выделения существенного признака."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 200,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: замедленный темп, телесный маркер-опора (браслет на левой руке) как устойчивый ориентир на весь урок, одно действие за раз, запрет разворота персонажа лицом к ребёнку в заданиях на лево/право, коллинеарная раскладка с одной явной «обманкой» для задания на «между» (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters)",
+    "supports": [
+      "телесный маркер (браслет) на левой руке ребёнка",
+      "визуальные маркеры признака (разные для лево/право и верх/низ)",
+      "пример перед каждым из 3 заданий",
+      "короткие инструкции по одному действию",
+      "повтор ключевой опоры при разборе ошибки вместо повтора абстрактного правила"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Источник programmy-onlayn-shkola-matematika-1-4-klass подтверждён USER_APPROVED пользователем Aschool 2026-08-14 на уровне registries/sources/sources-index.json и registries/curriculum/curriculum.json (запись matematika-g1-l-0003, verified_by: curriculum-architect по решению пользователя Aschool, 2026-08-14) — это же решение явно разблокировало производство этого урока (наряду с l-0007..l-0010). Статус обновлён с NEEDS_SOURCE на USER_APPROVED без повторного отдельного прохода source-verifier для этого конкретного урока, т.к. подтверждение уже покрывает урок по имени в самой записи реестра. См. 01-sources/sources.md для полной таблицы источников (включая вспомогательные — учебник, поурочные разработки, стилистический образец m1-1-10)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.3",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-14", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    {
+      "version": "0.2",
+      "date": "2026-08-14",
+      "author": "primary-school-methodologist + mathematics-expert + adaptation-7-2-methodologist + ovz-lesson-adapter + lesson-timing-designer + script-activity-architect + lesson-script-architect + script-writer + presenter-speech-editor + script-timing-auditor (реальные отдельные subagent-проходы через Agent tool, /plan-lesson + /write-script)",
+      "summary": "01-sources/sources.md заполнен (компиляция из уже USER_APPROVED registries/sources/sources-index.json и curriculum.json, без придумывания). 00-brief/brief.md и 02-methodology/methodology.md заполнены полным составом ролей (методическая структура §1, предметная точность §1a от mathematics-expert — точные формулировки слева/справа/сверху/снизу/между, ошибка зеркальности, тернарность «между», 3 примера заданий на «между»; методические приёмы §2; коррекционно-развивающие приёмы 7.2 §3 от adaptation-7-2-methodologist; типичные ошибки §4; дифференциация §5). 08-qa/methodology-qa.md → OVZ Production Parameters заполнен ovz-lesson-adapter (телесный маркер на левой руке, запрет разворота персонажа, коллинеарная раскладка+обманка для «между», формы ответа, темп). 03-script/timing-plan.json/.md — 13 блоков, 2700 сек (ровно 45:00, в коридоре DRAFT 44:00-46:00) от lesson-timing-designer, activity_type уточнён script-activity-architect (убрано 22:35 подряд одного типа explanation — нарушение правила «нет 20 минут монолога подряд»). 03-script/script.data.json — скелет 13 сцен от lesson-script-architect, затем presenter_text и все содержательные поля заполнены script-writer (задание 1 слева/справа, задание 2 сверху/снизу, задание 3 между с коллинеарной раскладкой и обманкой-пеньком; домашнее задание с точным количеством элементов и заголовком 'Домашнее задание'; итоги называют все 5 понятий), отшлифован presenter-speech-editor. lesson.json обновлён: learning_objectives/planned_results/prerequisite_knowledge/new_concepts/correctional_development_focus/timing перенесены из этих материалов, provenance.status NEEDS_SOURCE→USER_APPROVED (источник уже подтверждён на уровне реестра 2026-08-14). Независимая техническая+содержательная проверка: node scripts/check-timing.mjs → PASS (45:00 точно, DELTA +00:00), node scripts/check-lesson-structure.mjs → PASS (все обязательные этапы, физкультминутка между заданием 1 и 2, vocabulary отсутствует корректно для математики); script-timing-auditor независимо подтвердил FINAL_TIMING_PASS=PASS_WITH_NOTES (рекомендация: живая читка сцен 2-4 перед SCRIPT_REVIEW, не блокирует DRAFT) и LESSON_STRUCTURE_PASS=PASS (физкультминутка на месте, task_review объясняют логику, а не просто ответ, домашнее задание конкретно и не сложнее заданий урока)."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-14",
+      "author": "production-manager (быстрый пилотный режим по решению координатора — далее без отдельных subagent-проходов по ролям, по аналогии с russkiy-yazyk-g4-l-0001 v0.2, кроме уже выполненных выше через реальные Agent-вызовы: worksheet-instructional-designer и exercise-content-designer тоже были реальными subagent-проходами перед переключением режима)",
+      "summary": "04-worksheet/content.json (скелет от worksheet-instructional-designer, 3 задания circle-choose: intro/core/challenge) и exercises.json (педагогическое содержание от exercise-content-designer — task_content/answer_model/estimated_time/expected_error/hint для L003-E001..E003, синхронизировано со script.data.json) созданы реальными subagent-проходами. Далее в быстром режиме: content.json финализирован детской формулировкой (worksheet-author-style, без отдельного вызова), 04-worksheet/content.md и 05-answers/answers.md написаны напрямую (ответы сверены построчно против correct_answer в script.data.json — расхождений нет; независимая проверка answer-key-reviewer/math-verifier НЕ проведена, ANSWER_KEY_PASS честно NOT_STARTED). 03-script/worksheet-mapping.md написан напрямую (все 3 задания имеют script_reference+exercise_id, все 6 task_attempt/task_review сцен имеют worksheet_link, объяснено заранее устно, ответ не раскрыт до task_review). Технические проверки: node scripts/check-timing.mjs → PASS (45:00 точно, DELTA +00:00, WORKSHEET script=200с = WORKSHEET exercises estimate=200с после синхронизации timing_breakdown трёх task_attempt сцен с estimated_time_seconds заданий); node scripts/check-lesson-structure.mjs → PASS (3 задания = лимит 1 класса, не превышен, совпадает со сценарием); node scripts/check-duplicates.mjs (local и --global) → 1 найденный MECHANICAL_DUPLICATE (L003-E001↔L003-E002, одинаковая механика circle-choose 3-в-ряд), зафиксирован как justified_repetition в exercises.json (обоснование: повтор ФОРМЫ ответа снижает когнитивную нагрузку на понимание формата задания для ребёнка 1 класса с ОВЗ 7.2, ось отношения/объекты/направление разные — соответствует docs/methodology/OVZ_CONTENT_STANDARD.md), exit code 0 после объяснения. novelty_status=PASSED — сверено вручную с уже существующим 04-worksheet/exercises.json урока matematika-g1-l-0007 (тот же раздел matematika-g1-sec-001, похожая тема) — пересечений объектов/точной механики не найдено (l-0007 использует другую механику: направление от НАЗВАННОГО предмета, двусоставная инструкция, схема комнаты); registries/exercises/exercises-index.json НЕ редактировался напрямую (общий реестр, параллельная работа других уроков раздела — по указанию координатора запись в реестр сделает оркестратор одним проходом после завершения всех 5 уроков раздела). node scripts/export-docx.mjs → output/docx/matematika-g1-l-0003.docx создан успешно. status: PLANNED → WORKSHEET_DRAFT."
+    }
+  ],
+  "created_at": "2026-08-14T04:02:48.636Z",
+  "updated_at": "2026-08-14T12:00:00.000Z"
+}

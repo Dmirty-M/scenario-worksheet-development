@@ -1,0 +1,169 @@
+{
+  "lesson_id": "matematika-g3-l-0009",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "matematika",
+  "section": "matematika-g3-sec-001",
+  "module": null,
+  "lesson_number": 9,
+  "title": "Измерение длины объекта, упорядочение по длине",
+  "slug": "izmerenie-dliny-obekta-uporyadochenie-po-dline",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1610,
+    "student_activity_seconds": 310,
+    "worksheet_seconds": 390,
+    "pause_seconds": 185,
+    "transition_seconds": 205,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Тренировать измерение длины реального/изображённого объекта линейкой (в см), включая случаи, когда объект не начинается строго от нуля линейки.",
+    "Научить упорядочивать несколько объектов по длине (от самого короткого до самого длинного и наоборот).",
+    "Научить сравнивать длины двух объектов и находить, на сколько один длиннее/короче другого."
+  ],
+  "planned_results": {
+    "personal": [
+      "Аккуратность измерения линейкой."
+    ],
+    "metasubject": [
+      "Умение сравнивать величины по одному основанию (длина) и располагать объекты в заданном порядке."
+    ],
+    "subject": [
+      "Измеряет длину объекта в сантиметрах.",
+      "Упорядочивает объекты по длине (от самого короткого до самого длинного и наоборот), используя приём «сравниваем по два».",
+      "Находит разность длин двух объектов (продолжение matematika-g1-l-0033/0035/0052/0053 — измерение и сравнение длины отрезков, matematika-g2-l-0008/0011/0013 — единицы длины мм/см/дм/м)."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Сравнение по длине без измерения (matematika-g1-l-0014/0022), измерение линейкой (matematika-g1-l-0033/0035), сравнение длин отрезков (matematika-g1-l-0052/0053).",
+    "Единицы длины — мм, см, дм, м (matematika-g2-l-0008/0011/0013) — в этом уроке используются ТОЛЬКО сантиметры (пересчёт единиц уже закрыт во 2 классе и не вводится заново как новая тема).",
+    "Вычитание в пределах 100 (подтверждено matematika-g3-l-0006)."
+  ],
+  "new_concepts": [
+    "«Упорядочить по длине» (расположить в порядке возрастания/убывания) — новый явный термин для 3 класса поверх уже знакомого сравнения пары объектов."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": "Блок словарных слов не создаётся: урок математики, не русского языка — см. config/lesson-structure.json → vocabulary_forbidden_for_other_subjects."
+  },
+  "skills": [
+    "measure-length-with-ruler",
+    "order-by-length",
+    "compare-length-find-difference",
+    "solve-word-problem-length"
+  ],
+  "correctional_development_focus": [
+    "Снижение нагрузки на рабочую память при одновременном сравнении нескольких величин — через пошаговое парное сравнение (приём «сравниваем по два») с внешней фиксацией промежуточного результата.",
+    "Точность измерительного действия линейкой через устойчивую визуальную опору «ноль на старте».",
+    "Перенос сравнения величин на уже автоматизированный навык вычитания вместо нового отдельного правила.",
+    "Удержание многошагового алгоритма при пошаговом внешнем сопровождении учителя (без требования самостоятельного планирования всей последовательности)."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 390,
+    "diversity_status": "PASSED",
+    "novelty_status": "PASSED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": "АООП ЗПР 7.2: снижение нагрузки на оперативную память при упорядочивании 4 объектов (задание 2) через приём «сравниваем по два» с внешней фиксацией промежуточного результата вместо одновременного удержания всех величин; устойчивая визуальная опора «ноль на старте» при измерении линейкой (задание 1); перенос сравнения величин на уже автоматизированный навык вычитания вместо нового отдельного алгоритма (задания 3–4); пошаговое внешнее сопровождение учителя при многошаговом алгоритме без требования самостоятельного планирования всей последовательности; дробление инструкций на 1 действие за раз с обязательным делением задания 2 на 3 повторяющихся микрошага (см. 02-methodology/methodology.md §3 и 08-qa/methodology-qa.md → OVZ Production Parameters).",
+    "supports": [
+      "приём «сравниваем по два» с внешней фиксацией промежуточного результата при упорядочивании 4 предметов (задание 2)",
+      "визуальная опора «ноль на старте» — обязательное совместное проговаривание и показ совмещения нуля линейки с началом отрезка перед каждым измерением (задание 1)",
+      "дробление инструкции на 1 действие за раз; задание 2 обязательно дробится на 3 повторяющихся микрошага без ускорения/сокращения на последнем повторении",
+      "карточки предметов задания 2 расположены друг под другом (вертикальный список), не в ряд и не вразброс — снижение визуальной перегрузки при одновременном сравнении",
+      "словесный маркер смены типа задания перед заданиями 3 и 4",
+      "перенос разности длин на уже автоматизированный навык вычитания (matematika-g3-l-0006) вместо нового отдельного алгоритма, с явным словесным указанием «это то же вычитание, что мы уже умеем»",
+      "обязательный показанный пример перед заданиями 1 и 2 на других числах/предметах, чем сами задания, — перенос алгоритма, а не запоминание ответа",
+      "простые нераспространённые предложения, повелительное наклонение, один вопрос — одна фраза с паузой; явное называние предмета вместо местоимений в задании 2",
+      "неоценочный, спокойный разбор ошибки через возврат к внешней опоре (не повтор словесного правила) в каждом task_review, тон не зависит от результата"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Источник programmy-onlayn-shkola-matematika-1-4-klass подтверждён USER_APPROVED пользователем Aschool 2026-08-14 на уровне registries/curriculum/curriculum.json (узлы grade-3→matematika и matematika-g3-sec-001, verified_by: curriculum-architect по решению пользователя Aschool, 2026-08-14) — примечание этих узлов явно фиксирует, что решение разблокировало производство уроков matematika-g3-l-0006..0010. Запись самого урока matematika-g3-l-0009 внутри curriculum.json унаследовала DRAFT по умолчанию от статуса документа-источника в sources-index.json и не была точечно переведена в USER_APPROVED отдельной правкой узла урока — это тот же паттерн, что уже применён к matematika-g3-l-0006/0007/0008 (см. их lesson.json, provenance.note) и matematika-g1-l-0003. Соответствующий вспомогательный материал (учебник matematika-3-klass-1-chast, VERIFIED; методический референс pourochnye-razrabotki-matematika-3-klass, DRAFT, только стилистический референс) — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "PASSED",
+      "GATE_3_METHODOLOGY": "PASSED",
+      "GATE_4_SUBJECT_ACCURACY": "PASSED",
+      "GATE_5_ADAPTATION": "PASSED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "PASSED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "PASSED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "PASSED",
+      "LESSON_STRUCTURE_PASS": "PASSED",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASSED",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-14",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-15",
+      "author": "production-manager (первое обновление lesson.json после серии реальных subagent-проходов и последующего быстрого режима по решению координатора)",
+      "summary": "Честная сводка процесса (четвёртый урок батча matematika-g3-l-0006..0010, быстрый пилотный режим). РЕАЛЬНЫЕ независимые Agent-tool проходы: mathematics-expert (02-methodology/methodology.md §1a — предметная точность 4 заданий и обеих демонстраций, точные числа, типичные ошибки; внесена одна правка без изменения чисел/ответов — переименование объекта задания 3 «карандаш»→«фломастер» во избежание путаницы с «карандашом 8 см» из задания 2, правка распространена по всем синхронизированным файлам: script.data.json, exercises.json, content.json/.md, answers.md), adaptation-7-2-methodologist+ovz-lesson-adapter (совмещённый проход — methodology.md §3 (коррекционно-развивающие задачи и приёмы, включая приём «сравниваем по два» для снижения нагрузки на рабочую память при упорядочивании 4 предметов) + 08-qa/methodology-qa.md → OVZ Production Parameters, 8 детальных производственных параметров по каждому из 4 заданий), math-verifier (08-qa/math-verification.md, verdict PASS — все вычисления пересчитаны независимо с нуля, включая обе демонстрации и домашнее задание, переименование «карандаш»→«фломастер» подтверждено применённым консистентно во всех проверенных файлах, единицы измерения — только сантиметры, мм/дм/м не используются). ПОСЛЕ этого координатор переключил процесс в быстрый режим: 00-brief/brief.md, 01-sources/sources.md, 03-script/timing-plan.json/.md, script.data.json, script.md, 03-script/worksheet-mapping.md, 04-worksheet/exercise-plan.md, exercises.json, content.json, content.md, 05-answers/answers.md написаны НАПРЯМУЮ, без отдельных Agent-tool вызовов lesson-timing-designer/script-activity-architect/lesson-script-architect/script-writer/presenter-speech-editor/worksheet-instructional-designer/exercise-content-designer/exercise-diversity-controller — вместо этого использованы технические скрипты: node scripts/check-timing.mjs → PASS (расчётная длительность 2700 сек = 45:00 ровно, дельта 0); node scripts/check-lesson-structure.mjs → PASS (обязательная 11-шаговая структура соблюдена, физкультминутка строго между заданием 1 и 2, блок vocabulary корректно отсутствует для математики, 4 задания = лимит 3 класса, не превышен); node scripts/check-duplicates.mjs local и --global → PASS (дублей внутри урока нет — 4 разных exercise_type/cognitive_operation; сверка с существующими записями registries/exercises/exercises-index.json пересечений не выявила). Novelty также сверена ВРУЧНУЮ координатором с уже готовыми уроками того же раздела matematika-g3-l-0006/0007/0008 (другая предметная область — измерение длины, не входная контрольная/текстовая задача/построение фигур) — пересечений не найдено. ВАЖНАЯ НАХОДКА (не ошибка этой сессии, зафиксирована также в 08-qa/script-qa.md и 08-qa/content-qa.md, разделы FINDING 1 → RESOLUTION): на диске в 03-script/ и 04-worksheet/ на момент начала этого прохода существовали ORPHAN-файлы (script.md, content.md, exercises.json) — артефакт более раннего незавершённого/нетрекнутого прогона с ДРУГИМ планом урока: 3 задания вместо 4, с пересчётом единиц мм/дм/м (5 см 3 мм / 7 см / 4 см 6 мм; сравнение 2 дм○19 см, 6 см 2 мм○62 мм, 1 м○9 дм 5 см), другими числами и объектами (карандаш 15 / линейка 20 / ластик 4 / ручка 14 см 5 мм), что прямо противоречило актуальному 00-brief/brief.md §4 («в этом уроке используются ТОЛЬКО сантиметры, пересчёт единиц уже закрыт во 2 классе и не вводится заново») и §8 (лимит 4 задания). Та же природа находки, что уже зафиксирована в changelog matematika-g3-l-0006 (v0.2). Reviewer-проходы (script-qa.md, content-qa.md) корректно выставили verdict FAIL по этой рассинхронизации ДО перезаписи. RESOLUTION: координатор подтвердил, что stale-orphan-версия не отражает актуальный план урока, и ПОЛНОСТЬЮ ПЕРЕЗАПИСАЛ 03-script/script.md, 04-worksheet/content.md и exercises.json (а также согласованно создал script.data.json/content.json/answers.md) на консистентную версию — 4 задания, только сантиметры (4/9/6 см измерение; скрепка3/карандаш8/лента12/шнурок15 см упорядочивание; фломастер14/ручка9 см разность; AB18−CD6=12 см задача) — ДО финализации этого обновления lesson.json; math-verifier проверял уже актуальную (перезаписанную) версию файлов на диске и подтвердил её как единственную существующую (без остатков orphan-плана). registries/exercises/exercises-index.json НЕ редактировался (по решению координатора — единый проход после производства всех 5 уроков батча 6-10). templates/html/ и HTML/PDF-стадия НЕ начаты (известный блокер проекта, вне scope этого прохода). Честно оставлены NOT_STARTED: ANSWER_KEY_PASS (math-verifier подтвердил математическую корректность и согласованность переименования, но независимая проверка формы/полноты ответов answer-key-reviewer не проводилась), SCRIPT_WORKSHEET_ALIGNMENT_PASS (worksheet-mapping.md написан напрямую координатором, формальный script-worksheet-alignment-reviewer не проводился), OVZ_CONTENT_REVIEW_PASS (correctional-pedagogy-reviewer/cognitive-load-reviewer финальный проход по готовому сценарию и листу не проводился — только методическое планирование adaptation-7-2-methodologist/ovz-lesson-adapter на этапе до написания сценария), GATE_1_CURRICULUM (отдельный curriculum-alignment-reviewer проход не проводился, хотя содержание соответствует записи реестра), GATE_6/7/8/9/10/11/12 (соответствующие стадии/проверки ещё не пройдены). Провенанс: provenance.status переведён NEEDS_SOURCE → USER_APPROVED на основании подтверждения источника programmy-onlayn-shkola-matematika-1-4-klass на уровне узлов grade-3→matematika и matematika-g3-sec-001 в registries/curriculum/curriculum.json (2026-08-14, разблокировало производство уроков 6-10), по аналогии с уже принятым решением для matematika-g3-l-0006/0007/0008 и matematika-g1-l-0003. Статус: PLANNED → WORKSHEET_DRAFT (переход через фактически пройденные, хотя не зафиксированные отдельными промежуточными записями lesson.json, стадии SOURCES_READY → BRIEF_READY → METHODOLOGY_READY, подтверждённые готовыми 01-sources/sources.md, 00-brief/brief.md, 02-methodology/methodology.md §1-§5 — тот же паттерн одного катч-ап обновления, что уже применён в лог matematika-g3-l-0006/0007/0008; конечный статус WORKSHEET_DRAFT валиден как следующий узел графа от METHODOLOGY_READY по config/statuses.json). templates/html/, registries/curriculum/curriculum.json и registries/exercises/exercises-index.json этим обновлением не затронуты."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-16",
+      "author": "оркестратор (scripts/generate-worksheet-html.mjs + scripts/export-pdf.mjs, реальные технические прогоны; правки templates/html/worksheet-template.html по итогам визуальной проверки на всех 10 уроках раздела)",
+      "summary": "worksheet.html собран напрямую из templates/html/worksheet-template.html (v2, реальный production-макет) через scripts/generate-worksheet-html.mjs (новый детерминированный генератор — подставляет реальный 04-worksheet/content.json + meta-поля из lesson.json, без придуманного содержания) и отрендерен в PDF через scripts/export-pdf.mjs (npm run pdf:all). Технический рендер подтверждён: 1 страница A4, без обрезки контента (визуально сверено оркестратором по PNG-рендеру каждого листа — pdftoppm). В процессе первого прогона на реальных данных 10 уроков найдены и исправлены реальные дефекты шаблона (затрагивают все будущие уроки, не только эти 10): (1) true-false рендерился с одним неоднозначным чекбоксом на утверждение — заменено на явный выбор Да/Нет; (2) длинный заголовок темы урока перекрывал логотип в шапке — добавлены flex:1/min-width:0; (3) листы с 4 насыщенными заданиями (лимit для 3-4 класса) обрезались по нижнему краю — вертикальные отступы уплотнены (шрифты НЕ уменьшались, см. запрет в 111/Настройки листа.docx), проверено что все 10 листов остаются в пределах документированных диапазонов design-system.md; (4) добавлено 7 новых визуальных паттернов для типов заданий, которых не было в предыдущих уроках (draw-and-label, read-and-write, read-table-answer/read-diagram-answer, read-text-compute, compare-and-find-error, choose-correct-check-word/circle-choice-two-options, read-and-circle-card) — подробности templates/html/components/exercise-type-mapping.md. НЕ выполнено (честно, не подменяется): typography-reviewer и pdf-render-reviewer как отдельные независимые роли НЕ вызывались (визуальную проверку делал оркестратор, который же и строил шаблон — нарушение maker-checker для формального гейта). status НЕ переведён в HTML_READY/PDF_READY — по config/statuses.json обязательная предыдущая стадия WORKSHEET_REVIEW (независимая проверка сложности/ответов/соответствия ОВЗ) для этого урока ещё не проводилась. GATE_11_HTML_PDF честно остаётся NOT_STARTED."
+    }
+  ],
+  "created_at": "2026-08-14T10:00:29.636Z",
+  "updated_at": "2026-08-15T21:22:13.210Z"
+}

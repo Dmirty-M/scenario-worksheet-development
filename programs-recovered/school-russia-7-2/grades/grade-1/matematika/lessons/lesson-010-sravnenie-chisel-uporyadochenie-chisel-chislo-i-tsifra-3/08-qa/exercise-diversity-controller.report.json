@@ -1,0 +1,25 @@
+{
+  "gate": "EXERCISE_DIVERSITY_PASS",
+  "lesson_id": "matematika-g1-l-0010",
+  "reviewer_agent": "exercise-diversity-controller",
+  "author_agent": "оркестратор (v0.4 changelog, 04-worksheet/exercises.json)",
+  "verdict": "PASS_WITH_NOTES",
+  "findings": [
+    {
+      "summary": "Не удалось выполнить node scripts/check-duplicates.mjs напрямую в этой сессии (доступный инструментарий — Read/Grep/Glob/Write, без Bash/shell execution). Проведен эквивалентный ручной анализ: сопоставлены duplication_signature.{text_signature,structure_signature,semantic_signature} всех 3 заданий (L010-E001/E002/E003) — все три поля попарно различны для каждой пары заданий, коллизий не найдено. Дополнительно вручную сверены exercise_type/cognitive_operation/instruction/task_content/answer_model. Предыдущий формальный прогон скрипта зафиксирован только в lesson.json changelog v0.4 автором-оркестратором ('0 кандидатов в дубли') — это самоотчет автора, не независимая проверка; данный отчет — первая независимая (maker-checker) проверка разнообразия для этого урока.",
+      "severity": "note",
+      "location": "инструментальное ограничение сессии; 04-worksheet/exercises.json (все 3 записи duplication_signature)"
+    },
+    {
+      "summary": "L010-E002 и L010-E003 оба имеют cognitive_operation='comparison' — рассмотрены отдельно как наиболее вероятный кандидат в MECHANICAL_DUPLICATE. Вывод: не дубль. E002 — попарное сравнение ДВУХ групп (зайцы/морковки) через составление пар, ответ — соединение линиями и словесное 'кого больше' (objective_id lo-3-sravnivat-cherez-pary). E003 — упорядочение ТРЁХ групп (конфеты) по возрастанию, ответ — запись порядкового номера 1-3 в окошке (objective_id lo-4-uporyadochit-chisla-1-2-3). Разное число сравниваемых групп, разная форма фиксации ответа, разные предметы, разная сложность (core vs challenge), закономерная дидактическая прогрессия 'сравнение пары -> упорядочение по возрастанию', соответствующая названию урока. PEDAGOGICALLY_JUSTIFIED_REPETITION здесь не требуется фиксировать отдельно, т.к. это не повтор одной механики, а её развитие.",
+      "severity": "note",
+      "location": "04-worksheet/exercises.json L010-E002, L010-E003"
+    },
+    {
+      "summary": "duplication_signature.text_signature задания L010-E003 ('poschitay-konfety-i-soedini-po-poryadku-ot-1-do-3') содержит устаревшую формулировку 'соедини по порядку', унаследованную от прежнего формата ответа (линии). После правки 2026-08-17 (correctional_note, находка terminology-controller) фактический формат ответа — запись порядкового номера в окошке. Расхождение находится только в служебном precheck-поле (не в тексте задания для ребенка) и не создает риска реального дублирования в текущем листе из 3 заданий, но снижает надежность автоматического precheck при будущих правках. Не блокирует PASS текущего урока; рекомендация — синхронизировать text_signature при следующей правке exercises.json (исполнитель: exercise-content-designer/worksheet-author, не эта роль).",
+      "severity": "minor",
+      "location": "04-worksheet/exercises.json L010-E003.duplication_signature.text_signature"
+    }
+  ],
+  "checked_at": "2026-08-17T00:00:00.000Z"
+}

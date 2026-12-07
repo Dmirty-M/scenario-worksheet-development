@@ -1,0 +1,84 @@
+{
+  "lesson_id": "matematika-g1-l-9041",
+  "description": "Задания урока (task_attempt/task_review) — лист 41.1. Один лист на урок. Главное новое: результат сравнения записывается ЗНАКОМ.",
+  "exercises": [
+    {
+      "exercise_id": "L9041-E001",
+      "lesson_id": "matematika-g1-l-9041",
+      "objective_id": "obj-1-povorot-ne-menyaet-figuru",
+      "skill_id": "trace-figure-and-count-corners",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "обводка одной фигуры в двух положениях и вывод о неизменности числа углов",
+      "instruction": "Обведи фигуры и считай углы вслух.",
+      "task_content": {
+        "rows": [
+          { "shape": "rect-tall", "repetitions": 6, "caption": "Прямоугольники стоят." },
+          { "shape": "rect-wide", "repetitions": 6, "caption": "А здесь те же прямоугольники лежат." },
+          { "shape": "square", "repetitions": 6, "caption": "Квадраты — для сравнения с прямоугольником." }
+        ]
+      },
+      "answer_model": { "критерий": "контуры замкнуты; у всех фигур по четыре угла; строки 1 и 2 отличаются только положением" },
+      "expected_error": "Считает, что у лежащего прямоугольника углов меньше или что это другая фигура.",
+      "hint": "Поверни лист — фигура не изменилась, углов столько же.",
+      "estimated_time_seconds": 120,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9041-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Признаки многоугольника (число углов и сторон) — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 23. Вывод о независимости числа углов от положения фигуры — там же, в работе с поворотом фигур при раскрашивании."
+    },
+    {
+      "exercise_id": "L9041-E002",
+      "lesson_id": "matematika-g1-l-9041",
+      "objective_id": "obj-2-rovno-chetyre-ugla",
+      "skill_id": "classify-by-exact-corner-count",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-choose",
+      "difficulty": "core",
+      "cognitive_operation": "отбор по ТОЧНОМУ числу признаков, а не по их наличию",
+      "instruction": "Обведи фигуры, у которых РОВНО четыре угла.",
+      "task_content": { "items": ["🟥 квадрат", "🔺 треугольник", "🔶 ромб", "⚪ круг"] },
+      "answer_model": { "ответ": ["квадрат", "ромб"], "критерий": "обведены ровно две фигуры" },
+      "expected_error": "Не обводит ромб, считая его «неправильным квадратом» и не досчитав углы.",
+      "hint": "Обходи фигуру по кругу и возвращайся в точку старта — тогда ни один угол не сосчитаешь дважды.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9041-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0023-E002",
+        "reason": "На реальном уроке 40 признак был качественный — есть углы или нет. Здесь он количественный и точный: ровно четыре. Треугольник, который там подходил, здесь уже не подходит, то есть прежняя стратегия даёт неверный ответ.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Там же, урок 23: «Какую фигуру называют треугольником? (У которой 3 угла и 3 стороны.)» — определение через точное число."
+    },
+    {
+      "exercise_id": "L9041-E003",
+      "lesson_id": "matematika-g1-l-9041",
+      "objective_id": "obj-3-znak-mezhdu-figurami",
+      "skill_id": "write-comparison-sign",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "сравнение двух количеств и запись результата знаком",
+      "instruction": "Сравни число углов и поставь знак в клетку между фигурами.",
+      "task_content": {
+        "caption": "Три пары. В одной паре углов поровну.",
+        "cells": [
+          { "cell": "icon", "icon": "🔺" }, { "cell": "empty" }, { "cell": "icon", "icon": "🟥" },
+          { "cell": "icon", "icon": "🟥" }, { "cell": "empty" }, { "cell": "icon", "icon": "🔶" },
+          { "cell": "icon", "icon": "⬟" }, { "cell": "empty" }, { "cell": "icon", "icon": "🔺" }
+        ]
+      },
+      "answer_model": { "ответ": ["<", "=", ">"], "критерий": "знак стоит между фигурами; клювик открыт на большее число; пара с равенством не пропущена" },
+      "expected_error": "Ставит знак, не сосчитав углы; разворачивает клювик в обратную сторону; в паре с равным числом углов ставит «больше» или «меньше».",
+      "hint": "Сначала сосчитай слева, потом справа, и только потом ставь знак.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9041-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Знаки >, <, = введены на реальных уроках проекта по теме «Запись результата сравнения» (111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, уроки 21-22 «Знаки >, <, =» и «Равенство. Неравенство»). Здесь они впервые применяются не к числам предметов, а к числу углов фигуры."
+    }
+  ]
+}

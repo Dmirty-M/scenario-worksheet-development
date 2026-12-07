@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-0045",
+  "description": "Задания листа 82 (реальный урок 82). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0045-E001",
+      "lesson_id": "matematika-g1-l-0045",
+      "objective_id": "obj-1-smysl-na-bolshe",
+      "skill_id": "solve-increase-by-n-with-support",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "intro",
+      "cognitive_operation": "понимание выражения «на несколько больше»",
+      "duplication_signature": "increase-by-n-filled-brief-with-picture",
+      "instruction": "Задание 1. Прочитай задачу. Запиши решение и ответ.",
+      "answer_model": {
+        "решение": "4 + 2 = 6 (б.)",
+        "ответ": "6 бабочек"
+      },
+      "expected_error": "В ответе пишется 2 — число из пометки «на 2 больше» принимается за ответ.",
+      "hint": "«На 2 больше» — это столько же, да ещё 2.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0045-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «столько же, да ещё» — из урока 66 поурочных разработок математики 1 класса. Там второй ряд выкладывается картинками; здесь второй ряд намеренно НЕ нарисован, чтобы задача не превратилась в пересчёт."
+    },
+    {
+      "exercise_id": "L0045-E002",
+      "lesson_id": "matematika-g1-l-0045",
+      "objective_id": "obj-2-kratkaya-zapis-na-bolshe",
+      "skill_id": "build-brief-record-for-increase",
+      "pedagogical_role": "practice",
+      "exercise_type": "problem-brief-solution",
+      "difficulty": "core",
+      "cognitive_operation": "перевод задачи на увеличение в краткую запись",
+      "duplication_signature": "increase-by-n-empty-brief",
+      "instruction": "Задание 2. Прочитай задачу. Заполни краткую запись, запиши решение и ответ.",
+      "answer_model": {
+        "Марк": "3",
+        "на больше": "4",
+        "решение": "3 + 4 = 7 (р.)",
+        "ответ": "7 ракет"
+      },
+      "expected_error": "Число 4 записывается в строчку ответа, а не в пометку.",
+      "hint": "Пометка стоит в той строчке, про которую спрашивают.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0045-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Форма краткой записи с пометкой «на N больше» во второй строчке составлена автором: в источнике модель выкладывается предметами, печатной формы там нет."
+    },
+    {
+      "exercise_id": "L0045-E003",
+      "lesson_id": "matematika-g1-l-0045",
+      "objective_id": "obj-3-shema-uvelicheniya",
+      "skill_id": "fill-part-whole-scheme-for-increase",
+      "pedagogical_role": "assessment",
+      "exercise_type": "part-whole-bar",
+      "difficulty": "challenge",
+      "cognitive_operation": "представление увеличения схемой «части — целое»",
+      "duplication_signature": "increase-by-n-part-whole-scheme",
+      "instruction": "Задание 3. Прочитай задачу. Заполни схему, запиши решение и ответ.",
+      "answer_model": {
+        "левая часть": "5",
+        "правая часть": "3",
+        "решение": "5 + 3 = 8 (в.)",
+        "ответ": "8 васильков"
+      },
+      "expected_error": "В левую часть вписывается 3 — «ещё» и «столько же» меняются местами.",
+      "hint": "Левая часть — столько же, правая — то, что ещё.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0045-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Схема «части — целое» введена на уроке 80 этого же комплекта; здесь она впервые применяется к задаче на увеличение и делает правило «столько же, да ещё» видимым глазами."
+    }
+  ]
+}

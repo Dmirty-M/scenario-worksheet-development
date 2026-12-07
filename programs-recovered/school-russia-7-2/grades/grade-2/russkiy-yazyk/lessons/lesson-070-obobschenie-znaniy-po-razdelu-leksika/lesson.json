@@ -1,0 +1,174 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0070",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-007",
+  "module": null,
+  "lesson_number": 70,
+  "title": "Блок: лексика",
+  "slug": "obobschenie-znaniy-po-razdelu-leksika",
+
+  "duration": 64,
+  "target_duration_minutes": 64,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 3860,
+    "calculated_duration_seconds": 3860,
+    "teacher_speech_seconds": 2735,
+    "student_activity_seconds": 405,
+    "worksheet_seconds": 180,
+    "pause_seconds": 235,
+    "transition_seconds": 305,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: систематизировать изученное по разделу «Лексика» — лексическое значение слова, однозначные и многозначные слова, прямое и переносное значение, синонимы и антонимы; научить выбирать нужный словарь (толковый / синонимов / антонимов) под конкретную задачу.",
+    "Развивающие: развитие умения классифицировать языковые явления и опираться на контекст предложения при определении значения слова.",
+    "Коррекционные (вариант 7.2): материал подан как четыре «полки» с единой сквозной метафорой шкафа; каждый блок завершается коротким устным примером с разбором; нового материала в уроке нет — только пересборка известного.",
+    "Воспитательные: привычка обращаться к словарю вместо догадки, аккуратность в собственной речи."
+  ],
+  "planned_results": {
+    "personal": ["Не боится незнакомого слова — знает, где посмотреть его значение."],
+    "metasubject": ["Выбирает подходящий справочный инструмент под задачу; проверяет значение слова по контексту предложения."],
+    "subject": ["Ребёнок различает синонимы, антонимы и многозначные слова; определяет прямое и переносное значение; называет слово по его лексическому значению."]
+  },
+  "prerequisite_knowledge": [
+    "Значение слова, однозначные и многозначные слова, прямое и переносное значение (реальный урок 16, russkiy-yazyk-g2-l-0064).",
+    "Синонимы и антонимы (реальный урок 17, russkiy-yazyk-g2-l-0067)."
+  ],
+  "new_concepts": [
+    "Лексика как общее название для слов языка и их значений.",
+    "Толковый словарь, словарь синонимов, словарь антонимов — назначение каждого.",
+    "Приём различения: два разных слова → синонимы/антонимы; одно слово с двумя значениями → многозначное."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g2-slova",
+    "words": ["здравствуй(те)", "земляника", "извините"],
+    "letter_focus": [
+      { "index": 5, "type": "consonant" },
+      { "index": 1, "type": "vowel" },
+      { "index": 0, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((70−1)×3) mod 94=19. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): здравствуйте — непроизносимая «в» (индекс 5); земляника — безударная «е» первого слога (индекс 1); извините — безударная «и» первого слога (индекс 0). Два из трёх слов (земляника, извините) намеренно использованы в задании 3 основного листа — блок словарных слов идёт сразу после его проверки."
+  },
+  "skills": [
+    "define-word-meaning",
+    "choose-correct-dictionary",
+    "distinguish-single-and-multiple-meaning-words",
+    "distinguish-direct-and-figurative-meaning",
+    "classify-synonyms-and-antonyms"
+  ],
+  "correctional_development_focus": [
+    "Сквозная метафора урока — шкаф с четырьмя полками; она повторяется в начале, между блоками и в итоге, удерживая структуру длинного урока.",
+    "Урок принципиально не вводит нового материала — снижена когнитивная нагрузка, вся работа идёт на уже знакомых примерах.",
+    "После каждого блока объяснения — короткий устный пример с немедленным разбором, до перехода к следующему блоку.",
+    "Дан один явный проверочный вопрос-инструмент («так бывает на самом деле?») для различения прямого и переносного значения.",
+    "Между блоками B и C — дополнительная короткая сидячая пауза для глаз (вне официальной физкультминутки).",
+    "Физкультминутка построена на антонимах: ребёнок показывает движением противоположность названному слову — отдых и повторение одновременно."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 180,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — обобщение раздела «Лексика», 4 содержательных блока с явными переходами и промежуточным устным закреплением после каждого; официальная физкультминутка ровно одна (между заданием 1 и 2 листа 17.1), между блоками B и C — дополнительная короткая сидячая пауза вне машинной схемы.",
+    "supports": [
+      "сквозная метафора «шкаф с четырьмя полками»",
+      "устный пример с разбором после каждого блока объяснения",
+      "проверочный вопрос-инструмент «так бывает на самом деле?»",
+      "подсказка-различитель «два слова или одно слово»",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 17.2 обычный / 17.3 средний / 17.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g2-l-0070", "ktp_number": 70, "title": "Обобщение знаний по разделу «Лексика»" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0071", "ktp_number": 71, "title": "Резервный урок по разделу «Лексика»: работаем с толковым словарём" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-09-12 «Урок 18. Блок: лексика»). Объединяет 2 реестровые записи: l-0070 «Обобщение знаний по разделу «Лексика»» (анкер) и l-0071 «Резервный урок по разделу «Лексика»: работаем с толковым словарём» (донор, переведён в MERGED). Тема донора не потеряна: работа со словарями — отдельный содержательный блок объяснения и задание 2 основного листа. Реальный номер урока в проекте — 18, рабочие листы — 17.1 (основной)/17.2/17.3/17.4 (уровни); печатный номер листа на 1 меньше номера урока по §5 «2026-08-27», нумерация подтверждена пользователем 2026-09-12. Методическая основа — локальные источники 2 класса, см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков 2-4 класса. 64 минуты — расчётная длительность от реального объёма обобщаемого материала (4 содержательных блока). check-timing.mjs не запускается автоматически для укрупнённых уроков (§1 п.17)."
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-12", "author": "оркестратор (прямой запрос пользователя — уроки 18/19/20 русского языка 2 класса на локальных источниках)", "summary": "Полное производство укрупнённого урока 18 «Блок: лексика»: script.data.json (20 сцен, 64:20, четыре блока — значение слова и толковый словарь / однозначные и многозначные / прямое и переносное / синонимы и антонимы), 4 рабочих листа (17.1 основной 3 задания + 17.2/17.3/17.4 уровни), answers.md, sources.md, methodology.md. Реестровая тема-донор l-0071 переведена в MERGED. Источники — только локальные файлы 2 класса: поурочные разработки (уроки об однозначных/многозначных словах, о прямом и переносном значении, обобщающий урок по синонимам и антонимам) и учебник 2 класса (формулировки правил о синонимах и антонимах, наличие трёх словарей). Ссылки на страницы учебника и номера упражнений в детский материал не переносились. Рабочих тетрадей по русскому языку в локальной базе нет — задания спроектированы по docs/production/EXERCISE_TYPE_CATALOG.md (банк действий «Лексика», 2 класс)." }
+  ],
+  "created_at": "2026-08-19T09:17:13.454Z",
+  "updated_at": "2026-09-12T00:00:00.000Z"
+}

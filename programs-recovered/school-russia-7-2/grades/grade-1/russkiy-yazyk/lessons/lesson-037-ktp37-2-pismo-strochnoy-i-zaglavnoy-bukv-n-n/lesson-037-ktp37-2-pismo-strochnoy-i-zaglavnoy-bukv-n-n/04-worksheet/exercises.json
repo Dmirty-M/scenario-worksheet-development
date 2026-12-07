@@ -1,0 +1,127 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9066",
+  "description": "Задания урока (task_attempt/task_review) — лист 66.1. Письмо заглавной Н, чередование со строчной, выбор роста буквы и поиск слов с большой буквы.",
+  "exercises": [
+    {
+      "exercise_id": "L9066-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9066",
+      "objective_id": "obj-1-pismo-zaglavnoy-n",
+      "skill_id": "trace-capital-n",
+      "pedagogical_role": "practice",
+      "exercise_type": "shape-trace-row",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение заглавной буквы в полный рост и удержание разницы при чередовании со строчной",
+      "instruction": "Обведи большую букву Н до пунктира.",
+      "task_content": {
+        "rows": [
+          "Н",
+          "Н",
+          "своя строка Н",
+          "Н и н по очереди",
+          "Н и н по очереди"
+        ],
+        "cap_guide": true,
+        "kosaya_narrow": true,
+        "count": "раз, два, три"
+      },
+      "answer_model": {
+        "критерий": [
+          "палочки достают до пунктира",
+          "палочки стоят параллельно, не сходятся наверху",
+          "в строке чередования видна разница в росте"
+        ]
+      },
+      "expected_error": "Сводит палочки наверху — заглавная Н превращается в А.",
+      "hint": "Палочки стоят ровно, как две двери.",
+      "estimated_time_seconds": 170,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9066-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Заглавная Н построена как две высокие палочки с перекладиной — то же упрощение, что принято для заглавной А (§3.4 п.6 журнала)."
+    },
+    {
+      "exercise_id": "L9066-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9066",
+      "objective_id": "obj-2-vybor-rosta",
+      "skill_id": "choose-letter-height",
+      "pedagogical_role": "check",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "core",
+      "cognitive_operation": "решение о росте буквы в зависимости от того, имя это или обычное слово",
+      "instruction": "Послушай слова. Запиши в каждую клетку первую букву: большую или маленькую.",
+      "task_content": {
+        "cells": 6,
+        "dictation": [
+          "Нина",
+          "небо",
+          "Надя",
+          "насос",
+          "Ника",
+          "ножик"
+        ],
+        "answer": "Н н Н н Н н"
+      },
+      "answer_model": {
+        "клетки": [
+          "Н",
+          "н",
+          "Н",
+          "н",
+          "Н",
+          "н"
+        ],
+        "критерий": [
+          "буква всегда н, решается только рост"
+        ]
+      },
+      "expected_error": "Пишет все буквы большими, потому что урок про заглавную Н.",
+      "hint": "Это имя? Тогда буква высокая.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9066-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Все слова на один звук: выбор буквы снят полностью, остаётся выбор роста."
+    },
+    {
+      "exercise_id": "L9066-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9066",
+      "objective_id": "obj-3-slova-s-bolshoy-bukvy",
+      "skill_id": "find-capitalized-words",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "различение заглавной и строчной буквы в напечатанном слове по её росту",
+      "instruction": "Обведи слова, которые начинаются с большой буквы.",
+      "task_content": {
+        "items": [
+          "Настя",
+          "нора",
+          "Никита",
+          "ноль",
+          "Наташа",
+          "нить"
+        ],
+        "printed_as": "слова напечатаны целиком"
+      },
+      "answer_model": {
+        "обвести": [
+          "Настя",
+          "Никита",
+          "Наташа"
+        ],
+        "не обводить": [
+          "нора",
+          "ноль",
+          "нить"
+        ]
+      },
+      "expected_error": "Пытается прочитать слово целиком и теряется вместо того, чтобы посмотреть на первую букву.",
+      "hint": "Смотри только на первую букву: большая выше остальных.",
+      "estimated_time_seconds": 100,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9066-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Слова напечатаны, поэтому задание решается и без видео; слова не пересекаются со словами задания 2."
+    }
+  ]
+}

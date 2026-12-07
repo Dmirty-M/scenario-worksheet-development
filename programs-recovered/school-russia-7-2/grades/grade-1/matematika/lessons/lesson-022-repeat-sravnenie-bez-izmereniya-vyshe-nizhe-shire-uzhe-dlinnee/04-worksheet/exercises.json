@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-9039",
+  "description": "Задания урока (task_attempt/task_review) — лист 39.1. Строка обводки широких полосок (L9039-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L9039-E001",
+      "lesson_id": "matematika-g1-l-9039",
+      "objective_id": "obj-1-samaya-shirokaya-iz-treh",
+      "skill_id": "find-widest-of-three",
+      "pedagogical_role": "practice",
+      "exercise_type": "example-figures",
+      "difficulty": "intro",
+      "cognitive_operation": "сравнение трёх объектов по ширине при одинаковой высоте",
+      "instruction": "Обведи самую широкую калитку.",
+      "task_content": { "figures": "три калитки одинаковой высоты (5 клеток) на общем основании, ширины 4, 7 и 2 клетки" },
+      "answer_model": { "обвести": "калитка 2 (7 клеток вширь)" },
+      "expected_error": "Берёт первую попавшуюся; ищет самую высокую вместо самой широкой.",
+      "hint": "Высота у всех одинаковая, смотри только вбок. Сосчитай клетки вширь у каждой калитки.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L9039-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Пара «шире — уже» и формула «если ремень шире пояса, то пояс уже ремня» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md. Признак показан на ВЕРТИКАЛЬНЫХ предметах (калитки): у лежащей полоски размер вбок — это длина, не ширина."
+    },
+    {
+      "exercise_id": "L9039-E002",
+      "lesson_id": "matematika-g1-l-9039",
+      "objective_id": "obj-2-oba-kraynih-po-shirine",
+      "skill_id": "find-both-extremes-by-width",
+      "pedagogical_role": "check",
+      "exercise_type": "example-figures",
+      "difficulty": "core",
+      "cognitive_operation": "поиск ОБОИХ крайних элементов ряда двумя отдельными проходами",
+      "instruction": "Впиши номер самого узкого окна и номер самого широкого.",
+      "task_content": { "figures": "четыре окна одинаковой высоты (4 клетки) на общем основании, ширины 3, 6, 2 и 5 клеток", "sentence": "Самое узкое окно — ⬜. Самое широкое окно — ⬜." },
+      "answer_model": { "самое узкое": "3", "самое широкое": "2" },
+      "expected_error": "Находит одного крайнего и вписывает его номер в обе строки; меняет строки местами.",
+      "hint": "Пройди по всем четырём окнам два раза: первый раз ищи только самое узкое, второй — только самое широкое.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L9039-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9039-E001",
+        "reason": "Тот же признак (ширина), но задача другая: не один крайний из трёх, а ОБА крайних из четырёх, причём требуется стратегия двух отдельных проходов. Форма ответа другая — две цифры в клетках, а не обводка.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Оба крайних окна стоят не с краю ряда (номера 3 и 2) — ответ не угадывается по положению. Высота всех четырёх окон одинаковая, признак изолирован."
+    },
+    {
+      "exercise_id": "L9039-E003",
+      "lesson_id": "matematika-g1-l-9039",
+      "objective_id": "obj-3-vybor-priznaka-sravneniya",
+      "skill_id": "choose-comparison-attribute",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "example-figures",
+      "difficulty": "challenge",
+      "cognitive_operation": "удержание признака сравнения при двух различающихся признаках сразу",
+      "instruction": "Обведи самую высокую фигуру. Зачеркни самую широкую.",
+      "task_content": { "figures": "три фигуры на общем основании, различающиеся И по высоте, И по ширине: высоты 4, 6, 3 клетки; ширины 7, 3, 4 клетки" },
+      "answer_model": { "обвести": "фигура 2 (высота 6 клеток)", "зачеркнуть": "фигура 1 (ширина 7 клеток)" },
+      "expected_error": "Обводит и зачёркивает одну и ту же фигуру — ту, которая кажется «самой большой»; путает, что обводить, а что зачёркивать.",
+      "hint": "Делай по очереди: сначала забудь про ширину и смотри только вверх; потом забудь про высоту и смотри только вбок.",
+      "estimated_time_seconds": 150,
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L9039-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9039-E002",
+        "reason": "Впервые в комплекте признак НЕ изолирован: фигуры различаются и по высоте, и по ширине, и ответы на два вопроса — разные фигуры. Это принципиально новая задача (выбор признака), а не повтор поиска крайнего. Форма ответа третья по счёту — обводка плюс зачёркивание.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Проверено по размерам: самая высокая — фигура 2 (6 клеток), самая широкая — фигура 1 (7 клеток), это разные фигуры. Сопоставление нескольких признаков у одного набора предметов — приём из той же поурочной разработки."
+    }
+  ]
+}

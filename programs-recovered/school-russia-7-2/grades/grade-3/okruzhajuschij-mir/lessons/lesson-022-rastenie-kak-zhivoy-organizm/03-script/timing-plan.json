@@ -1,0 +1,36 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g3-l-0022",
+  "real_lesson_number": 22,
+  "target_duration_seconds": 2700,
+  "planned_total_seconds": 2700,
+  "speech_rate_wpm": "100-120 (детский темп с паузами, стандарт предмета §7)",
+  "note": "Ровно 45:00. Требование пользователя 2026-09-26 + правило «45:00 — пол».",
+  "blocks": [
+    { "block_id": "block-01", "stage": "greeting", "seconds": 120, "scene": "scene-01-privetstvie", "content": "горшок с растением против горшка с палкой — противоречие без объяснения" },
+    { "block_id": "block-02", "stage": "explanation", "seconds": 180, "scene": "scene-02-priznaki-zhivogo", "content": "пять признаков живого; три проверены сразу, два остаются" },
+    { "block_id": "block-03", "stage": "explanation", "seconds": 195, "scene": "scene-03-dyhanie", "content": "дыхание растения; «дышит всегда» как опора для будущего различения" },
+    { "block_id": "block-04", "stage": "explanation", "seconds": 190, "scene": "scene-04-zagadka-pitaniya", "content": "загадка: в почве сахара и крахмала нет, а в растении есть" },
+    { "block_id": "block-05", "stage": "explanation", "seconds": 160, "scene": "scene-05-ustnoe-zadanie-1", "content": "УСТНОЕ ЗАДАНИЕ 1 — откуда растение это берёт; ответ «ниоткуда, делает само»" },
+    { "block_id": "block-06", "stage": "explanation", "seconds": 190, "scene": "scene-06-kuhnya-v-liste", "content": "разгадка: лист-повар, только на свету; Тимирязев" },
+    { "block_id": "block-07", "stage": "explanation", "seconds": 185, "scene": "scene-07-kislorod-i-vse-zhivoe", "content": "кислород как второй результат; вся еда начинается с листа" },
+    { "block_id": "block-08", "stage": "explanation", "seconds": 155, "scene": "scene-08-ustnoe-zadanie-2", "content": "УСТНОЕ ЗАДАНИЕ 2 — объясни случай дыханием или питанием" },
+    { "block_id": "block-09", "stage": "explanation", "seconds": 135, "scene": "scene-09-ustnaya-proverka", "content": "устная проверка перед листом" },
+    { "block_id": "block-10", "stage": "task_attempt", "seconds": 115, "scene": "scene-10-zad1-popytka", "exercise_number": 1, "worksheet_seconds": 55 },
+    { "block_id": "block-11", "stage": "task_review", "seconds": 125, "scene": "scene-11-zad1-proverka", "exercise_number": 1, "content": "две пары стрелок: дыхание и питание в противоположные стороны" },
+    { "block_id": "block-12", "stage": "physical_break", "seconds": 100, "scene": "scene-12-fizminutka", "content": "путь воды и работа листа телом, сидя" },
+    { "block_id": "block-13", "stage": "task_attempt", "seconds": 120, "scene": "scene-13-zad2-popytka", "exercise_number": 2, "worksheet_seconds": 65 },
+    { "block_id": "block-14", "stage": "task_review", "seconds": 135, "scene": "scene-14-zad2-proverka", "exercise_number": 2, "content": "цепочка прочитывается подряд как связный рассказ" },
+    { "block_id": "block-15", "stage": "task_attempt", "seconds": 170, "scene": "scene-15-zad3-popytka", "exercise_number": 3, "worksheet_seconds": 90 },
+    { "block_id": "block-16", "stage": "task_review", "seconds": 155, "scene": "scene-16-zad3-proverka", "exercise_number": 3, "content": "возврат к горшку с палкой из сцены 1" },
+    { "block_id": "block-17", "stage": "summary", "seconds": 140, "scene": "scene-17-itog", "content": "3 главные мысли + вопрос про гриб" },
+    { "block_id": "block-18", "stage": "homework", "seconds": 130, "scene": "scene-18-domashnee-zadanie", "content": "наблюдение за поворотом листьев, крахмал на кухне, вопрос взрослому" }
+  ],
+  "budget_check": {
+    "teacher_speech_seconds": 1890,
+    "student_activity_seconds": 455,
+    "worksheet_seconds": 210,
+    "transition_seconds": 145,
+    "sum": 2700,
+    "matches_target": true
+  }
+}

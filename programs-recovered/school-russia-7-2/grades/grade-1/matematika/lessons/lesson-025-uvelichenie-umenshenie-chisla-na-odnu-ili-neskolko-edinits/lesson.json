@@ -1,0 +1,111 @@
+{
+  "lesson_id": "matematika-g1-l-0025",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-001",
+  "module": null,
+  "lesson_number": 25,
+  "title": "Число и цифра 7",
+  "slug": "uvelichenie-umenshenie-chisla-na-odnu-ili-neskolko-edinits",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2460,
+    "calculated_duration_seconds": 2460,
+    "teacher_speech_seconds": 1520,
+    "student_activity_seconds": 385,
+    "worksheet_seconds": 315,
+    "pause_seconds": 90,
+    "transition_seconds": 150,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: познакомить с числом 7 и его цифрой; ввести действие «увеличить на один» как называние следующего числа.",
+    "Развивающие: переход от пересчёта предметов к действию с самим числом.",
+    "Коррекционные (вариант 7.2): действие вводится только в одном направлении (увеличение); уменьшение вынесено на следующий урок.",
+    "Воспитательные: внимательность к детали — перекладина у цифры 7."
+  ],
+  "planned_results": {
+    "personal": ["Проверяет собственную работу по одному названному признаку."],
+    "metasubject": ["Пользуется пальцами как внешней опорой при счёте."],
+    "subject": ["Ребёнок получает число 7 из 6, пишет цифру 7 и записывает число на один больше названного."]
+  },
+  "prerequisite_knowledge": [
+    "Числа и цифры до шести, письмо цифры 6 (реальные уроки 42-43).",
+    "Счёт «дальше» от заданного числа (реальный урок 43).",
+    "Пересчёт предметов ряда и запись цифрой."
+  ],
+  "new_concepts": [
+    "Семь — это шесть и ещё один.",
+    "Цифра 7 состоит из трёх элементов: крыша, ножка, перекладина.",
+    "Увеличить число на один — значит назвать следующее."
+  ],
+  "vocabulary": ["семь", "увеличить", "следующее число", "перекладина"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "Словарные слова предусмотрены только для русского языка. Сцены lesson_stage=vocabulary в уроке математики нет." },
+  "skills": ["write-digit-7", "count-objects-write-digit", "increase-by-one"],
+  "correctional_development_focus": [
+    "Счёт до трёх при письме цифры удерживает порядок элементов и не даёт забыть перекладину.",
+    "Действие с числом вводится только в ОДНОМ направлении — увеличение; уменьшение будет отдельным уроком.",
+    "Запись действия знаком не используется: ребёнок считает, а не оформляет равенство.",
+    "Опора при действии телесная — число показывается на пальцах, добавляется один палец.",
+    "Объём задания 3 снижен до пяти элементов, потому что операция новая.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения по семь раз, в конце шесть плюс один — та же операция, что в задании 3."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": { "total": 3, "estimated_duration_seconds": 315, "diversity_status": "PASS", "novelty_status": "PASS", "answers_status": "PASS" },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, новое число 7. Один лист 44.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": ["счёт до трёх при письме цифры", "одно направление действия", "пальцы как внешняя опора", "сниженный объём нового задания"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": { "status": "ALIGNED", "mapping_file": "03-script/worksheet-mapping.md" },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема №25 рабочей программы — «Увеличение, уменьшение числа на одну или несколько единиц. Число и цифра 7»; в title дан короткий детский вариант. Реальный номер урока в проекте — 44, рабочий лист 44.1 (запрос пользователя 2026-10-10). ПЕРВОЕ прохождение темы, пара к реальному уроку 45, где вводится уменьшение. Методическая основа — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, уроки 25 «Числа 6 и 7. Письмо цифры 7» и 32 «Увеличить на... Уменьшить на...»; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED", "GATE_2_SOURCES": "NOT_STARTED", "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED", "GATE_5_ADAPTATION": "NOT_STARTED", "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED", "GATE_8_ANSWERS": "NOT_STARTED", "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED", "GATE_11_HTML_PDF": "NOT_STARTED", "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS", "ACTIVITY_BALANCE_PASS": "NOT_STARTED", "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS", "EXERCISE_CONTENT_PASS": "NOT_STARTED", "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED", "ANSWER_KEY_PASS": "PASS", "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS", "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED", "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED", "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-10", "author": "production-manager (комплект «1 класс, математика, реальные уроки 40-47»)", "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 44.1, 3 задания), answers.md, sources.md. Реальный урок 44, первое прохождение темы 25. В шаблон добавлена траектория цифры 7 (русское начертание с перекладиной). Действие вводится только в направлении увеличения; уменьшение вынесено на реальный урок 45." }
+  ],
+  "created_at": "2026-08-19T09:16:57.154Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

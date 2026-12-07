@@ -1,0 +1,64 @@
+{
+  "lesson_id": "matematika-g3-l-0018",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Порядок действий и закономерности таблицы умножения",
+  "student_instructions_header": "Смотри внимательно и выполняй задание. После каждого задания — проверим вместе.",
+  "exercises": [
+    {
+      "exercise_id": "L018-E001",
+      "exercise_ref": "L018-E001",
+      "type": "fill-in",
+      "instruction": "Задание 1. Реши оба примера — со скобками и без.",
+      "difficulty": "intro",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "18 − 3 × 2 =",
+        "(18 − 3) × 2 ="
+      ],
+      "answer_ref": "L018-E001",
+      "correctional_note": "Контраст-пара: одни и те же числа, разный порядок действий, разный ответ. Правка 2026-09-20 (запрос пользователя): вместо поля на 2 клетки — полоса клеток 5×5мм ДО ПРАВОГО КРАЯ листа (`fill-in` + `numeric_blanks`). Ребёнок может записать промежуточное действие, а не только итог: порядок действий как раз и отрабатывается по шагам."
+    },
+    {
+      "exercise_id": "L018-E002",
+      "exercise_ref": "L018-E002",
+      "type": "fill-in",
+      "instruction": "Задание 2. Реши пример из трёх действий.",
+      "difficulty": "core",
+      "numeric_blanks": true,
+      "cells_row_full_width": true,
+      "items": [
+        "40 : 5 + 3 × 2 ="
+      ],
+      "answer_ref": "L018-E002",
+      "correctional_note": "Три действия без скобок — сначала умножение/деление, потом сложение. Правка 2026-09-20 (запрос пользователя): клетки доведены до правого края листа (`fill-in` + `numeric_blanks`), чтобы поместились оба промежуточных результата (8 и 6), а не только ответ."
+    },
+    {
+      "exercise_id": "L018-E003",
+      "exercise_ref": "L018-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. Продолжи закономерность.",
+      "difficulty": "core",
+      "structure": [
+        "6, 12, 18, 24, [[2]], [[2]]"
+      ],
+      "answer_ref": "L018-E003",
+      "correctional_note": "Ряд умножения на 6 — каждое число больше предыдущего на 6."
+    },
+    {
+      "exercise_id": "L018-E004",
+      "exercise_ref": "L018-E004",
+      "type": "write-answer-structured",
+      "instruction": "Задание 4. Вычисли и сравни.",
+      "difficulty": "challenge",
+      "structure": [
+        "4 × 7 = [[2]]",
+        "7 × 4 = [[2]]",
+        "Одинаковые ли ответы? _____"
+      ],
+      "answer_ref": "L018-E004",
+      "correctional_note": "Переместительное свойство умножения — от перестановки множителей произведение не меняется."
+    }
+  ],
+  "assets_used": []
+}

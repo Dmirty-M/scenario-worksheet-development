@@ -1,0 +1,158 @@
+{
+  "lesson_id": "matematika-g1-l-0037",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 37,
+  "title": "Числа по порядку",
+  "slug": "chisla-ot-1-do-10-povtorenie",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2593,
+    "calculated_duration_seconds": 2593,
+    "teacher_speech_seconds": 1563,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: восстановить порядок чисел от 1 до 10 в прямом и обратном счёте и сравнение чисел знаком.",
+    "Развивающие: развитие умения находить место числа в ряду по его соседям.",
+    "Коррекционные (вариант 7.2): ряд всегда виден целиком — пропущенное число ищется по соседям, а не вспоминается.",
+    "Воспитательные: порядок помогает не запутаться."
+  ],
+  "planned_results": {
+    "personal": [
+      "Опирается на уже известное, а не начинает каждый раз с нуля."
+    ],
+    "metasubject": [
+      "Восстанавливает пропущенное звено по соседним."
+    ],
+    "subject": [
+      "Ребёнок называет числа от 1 до 10 вперёд и назад, вписывает пропущенные числа в ряд, записывает числа по возрастанию и сравнивает их знаком."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Числа и цифры от 0 до 10 (реальные уроки 13-53).",
+    "Знаки больше, меньше, равно (реальные уроки 36, 37, 61).",
+    "Счёт предметов в пределах 10."
+  ],
+  "new_concepts": [
+    "У каждого числа в ряду есть соседи — число до него и число после него.",
+    "Ряд можно читать в обе стороны: от 1 к 10 и от 10 к 1.",
+    "Числа, записанные вразбивку, можно расставить по порядку."
+  ],
+  "vocabulary": [
+    "ряд",
+    "по порядку",
+    "соседи числа",
+    "больше, меньше, равно"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "fill-number-row",
+    "order-numbers-ascending",
+    "compare-numbers-sign"
+  ],
+  "correctional_development_focus": [
+    "В задании 1 ряд напечатан целиком: пропущенное число находится по соседям, а не вспоминается.",
+    "Обратный ряд дан отдельной строкой, а не вперемешку с прямым.",
+    "В задании 2 числа переписываются, а не нумеруются — ребёнок работает с одним набором цифр, а не с двумя.",
+    "В задании 3 направление знака меняется от строки к строке, и две строки дают равенство.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое из двух занятий темы КТП 37. Один лист 66, три задания. Нужен карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "ряд чисел напечатан целиком",
+      "ответ — одна цифра или один знак в клетке",
+      "числа только в пределах 10",
+      "ни одного нового понятия"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Числа от 1 до 10. Повторение» (КТП 37). ПЕРВОЕ из двух занятий темы, реестровый урок. Реальный номер урока в проекте — 66, рабочий лист 66. Угол первого занятия: ПОРЯДОК чисел — ряд, соседи, прямой и обратный счёт, сравнение знаком. Второе занятие (реальный урок 67) берёт другую сторону той же темы — количество: счёт предметов, группировка и проверка записанного числа. Урок стоит ровно перед введением действия сложения (КТП 38), поэтому знаки + и − в нём намеренно не используются."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.1",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 66-71»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 66, 3 задания), answers.md, sources.md. Повторение порядка чисел от 1 до 10: ряд с пропусками, запись по возрастанию, сравнение знаком."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-24T00:00:00.000Z"
+}

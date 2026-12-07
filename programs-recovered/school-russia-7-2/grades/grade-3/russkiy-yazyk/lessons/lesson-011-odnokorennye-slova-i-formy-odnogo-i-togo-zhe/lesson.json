@@ -1,0 +1,157 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0011",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-004",
+  "module": null,
+  "lesson_number": 11,
+  "title": "Блок: корень слова — однокоренные слова и безударные гласные",
+  "slug": "odnokorennye-slova-i-formy-odnogo-i-togo-zhe",
+
+  "duration": 66,
+  "target_duration_minutes": 66,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 3960,
+    "calculated_duration_seconds": 3960,
+    "teacher_speech_seconds": 2750,
+    "student_activity_seconds": 400,
+    "worksheet_seconds": 420,
+    "pause_seconds": 350,
+    "transition_seconds": 260,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить различать однокоренные (родственные) слова и формы одного и того же слова; закрепить и расширить правило проверки безударных гласных в корне (проверяемых — подбором проверочного слова; непроверяемых — по словарю); отработать оба навыка на большом числе примеров.",
+    "Развивающие: развитие орфографической зоркости, умения быстро подбирать проверочное слово, умения различать изменение формы слова и образование нового слова.",
+    "Коррекционные (вариант 7.2): дробление большого объёма на 2 явных содержательных блока с промежуточным закреплением; после каждого блока — блок из 5 устных примеров подряд (быстрый темп «вопрос-ответ») для прочного закрепления навыка перед переходом к письму.",
+    "Воспитательные: аккуратность и внимательность при письме, интерес к устройству родного языка (как из одного корня рождается семья слов)."
+  ],
+  "planned_results": {
+    "personal": ["Не боится большого объёма урока и большого числа заданий — материал подан блоками с частым промежуточным закреплением."],
+    "metasubject": ["Умеет применять пошаговый алгоритм проверки (подобрать проверочное слово / определить, форма это или новое слово)."],
+    "subject": ["Ребёнок различает однокоренные слова и формы слова; проверяет и правильно пишет безударные гласные в корне (проверяемые и непроверяемые)."]
+  },
+  "prerequisite_knowledge": ["Проверяемые безударные гласные в корне слова (урок 10, russkiy-yazyk-g3-l-0007) — этот урок расширяет навык на непроверяемые (словарные) гласные и добавляет новую тему «однокоренные слова vs формы слова»."],
+  "new_concepts": ["Однокоренные (родственные) слова.", "Формы одного и того же слова.", "Непроверяемая безударная гласная (словарное слово)."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": ["коллекция", "комбайн", "комната"],
+    "letter_focus": [
+      { "index": 2, "type": "consonant" },
+      { "index": 1, "type": "vowel" },
+      { "index": 4, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((11−1)×3) mod 101=30. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): коллекция — двойная «лл» (индекс 2, согласная); комбайн — безударная «о» (индекс 1); комната — безударная «а» второго слога (индекс 4)."
+  },
+  "skills": ["distinguish-cognate-words-from-word-forms", "check-stressed-vowel-in-root", "spell-unverifiable-vowel-in-root"],
+  "correctional_development_focus": [
+    "Урок разбит на 2 содержательных блока с явным словесным переходом между ними — снижает риск потери нити при большом объёме.",
+    "После КАЖДОГО блока объяснения — отдельная сцена «5 устных примеров подряд» (быстрый темп «вопрос-ответ» с паузой на каждый), закрепляющая навык перед переходом к письменным заданиям.",
+    "5 письменных заданий на листе (расширено по прямому запросу пользователя сверх обычного лимита класса — см. lesson.json.qa.waivers) — компенсируется дроблением листа на физические страницы при необходимости (§1 п.12) и чёткой опорой на уже разобранные устные примеры."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 5,
+    "estimated_duration_seconds": 420,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — 2 темы КТП объединены; официальная физкультминутка ровно одна; между блоками — доп. сидячие паузы. Объём письменных заданий и устных примеров увеличен сверх стандартного §7-профиля по прямому запросу пользователя (2026-08-23): 5 письменных заданий на лист (вместо лимита 4 для 3 класса), 5 устных примеров на тему (вместо 1).",
+    "supports": ["2 явно обозначенных содержательных блока с переходами", "блок из 5 устных примеров подряд после каждого объяснения — прочное закрепление перед письмом", "лист может дробиться на несколько физических страниц (§1 п.12) при нехватке места", "3 доп. листа разного уровня со звёздами сложности"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 11.2 обычный / 11.3 средний / 11.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g3-l-0011", "ktp_number": 11, "title": "Однокоренные слова и формы одного и того же слова" },
+    { "lesson_id": "russkiy-yazyk-g3-l-0003", "ktp_number": 3, "title": "Правописание проверяемых и непроверяемых безударных гласных в корне слова" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-08-23) — объединяет 2 из 5 тем КТП пользователя (см. merged_ktp_lessons); остальные 3 темы — урок 12 (russkiy-yazyk-g3-l-0004). Пользователь дал все 5 тем на «Урок 11», агент разделил на 2 реальных урока по логическому содержанию (эксплицитно разрешено пользователем), предупредил явно. Тема «правописание проверяемых и непроверяемых безударных гласных» сопоставлена с реестровой записью russkiy-yazyk-g3-l-0003 (точное совпадение названия «Повторяем правописание проверяемых И непроверяемых...»), НЕ с уже произведённым russkiy-yazyk-g3-l-0007 «Повторяем правописание проверяемых безударных гласных» (реальный урок 10) — та тема ýже (только проверяемые, без непроверяемых), это ОТДЕЛЬНАЯ реестровая запись с частичным пересечением. Во избежание дублирования контента этот урок использует ДРУГИЕ слова-примеры, чем l-0007 (площадка/далеко/письмо/гроза/цветы/листок), и расширяет материал на непроверяемые (словарные) гласные, которых в l-0007 не было. Урок АНКЕРОВАН на russkiy-yazyk-g3-l-0011 «Однокоренные слова и формы одного и того же слова» (первая из объединённых тем). Реальный номер урока в проекте — 11, рабочие листы — 11.1 (основной)/11.2/11.3/11.4 (уровни). Реестровая запись l-0003 переведена в status=MERGED (§7.9)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "WAIVED_BY_HUMAN",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков 2-4 класса. Пользователь явно указал «хронометраж не ограничен» для этого блока."
+      },
+      {
+        "gate": "EXERCISE_COUNT_LIMIT_PASS",
+        "status": "WAIVED_BY_HUMAN",
+        "note": "Прямой запрос пользователя 2026-08-23: «Письменных заданий для каждого листа — не менее пяти». Превышает max_exercises_by_grade.3=4 из config/lesson-structure.json — глобальный конфиг НЕ изменён (действует для всех остальных уроков как прежде), исключение только для этого урока по явному указанию пользователя. См. также урок 12 (russkiy-yazyk-g3-l-0004)."
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-23", "author": "production-manager (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя — урок 11 разбит на 11+12, расширенный объём: 5 письменных заданий/лист, 5 устных примеров/тему)", "summary": "Полное производство укрупнённого урока: methodology.md/timing-plan (66 мин)/script.data.json (2 содержательных блока + блоки практики из 5 устных примеров + 5 заданий с проверкой)/4 рабочих листа (11.1 основной 5 заданий + 11.2/11.3/11.4 уровни, по 5 заданий каждый)/answers.md. Реестровая тема-донор l-0003 переведена в status=MERGED, merged_into_lesson_id=russkiy-yazyk-g3-l-0011. EXERCISE_COUNT_LIMIT_PASS waived по прямому запросу пользователя." }
+  ],
+  "created_at": "2026-08-19T09:16:57.000Z",
+  "updated_at": "2026-08-23T00:00:00.000Z"
+}

@@ -1,0 +1,45 @@
+{
+  "lesson_id": "matematika-g3-l-0022",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса), 2 на тему А (прямоугольник и квадрат), 1 на тему Б (многоугольник), 1 текстовая задача на применение.",
+  "exercises": [
+    {
+      "exercise_id": "L022-E001", "lesson_id": "matematika-g3-l-0022", "exercise_type": "fill-in", "difficulty": "intro",
+      "instruction": "Найди периметр прямоугольника со сторонами 8 см и 3 см.",
+      "task_content": { "figure": "прямоугольник", "sides": [8, 3], "unit": "см" },
+      "answer_model": { "шаг 1": "8+3=11", "шаг 2": "11×2=22", "ответ": "22 см" },
+      "worksheet_location": "L022-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L022-E002", "lesson_id": "matematika-g3-l-0022", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Найди периметр квадрата со стороной 9 см.",
+      "task_content": { "figure": "квадрат", "sides": [9], "unit": "см" },
+      "answer_model": { "шаг 1": "9×4=36", "ответ": "36 см" },
+      "worksheet_location": "L022-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L022-E001",
+        "reason": "Тот же exercise_type и тема (периметр), но другой приём и другая когнитивная операция: в E001 приём назван заранее, в E002 ребёнок ВЫБИРАЕТ приём сам (×2 или ×4) по числу одинаковых сторон.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L022-E003", "lesson_id": "matematika-g3-l-0022", "exercise_type": "fill-in", "difficulty": "core",
+      "instruction": "Найди периметр пятиугольника со сторонами 4, 6, 3, 5 и 2 см.",
+      "task_content": { "figure": "пятиугольник", "sides": [4, 6, 3, 5, 2], "unit": "см" },
+      "answer_model": { "шаг 1": "4+6+3+5+2=20", "ответ": "20 см" },
+      "worksheet_location": "L022-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L022-E001",
+        "reason": "Тот же exercise_type, но тема Б (многоугольник) вместо темы А: приёмы с умножением НЕ работают, проверяется применение общего правила и самоконтроль по числу слагаемых.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L022-E004", "lesson_id": "matematika-g3-l-0022", "exercise_type": "word-problem-grid", "difficulty": "challenge",
+      "instruction": "Реши текстовую задачу про забор вокруг огорода.",
+      "task_content": { "problem": "Огород имеет форму прямоугольника: длина 9 м, ширина 6 м. Огород хотят огородить забором по всему краю. Какой длины нужен забор?" },
+      "answer_model": { "шаг 1": "9+6=15 (м)", "шаг 2": "15×2=30 (м)", "ответ": "30 м" },
+      "worksheet_location": "L022-E004", "status": "CONTENT_READY"
+    }
+  ],
+  "level_sheets_note": "Три уровневых листа (§7.3) в этот файл и в лимит max_exercises_by_grade НЕ входят: 17.2 обычный (прямоугольник по образцу, квадрат с подсказкой, треугольник), 17.3 средний (прямоугольник без опоры, ОБРАТНАЯ задача «по периметру найти сторону», четырёхугольник-ловушка с разными сторонами), 17.4 повышенный (подбор прямоугольников с заданным периметром — несколько верных ответов; двухшаговая обратная задача; анализ утверждения Маши)."
+}

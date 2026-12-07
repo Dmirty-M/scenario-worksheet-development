@@ -1,0 +1,152 @@
+{
+  "lesson_id": "matematika-g2-l-0020",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "matematika",
+  "section": "matematika-g2-sec-002",
+  "module": null,
+  "lesson_number": 20,
+  "title": "Закономерность в ряду чисел, геометрических фигур: её объяснение с использованием математической терминологии",
+  "slug": "zakonomernost-v-ryadu-chisel-geometricheskih-figur-ee-obyasnenie",
+
+  "duration": 61,
+  "target_duration_minutes": 61,
+  "curriculum_hours": 2,
+
+  "timing": {
+    "planned_duration_seconds": 3640,
+    "calculated_duration_seconds": 3640,
+    "teacher_speech_seconds": 2420,
+    "student_activity_seconds": 360,
+    "worksheet_seconds": 455,
+    "pause_seconds": 200,
+    "transition_seconds": 205,
+    "timing_status": "DRAFT_EXTENDED_MERGED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить находить и словесно объяснять закономерность в ряду чисел и фигур.",
+    "Научить проверять готовый ответ задачи на достоверность.",
+    "Научить формулировать полный ответ предложением, соответствующим вопросу задачи."
+  ],
+  "planned_results": {
+    "personal": ["Привычка объяснять своё решение словами, а не просто называть ответ."],
+    "metasubject": ["Умение переносить найденную закономерность на продолжение ряда; умение критически оценивать готовый ответ."],
+    "subject": ["Ребёнок находит и объясняет закономерность числового/фигурного ряда, проверяет ответ на достоверность, формулирует полный ответ задачи."]
+  },
+  "prerequisite_knowledge": ["Сложение/вычитание в пределах 100.", "Проверка истинности утверждений (matematika-g2-l-0018, реальный урок 16)."],
+  "new_concepts": ["Закономерность как правило построения ряда.", "Проверка ответа на достоверность (правдоподобие)."],
+  "vocabulary": [],
+  "spelling_vocabulary": { "status": "NOT_STARTED", "entry_id": null, "words": [], "note": "Предмет не russkiy-yazyk — блок vocabulary не применяется." },
+  "skills": ["Определение закономерности ряда чисел/фигур.", "Проверка готового ответа на достоверность.", "Формулирование полного ответа предложением."],
+  "correctional_development_focus": [
+    "Правило «объясняй правило словами, не просто угадывай следующее» повторяется на каждом задании темы 20.",
+    "Задание 3 — намеренно неправдоподобный ответ (стало больше при уменьшении) — учит опоре на смысл ситуации при проверке, не только на арифметику.",
+    "Задание 4 явно требует полного ПРЕДЛОЖЕНИЯ, а не голого числа — прямая тренировка навыка «фиксация ответа»."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 455,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, §7-режим — явное правило проговаривается на каждом задании темы 20, синтез тем через задание 3, 4 задания вместо 3 по разрешению пользователя.",
+    "supports": ["устный образец на 2+1 примерах перед листом", "единое правило «объясняй словами» повторяется", "мягкая некритикующая проверка задания 4 (даже неполный ответ поддерживается тепло)"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "merged_lesson_anchor",
+      "note": "§7-режим (ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §7.2) — анкер укрупнённого урока, объединяющего темы КТП 20 (этот урок) и 21 (донор matematika-g2-l-0021 → MERGED)."
+    },
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 17.2 обычный / 17.3 средний / 17.4 повышенный. Обычный — простейшая закономерность (+1) и цикл из 2 фигур; средний — крупный шаг (+5) и проверка неверного продолжения; повышенный — закономерность удвоения (×2, банк §7.7) и анализ/объяснение чужой ошибки."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "matematika-g2-l-0020", "ktp_number": 20, "title": "Закономерность в ряду чисел, геометрических фигур: её объяснение с использованием математической терминологии" },
+    { "lesson_id": "matematika-g2-l-0021", "ktp_number": 21, "title": "Фиксация ответа к задаче и его проверка (формулирование, проверка на достоверность, следование плану, соответствие поставленному вопросу)" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-matematika-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Реестровая запись (matematika-g2-l-0020, точное совпадение названия с позицией 20 в sources/curriculum/Программы онлайн школа математика 1-4 класс.docx). Пользователь подтвердил укрупнение: реальный урок 17 объединяет темы списка 20 и 21 (§7.2), донор matematika-g2-l-0021 → MERGED. Используется --real-lesson-number 17 при экспорте docx/komplekt."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASSED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASSED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASSED",
+      "EXERCISE_NOVELTY_PASS": "PASSED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASSED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "WAIVED_BY_HUMAN",
+      "VOCABULARY_BLOCK_PASS": "PASSED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков. check-timing.mjs не запускается как блокирующая проверка (§1 п.17) — технически даёт FAIL (60:40 превышает мягкий WARNING_RANGE.max=55:00 инструмента), ожидаемо для §7-урока. Итоговая длительность — 60:40 (3640 сек, было 57:00/3420 сек до правки 2026-09-08 на расширение объяснения)."
+      },
+      {
+        "gate": "EXERCISE_COUNT_LIMIT_PASS",
+        "status": "WAIVED_BY_HUMAN",
+        "note": "Пользователь явно разрешил превышать лимит заданий для укрупнённых уроков (запрос 2026-09-07). Урок использует 4 задания вместо лимита 3 для 2 класса — по 2 задания на каждую из тем КТП 20 и 21. check-lesson-structure.mjs репортует RESULT: FAIL (EXERCISE_COUNT_OVER_LIMIT) — ожидаемо."
+      }
+    ]
+  },
+
+  "version": "0.4",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-09-07", "author": "production-manager (§7-режим, реальные источники: 111/Поурочные разработки/…математика_2_класс.md)", "summary": "Урок объединяет темы КТП 20+21 (реальный урок 17) — донор matematika-g2-l-0021 → MERGED, merged_ktp_lessons заполнен. Полное производство: methodology.md, timing-plan.json (13 блоков, 3420 сек = 57:00), script.data.json (13 сцен: закономерность чисел/фигур + оформление и проверка ответа в объяснении, 4 цикла задание-проверка, единственная физкультминутка), exercises.json+content.json (4 задания: fill-in-box/circle-choose/true-false/open-question — все разные типы), answers.md. Технические проверки: check-lesson-structure.mjs → FAIL (EXERCISE_COUNT_OVER_LIMIT, ОЖИДАЕМО, см. waiver); check-duplicates.mjs --global → PASS (кластеры обоснованы). check-timing.mjs НЕ запускался (§1 п.17). worksheet.html/PDF/docx (--real-lesson-number 17, merged_ktp_lessons напечатан автоматически) визуально проверены — 1 страница, без обрезки. status: PLANNED → WORKSHEET_DRAFT." },
+    { "version": "0.3", "date": "2026-09-07", "author": "production-manager (§7.3 — пользователь напомнил про 3 уровневых листа)", "summary": "Добавлены 3 дополнительных рабочих листа со звёздами сложности: content-obychny.json/content-sredny.json/content-povyshenny.json (2 задания на уровень). worksheet-obychny/-sredny/-povyshenny.html+PDF сгенерированы (--display-lesson-number 17 --sheet-suffix .2/.3/.4 --difficulty-stars 1/2/3), визуально проверены. answers.md дополнен. additional_products.differentiated_worksheets добавлен." },
+    { "version": "0.4", "date": "2026-09-08", "author": "production-manager (запрос пользователя: физкультминутки должны быть сидячими + объяснения слишком сжаты)", "summary": "Два исправления сценария (задания рабочего листа НЕ менялись). (1) scene-04-fizminutka переписана на строго сидячую (было: «Встань, пожалуйста», присед — исправлено на хлопок/коснуться плеч сидя, чередование как закономерность сохранено). (2) scene-02-ponyatie (объяснение) расширена с 1100 до 1320 сек (+220): добавлен убывающий числовой ряд (20,17,14,11→8, контраст с возрастающим 3,6,9,12) и вторая задача-иллюстрация полного ответа+проверки на вычитании (конфеты, контраст с примером на сложение про яблоки). Все таймкоды сцен 03a-09 и итоговая длительность сдвинуты на +220 сек: 57:00 → 60:40. lesson.json.timing пересчитан вручную по сумме timing_breakdown всех сцен (teacher_speech 2240→2420, student_activity 330→360, worksheet/transition без изменений, pause 190→200). check-lesson-structure.mjs перепроверен → по-прежнему честно FAIL (EXERCISE_COUNT_OVER_LIMIT, ожидаемо и waived), физкультминутка по-прежнему ровно одна между заданием 1 и 2. check-timing.mjs НЕ запускается как блокирующая проверка (обновлённый waiver FINAL_TIMING_PASS). script.md/teleprompter.md и docx перегенерированы (--real-lesson-number 17 --ktp-number 20,21), komplekt переэкспортирован. worksheet.html/PDF/content.json (основной и 3 уровневых) не затронуты." }
+  ],
+  "created_at": "2026-08-19T09:17:05.440Z",
+  "updated_at": "2026-09-08T00:00:00.000Z"
+}

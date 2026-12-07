@@ -1,0 +1,37 @@
+{
+  "lesson_id": "matematika-g1-l-0011",
+  "description": "Задания урока (task_attempt/task_review). Строка обводки цифры — только в content.json (L011-E004), НЕ разбирается устно.",
+  "exercises": [
+    {
+      "exercise_id": "L011-E001", "lesson_id": "matematika-g1-l-0011", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "Было 1 груша. Добавили ещё 1 грушу. Сколько груш стало?",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "2",
+      "worksheet_location": "L011-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L011-E002", "lesson_id": "matematika-g1-l-0011", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Было 1 шарик. Добавили ещё 2 шарика. Сколько шариков стало?",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "3",
+      "worksheet_location": "L011-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Тот же exercise_type (circle-choose) и общая тема урока (увеличение числа), но операция другая — увеличение НЕ на 1, а на 2 единицы.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L011-E003", "lesson_id": "matematika-g1-l-0011", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "Было 2 рыбки. Добавили ещё 1 рыбку. Сколько рыбок стало?",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "3",
+      "worksheet_location": "L011-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L011-E001",
+        "reason": "Новое исходное число (2, а не 1) — тренирует применение правила к новому стартовому числу, не заучивание одного случая.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

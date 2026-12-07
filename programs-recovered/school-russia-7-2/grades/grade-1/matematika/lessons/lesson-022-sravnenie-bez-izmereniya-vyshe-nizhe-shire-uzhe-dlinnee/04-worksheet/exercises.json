@@ -1,0 +1,76 @@
+{
+  "lesson_id": "matematika-g1-l-0022",
+  "description": "Задания урока (task_attempt/task_review) — лист 38.1. Строка обводки высоких столбиков (L022-E004) в этот файл НЕ входит.",
+  "exercises": [
+    {
+      "exercise_id": "L022-E001",
+      "lesson_id": "matematika-g1-l-0022",
+      "objective_id": "obj-1-sravnenie-pary-po-vysote",
+      "skill_id": "compare-two-objects-by-height",
+      "pedagogical_role": "practice",
+      "exercise_type": "example-figures",
+      "difficulty": "intro",
+      "cognitive_operation": "сравнение двух объектов по высоте от общего основания",
+      "instruction": "Обведи башню, которая выше.",
+      "task_content": { "figures": "две башни одинаковой ширины на общем основании: 5 клеток и 2 клетки" },
+      "answer_model": { "обвести": "башня 1 (5 клеток)" },
+      "expected_error": "Обводит более широкую башню вместо более высокой (здесь невозможно — ширина одинаковая, но ребёнок может начать искать именно ширину).",
+      "hint": "Обе башни стоят на одной линии. Смотри, чья верхушка забралась выше; можно сосчитать клетки.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-03a-zadanie1-popytka / scene-03b-zadanie1-proverka",
+      "worksheet_location": "L022-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Пара слов «выше — ниже» и формула «если А выше Б, то Б ниже А» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md («Если сосна выше берёзы, то берёза… ниже сосны»). Сравнение без измерительного прибора («на глаз») — оттуда же."
+    },
+    {
+      "exercise_id": "L022-E002",
+      "lesson_id": "matematika-g1-l-0022",
+      "objective_id": "obj-2-krayniy-iz-treh-po-vysote",
+      "skill_id": "find-lowest-of-three",
+      "pedagogical_role": "check",
+      "exercise_type": "example-figures",
+      "difficulty": "core",
+      "cognitive_operation": "поиск крайнего элемента в ряду из трёх попарным перебором",
+      "instruction": "Найди самое низкое дерево и впиши его номер в клетку.",
+      "task_content": { "figures": "три дерева одинаковой ширины на общем основании: 4, 2 и 6 клеток", "sentence": "Самое низкое дерево — ⬜." },
+      "answer_model": { "клетка": "2" },
+      "expected_error": "Вписывает номер среднего по высоте дерева; берёт первое попавшееся, не сравнив все три.",
+      "hint": "Самое низкое — это то, которое ниже КАЖДОГО из остальных. Сравни первое со вторым, потом с третьим.",
+      "estimated_time_seconds": 140,
+      "script_reference": "scene-05a-zadanie2-popytka / scene-05b-zadanie2-proverka",
+      "worksheet_location": "L022-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L022-E001",
+        "reason": "Тот же признак (высота), но принципиально другая задача: не выбор из пары, а поиск крайнего в ряду из трёх, что требует попарного перебора. Форма ответа другая — цифра в клетке, а не обводка.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Сравнение трёх объектов — по задаче-цепочке «Гена выше Чебурашки. Кто ниже: Винни-Пух или Чебурашка?» из той же поурочной разработки. Самое низкое дерево стоит вторым, не крайним в ряду."
+    },
+    {
+      "exercise_id": "L022-E003",
+      "lesson_id": "matematika-g1-l-0022",
+      "objective_id": "obj-3-proverka-utverzhdeniya-o-vysote",
+      "skill_id": "verify-height-statement",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "example-figures",
+      "difficulty": "challenge",
+      "cognitive_operation": "проверка истинности готового утверждения о высоте",
+      "instruction": "Прочитай утверждение. Обведи ДА, если верно, или НЕТ, если неверно.",
+      "task_content": { "figures": "три столбика одинаковой ширины на общем основании: 4, 2 и 5 клеток", "sentence": "Столбик 2 выше столбика 3.  —  обведи:  ДА  /  НЕТ" },
+      "answer_model": { "обвести": "НЕТ — столбик 2 (2 клетки) ниже столбика 3 (5 клеток)" },
+      "expected_error": "Соглашается с утверждением взрослого не проверив; сравнивает не ту пару столбиков.",
+      "hint": "Сравни только столбики 2 и 3. Остальные сейчас не нужны.",
+      "estimated_time_seconds": 150,
+      "script_reference": "scene-06a-zadanie3-popytka / scene-06b-zadanie3-proverka",
+      "worksheet_location": "L022-E003",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L022-E002",
+        "reason": "Тот же признак и то же количество объектов, но роль ребёнка обратная: он не ищет ответ сам, а проверяет чужое утверждение, причём сравнивать нужно заданную пару, а не крайние. Форма ответа третья по счёту — обводка слова ДА/НЕТ.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Утверждение намеренно ложное; в проверке оно исправляется двумя способами («столбик 2 ниже столбика 3» / «столбик 3 выше столбика 2»), что закрепляет парность слов — главную идею урока."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0064",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 2,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g2-sec-007",
+  "module": null,
+  "lesson_number": 64,
+  "title": "Блок: слово — значение слова",
+  "slug": "slovo-i-ego-znachenie",
+
+  "duration": 69,
+  "target_duration_minutes": 69,
+  "curriculum_hours": 5,
+
+  "timing": {
+    "planned_duration_seconds": 4130,
+    "calculated_duration_seconds": 4130,
+    "teacher_speech_seconds": 2900,
+    "student_activity_seconds": 360,
+    "worksheet_seconds": 220,
+    "pause_seconds": 240,
+    "transition_seconds": 260,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: научить понимать, что каждое слово имеет значение; узнавать значение незнакомого слова через контекст или толковый словарь; различать однозначные и многозначные слова; различать прямое и переносное значение слова.",
+    "Развивающие: развитие языкового чутья и умения работать со справочной литературой (толковым словарём); развитие ассоциативного мышления при переносе значения слова.",
+    "Коррекционные (вариант 7.2): дробление большого объёма на 4 явных последовательных блока с промежуточным устным закреплением; один сквозной демонстрационный пример (слово «ключ») используется в нескольких блоках подряд — снижает объём новой информации за приём.",
+    "Воспитательные: интерес к богатству и точности русского языка, аккуратность при работе со словарём как источником знаний."
+  ],
+  "planned_results": {
+    "personal": ["Не боится большого объёма урока — материал подан маленькими понятными блоками с промежуточной проверкой."],
+    "metasubject": ["Умеет пользоваться контекстом или толковым словарём для определения значения незнакомого слова."],
+    "subject": ["Ребёнок различает однозначные и многозначные слова, определяет прямое и переносное значение слова в предложении."]
+  },
+  "prerequisite_knowledge": ["Слово и предложение как единицы речи (блок «Предложение и слово», урок 15)."],
+  "new_concepts": ["Значение слова.", "Толковый словарь.", "Однозначные слова.", "Многозначные слова.", "Прямое значение слова.", "Переносное значение слова."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g2-slova",
+    "words": ["апрель", "багаж", "берёза"],
+    "letter_focus": [
+      { "index": 0, "type": "vowel" },
+      { "index": 4, "type": "consonant" },
+      { "index": 1, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index=((64−1)×3) mod 94=1. letter_focus (§1 п.18 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): апрель — безударная «а» (индекс 0); багаж — конечная «ж» оглушается в «ш» (индекс 4, согласная); берёза — безударная «е» первого слога (индекс 1, «ё» всегда под ударением)."
+  },
+  "skills": ["determine-word-meaning-from-context", "use-explanatory-dictionary", "distinguish-monosemous-polysemous-words", "distinguish-direct-figurative-meaning"],
+  "correctional_development_focus": [
+    "Урок разбит на 4 содержательных блока с явным словесным переходом между ними — снижает риск потери нити при большом объёме.",
+    "Каждый блок объяснения завершается коротким устным примером с разбором ПЕРЕД следующим блоком.",
+    "Сквозной пример-слово «ключ» проходит через блоки B (словарное определение) и C (многозначность) — снижает новизну материала за приём.",
+    "Явное разграничение «прямое ≠ переносное» значение на паре контрастных примеров одного корня («золотое кольцо» / «золотые руки»)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 220,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 2 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — 5 тем КТП объединены в одно связное повествование о значении слова, с явными переходами и промежуточным закреплением после каждого блока; официальная физкультминутка ровно одна (между заданием 1 и 2 листа 16.1), между содержательными блоками — дополнительные короткие сидячие паузы на внимание вне машинной схемы.",
+    "supports": ["4 явно обозначенных содержательных блока с переходами", "устный пример с разбором после каждого блока объяснения", "один сквозной пример-слово («ключ») в двух блоках подряд", "явное разграничение прямого и переносного значения на контрастной паре примеров", "3 доп. листа разного уровня для самостоятельной практики дома"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 16.2 обычный / 16.3 средний / 16.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g2-l-0064", "ktp_number": 64, "title": "Слово и его значение" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0065", "ktp_number": 65, "title": "Значение слова в словаре. Уточняем значение слова самостоятельно, по тексту или с помощью толкового словаря" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0065", "ktp_number": 65, "title": "Однозначные и многозначные слова" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0065", "ktp_number": 65, "title": "Значение слова в словаре и тексте" },
+    { "lesson_id": "russkiy-yazyk-g2-l-0066", "ktp_number": 66, "title": "Многозначные слова. Прямое и переносное значение слова" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя 2026-08-23) — объединяет 5 тем КТП пользователя (см. merged_ktp_lessons). Пользователь дал 9 тем КТП на «Урок 16», агент разделил на 2 реальных урока (16 и 17) по логическому содержанию — предупредил пользователя явно, как и требовало задание («если разобьёшь на два, предупреди»). Урок 16 — темы о значении слова (5 тем КТП: значение слова, словарь/контекст, однозначность/многозначность×2, прямое/переносное значение), урок 17 — синонимы/антонимы (4 темы). 3 из 5 тем КТП урока 16 (пп.2-4 в merged_ktp_lessons) сходятся к ОДНОЙ реестровой записи russkiy-yazyk-g2-l-0065 «Значение слова в словаре и тексте. Однозначные и многозначные слова» — КТП пользователя детальнее рабочей программы (см. §1 п.15 — КТП-позиция ≠ реестровая позиция). Урок АНКЕРОВАН на russkiy-yazyk-g2-l-0064 «Слово и его значение» (первая из объединённых тем). Реальный номер урока в проекте — 16, рабочие листы — 16.1 (основной)/16.2/16.3/16.4 (уровни). Реестровые записи l-0065/l-0066 переведены в status=MERGED (§7.9)."
+  },
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS (правило 45 минут)",
+        "status": "WAIVED_BY_RULE",
+        "note": "§7.2 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md — правило 45 минут не действует для укрупнённых уроков 2-4 класса. 69 минут — расчётная длительность от реального объёма 5 объединённых тем КТП. check-timing.mjs не запускается автоматически для укрупнённых уроков (§1 п.17)."
+      }
+    ]
+  },
+
+  "version": "0.3",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-23", "author": "production-manager (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя — урок 16 разбит на 16+17)", "summary": "Полное производство укрупнённого урока: methodology.md/timing-plan (20 сцен, 69 мин)/script.data.json (4 содержательных блока: значение слова, словарь/контекст, однозначные/многозначные, прямое/переносное значение)/4 рабочих листа (16.1 основной 3 задания + 16.2/16.3/16.4 уровни)/answers.md. Реестровые темы-доноры l-0065/l-0066 переведены в status=MERGED, merged_into_lesson_id=russkiy-yazyk-g2-l-0064." },
+    { "version": "0.3", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя, обобщено в постоянное правило — см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §5 «2026-08-27»)", "summary": "Печатный номер листа сдвинут на −1 относительно номера урока (Лист 15.x вместо 16.x, «Урок 16» не менялся) — правило «у урока 1 никогда не было рабочего листа» ранее было применено к real10-14, но забыто для этого урока (real 16) при переходе на новую §7-структуру. Пересобраны все 4 worksheet*.html (15.1/15.2/15.3/15.4) + PDF, docx (--worksheet-number 15), komplekt." }
+  ],
+  "created_at": "2026-08-19T09:17:13.324Z",
+  "updated_at": "2026-08-23T00:00:00.000Z"
+}

@@ -1,0 +1,164 @@
+{
+  "lesson_id": "matematika-g1-l-0035",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 35,
+  "title": "Измеряем и сравниваем",
+  "slug": "izmerenie-dliny-s-pomoschyu-lineyki",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2600,
+    "calculated_duration_seconds": 2600,
+    "teacher_speech_seconds": 1590,
+    "student_activity_seconds": 355,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить измерять линейкой готовый отрезок и предмет и находить, на сколько сантиметров один длиннее другого.",
+    "Развивающие: развитие точности совмещения нуля линейки с началом измеряемого.",
+    "Коррекционные (вариант 7.2): разница длин находится ПО ЛИНЕЙКЕ шагами по делениям, без знаков действия, которые ещё не изучены.",
+    "Воспитательные: глазомер проверяется меркой, а не наоборот."
+  ],
+  "planned_results": {
+    "personal": [
+      "Доводит измерение до конца предмета, не останавливаясь на удобной цифре."
+    ],
+    "metasubject": [
+      "Использует результат одного задания как данные для следующего."
+    ],
+    "subject": [
+      "Ребёнок измеряет готовый отрезок и предмет линейкой и определяет, на сколько сантиметров один длиннее другого."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Сантиметр и правило прикладывания линейки к нулю (реальные уроки 58, 59).",
+    "Сравнение длин «длиннее — короче» (реальные уроки 22, 23, 59).",
+    "Увеличение и уменьшение числа на несколько единиц (реальные уроки 16-19)."
+  ],
+  "new_concepts": [
+    "Отрезок можно не только чертить, но и измерять.",
+    "Разницу длин тоже можно назвать числом: «длиннее на 5 сантиметров».",
+    "Разница находится по линейке: от меньшего числа шагами до большего."
+  ],
+  "vocabulary": [
+    "измерить",
+    "длиннее на",
+    "разница",
+    "деление"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова — только для уроков русского языка (config/lesson-structure.json → vocabulary_required_subjects)."
+  },
+  "skills": [
+    "measure-ready-segment",
+    "measure-object-length",
+    "find-length-difference"
+  ],
+  "correctional_development_focus": [
+    "Разница длин вводится как ИЗМЕРЕНИЕ по линейке, а не как вычитание: знаки действия по программе ещё не изучены.",
+    "Задание 3 опирается на числа, которые ребёнок сам получил в задании 2, — опора на собственный результат, а не на чужое условие.",
+    "Самый длинный отрезок (10 см) разбирается отдельно: на нём чаще всего останавливаются раньше конца.",
+    "Концы отрезков отмечены точками без буквенных подписей — лишняя подпись на поле черчения отвлекает.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, третье занятие с линейкой. Один лист 62.1, три задания. Нужна линейка. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "разница находится по линейке, а не вычитанием",
+      "числа задания 3 взяты из собственных измерений задания 2",
+      "предметов в задании 2 только два — время на внимательное измерение",
+      "длины в пределах линейки первоклассника"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Полная реестровая формулировка темы — «Измерение длины с помощью линейки» (КТП 35). ПЕРВОЕ из двух занятий по теме: здесь измеряют и находят разницу длин, на реальном уроке 63 — чертят и проверяют чужую запись своими измерениями. Реальный номер урока в проекте — 62, рабочий лист 62.1 (запрос пользователя 2026-11-20). Методическая основа — см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-20",
+      "author": "production-manager (комплект «1 класс, математика, реальные уроки 60-65»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 62.1, 3 задания), answers.md, sources.md. Первое занятие темы КТП 35: измерение готового отрезка и предмета, разница длин по линейке."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-22",
+      "author": "worksheet-author + script-writer (правки пользователя по листам)",
+      "summary": "Правки пользователя по листу 62: задания 1 и 3 получили единую формулировку «Измерь каждый отрезок по линейке. Запиши его длину.»; из измерительного задания убраны картинки и подписи «Свечка»/«Скрепка»; задания 2 и 3 поменялись местами (теперь 2 — разница длин, 3 — измерение голых отрезков). Пересобраны content.json, exercises.json, answers.md, сцены 4, 7-11 сценария, worksheet.html/PDF/PNG, docx сценария и суфлёра, папка-поставка."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.300Z",
+  "updated_at": "2026-11-20T00:00:00.000Z"
+}

@@ -1,0 +1,167 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9042",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 19,
+  "title": "Пишем большую букву О",
+  "slug": "ktp19-2-pismo-strochnoy-i-zaglavnoy-bukv-o-o",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2525,
+    "calculated_duration_seconds": 2525,
+    "teacher_speech_seconds": 1580,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 335,
+    "pause_seconds": 90,
+    "transition_seconds": 170,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать заглавную букву «О» — тот же овал во всю высоту рабочей строки; ввести приём самопроверки высоты («мерка»).",
+    "Развивающие: развитие контроля за размахом движения — рука задаёт размер буквы заранее, а не подстраивается по ходу.",
+    "Коррекционные (вариант 7.2): форма буквы не новая, поэтому вся нагрузка урока сосредоточена на одном признаке — росте; проверка этого признака вынесена в короткое физическое действие после каждой буквы.",
+    "Воспитательные: понимание, что имя человека пишут с большой буквы."
+  ],
+  "planned_results": {
+    "personal": [
+      "Связывает большую букву с именем конкретного близкого человека."
+    ],
+    "metasubject": [
+      "Проверяет свою работу сразу после каждого повторения, а не в конце строки."
+    ],
+    "subject": [
+      "Ребёнок пишет заглавную букву «О», проверяет её высоту касанием двух линий и удерживает разницу между заглавной и строчной."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Строчная буква «о» — самостоятельное письмо, правило замыкания овала (реальный урок 41).",
+    "Понятия «потолок строки» и «пол строки» (реальные уроки 25-26, 33, 37).",
+    "Заглавная буква как знак имени человека (реальные уроки 38-40, буква А)."
+  ],
+  "new_concepts": [
+    "Заглавная «О» — тот же овал, но во всю высоту рабочей строки.",
+    "Мерка: буква большая, если коснулась и пола, и потолка строки.",
+    "Проверять рост нужно сразу после каждой буквы, а не в конце строки."
+  ],
+  "vocabulary": [
+    "мерка",
+    "пол строки",
+    "потолок строки",
+    "большая буква"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе русского языка приостановлены: config/lesson-structure.json → vocabulary_suspended_grades.russkiy-yazyk = [1] (запрос пользователя 2026-08-19). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "write-uppercase-letter-o",
+    "reach-both-guide-lines",
+    "alternate-uppercase-and-lowercase",
+    "self-check-after-each-repetition"
+  ],
+  "correctional_development_focus": [
+    "Единственное новое в уроке — размер буквы; форма отработана на реальном уроке 41, новых движений нет совсем.",
+    "Критерий «мерка» физический и бинарный: коснулась — не коснулась, без оценок «ровнее/аккуратнее».",
+    "Самопроверка перенесена с конца строки на место после каждой буквы — ребёнок не теряет всю строку.",
+    "Ловушка с недоросшей буквой даётся с честным предупреждением («я напишу три, одна будет не доросшей»), как принято в уроках 1 класса.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; движения на смену роста (присед — вытягивание), содержательно связаны с темой и не повторяют разминки уроков 37-41.",
+    "Задание 3 требует удержания одного признака при переключении — форма в обеих строках одинаковая, различает их только высота."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 335,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второй урок буквы «о». Один лист 42.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "форма буквы уже знакома, новое — только рост",
+      "мерка как короткое физическое действие после каждой буквы",
+      "строка маленьких букв рядом для сравнения",
+      "честно объявленная ловушка перед самостоятельной работой",
+      "образец обводки остаётся на листе выше"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №19 по списку рабочей программы. НЕ реестровый урок (§1 п.13/14 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md): реестровая запись одна — russkiy-yazyk-g1-l-0019 (реальный урок 41). Полная реестровая тема — «Письмо строчной и заглавной букв О, о»; в title дан короткий детский вариант, из которого строится имя папки-поставки и docx. Реальный номер урока в проекте — 42, рабочий лист 42.1 (запрос пользователя 2026-10-10). Методическая основа — 111/Поурочные разработки/Описание написания букв.docx («Письмо заглавной буквы О») и 111/Рабочие тетради- задания/Тесты_по_обучению_грамоте_1_класс_1_часть.md (стр. 24, 26); см. 01-sources/sources.md. Второй урок комплекта реальных уроков 41-46."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2.0",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-10-10",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 41-46»)",
+      "summary": "Урок создан и произведён целиком: script.data.json (12 сцен, 42:05), exercises.json, content.json (лист 42.1, 3 задания), answers.md, sources.md. НЕ реестровый урок — второе прохождение темы 19, пара к реальному уроку 41. Главное содержание: самостоятельное письмо заглавной «О» и удержание роста; приём урока — «мерка» (касание пола и потолка) после каждой буквы. Строки самостоятельного письма — на частой косой линейке."
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-10-10",
+      "author": "script-writer",
+      "change": "Домашнее задание упрощено до ОДНОГО задания (поиск изучаемой буквы в имени или в названии предмета, найденного дома). Убраны нумерованные этапы «Первая/Вторая/Третья» и две лишние части — запрос пользователя: «ДЗ должны быть простыми... Оставь 1 с поиском буквы в имени/слове». Сцена homework: 200s -> 83s, итог урока 40:08."
+    }
+  ],
+  "created_at": "2026-10-10T00:00:00.000Z",
+  "updated_at": "2026-10-10T00:00:00.000Z"
+}

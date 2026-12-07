@@ -1,0 +1,171 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9056",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 23,
+  "title": "Пишем большую букву У",
+  "slug": "ktp23-2-pismo-strochnoy-i-zaglavnoy-bukv-u-u",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2505,
+    "calculated_duration_seconds": 2505,
+    "teacher_speech_seconds": 1475,
+    "student_activity_seconds": 450,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить писать заглавную У по памяти и объяснить, зачем нужна большая буква.",
+    "Развивающие: развитие переключения между двумя размерами буквы.",
+    "Коррекционные (вариант 7.2): рост буквы сначала показывается телом (встать / присесть), и только потом рукой на листе.",
+    "Воспитательные: ошибку отмечают кружком, строку не переписывают."
+  ],
+  "planned_results": {
+    "personal": [
+      "Отмечает место сбоя сам, без переписывания."
+    ],
+    "metasubject": [
+      "Пользуется подсказкой вёрстки: есть пунктир — буква высокая."
+    ],
+    "subject": [
+      "Ребёнок пишет заглавную У по памяти и различает её со строчной по росту и отсутствию петли."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Строчная буква у и её петля (реальный урок 55).",
+    "Обводка заглавной У по пунктиру (реальный урок 55).",
+    "Правило «имя — с большой буквы» (реальные уроки 43, 49)."
+  ],
+  "new_concepts": [
+    "Большая буква стоит в начале имени и в начале предложения.",
+    "У заглавной У нет петли — внизу закругление влево.",
+    "Пунктир над строкой подсказывает рост буквы."
+  ],
+  "vocabulary": [
+    "заглавная",
+    "строчная",
+    "рост",
+    "пунктир",
+    "имя"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades). Сцены lesson_stage=vocabulary в уроке нет."
+  },
+  "skills": [
+    "trace-letter-u-both",
+    "write-letter-u-upper",
+    "switch-letter-height"
+  ],
+  "correctional_development_focus": [
+    "Разница в росте проверяется сравнением двух соседних строк, а не на глаз по одной.",
+    "Пунктир стоит только над строками заглавных и работает как признак, а не как украшение.",
+    "Проверка задания 3 идёт «издалека»: лист отодвигается, и чередование видно целиком.",
+    "Сравнивать с образцом нужно ПОСЛЕДНЮЮ букву строки — к концу строки рост теряется чаще всего.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2; рост буквы показывается телом."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, второе прохождение буквы У. Один лист 56.1, три задания. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "частая косая линейка",
+      "опорная точка у каждой буквы",
+      "пунктир высоты как признак роста",
+      "образец в начале каждой строки"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "ВТОРОЕ прохождение темы №23. НЕ реестровый урок: реестровая запись одна — russkiy-yazyk-g1-l-0023 (реальный урок 55). Реальный номер урока в проекте — 56, рабочий лист 56.1 (запрос пользователя 2026-11-02). Методическая основа — 111/Поурочные разработки/Описание написания букв.docx и 111/Учебники/Азбука_1_класс_1_часть.md; см. 01-sources/sources.md."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.3",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-02",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 55-60»)",
+      "summary": "Урок произведён целиком: script.data.json (12 сцен), exercises.json, content.json (лист 56.1, 3 задания), answers.md, sources.md. Второе прохождение темы 23: заглавная У впервые пишется по памяти."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-18",
+      "author": "production-manager (правки пользователя по листу 56.1)",
+      "summary": "Лист переработан по прямому заданию пользователя. Задание 1: две строчки обводки строчной у, две строчки заглавной У (было: чередование строк через одну). Задание 2: ДВЕ строчки, ребёнок пишет обе буквы сам; образец — первый элемент самой строки, напечатанный пунктиром (уточнение пользователя: «образец — это первый написанный элемент в строке пунктирной линией»), дальше строка пустая (было: четыре строчки только заглавной). Задание 3: диктовка четырёх имён (Уля, Ульян, Устинья, Умар), ребёнок пишет в клетку заглавную У (было: обе буквы по памяти через строку). Синхронно переписаны сцены 4-11 сценария, answers.md, exercises.json, sources.md §4. В сценах 2, 3 и 6 имена на У (Уля, Устин, Ульяна) заменены на Аня, Оля, Олег, а слово УЛИТКА на УЛИЦА: устная часть не должна называть материал диктовки задания 3 и диктовки реального урока 55. В домашнем задании примеры «утюг, улитка» заменены на «умывальник, украшение» по той же причине."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-11-21",
+      "author": "production-manager (правки пользователя по листу 56.1)",
+      "summary": "Переформулированы все три задания листа 56.1 и заменён материал диктовки. Задание 1 — «Обведи буквы по пунктиру медленно и аккуратно» (строки прежние: две строчной у, две заглавной У). Задание 2 — «Напиши буквы самостоятельно по памяти. Если забудешь, посмотри на образец в первом задании» (строки прежние). Задание 3 — «Послушай названия четырёх городов. Запиши в каждый квадратик большую заглавную букву У»: вместо имён людей (Уля, Ульян, Устинья, Умар) диктуются НАЗВАНИЯ ГОРОДОВ Ульяновск, Уфа, Углич, Усмань. Чтобы правило дошло до задания, оно введено заранее: в сцене 2 к «большая буква в начале имени» добавлено «и в начале названия города» (Москва, Казань), в игру сцены 3 добавлено слово КАЗАНЬ, обобщение стало «имя человека и название города — большая буква». Переписаны сцены 9, 10 и 11 (диктовка, проверка, итоги), answers.md, exercises.json. Попутно убраны две экранные постановки, нарушавшие правило no-screen-animation-in-lesson (подсветка петли и «слова появляются по одному») — перенесены на доску и в руки ведущей. Детское время не менялось, правился только teacher_speech_seconds (сцены 2, 3, 9), пересчёт таймкодов — retime-script.mjs, длительность 41:45 → 42:19."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:57.300Z",
+  "updated_at": "2026-11-21T00:00:00.000Z"
+}

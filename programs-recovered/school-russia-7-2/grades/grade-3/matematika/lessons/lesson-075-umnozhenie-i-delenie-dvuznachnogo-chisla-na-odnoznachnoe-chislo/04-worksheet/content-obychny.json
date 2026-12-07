@@ -1,0 +1,53 @@
+{
+  "lesson_id": "matematika-g3-l-0075",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Двузначное на однозначное. Деление суммы",
+  "student_instructions_header": "Рабочий лист 29.2 — обычный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L075-OB-E001",
+      "exercise_ref": "L075-OB-E001",
+      "type": "write-answer-structured",
+      "instruction": "Задание 1. Реши примеры.",
+      "difficulty": "intro",
+      "answer_ref": "L075-OB-E001",
+      "structure": [
+        "12 × 4 = [[2]]",
+        "23 × 3 = [[2]]",
+        "11 × 5 = [[2]]",
+        "48 : 4 = [[2]]",
+        "66 : 6 = [[2]]",
+        "60 : 5 = [[2]]"
+      ],
+      "correctional_note": "Все числа раскладываются очевидно: в умножении единиц мало и переход через десяток не нужен, в делении обе части делятся сразу, подбирать ничего не приходится.",
+      "rows_tight": true
+    },
+    {
+      "exercise_id": "L075-OB-E002",
+      "exercise_ref": "L075-OB-E002",
+      "type": "write-answer-structured",
+      "instruction": "Задание 2. Найди неизвестное число.",
+      "difficulty": "core",
+      "answer_ref": "L075-OB-E002",
+      "structure": [
+        "[[1]] × 3 = 12",
+        "5 × [[1]] = 35",
+        "[[2]] : 2 = 6",
+        "27 : [[1]] = 9"
+      ],
+      "correctional_note": "Четыре строки вместо шести, и все числа из таблицы умножения в пределах известного. Случаи идут по одному на каждый вид: два множителя, делимое, делитель.",
+      "rows_tight": true
+    },
+    {
+      "exercise_id": "L075-OB-E003",
+      "exercise_ref": "L075-OB-E003",
+      "type": "word-problem-grid",
+      "instruction": "Задание 3. Реши задачу. Запиши условие, решение и ответ.",
+      "difficulty": "core",
+      "answer_ref": "L075-OB-E003",
+      "problem": "У Ани 18 шишек. Она разложила их поровну в 3 корзинки. Сколько шишек в одной корзинке?",
+      "grid_rows": 10,
+      "correctional_note": "Задача в ОДНО действие, без суммы: простое деление на равные части. Поле 10 строк по 5 мм = 5 см, минимально допустимая высота по правилу math-multi-action-problem-grid."
+    }
+  ]
+}

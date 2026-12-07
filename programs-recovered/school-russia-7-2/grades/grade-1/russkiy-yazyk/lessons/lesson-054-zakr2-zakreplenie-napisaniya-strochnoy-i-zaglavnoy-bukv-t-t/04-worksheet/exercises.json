@@ -1,0 +1,70 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9080",
+  "description": "Задания листа 80 (реальный урок 80). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L9080-E001",
+      "lesson_id": "russkiy-yazyk-g1-l-9080",
+      "objective_id": "obj-1-slogi-ot-ut",
+      "skill_id": "write-syllables-t-final",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-strip",
+      "difficulty": "intro",
+      "cognitive_operation": "письмо слога, где согласная стоит второй",
+      "duplication_signature": "propis-syllables-t-final",
+      "instruction": "Задание 1. Пропиши слоги и слово.",
+      "answer_model": {
+        "слоги": "от, ут — по две строки",
+        "слово": "утюги в середине строк со слогом ут"
+      },
+      "expected_error": "Начинает букву т сверху, и слог распадается на две буквы.",
+      "hint": "К букве т линия идёт снизу.",
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L9080-E001",
+      "status": "CONTENT_READY",
+      "source_note": "«Прописи. Часть 2», с. 43 файла, строки блока соединений без косой разметки."
+    },
+    {
+      "exercise_id": "L9080-E002",
+      "lesson_id": "russkiy-yazyk-g1-l-9080",
+      "objective_id": "obj-2-slova-s-t",
+      "skill_id": "write-words-with-t",
+      "pedagogical_role": "practice",
+      "exercise_type": "propis-strip",
+      "difficulty": "core",
+      "cognitive_operation": "письмо целого слова по образцу",
+      "duplication_signature": "propis-words-t",
+      "instruction": "Задание 2. Напиши слова.",
+      "answer_model": {
+        "слова": "лопата, салат — по две строки"
+      },
+      "expected_error": "Теряет букву внутри длинного слова.",
+      "hint": "Скажи слово по слогам и пиши по кусочкам.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L9080-E002",
+      "status": "CONTENT_READY",
+      "source_note": "«Прописи. Часть 2», с. 43 файла, готовые строки со словами. Слово «путь» не взято: в нём мягкий знак, в корпусе ещё не введённый."
+    },
+    {
+      "exercise_id": "L9080-E003",
+      "lesson_id": "russkiy-yazyk-g1-l-9080",
+      "objective_id": "obj-3-bukva-t-v-slove",
+      "skill_id": "find-letter-in-word",
+      "pedagogical_role": "assessment",
+      "exercise_type": "circle-choose",
+      "difficulty": "challenge",
+      "cognitive_operation": "поиск буквы внутри слова, а не по первой букве",
+      "duplication_signature": "find-letter-t-in-words",
+      "instruction": "Задание 3. Обведи слова, в которых есть буква т.",
+      "answer_model": {
+        "обвести": "кот, утка, лист"
+      },
+      "expected_error": "Не обводит ни одного слова, потому что ни одно не начинается на т.",
+      "hint": "Веди пальцем по всему слову до последней буквы.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L9080-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Ни одно слово не начинается на т — ловушка подобрана автором под вывод сцены 3."
+    }
+  ]
+}

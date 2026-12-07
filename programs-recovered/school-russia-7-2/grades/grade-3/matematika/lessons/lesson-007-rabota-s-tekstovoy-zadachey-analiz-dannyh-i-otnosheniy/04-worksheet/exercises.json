@@ -1,0 +1,106 @@
+{
+  "lesson_id": "matematika-g3-l-0007",
+  "production_note": "worksheet-instructional-designer + exercise-content-designer выполнены напрямую (быстрый режим). Синхронизировано 1:1 с 03-script/script.data.json. Числа проверены mathematics-expert (реальный Agent-tool проход, methodology.md §1a).",
+  "exercises": [
+    {
+      "exercise_id": "L007-E001",
+      "lesson_id": "matematika-g3-l-0007",
+      "objective_id": "obj-analyze-given-find",
+      "skill_id": "identify-given-and-question",
+      "pedagogical_role": "practice",
+      "exercise_type": "fill-in-table",
+      "cognitive_operation": "analysis",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Прочитай задачу. Заполни таблицу: что дано и что нужно узнать.",
+      "task_content": {
+        "problem": "У Кати было 24 наклейки. Ей подарили ещё 15 наклеек. Сколько наклеек стало у Кати?",
+        "structure": ["Дано: ______, ______", "Надо узнать: ______"],
+        "demo_example_in_script": "У Миши было 12 машинок, подарили 8. Дано: 12, 8. Надо узнать: сколько стало. (scene-02a/02b, НЕ входит в задание)"
+      },
+      "answer_model": { "given": ["24 наклейки было", "15 наклеек подарили"], "find": "сколько наклеек стало у Кати" },
+      "estimated_time_seconds": 95,
+      "expected_error": "Сразу пытается посчитать ответ, не заполнив таблицу; путает Дано и Надо узнать местами (methodology.md §4).",
+      "hint": "Дано — то, что уже известно ДО вопроса. Надо узнать — это сам вопрос задачи.",
+      "script_reference": "scene-03a-zadanie1-popytka",
+      "worksheet_location": "L007-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L007-E002",
+      "lesson_id": "matematika-g3-l-0007",
+      "objective_id": "obj-represent-as-model",
+      "skill_id": "build-part-part-whole-schema",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "fill-in-schema",
+      "cognitive_operation": "representation",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Впиши числа в схему и поставь знак вопроса там, где он должен стоять.",
+      "task_content": {
+        "problem_reused_from": "L007-E001 (та же задача A — намеренное продолжение: анализ → модель одной и той же задачи)",
+        "schema_layout": "два пустых отрезка-окошка под общей фигурной скобкой, место для «?» над скобкой",
+        "demo_example_in_script": "схема для задачи про Мишу (12, 8, «?» над целым) — scene-02b, НЕ входит в задание"
+      },
+      "answer_model": { "part_1": 24, "part_2": 15, "question_mark_position": "над целым (общей скобкой)" },
+      "estimated_time_seconds": 85,
+      "expected_error": "Ставит «?» над одной из частей вместо целого (methodology.md §4).",
+      "hint": "Части — внизу, знак вопроса — там, где части соединяются в целое, то есть сверху.",
+      "script_reference": "scene-05a-zadanie2-popytka",
+      "worksheet_location": "L007-E002",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L007-E003",
+      "lesson_id": "matematika-g3-l-0007",
+      "objective_id": "obj-solve-relation-more",
+      "skill_id": "solve-word-problem-relation-more",
+      "pedagogical_role": "check",
+      "exercise_type": "write-answer-structured",
+      "cognitive_operation": "application",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": false,
+      "instruction": "Прочитай задачу. Запиши действие и ответ.",
+      "task_content": {
+        "problem": "В первом ряду посадили 18 деревьев. Во втором ряду — на 6 деревьев больше, чем в первом. Сколько деревьев во втором ряду?",
+        "structure": ["Действие: ______ + ______ = ______", "Ответ: ______"],
+        "demo_example_in_script": "На одной полке 10 книг, на другой на 4 больше: 10+4=14 (scene-06a, НЕ входит в задание)"
+      },
+      "answer_model": { "action": "18 + 6 = 24", "answer": "24 дерева" },
+      "estimated_time_seconds": 100,
+      "expected_error": "Путает «на 6 больше» с вычитанием; вычислительная ошибка (methodology.md §4).",
+      "hint": "Слова «на … больше» всегда значат, что нужно ПРИБАВИТЬ, а не отнять.",
+      "script_reference": "scene-06a-zadanie3-popytka",
+      "worksheet_location": "L007-E003",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L007-E004",
+      "lesson_id": "matematika-g3-l-0007",
+      "objective_id": "obj-evaluate-truth-statement",
+      "skill_id": "evaluate-relation-statement",
+      "pedagogical_role": "check",
+      "exercise_type": "true-false",
+      "cognitive_operation": "judgement",
+      "difficulty": "challenge",
+      "support_level": "example-provided",
+      "visual_support": false,
+      "instruction": "Отметь, верно или неверно каждое утверждение про задачу о деревьях.",
+      "task_content": {
+        "problem_reused_from": "L007-E003 (та же задача B)",
+        "statements": ["Во втором ряду деревьев больше, чем в первом.", "Во втором ряду посадили столько же деревьев, сколько в первом."],
+        "demo_example_in_script": "«На второй полке книг меньше» — неверно (scene-07a, НЕ входит в задание)"
+      },
+      "answer_model": { "statement_1": "верно", "statement_2": "неверно" },
+      "estimated_time_seconds": 70,
+      "expected_error": "Отвечает «верно» на оба утверждения не сверяясь с текстом задачи (methodology.md §4).",
+      "hint": "Вернись к тексту задачи и найди слова про отношение между рядами («на 6 больше»).",
+      "script_reference": "scene-07a-zadanie4-popytka",
+      "worksheet_location": "L007-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

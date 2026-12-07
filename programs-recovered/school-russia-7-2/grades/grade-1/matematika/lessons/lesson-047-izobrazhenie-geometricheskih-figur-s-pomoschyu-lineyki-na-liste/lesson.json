@@ -1,0 +1,160 @@
+{
+  "lesson_id": "matematika-g1-l-0047",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "matematika",
+  "section": "matematika-g1-sec-002",
+  "module": null,
+  "lesson_number": 47,
+  "title": "Чертим по клеткам",
+  "slug": "izobrazhenie-geometricheskih-figur-s-pomoschyu-lineyki-na-liste",
+  "duration": 43,
+  "target_duration_minutes": 43,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2560,
+    "calculated_duration_seconds": 2560,
+    "teacher_speech_seconds": 1644,
+    "student_activity_seconds": 421,
+    "worksheet_seconds": 365,
+    "pause_seconds": 90,
+    "transition_seconds": 135,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-matematika-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: научить чертить отрезок заданной длины в клетках и прямоугольник по пошаговой диктовке; научить считать стороны и клетки по собственному чертежу.",
+    "Развивающие: удержание последовательности из четырёх шагов; перевод чертежа в числа.",
+    "Коррекционные (вариант 7.2): правило «длина считается по клеткам» названо отдельно и повторяется на каждой проверке; порядок работы разбит на шаги (сосчитать — поставить точку — приложить линейку — провести); признак правильности фигуры назван заранее и проверяется глазами (карандаш вернулся в начало).",
+    "Воспитательные: аккуратность и готовность стереть и переделать, если линия ушла."
+  ],
+  "planned_results": {
+    "personal": [
+      "Спокойно стирает и переделывает неудачную линию."
+    ],
+    "metasubject": [
+      "Выполняет инструкцию из нескольких последовательных шагов."
+    ],
+    "subject": [
+      "Ребёнок чертит по линейке отрезок заданной длины в клетках; строит прямоугольник по пошаговой диктовке; считает стороны своей фигуры и записывает числа."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Черчение по линейке, точка и отрезок (реальные уроки 32–33).",
+    "Счёт в пределах десяти.",
+    "Различение квадрата и прямоугольника (реальные уроки 13, 23)."
+  ],
+  "new_concepts": [
+    "Длина на листе в клетку считается по клеткам.",
+    "Фигура чертится по шагам, сторона за стороной.",
+    "Фигура закрылась, если карандаш вернулся в начало.",
+    "У прямоугольника две длинные стороны и две короткие."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_STARTED",
+    "entry_id": null,
+    "words": [],
+    "note": null
+  },
+  "skills": [
+    "draw-segment-of-given-cell-length",
+    "draw-rectangle-by-steps",
+    "count-sides-of-own-figure"
+  ],
+  "correctional_development_focus": [
+    "Правило «длина считается по клеткам» вынесено в отдельную сцену и повторяется на каждой проверке. Без него ребёнок с ЗПР определяет длину на глаз и каждый раз получает разный результат.",
+    "Порядок работы разбит на четыре шага и назван вслух: сосчитать клетки — поставить вторую точку — приложить линейку — провести. Вторая точка ставится ДО линии, иначе карандаш ведётся «примерно докуда».",
+    "Фигура диктуется по одной стороне за раз, каждая со своим числом клеток и направлением.",
+    "Признак правильности («карандаш вернулся в точку Б») назван ДО работы и проверяется глазами, без пересчёта.",
+    "Прямоугольник, а не квадрат: стороны разные, и вести все четыре «одинаково, как получится» нельзя.",
+    "Ошибка счёта («точка — это не клетка») названа вслух как ожидаемая, а не как провал.",
+    "Физкультминутка снимает напряжение кисти после черчения — это физическая, а не только ритмическая пауза."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 365,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, первое из двух прохождений темы КТП 47. Заданий ровно 3 — лимит 1 класса. Лист 86 одностраничный. Нужны линейка, карандаш и ластик.",
+    "supports": [
+      "правило «по клеткам»",
+      "пошаговый порядок работы",
+      "именованная стартовая точка в поле",
+      "признак замкнутости фигуры",
+      "проговаривание ожидаемой ошибки",
+      "разминка для кисти"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": null
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-matematika-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "verified_by": "пользователь Aschool",
+    "verified_at": "2026-12-02",
+    "note": "Запрос пользователя 2026-12-02: «Урок 86 Изображение геометрических фигур с помощью линейки на листе в клетку». Реестровая тема КТП 47 с этой же формулировкой. ПЕРВОЕ из двух прохождений (реальные уроки 86 и 87). Реальный номер урока — 86, печатный номер листа — 86. Эта же формулировка встречалась в программе раньше (позиция l-0019, реальные уроки 32 и 33), поэтому неповторяемость проверена по ним и зафиксирована таблицей в 01-sources/sources.md §3. Методическая основа — урок 18 поурочных разработок математики 1 класса. Сантиметры не вводятся: линейка здесь инструмент черчения."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.2",
+      "date": "2026-12-02",
+      "author": "production-manager (запрос пользователя 2026-12-02: комплекты 1 класса, математика уроки 80-87 и русский язык 77-80)",
+      "summary": "Урок произведён как первое прохождение темы КТП 47 (реальный номер 86): sources.md, script.data.json (12 сцен, 42:40), лист 86 с тремя заданиями (отрезок 6 клеток; прямоугольник 5 на 3 по шагам; счёт сторон своей фигуры), exercises.json, answers.md. Неповторяемость сверена с реальными уроками 32 и 33 — единственными уроками корпуса с такой же темой. Словарных слов нет — в 1 классе они не вводятся."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:52.711Z",
+  "updated_at": "2026-12-02T00:00:00.000Z"
+}

@@ -1,0 +1,164 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9071",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 50,
+  "title": "Слоги с буквой с",
+  "slug": "zakr1-zakreplenie-napisaniya-strochnoy-i-zaglavnoy-bukv-s-s",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2704,
+    "calculated_duration_seconds": 2704,
+    "teacher_speech_seconds": 1674,
+    "student_activity_seconds": 335,
+    "worksheet_seconds": 410,
+    "pause_seconds": 110,
+    "transition_seconds": 155,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Образовательные: закрепить письмо строчной с и научить соединять её с гласной в слог.",
+    "Развивающие: развитие слухового различения твёрдого и мягкого звучания одной и той же буквы.",
+    "Коррекционные (вариант 7.2): в задании 3 слоги напечатаны — решение принимается по первой букве, читать слог целиком не требуется.",
+    "Воспитательные: одна буква умеет звучать по-разному — язык богаче, чем кажется."
+  ],
+  "planned_results": {
+    "personal": [
+      "Возвращается к уже знакомому приёму письма без подсказки ведущей."
+    ],
+    "metasubject": [
+      "Слышит в двух похожих звучаниях разницу и называет её."
+    ],
+    "subject": [
+      "Ребёнок пишет строчную с, пишет слоги си, ис, сс и различает твёрдое и мягкое звучание звука [с]."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Письмо строчной и заглавной буквы с (реальные уроки 69, 70).",
+    "Понятие слога и соединения (реальный урок 67).",
+    "Гласные буквы а, о, и, ы, у (реальные уроки 37-64)."
+  ],
+  "new_concepts": [
+    "Слог может начинаться с согласной (си) и заканчиваться ею (ис).",
+    "Два одинаковых согласных подряд — слог сс — тоже бывает.",
+    "Перед буквой и звук [с] звучит мягко, перед а, о, у, ы — твёрдо."
+  ],
+  "vocabulary": [
+    "слог",
+    "соединение",
+    "твёрдый звук",
+    "мягкий звук"
+  ],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Словарные слова в 1 классе приостановлены (config/lesson-structure.json → vocabulary_suspended_grades)."
+  },
+  "skills": [
+    "write-lowercase-s-row",
+    "write-syllable-si-is-ss",
+    "hard-soft-sound-s"
+  ],
+  "correctional_development_focus": [
+    "Форма буквы и приём соединения уже знакомы — новым остаётся только различение твёрдого и мягкого звучания.",
+    "Разлиновка внутри каждого задания одинаковая: задание 1 — 8 мм, задание 2 — 4 мм.",
+    "В задании 3 слоги напечатаны, решение принимается по первой букве и доступно нечитающему ребёнку.",
+    "Слоги с буквой с и с буквой н в задании 3 идут не через одно.",
+    "Физкультминутка одна, строго между заданием 1 и заданием 2."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 410,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 1 класс, третье занятие буквы С, с (первое закрепление). Один лист 71, три задания. Нужен карандаш и цветной карандаш. Одна официальная физкультминутка строго между заданием 1 и заданием 2.",
+    "supports": [
+      "приём соединения уже отработан на букве н",
+      "слоги напечатаны целиком, читать их не требуется",
+      "образец в начале каждой строки письма",
+      "ни одной новой буквы"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Урок назван пользователем 2026-11-24 как «Закрепление написания строчной и заглавной букв С, с» (первое из двух). Отдельной реестровой записи у закрепления буквы С в КТП НЕТ: записи КТП 50 соответствует одно занятие (`russkiy-yazyk-g1-l-0050`, реальный урок 69). Реальный номер урока в проекте — 71, рабочий лист 71. Угол занятия: слоги с буквой с и различение твёрдого и мягкого звучания [с]/[с'] — вариант, сознательно отложенный с урока 69, чтобы знакомство с буквой не несло двух новых различений сразу. Строки письма — «Прописи. Часть 2», с. 31 файла («Лист тренировок» и блок соединений)."
+  },
+  "provenance_overrides": {},
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "PASS",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS"
+    },
+    "waivers": []
+  },
+  "version": "0.2",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-11-24",
+      "author": "production-manager (комплект «1 класс, русский язык, реальные уроки 67-72»)",
+      "summary": "Урок создан целиком: script.data.json (12 сцен), exercises.json, content.json (лист 71, 3 задания), answers.md, sources.md. Закрепление строчной с, слоги си, ис, сс, различение твёрдого и мягкого звучания [с]."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-11-27",
+      "author": "production-manager (правки пользователя по листам 1 класса)",
+      "summary": "Лист 71: в задании 1 оставлены первые три строки; в задании 2 изменён порядок строк на «си, си, ис, ис, сс, сс», каждая строка вырезана из пособия отдельно (одинаковая разлиновка) и напечатана с повышенным контрастом. Сцена 7 сценария, answers.md и exercises.json синхронизированы."
+    }
+  ],
+  "created_at": "2026-11-24T00:00:00.000Z",
+  "updated_at": "2026-11-27T00:00:00.000Z"
+}

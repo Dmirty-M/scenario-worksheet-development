@@ -1,0 +1,85 @@
+{
+  "lesson_id": "matematika-g1-l-0025",
+  "description": "Задания урока (task_attempt/task_review) — лист 44.1. Ведущая линия урока — число 7; действие «увеличить на один» вводится в задании 3.",
+  "exercises": [
+    {
+      "exercise_id": "L0025-E001",
+      "lesson_id": "matematika-g1-l-0025",
+      "objective_id": "obj-1-pismo-tsifry-7",
+      "skill_id": "write-digit-7",
+      "pedagogical_role": "practice",
+      "exercise_type": "trace-rows",
+      "difficulty": "intro",
+      "cognitive_operation": "воспроизведение трёхэлементной цифры под счёт, с убывающей опорой",
+      "instruction": "Обведи цифру 7, а потом пиши сам. Считай: раз — крыша, два — ножка, три — перекладина.",
+      "task_content": {
+        "rows": [
+          { "caption": "Обведи две первые, дальше пиши сам.", "cells": [ { "cell": "digit", "value": "7" }, { "cell": "digit", "value": "7" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] },
+          { "caption": "Здесь с точками только одна.", "cells": [ { "cell": "digit", "value": "7" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "критерий": "у каждой цифры есть перекладина; число написанных цифр равно числу перекладин; крыша идёт слева направо" },
+      "expected_error": "Перекладина забыта — цифра похожа на крючок.",
+      "hint": "Считай до трёх: раз — крыша, два — ножка, три — перекладина.",
+      "estimated_time_seconds": 145,
+      "script_reference": "scene-04-zadanie1-popytka / scene-05-zadanie1-proverka",
+      "worksheet_location": "L0025-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Письмо цифры 7 — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 25 «Числа 6 и 7. Письмо цифры 7». Траектория добавлена в DIGIT_PATHS шаблона 2026-10-10: два штриха (крыша с ножкой одним движением и отдельная перекладина) — русское начертание семёрки, в отличие от западного без перекладины."
+    },
+    {
+      "exercise_id": "L0025-E002",
+      "lesson_id": "matematika-g1-l-0025",
+      "objective_id": "obj-2-schet-do-semi",
+      "skill_id": "count-objects-write-digit",
+      "pedagogical_role": "check",
+      "exercise_type": "trace-rows",
+      "difficulty": "core",
+      "cognitive_operation": "пересчёт ряда до семи и сопоставление двух рядов по длине",
+      "instruction": "Сосчитай предметы и напиши цифру в пустой клетке.",
+      "task_content": {
+        "rows": [
+          { "caption": "Сколько звёздочек?", "cells": [ { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "icon", "icon": "⭐" }, { "cell": "empty" } ] },
+          { "caption": "А сколько листочков?", "cells": [ { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "icon", "icon": "🍃" }, { "cell": "empty" } ] }
+        ]
+      },
+      "answer_model": { "ответ": [7, 6], "критерий": "цифра написана в клетке своего ряда; звёздочек на одну больше" },
+      "expected_error": "Пропускает картинку при счёте глазами; пишет одинаковую цифру в обе клетки.",
+      "hint": "Считай пальцем, касаясь каждой картинки, и вслух.",
+      "estimated_time_seconds": 90,
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0025-E002",
+      "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0024-E002",
+        "reason": "Тот же формат, что при введении числа 6, и это сознательно: ребёнок узнаёт способ, а меняется только число. Новизна урока сосредоточена в задании 3, где впервые требуется действие с числом.",
+        "approved_by": "production-manager"
+      },
+      "source_note": "Образование числа 7 из 6 — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 25."
+    },
+    {
+      "exercise_id": "L0025-E003",
+      "lesson_id": "matematika-g1-l-0025",
+      "objective_id": "obj-3-uvelichit-na-odin",
+      "skill_id": "increase-by-one",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "digit-trace-row",
+      "difficulty": "challenge",
+      "cognitive_operation": "действие с числом: назвать и записать следующее за данным",
+      "instruction": "Я назову число — напиши число на один больше.",
+      "task_content": {
+        "caption": "Пять чисел. Пиши следующее за названным.",
+        "cells": [ { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" } ],
+        "dictation": [2, 5, 6, 3, 1]
+      },
+      "answer_model": { "ответ": [3, 6, 7, 4, 2], "критерий": "записано число, следующее за названным" },
+      "expected_error": "Записывает названное число вместо следующего.",
+      "hint": "Покажи число на пальцах и добавь ещё один палец — ответ станет видимым.",
+      "estimated_time_seconds": 80,
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0025-E003",
+      "status": "CONTENT_READY",
+      "source_note": "«Увеличить на...» — 111/Поурочные разработки/Поурочные_разработки_математика_1_класс.md, урок 32 «Увеличить на... Уменьшить на...»; на этом этапе берётся только увеличение и только на ОДИН, без записи действия знаком — запись равенства вводится позже. Все числа и ответы в пределах изученного (1-7)."
+    }
+  ]
+}

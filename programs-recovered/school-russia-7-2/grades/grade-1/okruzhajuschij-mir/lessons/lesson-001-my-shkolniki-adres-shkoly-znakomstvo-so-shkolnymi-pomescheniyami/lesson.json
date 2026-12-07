@@ -1,0 +1,125 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0001",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 1,
+  "title": "Мы – школьники. Адрес школы. Знакомство со школьными помещениями",
+  "slug": "my-shkolniki-adres-shkoly-znakomstvo-so-shkolnymi-pomescheniyami",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": null,
+    "calculated_duration_seconds": null,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "NOT_STARTED"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Познакомить ребёнка с новым статусом «школьник», объяснить, что значит адрес школы (учебник Плешакова, с. 3: «назовите свой домашний адрес и адрес своей школы»).",
+    "Познакомить с основными помещениями школы (класс, столовая, спортзал, библиотека) и их назначением — общеизвестные, безопасные бытовые факты об устройстве обычной российской школы.",
+    "Сформировать понимание, что нужно брать с собой в школу."
+  ],
+  "planned_results": {
+    "personal": ["чувство новой, важной роли — «я школьник»"],
+    "metasubject": ["умение соотносить помещение школы с тем, что в нём делают"],
+    "subject": ["знает свой адрес школы", "называет 2-3 школьных помещения и их назначение", "знает, что нужно взять с собой в школу"]
+  },
+  "prerequisite_knowledge": ["бытовое представление о своём доме и адресе (из дошкольного опыта/семьи)"],
+  "new_concepts": ["школьник", "адрес школы", "класс", "столовая", "спортзал", "библиотека"],
+  "vocabulary": ["школьник", "адрес", "класс", "столовая", "спортзал", "библиотека"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены до отдельного запроса пользователя (config/lesson-structure.json vocabulary_suspended_grades)." },
+  "skills": [],
+  "correctional_development_focus": [
+    "Пошаговое, дозированное знакомство с новыми помещениями школы (по одному, с картинкой) — снижение нагрузки на удержание сразу нескольких новых пространственных понятий.",
+    "Опора на уже знакомый ребёнку бытовой опыт («твой дом и его адрес») перед введением нового понятия «адрес школы» — снижение стартовой абстрактности.",
+    "Задания рабочего листа только в форматах обведения/соединения/рисунка без подписи — без самостоятельного письма (вариант 7.2, 1 класс)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — перенос стандарта okruzhajuschij-mir на 1 класс, урок 1 из 133)", "summary": "ПЕРВОЕ полное производство урока по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4). Источники: sources.md заполнен (учебник Плешакова 1кл ч.1 — VERIFIED, с.3 «адрес школы»; школьные помещения — общеизвестные безопасные бытовые факты, не покрытые учебником, зафиксированы как таковые в sources.md, НЕ как строгий NEEDS_SOURCE, т.к. не являются специфическим утверждением программы). lesson.json заполнены learning_objectives/planned_results/prerequisite_knowledge/new_concepts/vocabulary/correctional_development_focus (1 класс: пошаговое введение по одному помещению, опора на знакомое понятие «адрес дома» перед «адресом школы»). spelling_vocabulary=NOT_AVAILABLE (1 класс, приостановлено). Сценарий (script.data.json): 45:00 (2700 сек, 15 сцен) — приветствие → единое подробное объяснение (адрес школы, 4 помещения, что брать с собой) → устная задача 1 (как называют ученика) → проверка → физкультминутка → устная задача 2 (где кушают) → проверка → 3 письменных задачи с паузой на листе → проверка после каждой → итог → домашнее задание (выучить оба адреса). Рабочий лист (content.json): ровно 3 задания, 1 класс — БЕЗ самостоятельного письма (circle-choose текстовые варианты; match 4 пары; draw свободный рисунок без подписи), ни одно не дублирует 2 устных вопроса видео. exercises.json/content.md/answers.md синхронизированы. Пересобраны/сгенерированы впервые: worksheet.html, PDF (проверено визуально — 3 задания на одном листе, футер на месте), script.md/teleprompter.md, docx, komplekt. Статус PLANNED → SCRIPT_DRAFT (стадии SOURCES_READY/BRIEF_READY/METHODOLOGY_READY пройдены в рамках этой же правки, не по отдельности агентами — компенсировано подробным содержательным обоснованием прямо в этой записи и в sources.md). Гейты QA (GATE_3..GATE_12) сознательно ОСТАВЛЕНЫ NOT_STARTED — независимая проверка (source-verifier поверх моей сверки, subject-expert, reviewer-роли) не проводилась, это только производство контента, не готовый к APPROVED урок." }
+  ],
+  "created_at": "2026-08-19T09:17:02.050Z",
+  "updated_at": "2026-08-19T09:17:02.050Z"
+}

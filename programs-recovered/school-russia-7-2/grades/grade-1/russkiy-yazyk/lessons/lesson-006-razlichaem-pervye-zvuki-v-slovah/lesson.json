@@ -1,0 +1,186 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0006",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 6,
+  "title": "Различаем первые звуки в словах",
+  "slug": "razlichaem-pervye-zvuki-v-slovah",
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1845,
+    "student_activity_seconds": 225,
+    "worksheet_seconds": 310,
+    "pause_seconds": 145,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT"
+  },
+  "source_ids": [
+    "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass",
+    "ktp-russkiy-yazyk-1-4-klass"
+  ],
+  "learning_objectives": [
+    "Научить ребёнка сравнивать первый звук в паре слов — определять совпадение/различие.",
+    "Сформировать умение находить слово с отличающимся первым звуком среди нескольких.",
+    "Тренировать подсчёт слов с заданным первым звуком в наборе."
+  ],
+  "planned_results": {
+    "personal": [
+      "Интерес к звучанию родной речи, готовность внимательно слушать."
+    ],
+    "metasubject": [
+      "Умение сравнивать несколько объектов по одному признаку (первому звуку)."
+    ],
+    "subject": [
+      "Ребёнок сравнивает первый звук слов на слух, находит слово с другим первым звуком, считает слова с заданным первым звуком."
+    ]
+  },
+  "prerequisite_knowledge": [
+    "Умение выделять и считать заданный звук в слове (russkiy-yazyk-g1-l-0005/l-9015, реальные уроки 14/15).",
+    "Умение находить самый частый звук в тексте (russkiy-yazyk-g1-l-9016/l-9017, реальные уроки 16/17)."
+  ],
+  "new_concepts": [
+    "Сравнение первого звука разных слов между собой."
+  ],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Убрано по прямому запросу пользователя 2026-08-19: словарные слова НЕ вводятся в 1 классе, пока пользователь явно не задаст это в отдельном промпте. См. config/lesson-structure.json → vocabulary_suspended_grades. Ранее здесь стояли «медведь/месяц/молоко» (индекс ((6−1)×3) mod 35=15)."
+  },
+  "skills": [
+    "Фонематический слух: сравнение первого звука разных слов.",
+    "Поиск слова с отличающимся признаком среди нескольких.",
+    "Счёт слов с заданным признаком."
+  ],
+  "correctional_development_focus": [
+    "Постепенное усложнение операции: сравнение пары → поиск лишнего среди трёх → подсчёт среди четырёх.",
+    "Опора на картинки, а не текст — ребёнок ещё не знает букв.",
+    "Медленное утрированное произнесение первого звука педагогом.",
+    "Перед завершением урока — явное напоминание поработать над листом-прописью для тренировки руки перед письмом букв (запрос пользователя 2026-08-19).",
+    "Один устный пример-задание с разбором (пара «нос»—«нога») ПЕРЕД заданием 1 — закрепляет операцию сравнения ещё раз устно, до перехода к письменной/отмечаемой форме (запрос пользователя 2026-08-20)."
+  ],
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 780,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, добукварный период 1 класса — только устная/слуховая работа, письма нет.",
+    "supports": [
+      "картинки вместо текста",
+      "постепенное усложнение операции сравнения",
+      "утрированное произнесение первого звука педагогом"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+  "additional_products": [],
+  "provenance": {
+    "source_ids": [
+      "programmy-onlayn-shkola-russkiy-yazyk-1-4-klass",
+      "ktp-russkiy-yazyk-1-4-klass"
+    ],
+    "status": "USER_APPROVED",
+    "note": "Тема/номер по КТП (позиция 10) и по рабочей программе совпадают по точному названию (реестровая позиция 6). Реальный номер урока в проекте — 18 (единственное прохождение темы — в отличие от КТП8/9, для КТП10 запланирован только один реальный урок, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14) — используется --real-lesson-number 18 --ktp-number 10 при экспорте docx/komplekt, не меняет lesson_number/lesson_id."
+  },
+  "provenance_overrides": {},
+  "status": "PLANNED",
+  "blocked_reason": null,
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+  "version": "0.7",
+  "changelog": [
+    {
+      "version": "0.1",
+      "date": "2026-08-19",
+      "author": "create-lessons.mjs",
+      "summary": "Папка урока создана автоматически из curriculum registry."
+    },
+    {
+      "version": "0.2",
+      "date": "2026-08-19",
+      "author": "production-manager (комплект 5 из 5, реальный урок 18)",
+      "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+exercises.json (3 задания урока + 2 задания ПРОПИСЬ: зигзаг/волна, дерево)/answers.md. Заполнены цели/результаты/словарные слова (устная адаптация под добукварный период), exercises.total=3, provenance с двойной нумерацией (реестр 6 / КТП 10 / реальный 18)."
+    },
+    {
+      "version": "0.3",
+      "date": "2026-08-20",
+      "author": "production-manager",
+      "summary": "Правки по запросу пользователя: словарные слова убраны, в summary/homework добавлены реплики про обязательную работу с листом-прописью, тайминг блоков 08-09 пересчитан (сумма 45:00 сохранена)."
+    },
+    {
+      "version": "0.4",
+      "date": "2026-08-20",
+      "author": "production-manager",
+      "summary": "Замена SVG-картинки дерева на реальную JPG-иллюстрацию, предоставленную пользователем."
+    },
+    {
+      "version": "0.5",
+      "date": "2026-08-20",
+      "author": "production-manager",
+      "summary": "Запрос пользователя: добавлен один устный пример-задание с разбором (пара «нос»—«нога») между объяснением и заданием 1 — блок explanation разбит на block-02 (400с)+block-02b (250с), сумма урока не изменилась. Рабочий лист НЕ затронут."
+    },
+    {
+      "version": "0.6",
+      "date": "2026-08-24",
+      "author": "production-manager (правка по факту находки пользователя)",
+      "summary": "Исправлена методическая ошибка: объяснение (сцена 02, пара «кот»/«кит») и задания 1-3 приравнивали твёрдый и мягкий варианты согласного звука к «одинаковому звуку» (пользователь указал на ошибку на примере ДОМ/ДЕНЬ). «кот»/«кит» заменены на «кот»/«каша» (пара действительно с одинаковым твёрдым [к]); задание 1: «мяч—мама» → «жук—жаба»; задание 2: набор «кот/кит/рыба» → «мышь/мост/лиса»; задание 3: «мяч/мак/дом/мост» → «мыло/мышь/дом/мост» (ответ 3 не изменился). Физкультминутка дополнена по запросу пользователя игрой на слух (хлопок/топот, слова без твёрдо-мягкой неоднозначности). content.json/answers.md/script.md/teleprompter.md/worksheet.html/worksheet-p2.html/PDF/docx/komplekt перегенерированы."
+    },
+    {
+      "version": "0.7",
+      "date": "2026-10-08",
+      "author": "production-manager (правки пользователя к рабочим листам, 2026-10-08)",
+      "summary": "Лист 18.1, задание 3: на листе НЕ БЫЛО картинок, хотя задание спрашивает «сколько картинок начинается на звук [М]» — картинки показывались только в видео, и лист в отрыве от записи был нерешаемым. Добавлены четыре предметные картинки, предоставленные пользователем (мыло, мышь, дом, мост), по 2 в ряду, одного размера. Технически: новое необязательное поле задания ex.pictures (+ pictures_per_row, pictures_height_mm) и рендер renderPictureGrid в templates/html/worksheet-template.html — поле аддитивное, задания без него печатаются как раньше. Картинки приведены к общему холсту 600x600 (предмет по центру, одинаковые поля): в одинаковом CSS-боксе исходники с разными пропорциями и разными белыми полями выглядели картинками разного размера. Ключи word-mylo/word-mysh/word-dom/word-most зарегистрированы в PICTURE_IMAGE_AVAILABLE и registries/assets/assets-index.json; префикс word- намеренный — ключ house уже занят контурным рисунком прописи. Высота картинки 45мм. Ответ задания (3) не менялся. Перегенерированы worksheet.html (лист 18.1) и PDF."
+    }
+  ],
+  "created_at": "2026-08-19T09:16:56.548Z",
+  "updated_at": "2026-10-08T00:00:00.000Z"
+}

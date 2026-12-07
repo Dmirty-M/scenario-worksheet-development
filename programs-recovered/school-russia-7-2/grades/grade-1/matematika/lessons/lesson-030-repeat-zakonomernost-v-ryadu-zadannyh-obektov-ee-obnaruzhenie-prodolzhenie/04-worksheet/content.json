@@ -1,0 +1,106 @@
+{
+  "lesson_id": "matematika-g1-l-9055",
+  "template_id": "worksheet-template",
+  "title": "Правило работает в обе стороны",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 55.1. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 55 --sheet-number \"55.1\" --footer \"Aschool\"",
+  "exercises": [
+    {
+      "exercise_id": "L9055-E001",
+      "exercise_ref": "L9055-E001",
+      "type": "trace-rows",
+      "instruction": "Задание 1. Обведи фигуры и продолжи ряд до конца строки.",
+      "difficulty": "intro",
+      "rows": [
+        {
+          "cells": [
+            { "cell": "shape", "shape": "circle-inset" },
+            { "cell": "shape", "shape": "square-inset" },
+            { "cell": "shape", "shape": "triangle-inset" },
+            { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" },
+            { "cell": "empty" }, { "cell": "empty" }, { "cell": "empty" }
+          ]
+        },
+        {
+          "cells": [
+            { "cell": "shape", "shape": "circle-inset" },
+            { "cell": "shape", "shape": "circle-inset" },
+            { "cell": "shape", "shape": "square-inset" },
+            { "cell": "shape", "shape": "square-inset" },
+            { "cell": "empty" }, { "cell": "empty" },
+            { "cell": "empty" }, { "cell": "empty" }
+          ]
+        }
+      ],
+      "correctional_note": "Оба правила труднее, чем на реальном уроке 54, и труднее по-разному. В первом ряду правило из ТРЁХ РАЗНЫХ фигур — ни одна не повторяется подряд, и подсказки «две одинаковые рядом не стоят» здесь уже недостаточно, нужен порядок целиком. Во втором правило снова из двух фигур, но каждая идёт ПАРОЙ: ребёнок, запомнивший с прошлого урока «фигуры идут по очереди», на этом ряду обязательно ошибётся — и это запланированная ошибка, она разбирается в проверке. Число пустых клеток кратно длине правила (6 = 3+3 и 4 = 2+2)."
+    },
+    {
+      "exercise_id": "L9055-E002",
+      "exercise_ref": "L9055-E002",
+      "type": "trace-rows",
+      "instruction": "Задание 2. Найди шаг ряда и впиши числа, которых не хватает.",
+      "difficulty": "core",
+      "rows": [
+        {
+          "cells": [
+            { "cell": "icon", "icon": "2" },
+            { "cell": "empty" },
+            { "cell": "icon", "icon": "6" },
+            { "cell": "empty" },
+            { "cell": "icon", "icon": "10" }
+          ]
+        },
+        {
+          "cells": [
+            { "cell": "icon", "icon": "1" },
+            { "cell": "empty" },
+            { "cell": "icon", "icon": "5" },
+            { "cell": "empty" },
+            { "cell": "icon", "icon": "9" }
+          ]
+        },
+        {
+          "cells": [
+            { "cell": "icon", "icon": "10" },
+            { "cell": "empty" },
+            { "cell": "icon", "icon": "6" },
+            { "cell": "empty" },
+            { "cell": "icon", "icon": "2" }
+          ]
+        }
+      ],
+      "correctional_note": "Пропуски стоят В СЕРЕДИНЕ ряда, а не в конце, — это и есть новая трудность по сравнению с реальным уроком 54. Продолжить ряд можно, зная только предыдущее число; чтобы заполнить середину, нужно опереться сразу на соседа слева И соседа справа, то есть удержать два числа одновременно. Третий ряд идёт назад с шагом два: направление и шаг меняются одновременно, поэтому ряд стоит последним. Все числа — в пределах первого десятка."
+    },
+    {
+      "exercise_id": "L9055-E003",
+      "exercise_ref": "L9055-E003",
+      "type": "trace-rows",
+      "instruction": "Задание 3. Дорисуй фигуры, которых не хватает в начале ряда.",
+      "difficulty": "challenge",
+      "rows": [
+        {
+          "cells": [
+            { "cell": "empty" }, { "cell": "empty" },
+            { "cell": "figure", "figure": "fig-circle" },
+            { "cell": "figure", "figure": "fig-square" },
+            { "cell": "figure", "figure": "fig-circle" },
+            { "cell": "figure", "figure": "fig-square" }
+          ]
+        },
+        {
+          "cells": [
+            { "cell": "empty" }, { "cell": "empty" },
+            { "cell": "figure", "figure": "fig-circle" },
+            { "cell": "figure", "figure": "fig-triangle" },
+            { "cell": "figure", "figure": "fig-triangle" },
+            { "cell": "figure", "figure": "fig-circle" },
+            { "cell": "figure", "figure": "fig-triangle" },
+            { "cell": "figure", "figure": "fig-triangle" }
+          ]
+        }
+      ],
+      "correctional_note": "Самое трудное задание комплекта: ряд читается НАЗАД. Правило ребёнок находит по готовой части справа, а дорисовывает слева — направление чтения противоположно привычному. Первый ряд проще (правило из двух фигур, и обе пустые клетки восстанавливаются по ближайшему соседу), второй требует увидеть правило из трёх и отсчитать его назад от третьей клетки. Пустые клетки стоят подряд в начале, а не вразбивку: ребёнок с ЗПР не должен одновременно искать, ГДЕ пусто, и решать, ЧТО туда поставить."
+    }
+  ],
+  "assets_used": []
+}

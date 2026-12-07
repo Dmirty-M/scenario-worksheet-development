@@ -1,0 +1,109 @@
+{
+  "lesson_id": "matematika-g3-l-0009",
+  "production_note": "worksheet-instructional-designer + exercise-content-designer выполнены напрямую (быстрый режим). Синхронизировано 1:1 с 03-script/script.data.json. Числа проверены mathematics-expert (реальный Agent-tool проход, methodology.md §1a).",
+  "exercises": [
+    {
+      "exercise_id": "L009-E001",
+      "lesson_id": "matematika-g3-l-0009",
+      "objective_id": "obj-measure-length-ruler",
+      "skill_id": "measure-length-with-ruler",
+      "pedagogical_role": "practice",
+      "exercise_type": "measure-and-record",
+      "cognitive_operation": "measurement",
+      "difficulty": "intro",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Измерь линейкой каждый отрезок. Запиши длину в сантиметрах.",
+      "task_content": {
+        "items": ["отрезок 1", "отрезок 2", "отрезок 3"],
+        "lengths_cm": [4, 9, 6],
+        "demo_example_in_script": "Отрезок 7 см (scene-02a, НЕ входит в задание)"
+      },
+      "answer_model": { "отрезок 1": 4, "отрезок 2": 9, "отрезок 3": 6 },
+      "estimated_time_seconds": 90,
+      "expected_error": "Не совмещает ноль линейки с началом отрезка (methodology.md §4).",
+      "hint": "Приложи линейку так, чтобы ноль был точно у начала отрезка.",
+      "script_reference": "scene-03a-zadanie1-popytka",
+      "worksheet_location": "L009-E001",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L009-E002",
+      "lesson_id": "matematika-g3-l-0009",
+      "objective_id": "obj-order-objects-by-length",
+      "skill_id": "order-by-length",
+      "pedagogical_role": "reinforce",
+      "exercise_type": "order-sequence",
+      "cognitive_operation": "comparison",
+      "difficulty": "core",
+      "support_level": "visual-support",
+      "visual_support": true,
+      "instruction": "Расставь 4 предмета по порядку от самого короткого до самого длинного.",
+      "task_content": {
+        "items": [
+          { "name": "скрепка", "length_cm": 3 },
+          { "name": "карандаш", "length_cm": 8 },
+          { "name": "лента", "length_cm": 12 },
+          { "name": "шнурок", "length_cm": 15 }
+        ],
+        "layout": "карточки предметов друг под другом (не в ряд) — снижение визуальной перегрузки",
+        "demo_example_in_script": "Ластик 4, ручка 6, карандаш 10 (scene-02b, НЕ входит в задание)"
+      },
+      "answer_model": { "order": ["скрепка", "карандаш", "лента", "шнурок"], "lengths_cm": [3, 8, 12, 15] },
+      "estimated_time_seconds": 110,
+      "expected_error": "Пытается сравнить все 4 предмета одновременно, теряет один из них из внимания (methodology.md §4).",
+      "hint": "Не смотри на все четыре сразу. Сравнивай по два — сначала два, потом добавляй следующий.",
+      "script_reference": "scene-05a-zadanie2-popytka",
+      "worksheet_location": "L009-E002",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L009-E003",
+      "lesson_id": "matematika-g3-l-0009",
+      "objective_id": "obj-compare-length-difference",
+      "skill_id": "compare-length-find-difference",
+      "pedagogical_role": "check",
+      "exercise_type": "circle-and-compute",
+      "cognitive_operation": "comparison",
+      "difficulty": "core",
+      "support_level": "example-provided",
+      "visual_support": true,
+      "instruction": "Обведи более длинный предмет. Запиши, на сколько сантиметров он длиннее.",
+      "task_content": {
+        "items": [{ "name": "фломастер", "length_cm": 14 }, { "name": "ручка", "length_cm": 9 }],
+        "note": "Переименовано mathematics-expert из «карандаш» в «фломастер» (реальный Agent-tool проход) — исходное имя совпадало с предметом в задании 2 (карандаш 8 см), риск путаницы для ОВЗ 7.2."
+      },
+      "answer_model": { "longer": "фломастер", "difference_cm": 5 },
+      "estimated_time_seconds": 90,
+      "expected_error": "Вычисляет разность в обратном порядке — из меньшего вычитает большее (methodology.md §4).",
+      "hint": "Из большего числа вычитаем меньшее.",
+      "script_reference": "scene-06a-zadanie3-popytka",
+      "worksheet_location": "L009-E003",
+      "status": "DRAFT"
+    },
+    {
+      "exercise_id": "L009-E004",
+      "lesson_id": "matematika-g3-l-0009",
+      "objective_id": "obj-solve-length-word-problem",
+      "skill_id": "solve-word-problem-length",
+      "pedagogical_role": "check",
+      "exercise_type": "write-answer-structured",
+      "cognitive_operation": "application",
+      "difficulty": "challenge",
+      "support_level": "example-provided",
+      "visual_support": false,
+      "instruction": "Прочитай задачу. Запиши действие и ответ.",
+      "task_content": {
+        "problem": "Отрезок AB — 18 см. Отрезок CD на 6 см короче отрезка AB. Найди длину отрезка CD.",
+        "structure": ["Действие: ______ − ______ = ______", "Ответ: ______"]
+      },
+      "answer_model": { "action": "18 − 6 = 12", "answer": "12 см" },
+      "estimated_time_seconds": 100,
+      "expected_error": "Путает «короче» с «длиннее», выбирает сложение вместо вычитания (methodology.md §4).",
+      "hint": "Слово «короче» всегда значит, что нужно ВЫЧЕСТЬ.",
+      "script_reference": "scene-07a-zadanie4-popytka",
+      "worksheet_location": "L009-E004",
+      "status": "DRAFT"
+    }
+  ]
+}

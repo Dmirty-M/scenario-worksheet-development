@@ -1,0 +1,49 @@
+{
+  "lesson_id": "matematika-g3-l-0018",
+  "description": "Задания урока (task_attempt/task_review), синхронизировано с content.json. Основной лист — 4 задания (лимит 3 класса), 2 на тему А (порядок действий), 2 на тему Б (закономерности таблицы умножения).",
+  "exercises": [
+    {
+      "exercise_id": "L018-E001", "lesson_id": "matematika-g3-l-0018", "exercise_type": "write-answer-structured", "difficulty": "intro",
+      "instruction": "Реши оба примера — со скобками и без.",
+      "task_content": { "structure": ["18−3×2=?", "(18−3)×2=?"] },
+      "answer_model": { "18−3×2": 12, "(18−3)×2": 30 },
+      "worksheet_location": "L018-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L018-E002", "lesson_id": "matematika-g3-l-0018", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Реши пример из трёх действий без скобок.",
+      "task_content": { "structure": ["40:5+3×2=?"] },
+      "answer_model": { "40:5+3×2": 14 },
+      "worksheet_location": "L018-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L018-E001",
+        "reason": "Тот же exercise_type и тема (порядок действий), но три действия вместо двух и без контраст-пары со скобками — проверяет применение правила «умножение/деление первыми» в более длинном выражении.",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L018-E003", "lesson_id": "matematika-g3-l-0018", "exercise_type": "write-answer-structured", "difficulty": "core",
+      "instruction": "Продолжи закономерность в ряду умножения на 6.",
+      "task_content": { "structure": ["6, 12, 18, 24, ?, ?"] },
+      "answer_model": { "5-е число": 30, "6-е число": 36 },
+      "worksheet_location": "L018-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L018-E001",
+        "reason": "Тот же exercise_type (write-answer-structured) и формально тот же формат «заполни пропуски», но совершенно другая тема (закономерность ряда таблицы умножения вместо порядка действий) и другая когнитивная операция (продолжить ряд по замеченному шагу, а не применить правило вычисления).",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    },
+    {
+      "exercise_id": "L018-E004", "lesson_id": "matematika-g3-l-0018", "exercise_type": "write-answer-structured", "difficulty": "challenge",
+      "instruction": "Сравни 4×7 и 7×4.",
+      "task_content": { "structure": ["4×7=?", "7×4=?", "Одинаковые ли ответы?"] },
+      "answer_model": { "4×7": 28, "7×4": 28, "одинаковые": "да" },
+      "worksheet_location": "L018-E004", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L018-E003",
+        "reason": "Тот же exercise_type и тема (закономерности таблицы умножения), но другое наблюдение: E003 — рост ряда на постоянное число, E004 — переместительное свойство (перестановка множителей).",
+        "approved_by": "production-manager (§7-режим)"
+      }
+    }
+  ]
+}

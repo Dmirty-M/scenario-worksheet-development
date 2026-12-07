@@ -1,0 +1,37 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-9017",
+  "description": "Задания урока (task_attempt/task_review). Пропись-задания — только в content.json (L9017-E004/E005), см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §3.1.",
+  "exercises": [
+    {
+      "exercise_id": "L9017-E001", "lesson_id": "russkiy-yazyk-g1-l-9017", "exercise_type": "circle-choose", "difficulty": "intro",
+      "instruction": "«Десять птичек — стайка» (И. Токмакова). Обведи звук, который встречается чаще всех.",
+      "task_content": { "options": ["[Т]", "[И]", "[А]"] },
+      "answer_model": "[Т]",
+      "worksheet_location": "L9017-E001", "status": "CONTENT_READY"
+    },
+    {
+      "exercise_id": "L9017-E002", "lesson_id": "russkiy-yazyk-g1-l-9017", "exercise_type": "true-false", "difficulty": "core",
+      "instruction": "«Я нашла в саду котёнка. Он мяукал тонко-тонко, он мяукал и дрожал.» (Е. Благинина). Отметь Да/Нет.",
+      "task_content": { "options": ["Звук [О] встречается чаще всего", "Звук [И] встречается чаще всего"] },
+      "answer_model": { "Звук [О] встречается чаще всего": true, "Звук [И] встречается чаще всего": false },
+      "worksheet_location": "L9017-E002", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9017-E001",
+        "reason": "Общая тема урока (самый частый звук) одна на все 3 задания. exercise_type РАЗНЫЙ, текст РАЗНЫЙ (отрывок про котёнка вместо строки про птичек), операция — проверка двух готовых гипотез.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    },
+    {
+      "exercise_id": "L9017-E003", "lesson_id": "russkiy-yazyk-g1-l-9017", "exercise_type": "circle-choose", "difficulty": "core",
+      "instruction": "«Десять птичек — стайка» (И. Токмакова). Сколько раз слышится звук [С]? Обведи число.",
+      "task_content": { "options": ["1", "2", "3"] },
+      "answer_model": "2",
+      "worksheet_location": "L9017-E003", "status": "CONTENT_READY",
+      "justified_repetition": {
+        "repeats_exercise_id": "L9017-E001",
+        "reason": "Та же строка, что в E001, но целевой звук другой ([С] вместо [Т]) и операция другая (подсчёт конкретного звука, а не выбор самого частого из вариантов) — не механический повтор.",
+        "approved_by": "production-manager (быстрый пилотный режим)"
+      }
+    }
+  ]
+}

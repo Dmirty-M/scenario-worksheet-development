@@ -1,0 +1,128 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-9004",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 3,
+  "title": "Наша Родина: от края и до края. Символы России",
+  "slug": "ktp2-2-nasha-rodina-ot-kraya-i-do-kraya-simvoly",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1005,
+    "calculated_duration_seconds": 1005,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 — честный хронометраж 1005 сек (16:45) вместо фиктивных 2700 сек. Это урок уточняющих деталей (второе прохождение темы) — меньше нового материала, чем у первого прохождения, честный потолок без выдумывания фактов ниже 20 минут."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Закрепить и углубить знание трёх государственных символов России (второе прохождение темы урока okruzhajuschij-mir-g1-l-0003).",
+    "Уточнить детали: две головы орла на гербе, порядок цветов флага (верхняя полоска белая), правило вставания при гимне."
+  ],
+  "planned_results": {
+    "personal": ["уважение к государственным символам своей страны"],
+    "metasubject": ["умение соотносить символ с его отличительным признаком"],
+    "subject": ["знает, что у орла на гербе две головы", "знает порядок цветов флага и что верхняя полоска белая", "знает, что при гимне нужно вставать"]
+  },
+  "prerequisite_knowledge": ["три государственных символа России из okruzhajuschij-mir-g1-l-0003 (реальный урок 3)"],
+  "new_concepts": [],
+  "vocabulary": ["герб", "флаг", "гимн"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades)." },
+  "skills": [],
+  "correctional_development_focus": [
+    "Повторное прохождение той же темы другими примерами — закрепление через новизну деталей, а не механическое повторение.",
+    "Задания рабочего листа только в форматах обведения/соединения/закрашивания готового контура — без самостоятельного письма (вариант 7.2, 1 класс)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "КТП2 (второе прохождение — первое: okruzhajuschij-mir-g1-l-0003, реальный урок 3), тема сама по себе в реестре curriculum.json как отдельная позиция не заведена. Источник — curriculum.json okruzhajuschij-mir-g1-l-0003, source_ids programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.6",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-24", "author": "production-manager (scaffoldLesson, по аналогии с russkiy-yazyk-g1-l-9016/9017)", "summary": "Папка урока создана вручную — КТП2, второе прохождение (первое: okruzhajuschij-mir-g1-l-0003, реальный урок 3). Реальный номер в проекте — 4." },
+    { "version": "0.2", "date": "2026-08-24", "author": "production-manager (комплект 4 из 5, реальный урок 4)", "summary": "ОШИБОЧНАЯ запись: changelog описывал полное производство, но фактически script.data.json/content.json/exercises.json остались пустыми/TODO — файлы не были созданы. Обнаружено и исправлено в v0.3." },
+    { "version": "0.3", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 1 класса окружающий мир, урок 4 из 5)", "summary": "Реальное первое производство (v0.2 была пустой заглушкой, см. примечание выше) по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4): приветствие → единое подробное объяснение (детали герба — двуглавый орёл, где встречается флаг, когда звучит гимн) → устная задача 1 (сколько цветов у флага) → проверка → физкультминутка → устная задача 2 (да/нет: орёл смотрит в одну сторону?) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → итог → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен, сумма проверена). Рабочий лист: задание 1 — circle-choose (цвет верхней полоски), задание 2 — match с картинками герба/флага и нотой гимна ↔ признаки (новые формулировки, отличные от урока 3), задание 3 — повторное закрашивание флага (закрепление). Все 3 задания без самостоятельного письма. lesson.json заполнены learning_objectives/planned_results/prerequisite_knowledge/vocabulary/correctional_development_focus. sources.md заполнен. Пересобраны worksheet.html (--display-lesson-number 4), PDF, script.md/teleprompter.md, docx (--real-lesson-number 4), komplekt (--real-lesson-number 4). Статус PLANNED → SCRIPT_DRAFT. QA-гейты не проходились — независимая проверка не проводилась." },
+    { "version": "0.4", "date": "2026-08-29", "author": "оркестратор (по прямому запросу пользователя — анализ и исправление уроков окружающего мира на основе новых источников 111/)", "summary": "Объяснение (scene-02) дополнено образом Георгия Победоносца на груди орла (побеждает змея копьём) из 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_2_класс.md (дополнительный материал к Уроку 2, упрощён для 1 класса) — новая деталь, не дублирующая стихи Степанова из урока 3. Задания/структура/тайминг не менялись. 01-sources/sources.md дополнен. Пересобраны script.md/teleprompter.md, docx, komplekt — worksheet.html/PDF не менялись." },
+    { "version": "0.5", "date": "2026-08-29", "author": "оркестратор (самоисправление)", "summary": "ИСПРАВЛЕНА ошибка v0.4: 01-sources/sources.md ошибочно указывал pourochnye-razrabotki-okruzhayuschiy-mir-2-klass как VERIFIED — фактический статус в registries/sources/sources-index.json DRAFT. Статус исправлен, добавлено обоснование, что образ Георгия Победоносца на гербе — независимо проверяемый общеизвестный факт государственной геральдики, не полагающийся исключительно на DRAFT-источник. Содержание сцены не менялось." },
+    { "version": "0.6", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 — прямое требование пользователя, включая «20 минут реального хронометража»)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА: честный хронометраж 1005 сек (16:45) вместо фиктивных 2700 сек. Георгий Победоносец и символика корон/скипетра/державы переформулированы как принятое толкование («считается, что...»), не единственный факт — правило 9. Задание 3 переведено с повторной раскраски флага (механическое повторение) на circle-choose «сколько голов у орла» — новый признак вместо дублирования. Добавлены новые детали второго прохождения (короны/скипетр/держава, гербы городов, личные вопросы, устная проверка памяти). Физкультминутка — между письменными заданиями 1 и 2. Убраны запрещённые фразы. Пересобраны worksheet.html, PDF, script.md/teleprompter.md, docx, komplekt." }
+  ],
+  "created_at": "2026-08-24T00:00:00.000Z",
+  "updated_at": "2026-08-30T00:00:00.000Z"
+}

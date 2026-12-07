@@ -1,0 +1,134 @@
+{
+  "lesson_id": "russkiy-yazyk-g1-l-0005",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g1-sec-001",
+  "module": null,
+  "lesson_number": 5,
+  "title": "Звуки речи. Интонационное выделение звука в слове",
+  "slug": "zvuki-rechi-intonatsionnoe-vydelenie-zvuka-v-slove",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 2700,
+    "calculated_duration_seconds": 2700,
+    "teacher_speech_seconds": 1845,
+    "student_activity_seconds": 225,
+    "worksheet_seconds": 310,
+    "pause_seconds": 145,
+    "transition_seconds": 175,
+    "timing_status": "DRAFT"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "ktp-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Научить ребёнка выделять голосом (протягивая) заданный звук в произносимом слове.",
+    "Сформировать умение определять наличие звука [С] в слове на слух — в начале, середине и конце.",
+    "Ввести умение считать количество повторений заданного звука в слове (не более 2 раз)."
+  ],
+  "planned_results": {
+    "personal": ["Интерес к звучанию родной речи, готовность внимательно слушать."],
+    "metasubject": ["Умение удерживать внимание на устной инструкции без опоры на текст (ребёнок ещё не читает)."],
+    "subject": ["Ребёнок находит звук [С] в словах на слух, определяет его наличие/отсутствие, считает количество повторений звука в слове."]
+  },
+  "prerequisite_knowledge": ["Различение слова и обозначаемого им предмета (уроки 1-4).", "Слушание и повторение устной речи педагога."],
+  "new_concepts": ["Интонационное (протяжное) выделение звука в слове."],
+  "vocabulary": [],
+  "spelling_vocabulary": {
+    "status": "NOT_AVAILABLE",
+    "entry_id": null,
+    "words": [],
+    "note": "Убрано по прямому запросу пользователя 2026-08-19: словарные слова НЕ вводятся в 1 классе (ни письменно, ни устно), пока пользователь явно не задаст это в отдельном промпте. См. config/lesson-structure.json → vocabulary_suspended_grades. Ранее (до правки) здесь стояли слова «лисица/мальчик/машина» (индекс по стандартной формуле, ((5−1)×3) mod 35=12) — при возврате блока в будущем можно взять их как отправную точку, но НЕ автоматически, только по запросу пользователя."
+  },
+  "skills": ["Фонематический слух: выделение заданного звука в слове.", "Определение позиции/количества повторений звука в слове на слух."],
+  "correctional_development_focus": [
+    "Один целевой звук на весь урок — не распыляется внимание ребёнка с ОВЗ 7.2.",
+    "Опора на картинки, а не текст — ребёнок ещё не знает букв.",
+    "Медленный утрированный показ протягивания звука, с паузами для повтора.",
+    "Перед завершением урока — явное напоминание поработать над листом-прописью (обводка фигур и картинки) для тренировки руки перед письмом букв (запрос пользователя 2026-08-19).",
+    "Один устный пример-задание с разбором (слово «суп») ПЕРЕД первым заданием рабочего листа — тренирует способ действия ещё раз в безопасном устном формате до перехода к письменной/отмечаемой форме (запрос пользователя 2026-08-20: «1-2 устных задания с разбором решения, затем переходим к рабочим листам»)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": 780,
+    "diversity_status": "PASS",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "PASS"
+  },
+  "adaptation": {
+    "profile": "ОВЗ 7.2, добукварный период 1 класса — только устная/слуховая работа, письма нет.",
+    "supports": ["картинки вместо текста", "один целевой звук на урок", "утрированное протягивание звука педагогом"],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass", "ktp-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Тема/номер по КТП (позиция 8) и по рабочей программе совпадают по точному названию (реестровая позиция 5). Реальный номер урока в проекте — 14 (первое из двух прохождений темы по программе 2-летнего 1 класса варианта 7.2, см. ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md §1 п.14) — используется --real-lesson-number 14 --ktp-number 8 при экспорте docx/komplekt, не меняет lesson_number/lesson_id."
+  },
+  "provenance_overrides": {},
+
+  "status": "PLANNED",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.4",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-19", "author": "production-manager (комплект 1 из 5, реальный урок 14)", "summary": "Полное производство: methodology/timing-plan/script.data.json/content.json+exercises.json (3 задания урока + 2 задания ПРОПИСЬ)/answers.md. Заполнены цели/результаты/словарные слова (устная адаптация под добукварный период), exercises.total=3, provenance с двойной нумерацией (реестр 5 / КТП 8 / реальный 14)." },
+    { "version": "0.3", "date": "2026-08-19", "author": "production-manager", "summary": "Правки по запросу пользователя: словарные слова УБРАНЫ (spelling_vocabulary.status=NOT_AVAILABLE, сцена vocabulary удалена из script.data.json, config/lesson-structure.json → vocabulary_suspended_grades для 1 класса) — не вводить до отдельного запроса пользователя. В сцены summary/homework добавлены реплики про обязательную работу с листом-прописью для тренировки руки. Тайминг блоков 08-09 пересчитан (280+300=580 сек вместо освободившихся 260+170+150=580 сек) — сумма 45:00 сохранена." },
+    { "version": "0.4", "date": "2026-08-20", "author": "production-manager", "summary": "Запрос пользователя: добавлен один устный пример-задание с разбором (слово «суп») между объяснением и заданием 1 — блок explanation разбит на block-02 (400с)+block-02b (250с), сумма урока не изменилась. Рабочий лист НЕ затронут." }
+  ],
+  "created_at": "2026-08-19T09:16:56.548Z",
+  "updated_at": "2026-08-20T01:00:00.000Z"
+}

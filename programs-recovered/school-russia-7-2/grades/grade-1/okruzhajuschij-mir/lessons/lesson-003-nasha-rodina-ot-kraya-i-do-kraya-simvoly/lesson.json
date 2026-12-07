@@ -1,0 +1,127 @@
+{
+  "lesson_id": "okruzhajuschij-mir-g1-l-0003",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 1,
+  "subject": "okruzhajuschij-mir",
+  "section": "okruzhajuschij-mir-g1-sec-001",
+  "module": null,
+  "lesson_number": 3,
+  "title": "Наша Родина: от края и до края. Символы России",
+  "slug": "nasha-rodina-ot-kraya-i-do-kraya-simvoly",
+
+  "duration": 45,
+  "target_duration_minutes": 45,
+  "curriculum_hours": 1,
+
+  "timing": {
+    "planned_duration_seconds": 1109,
+    "calculated_duration_seconds": 1109,
+    "teacher_speech_seconds": null,
+    "student_activity_seconds": null,
+    "worksheet_seconds": null,
+    "pause_seconds": null,
+    "transition_seconds": null,
+    "timing_status": "DRAFT",
+    "note": "ПЕРЕДЕЛАНО 2026-08-30 по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md v5 — честный хронометраж 1109 сек (18:29) вместо фиктивных 2700 сек (45:00)."
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+
+  "learning_objectives": [
+    "Познакомить с тремя государственными символами России — гербом, флагом, гимном.",
+    "Сформировать узнавание флага России по порядку цветов и герба по изображению орла."
+  ],
+  "planned_results": {
+    "personal": ["уважение к государственным символам своей страны"],
+    "metasubject": ["умение соотносить изображение символа с его названием"],
+    "subject": ["знает три государственных символа России (герб, флаг, гимн)", "знает порядок цветов флага России", "узнаёт герб России по изображению орла"]
+  },
+  "prerequisite_knowledge": ["понятия «Россия»/«Родина»/«россияне» из okruzhajuschij-mir-g1-l-0002/9002"],
+  "new_concepts": ["герб", "флаг", "гимн", "государственные символы"],
+  "vocabulary": ["Россия", "герб", "флаг", "гимн"],
+  "spelling_vocabulary": { "status": "NOT_AVAILABLE", "entry_id": null, "words": [], "note": "1 класс — словарные слова приостановлены (config/lesson-structure.json vocabulary_suspended_grades)." },
+  "skills": [],
+  "correctional_development_focus": [
+    "Опора на реальные изображения символов (не только текст) — узнавание раньше называния.",
+    "Задания рабочего листа только в форматах обведения/соединения/закрашивания готового контура — без самостоятельного письма (вариант 7.2, 1 класс)."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 3,
+    "estimated_duration_seconds": null,
+    "diversity_status": "NOT_STARTED",
+    "novelty_status": "NOT_STARTED",
+    "answers_status": "NOT_STARTED"
+  },
+  "adaptation": {
+    "profile": null,
+    "supports": [],
+    "review_status": "NOT_STARTED"
+  },
+  "script_worksheet_alignment": {
+    "status": "NOT_STARTED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-okruzhayuschiy-mir-1-4-klass"],
+    "status": "NEEDS_SOURCE",
+    "note": "Автоматически создано create-lessons.mjs из registries/curriculum/curriculum.json. Поля программы наследуют provenance родительской записи реестра. Требует проверки source-verifier перед началом производства."
+  },
+  "provenance_overrides": {},
+
+  "status": "SCRIPT_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "NOT_STARTED",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "NOT_STARTED",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "NOT_STARTED",
+      "EXERCISE_NOVELTY_PASS": "NOT_STARTED",
+      "ANSWER_KEY_PASS": "NOT_STARTED",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "NOT_STARTED",
+      "FINAL_TIMING_PASS": "NOT_STARTED",
+      "LESSON_STRUCTURE_PASS": "NOT_STARTED",
+      "EXERCISE_COUNT_LIMIT_PASS": "NOT_STARTED",
+      "VOCABULARY_BLOCK_PASS": "NOT_STARTED"
+    },
+    "waivers": []
+  },
+
+  "version": "0.5",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-08-24", "author": "production-manager (комплект 3 из 5, реальный урок 3)", "summary": "ОШИБОЧНАЯ запись: changelog описывал полное производство, но фактически script.data.json/content.json/exercises.json остались пустыми/TODO — файлы не были созданы. Обнаружено и исправлено в v0.3." },
+    { "version": "0.3", "date": "2026-08-27", "author": "оркестратор (по прямому запросу пользователя — комплекты 1 класса окружающий мир, урок 3 из 5)", "summary": "Реальное первое производство (v0.2 была пустой заглушкой, см. примечание выше) по docs/production/OKRUZHAJUSCHIJ_MIR_STANDARD.md (действующая модель v4): приветствие → единое подробное объяснение (Россия огромная, три государственных символа — герб/флаг/гимн, краткое описание каждого) → устная задача 1 (сколько символов) → проверка → физкультминутка → устная задача 2 (да/нет: флаг одноцветный?) → проверка → 3 письменные задачи на листе с паузой → проверка после каждой → итог → домашнее задание. Хронометраж 45:00 (2700 сек, 15 сцен, сумма проверена). Рабочий лист: задание 1 — раскрась флаг России (picture: russia-flag), задание 2 — match с картинками герба/флага/гимна (assets gerb-color/flag-color/gimn-poster, уже зарегистрированы для okruzhajuschij-mir-g2-l-0001) и их названиями, задание 3 — circle-choose (орёл на гербе). Все 3 задания без самостоятельного письма — только раскрашивание/соединение/обведение (прямой запрос пользователя для этой партии из 5 уроков). lesson.json заполнены learning_objectives/planned_results/prerequisite_knowledge/new_concepts/vocabulary/correctional_development_focus. sources.md заполнен (ссылка на общеизвестные факты, уже верифицированные в okruzhajuschij-mir-g2-l-0001). Пересобраны worksheet.html (--display-lesson-number 3), PDF, script.md/teleprompter.md, docx (--real-lesson-number 3), komplekt (--real-lesson-number 3). Статус PLANNED → SCRIPT_DRAFT. QA-гейты не проходились — независимая проверка не проводилась." },
+    { "version": "0.4", "date": "2026-08-29", "author": "оркестратор (по прямому запросу пользователя — анализ и исправление уроков окружающего мира на основе новых источников 111/)", "summary": "Объяснение (scene-02) дополнено стихотворениями В. Степанова «Герб России» и «Флаг России» из 111/Поурочные разработки/Поурочные_разработки_окружающий_мир_1_класс.md (Урок 2). Задания/структура/тайминг не менялись. 01-sources/sources.md дополнен (методичка VERIFIED добавлена, статус программы КТП скорректирован на DRAFT). Пересобраны script.md/teleprompter.md, docx, komplekt — worksheet.html/PDF не менялись." },
+    { "version": "0.5", "date": "2026-08-30", "author": "оркестратор (масштабирование стандарта v5 — прямое требование пользователя, включая «20 минут реального хронометража»)", "summary": "ПОЛНАЯ ПЕРЕДЕЛКА: честный хронометраж 1109 сек (18:29) вместо фиктивных 2700 сек. Оба стихотворения В. Степанова заменены плейсхолдерами `[ТРЕБУЕТ ПРОВЕРКИ АВТОРСКИХ ПРАВ]`. Символика орла подана как принятое толкование, не единственный факт; про гимн убрано неявное «все знают текст и мелодию». Задание 1 переведено с trace-and-color-picture (раскраска флага) на circle-choose (выбор порядка цветов) — по выбору пользователя «только match+circle-choose» для всего блока. Физкультминутка — между письменными заданиями 1 и 2. Добавлены новые устные фрагменты (где встречаются символы в жизни, зачем они нужны, личные вопросы, устная проверка памяти). Убраны запрещённые фразы. Обновлены content.json/content.md/answers.md/01-sources/sources.md. Пересобраны worksheet.html, PDF, script.md/teleprompter.md, docx, komplekt." }
+  ],
+  "created_at": "2026-08-19T09:17:02.113Z",
+  "updated_at": "2026-08-30T00:00:00.000Z"
+}

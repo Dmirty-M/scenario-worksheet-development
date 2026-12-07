@@ -1,0 +1,45 @@
+{
+  "lesson_id": "russkiy-yazyk-g2-l-0052",
+  "template_id": "TBD-no-html-template-yet",
+  "title": "Блок: состав слова — суффикс и приставка (2 часть)",
+  "student_instructions_header": "Рабочий лист 21.2 — обычный уровень. Выполни дома самостоятельно.",
+  "exercises": [
+    {
+      "exercise_id": "L0052-OB-E001",
+      "exercise_ref": "L0052-OB-E001",
+      "type": "circle-choose",
+      "instruction": "Обведи слово, в котором окончание нулевое.",
+      "difficulty": "easy",
+      "options": ["сахар", "сахара", "сахару"],
+      "answer_ref": "L0052-OB-E001",
+      "correctional_note": "Три формы одного слова: выбирать нужно ту, где хвостика не видно. Других слов в задании нет — лишняя нагрузка снята."
+    },
+    {
+      "exercise_id": "L0052-OB-E002",
+      "exercise_ref": "L0052-OB-E002",
+      "type": "fill-in",
+      "instruction": "Допиши суффикс -ик. Запиши слово целиком.",
+      "difficulty": "easy",
+      "items": [
+        "зонт — ",
+        "билет — "
+      ],
+      "answer_ref": "L0052-OB-E002",
+      "correctional_note": "Суффикс назван прямо в инструкции — ребёнок только присоединяет его и записывает слово."
+    },
+    {
+      "exercise_id": "L0052-OB-E003",
+      "exercise_ref": "L0052-OB-E003",
+      "type": "fill-in",
+      "instruction": "Выпиши приставку.",
+      "difficulty": "easy",
+      "items": [
+        "полетел — ",
+        "уплыл — "
+      ],
+      "answer_ref": "L0052-OB-E003",
+      "correctional_note": "Две короткие приставки в один слог; слова простые и знакомые по звучанию."
+    }
+  ],
+  "assets_used": []
+}
