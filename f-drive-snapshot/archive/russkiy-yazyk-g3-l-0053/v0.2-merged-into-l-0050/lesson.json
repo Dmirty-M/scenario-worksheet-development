@@ -1,0 +1,191 @@
+{
+  "lesson_id": "russkiy-yazyk-g3-l-0053",
+  "program": "school-russia-7-2",
+  "adaptation_variant": "7.2",
+  "grade": 3,
+  "subject": "russkiy-yazyk",
+  "section": "russkiy-yazyk-g3-sec-006",
+  "module": null,
+  "lesson_number": 53,
+  "title": "Знаки препинания при однородных членах (2 часть)",
+  "slug": "nablyudaem-za-znakami-prepinaniya-v-predlozheniyah-s-odnorodnymi",
+
+  "duration": 55,
+  "target_duration_minutes": 55,
+  "curriculum_hours": 3,
+
+  "timing": {
+    "planned_duration_seconds": 3420,
+    "calculated_duration_seconds": 3420,
+    "teacher_speech_seconds": 1945,
+    "student_activity_seconds": 470,
+    "worksheet_seconds": 670,
+    "pause_seconds": 60,
+    "transition_seconds": 275,
+    "timing_status": "DRAFT_IN_RANGE"
+  },
+
+  "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+
+  "learning_objectives": [
+    "Образовательные: ввести четыре правила постановки запятой при однородных членах — без союзов, при одиночном И, при союзах А и НО, при повторяющемся союзе; научить читать и строить схему ряда однородных членов.",
+    "Развивающие: выбор правила по наблюдаемому признаку; проверка чужой записи на лишний и на пропущенный знак.",
+    "Коррекционные (вариант 7.2): все четыре правила сведены к ОДНОМУ вопросу — что стоит между однородными членами; схема вводится как рамка, в которую ребёнок ставит свои слова; проверка знаков отделена от проверки слов.",
+    "Воспитательные: привычка проверять написанное по правилу, а не по ощущению."
+  ],
+
+  "planned_results": {
+    "personal": ["Проверяет свою запись по правилу, а не по тому, «как выглядит»."],
+    "metasubject": ["Переводит предложение в схему и обратно; находит в чужой работе ошибки двух видов."],
+    "subject": [
+      "Ребёнок ставит запятые при однородных членах во всех четырёх случаях, соотносит предложение со схемой и строит предложение по заданной схеме."
+    ]
+  },
+
+  "prerequisite_knowledge": [
+    "Однородные члены предложения и способы их связи (реальный урок 23).",
+    "Союзы и, а, но и их значение (реальный урок 23).",
+    "Главные и второстепенные члены предложения (реальные уроки 18, 20)."
+  ],
+
+  "new_concepts": [
+    "Без союза между однородными членами — запятая.",
+    "Перед одиночным союзом И запятая не ставится.",
+    "Перед союзами А и НО запятая ставится всегда.",
+    "При повторяющемся союзе И запятая ставится перед каждым, кроме первого.",
+    "Схема предложения с однородными членами (О, О, О и т. п.)."
+  ],
+
+  "vocabulary": [],
+
+  "spelling_vocabulary": {
+    "status": "AVAILABLE",
+    "entry_id": "russkiy-yazyk-g3-slova",
+    "words": ["отец", "песок", "петрушка"],
+    "letter_focus": [
+      { "index": 0, "type": "vowel" },
+      { "index": 1, "type": "vowel" },
+      { "index": 1, "type": "vowel" }
+    ],
+    "note": "docs/production/LESSON_STRUCTURE_STANDARD.md §3: index = ((53−1)×3) mod 101 = 55, слова позиций 55-57 реестра registries/vocabulary/vocabulary-index.json. letter_focus: отец — безударная «о» первого слога (индекс 0, ударение на «е» второго слога); песок — безударная «е» (индекс 1, ударение на «о»); петрушка — безударная «е» (индекс 1, ударение на «у»). Все три непроверяемые, зелёная подсветка. ПЕСОК и ПЕТРУШКА начинаются одинаково — это названо ребёнку как приём запоминания."
+  },
+
+  "skills": [
+    "place-commas-with-homogeneous",
+    "match-sentence-to-scheme",
+    "find-comma-error",
+    "build-sentence-by-scheme"
+  ],
+
+  "correctional_development_focus": [
+    "Четыре правила сведены к ОДНОМУ вопросу: что стоит между однородными членами. Вопрос задаётся при каждой проверке.",
+    "Названо соотношение случаев: в трёх из четырёх запятая нужна, без запятой остаётся только одиночный И — это исключение, а не норма.",
+    "Урок открывается загадкой прошлого урока (два предложения с союзом И, запятая только в одном) и отвечает на неё в сцене 3.",
+    "Схема введена как рамка: показано, что при замене слов схема не меняется.",
+    "В задании 4 проверяются ЗНАКИ, а не слова — иначе ребёнок считает своё верное предложение ошибочным, раз оно не совпало с образцом.",
+    "В задании 3 ошибки двух противоположных видов — лишний знак и пропущенный; оба находятся одним вопросом."
+  ],
+
+  "lesson_format": "combined",
+  "worksheet_required": true,
+  "video_required": true,
+  "answer_key_required": true,
+  "difficulty": "standard",
+
+  "exercises": {
+    "total": 4,
+    "estimated_duration_seconds": 670,
+    "diversity_status": "PASS",
+    "novelty_status": "PASS",
+    "answers_status": "PASS"
+  },
+
+  "adaptation": {
+    "profile": "ОВЗ 7.2, 3 класс, УКРУПНЁННЫЙ урок (§7 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md) — вторая часть блока «Однородные члены»; объединены 3 реестровые записи (l-0053 анкер + l-0054, l-0055 доноры). Официальная физкультминутка ровно одна. Основной лист 24.1 печатается на двух страницах: задания 1-2 и задания 3-4.",
+    "supports": [
+      "загадка из прошлого урока как вход",
+      "проверка голосом: где остановка — там запятая",
+      "короткие формулы правил («нет союза — есть запятая»)",
+      "схема как рамка, не зависящая от слов",
+      "3 доп. листа разного уровня для самостоятельной практики дома"
+    ],
+    "review_status": "NOT_STARTED"
+  },
+
+  "script_worksheet_alignment": {
+    "status": "ALIGNED",
+    "mapping_file": "03-script/worksheet-mapping.md"
+  },
+
+  "additional_products": [
+    {
+      "type": "differentiated_worksheets",
+      "note": "3 дополнительных рабочих листа уровня (§7.3): 24.2 обычный / 24.3 средний / 24.4 повышенный — файлы 04-worksheet/content-obychny.json / content-sredny.json / content-povyshenny.json. НЕ входят в exercises.json/лимит основного листа."
+    }
+  ],
+
+  "merged_ktp_lessons": [
+    { "lesson_id": "russkiy-yazyk-g3-l-0053", "ktp_number": 53, "title": "Наблюдаем за знаками препинания в предложениях с однородными членами, не соединёнными союзами" },
+    { "lesson_id": "russkiy-yazyk-g3-l-0054", "ktp_number": 54, "title": "Наблюдаем за знаками препинания в предложениях с однородными членами, соединёнными повторяющимся союзом" },
+    { "lesson_id": "russkiy-yazyk-g3-l-0055", "ktp_number": 55, "title": "Резервный урок по разделу «Синтаксис»: отработка темы" }
+  ],
+
+  "provenance": {
+    "source_ids": ["programmy-onlayn-shkola-russkiy-yazyk-1-4-klass"],
+    "status": "USER_APPROVED",
+    "note": "Запрос пользователя 2026-10-20: «Урок 24 БЛОК „Однородные члены\" (2/2): Знаки препинания при однородных членах + Отработка (+ листы)». Объединяет 3 реестровые записи: l-0053 (анкер) + l-0054, l-0055 (доноры, переведены в MERGED). Запись l-0055 — «Резервный урок по разделу „Синтаксис\": отработка темы», она и есть «Отработка» из формулировки пользователя. Реальный номер урока в проекте — 24, печатный номер основного листа — 24.1, уровневые листы — 24.2 / 24.3 / 24.4. Методическая основа — поурочные разработки по русскому языку 4 класса (в разработках 3 класса темы нет, см. 01-sources/sources.md §2)."
+  },
+
+  "provenance_overrides": {},
+
+  "status": "WORKSHEET_DRAFT",
+  "blocked_reason": null,
+
+  "qa": {
+    "gates": {
+      "GATE_1_CURRICULUM": "NOT_STARTED",
+      "GATE_2_SOURCES": "NOT_STARTED",
+      "GATE_3_METHODOLOGY": "NOT_STARTED",
+      "GATE_4_SUBJECT_ACCURACY": "NOT_STARTED",
+      "GATE_5_ADAPTATION": "NOT_STARTED",
+      "GATE_6_SCRIPT": "NOT_STARTED",
+      "GATE_7_WORKSHEET": "NOT_STARTED",
+      "GATE_8_ANSWERS": "NOT_STARTED",
+      "GATE_9_ALIGNMENT": "NOT_STARTED",
+      "GATE_10_LANGUAGE": "NOT_STARTED",
+      "GATE_11_HTML_PDF": "NOT_STARTED",
+      "GATE_12_FINAL": "NOT_STARTED",
+      "TIMING_PLAN_READY": "PASS",
+      "ACTIVITY_BALANCE_PASS": "NOT_STARTED",
+      "OVZ_CONTENT_REVIEW_PASS": "NOT_STARTED",
+      "EXERCISE_PLAN_READY": "PASS",
+      "EXERCISE_CONTENT_PASS": "NOT_STARTED",
+      "EXERCISE_DIVERSITY_PASS": "PASS",
+      "EXERCISE_NOVELTY_PASS": "PASS",
+      "ANSWER_KEY_PASS": "PASS",
+      "WORKSHEET_TIMING_PASS": "NOT_STARTED",
+      "SCRIPT_WORKSHEET_ALIGNMENT_PASS": "PASS",
+      "FINAL_TIMING_PASS": "WAIVED_BY_HUMAN",
+      "LESSON_STRUCTURE_PASS": "PASS",
+      "EXERCISE_COUNT_LIMIT_PASS": "PASS",
+      "VOCABULARY_BLOCK_PASS": "PASS"
+    },
+    "waivers": [
+      {
+        "gate": "FINAL_TIMING_PASS",
+        "reason": "Укрупнённый урок 3 класса (§7.2): длительность превышает 45-минутную рамку, жёстко закодированную в scripts/lib/timing.mjs. Объём речи ведущей задан правилом «суфлёр 6–9 страниц».",
+        "approved_by": "пользователь Aschool",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+
+  "version": "0.2",
+  "changelog": [
+    { "version": "0.1", "date": "2026-08-19", "author": "create-lessons.mjs", "summary": "Папка урока создана автоматически из curriculum registry." },
+    { "version": "0.2", "date": "2026-10-20", "author": "production-manager (комплект «3 класс, русский 23-26 и математика 22-25», запрос пользователя 2026-10-20)", "summary": "Урок произведён как вторая часть блока «Однородные члены» (реальный номер 24, анкер l-0053 + доноры l-0054/l-0055): sources.md, methodology.md, script.data.json (19 сцен), основной лист 24.1 на двух страницах (расстановка запятых, соотнесение со схемой, проверка чужой записи, построение по схеме), листы уровней 24.2/24.3/24.4, answers.md. Словарные слова: отец, песок, петрушка. Словесный материал сверен на неповторяемость с уроками 6–23 русского языка 3 класса." }
+  ],
+
+  "created_at": "2026-08-19T09:17:26.640Z",
+  "updated_at": "2026-10-20T00:00:00.000Z"
+}

@@ -1,0 +1,135 @@
+EXERCISES.JSON for matematika-g1-l-0074:
+{
+  "lesson_id": "matematika-g1-l-0074",
+  "description": "Задания листа 114 (реальный урок 114). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0074-E001",
+      "lesson_id": "matematika-g1-l-0074",
+      "objective_id": "obj-1-naiti-dannoe-po-stroke-stolbtsu",
+      "skill_id": "extract-datum-by-row-then-column",
+      "pedagogical_role": "practice",
+      "exercise_type": "read-table-answer",
+      "difficulty": "intro",
+      "cognitive_operation": "применение двухшагового алгоритма: найти строку по названию, прочитать число в столбце рядом",
+      "duplication_signature": "table-read-birds-row-lookup",
+      "instruction": "Задание 1. Посмотри на таблицу и ответь на вопросы.",
+      "answer_model": { "sinitsy": "5", "vorony": "1", "bolshe_vsego": "Синицы" },
+      "expected_error": "Палец соскальзывает на соседнюю строку — ребёнок называет число не той птицы.",
+      "hint": "Сначала найди слово-название птицы в левом столбце, потом посмотри число точно в той же строке справа.",
+      "script_reference": "scene-03-zadanie1-popytka / scene-04-zadanie1-proverka",
+      "worksheet_location": "L0074-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Формализует алгоритм, введённый в matematika-g1-l-0017 (реальный урок 28): новая тема таблицы (птицы), не повтор фруктовой таблицы листа 28."
+    },
+    {
+      "exercise_id": "L0074-E002",
+      "lesson_id": "matematika-g1-l-0074",
+      "objective_id": "obj-2-proverit-utverzhdenie-po-tablitse",
+      "skill_id": "verify-statement-using-table-data",
+      "pedagogical_role": "practice",
+      "exercise_type": "true-false",
+      "difficulty": "core",
+      "cognitive_operation": "сравнение двух чисел из разных строк одного столбца для проверки утверждения",
+      "duplication_signature": "table-verify-truefalse-two-rows",
+      "instruction": "Задание 2. Проверь утверждения по таблице. Поставь в клетку +, если согласен, или −, если не согласен.",
+      "answer_model": { "1": "+", "2": "−" },
+      "expected_error": "Сравнивает названия птиц, а не числа из столбца.",
+      "hint": "Найди обе строки, посмотри оба числа в столбце и сравни именно их.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0074-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Второе утверждение намеренно неверное — проверяет осознанное сравнение чисел, а не согласие по памяти."
+    },
+    {
+      "exercise_id": "L0074-E003",
+      "lesson_id": "matematika-g1-l-0074",
+      "objective_id": "obj-3-vychislit-raznost-dvukh-strok",
+      "skill_id": "compute-difference-between-two-table-rows",
+      "pedagogical_role": "assessment",
+      "exercise_type": "write-answer-structured",
+      "difficulty": "challenge",
+      "cognitive_operation": "извлечение двух данных из разных строк одного столбца таблицы и вычисление их разности",
+      "duplication_signature": "table-compute-difference-two-rows",
+      "instruction": "Задание 3. Посмотри в таблицу задания 1. Вычисли и запиши ответ.",
+      "answer_model": { "1": "3" },
+      "expected_error": "Складывает два числа вместо того, чтобы найти разность.",
+      "hint": "Из большего числа вычти меньшее.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0074-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Завершает лист самым самостоятельным заданием — требует извлечь ДВА данных (а не одно) и выполнить над ними действие, а не просто прочитать таблицу."
+    }
+  ]
+}
+
+CONTENT.JSON for matematika-g1-l-0074:
+{
+  "lesson_id": "matematika-g1-l-0074",
+  "template_id": "worksheet-template",
+  "title": "Читаем число в таблице точно",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 114. Номер листа = номер урока. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 114 --footer \"Ты умеешь читать таблицы!\"",
+  "exercises": [
+    {
+      "exercise_id": "L0074-E001",
+      "exercise_ref": "L0074-E001",
+      "type": "read-table-answer",
+      "instruction": "Задание 1. Посмотри на таблицу и ответь на вопросы.",
+      "difficulty": "intro",
+      "numeric_blanks": true,
+      "table": { "Воробьи": 4, "Голуби": 2, "Синицы": 5, "Вороны": 1 },
+      "table_columns": ["Птица", "Сколько увидели"],
+      "questions": [
+        "Сколько синиц увидели Пик и Тиша? ⬜",
+        "Сколько ворон увидели? ⬜",
+        "Каких птиц увидели больше всего? Обведи их название в таблице."
+      ],
+      "answer_ref": "L0074-E001",
+      "correctional_note": "Таблица новая (птицы в парке), не повтор фруктовой таблицы matematika-g1-l-0017. Числа различимы на глаз (4,2,5,1) — ответ на третий вопрос проверяется сравнением всего столбца, а не угадыванием."
+    },
+    {
+      "exercise_id": "L0074-E002",
+      "exercise_ref": "L0074-E002",
+      "type": "true-false",
+      "instruction": "Задание 2. Проверь утверждения по таблице. Поставь в клетку +, если согласен, или − , если не согласен.",
+      "difficulty": "core",
+      "plus_minus": true,
+      "items": ["Голубей увидели меньше, чем воробьёв.", "Ворон увидели больше, чем синиц."],
+      "answer_ref": "L0074-E002",
+      "correctional_note": "Таблица — та же, что в задании 1 (остаётся на листе). Второе утверждение ложное (1 не больше 5) — учит сравнивать числа столбца, а не соглашаться по звучанию названий."
+    },
+    {
+      "exercise_id": "L0074-E003",
+      "exercise_ref": "L0074-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. Посмотри в таблицу задания 1. Вычисли и запиши ответ.",
+      "difficulty": "challenge",
+      "problem": "Вспомни таблицу из задания 1: синиц было 5, голубей — 2.",
+      "structure": ["На сколько синиц больше, чем голубей? [[2]]"],
+      "answer_ref": "L0074-E003",
+      "correctional_note": "Числа повторены прямо в тексте задания — ребёнку не нужно листать назад. Требует извлечь два данных из разных строк ОДНОГО столбца и выполнить вычитание, а не просто прочитать таблицу."
+    }
+  ],
+  "assets_used": []
+}
+
+ANSWERS.MD for matematika-g1-l-0074:
+# Ответы — matematika-g1-l-0074 (лист 114)
+
+## Задание 1 (таблица птиц)
+Таблица: Воробьи — 4, Голуби — 2, Синицы — 5, Вороны — 1.
+1) Сколько синиц? — **5**
+2) Сколько ворон? — **1**
+3) Больше всего — **синицы** (5, максимум столбца)
+
+## Задание 2 (проверь утверждения)
+1) «Голубей меньше, чем воробьёв» → **+** (2 < 4)
+2) «Ворон больше, чем синиц» → **−** (1 < 5, неверно)
+
+## Задание 3 (разность двух строк)
+Синиц 5, голубей 2. 5 − 2 = **3**. Синиц больше на 3.
+
+Перепроверено прямым пересчётом. Данные таблицы (4, 2, 5, 1) зафиксированы как условие
+задания — это придуманный, но непротиворечивый учебный пример (наблюдение Пика и Тиши в
+парке), не фактическое утверждение о реальной численности птиц.

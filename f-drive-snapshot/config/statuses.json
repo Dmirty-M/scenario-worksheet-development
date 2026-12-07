@@ -1,0 +1,87 @@
+{
+  "$schema": "./statuses.schema.json",
+  "description": "Каноническая production state machine для lesson.json → status. Source of truth для допустимых значений и переходов. Скрипты и агенты обязаны проверять переходы по этому файлу, а не хардкодить списки статусов.",
+  "lesson_statuses": {
+    "PLANNED": {
+      "description": "Урок создан в реестре curriculum, папка урока создана автоматически, содержимое не начато.",
+      "next": ["SOURCES_READY", "NEEDS_SOURCE", "BLOCKED", "MERGED"]
+    },
+    "NEEDS_SOURCE": {
+      "description": "Работа приостановлена: не хватает утвержденного источника (КТП/учебник/норматив). Терминальный до тех пор, пока source-librarian не подтвердит источник.",
+      "next": ["SOURCES_READY", "BLOCKED", "MERGED"]
+    },
+    "SOURCES_READY": {
+      "description": "Источники для урока определены и внесены в 01-sources/sources.md, provenance проставлен.",
+      "next": ["BRIEF_READY", "NEEDS_SOURCE", "BLOCKED", "MERGED"]
+    },
+    "BRIEF_READY": {
+      "description": "00-brief/brief.md готов: цели, планируемые результаты, объем урока согласованы с curriculum entry.",
+      "next": ["METHODOLOGY_READY", "BLOCKED", "MERGED"]
+    },
+    "METHODOLOGY_READY": {
+      "description": "02-methodology/methodology.md готов и проверен primary-school-methodologist и adaptation-7-2-methodologist.",
+      "next": ["SCRIPT_DRAFT", "WORKSHEET_DRAFT", "BLOCKED"]
+    },
+    "SCRIPT_DRAFT": {
+      "description": "03-script черновик написан script-writer по структуре lesson-script-architect.",
+      "next": ["SCRIPT_REVIEW", "BLOCKED"]
+    },
+    "SCRIPT_REVIEW": {
+      "description": "Сценарий проходит проверку (subject expert, methodologist, language, script-worksheet-alignment после появления рабочего листа).",
+      "next": ["WORKSHEET_DRAFT", "SCRIPT_DRAFT", "NEEDS_HUMAN_REVIEW", "BLOCKED"]
+    },
+    "WORKSHEET_DRAFT": {
+      "description": "04-worksheet/content.md черновик заданий готов worksheet-author.",
+      "next": ["WORKSHEET_REVIEW", "BLOCKED"]
+    },
+    "WORKSHEET_REVIEW": {
+      "description": "Задания проходят проверку (сложность, ответы, соответствие сценарию, язык, коррекционная составляющая).",
+      "next": ["HTML_READY", "WORKSHEET_DRAFT", "NEEDS_HUMAN_REVIEW", "BLOCKED"]
+    },
+    "HTML_READY": {
+      "description": "worksheet.html сверстан worksheet-html-engineer по утвержденному макету, прошел typography и print-css проверку.",
+      "next": ["PDF_READY", "BLOCKED"]
+    },
+    "PDF_READY": {
+      "description": "PDF сгенерирован через scripts/export-pdf.mjs, pdf-render-reviewer подтвердил отсутствие обрезанного контента и корректные page breaks.",
+      "next": ["FINAL_QA", "HTML_READY", "BLOCKED"]
+    },
+    "FINAL_QA": {
+      "description": "Все GATE 1–11 пройдены, идет независимый финальный проход final-gate-reviewer.",
+      "next": ["APPROVED", "NEEDS_HUMAN_REVIEW", "REJECTED", "BLOCKED"]
+    },
+    "APPROVED": {
+      "description": "Урок допущен к публикации. Контрольная версия архивируется в archive/. Дальнейшие правки требуют нового version + changelog entry.",
+      "next": ["NEEDS_HUMAN_REVIEW"]
+    },
+    "BLOCKED": {
+      "description": "Универсальный статус блокировки (внешняя причина: недоступен источник, конфликт правок, ожидание решения человека). Требует комментария в lesson.json.blocked_reason.",
+      "next": ["*"]
+    },
+    "NEEDS_HUMAN_REVIEW": {
+      "description": "Агент(ы) не может принять решение (конфликт экспертов, этическая/нормативная неопределенность, расхождение с источником). Требует явного решения пользователя Aschool.",
+      "next": ["*"]
+    },
+    "REJECTED": {
+      "description": "Материал не допущен к публикации final-gate-reviewer. Требует переработки с новой version; не удаляется, а архивируется как отклоненная версия.",
+      "next": ["SCRIPT_DRAFT", "WORKSHEET_DRAFT", "BLOCKED"]
+    },
+    "MERGED": {
+      "description": "Добавлено 2026-08-23 (§7.2/§7.9 ASCHOOL_СТАНДАРТЫ_И_ПРАВКИ.md, запрос пользователя). Тема КТП этой реестровой записи поглощена другим (укрупнённым) реальным уроком 2-4 класса — весь контент фактически произведён внутри урока-анкера, отдельного производства для ЭТОЙ записи не будет. Терминальный статус, аналог APPROVED, но без публикации. Обязательно поле lesson.json.merged_into_lesson_id (lesson_id анкерного урока). Позволяет npm run status показывать реальный прогресс вместо вечного PLANNED для поглощённых тем.",
+      "next": ["NEEDS_HUMAN_REVIEW"]
+    }
+  },
+  "qa_statuses": {
+    "NOT_STARTED": {},
+    "IN_PROGRESS": {},
+    "PASSED": {},
+    "FAILED": {},
+    "WAIVED_BY_HUMAN": { "description": "Гейт пропущен только по явному письменному решению пользователя, фиксируется в lesson.json.qa.waivers[]." }
+  },
+  "source_statuses": {
+    "VERIFIED": { "description": "Официальный/утвержденный документ, provenance полный, проверен source-verifier." },
+    "USER_APPROVED": { "description": "Пользователь Aschool явно подтвердил документ/решение как валидное для проекта, даже если это не федеральный норматив." },
+    "DRAFT": { "description": "Материал существует, но не прошел проверку source-verifier. Использовать только для внутренней проработки, не для публикации урока." },
+    "NEEDS_SOURCE": { "description": "Требуемый документ отсутствует в проекте. Любой контент, зависящий от него, обязан оставаться в статусе NEEDS_SOURCE / BLOCKED." }
+  }
+}

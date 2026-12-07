@@ -1,0 +1,53 @@
+[
+  {
+    "_comment": "МАТЕМАТИКА, 1 КЛАСС — реальные уроки 60-65 (КТП 34, 35, 36; каждая тема дважды). Запрос пользователя 2026-11-20.",
+    "dir": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-034-chtenie-risunka-shemy-s-1-2-chislovymi-dannymi",
+    "real": 60, "ktp": 34, "sheet": "60.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-034-repeat-chtenie-risunka-shemy-s-1-2-chislovymi-dannymi",
+    "real": 61, "ktp": 34, "sheet": "61.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-035-izmerenie-dliny-s-pomoschyu-lineyki",
+    "real": 62, "ktp": 35, "sheet": "62.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-035-repeat-izmerenie-dliny-s-pomoschyu-lineyki",
+    "real": 63, "ktp": 35, "sheet": "63.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-036-vernye-istinnye-i-nevernye-lozhnye-predlozheniya-sostavlennye-otnositelno",
+    "real": 64, "ktp": 36, "sheet": "64.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/matematika/lessons/lesson-036-repeat-vernye-istinnye-i-nevernye-lozhnye-predlozheniya",
+    "real": 65, "ktp": 36, "sheet": "65.1", "footer": "Aschool"
+  },
+
+  {
+    "_comment": "РУССКИЙ ЯЗЫК, 1 КЛАСС — реальные уроки 61-66 (КТП 33 третье и четвёртое прохождение, КТП 34 дважды, КТП 37 дважды). Буква М (КТП 35, 36) по решению пользователя вынесена на более поздний срок.",
+    "dir": "programs/school-russia-7-2/grades/grade-1/russkiy-yazyk/lessons/lesson-033-ktp33-3-sravnivaem-nachertaniya-izuchennyh-bukv",
+    "real": 61, "ktp": 33, "sheet": "61.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/russkiy-yazyk/lessons/lesson-033-ktp33-4-sravnivaem-nachertaniya-izuchennyh-bukv",
+    "real": 62, "ktp": 33, "sheet": "62.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/russkiy-yazyk/lessons/lesson-034-pishem-bukvy-oboznachayuschie-glasnye-zvuki",
+    "real": 63, "ktp": 34, "sheet": "63.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/russkiy-yazyk/lessons/lesson-034-ktp34-2-pishem-bukvy-oboznachayuschie-glasnye-zvuki",
+    "real": 64, "ktp": 34, "sheet": "64.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/russkiy-yazyk/lessons/lesson-037-pismo-strochnoy-i-zaglavnoy-bukv-n-n",
+    "real": 65, "ktp": 37, "sheet": "65.1", "footer": "Aschool"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/russkiy-yazyk/lessons/lesson-037-ktp37-2-pismo-strochnoy-i-zaglavnoy-bukv-n-n",
+    "real": 66, "ktp": 37, "sheet": "66.1", "footer": "Aschool"
+  }
+]

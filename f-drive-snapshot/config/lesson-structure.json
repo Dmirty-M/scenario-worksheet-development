@@ -1,0 +1,125 @@
+{
+  "description": "Каноническая, версионируемая конфигурация обязательной структуры урока (последовательность этапов сценария) и лимитов заданий рабочего листа. Source of truth для scripts/check-lesson-structure.mjs и всех агентов сценарной/рабочей-листовой веток пайплайна — см. docs/production/LESSON_STRUCTURE_STANDARD.md. Меняется ТОЛЬКО здесь (не хардкодить копии значений в агентах/скриптах/доках) — правки в один файл автоматически применяются ко всем новым урокам по всем классам и предметам. Аддитивно к существующим docs/production/SCRIPT_STANDARD.md и docs/production/WORKSHEET_STANDARD.md — не заменяет их (см. DECISIONS.md D20/D21).",
+  "config_version": "1.2",
+  "applies_to": "все уроки, создаваемые после введения этой конфигурации (2026-08-14). Существующие уроки не переоткрываются автоматически — см. docs/production/LESSON_STRUCTURE_STANDARD.md → «Обратная совместимость».",
+
+  "lesson_stages": {
+    "description": "Значения schemas/script.schema.json#/properties/scenes/items/properties/lesson_stage. Макроструктура урока — ортогональна activity_type (микро-ритм внутри этапа, см. script-activity-architect), не заменяет его.",
+    "enum": ["greeting", "explanation", "task_attempt", "task_review", "physical_break", "vocabulary", "summary", "homework"]
+  },
+
+  "required_stage_sequence": [
+    {
+      "stage": "greeting",
+      "cardinality": "one_or_more",
+      "position_rule": "first",
+      "description": "Приветствие, вступление, подводка к теме урока."
+    },
+    {
+      "stage": "explanation",
+      "cardinality": "one_or_more",
+      "position_rule": "after_greeting_before_first_task_attempt",
+      "description": "Объяснение нового материала устно — формат «вопрос-ответ», «проблема-решение» или аналогичный, ведущий к самостоятельному раскрытию темы ребенком (не монолог-лекция)."
+    },
+    {
+      "stage": "task_attempt",
+      "cardinality": "one_per_exercise",
+      "position_rule": "after_explanation",
+      "requires": { "student_pause": true, "student_response_time_seconds": "task_pause_seconds" },
+      "description": "Обращение к рабочему листу и формулировка задания N, сразу после которой — пауза на самостоятельное решение."
+    },
+    {
+      "stage": "task_review",
+      "cardinality": "one_per_exercise",
+      "position_rule": "immediately_after_matching_task_attempt_and_before_next_task_attempt",
+      "requires": { "correct_answer": "non_empty", "presenter_text": "non_empty" },
+      "description": "Проверка задания N: разбор правильного ответа, объяснение логики решения, релевантные примеры при необходимости — не формальное объявление ответа."
+    },
+    {
+      "stage": "physical_break",
+      "cardinality": "exactly_one",
+      "position_rule": "between_task_review_1_and_task_attempt_2",
+      "description": "Физкультминутка — встроена строго между проверкой задания 1 и выполнением задания 2 (не в другом месте)."
+    },
+    {
+      "stage": "vocabulary",
+      "cardinality": "conditional_exactly_one",
+      "condition": "subject == 'russkiy-yazyk' && !suspended_by_vocabulary_suspended_grades",
+      "forbidden_when": "subject != 'russkiy-yazyk' || suspended_by_vocabulary_suspended_grades",
+      "position_rule": "after_last_task_review_and_before_homework",
+      "source": "registries/vocabulary/vocabulary-index.json (см. schemas/vocabulary.schema.json), связано через lesson.json.spelling_vocabulary",
+      "description": "Словарные слова из учебника соответствующего класса — только для уроков русского языка, в конце урока перед домашним заданием. Не изобретать список — при отсутствии данных lesson.json.spelling_vocabulary.status = NOT_AVAILABLE, сцену не заполнять придуманными словами. Исключение — см. vocabulary_suspended_grades ниже."
+    },
+    {
+      "stage": "summary",
+      "cardinality": "exactly_one",
+      "position_rule": "after_vocabulary_if_present_else_after_last_task_review",
+      "description": "Подведение итогов — конкретно то, что узнал ребенок на ЭТОМ уроке (не универсальный шаблонный текст)."
+    },
+    {
+      "stage": "homework",
+      "cardinality": "exactly_one",
+      "position_rule": "last",
+      "description": "Объявление домашнего задания, связанного с темой урока и соответствующего возрасту ребенка. Полные требования к содержанию — homework_requirements ниже и docs/production/LESSON_STRUCTURE_STANDARD.md §8."
+    }
+  ],
+
+  "task_pause_seconds": 30,
+
+  "homework_requirements": {
+    "description": "Детерминированно проверяемое подмножество требований к домашнему заданию (v1.1, 2026-08-15) — см. docs/production/LESSON_STRUCTURE_STANDARD.md §8 для полного текста, включая критерии, не поддающиеся механической проверке (соответствие теме/возрасту/сложности урока — решает script-writer/subject-expert, не скрипт). Это precheck по образцу duplication_signature — эвристика, не замена содержательной проверки.",
+    "on_screen_text_title": "Домашнее задание",
+    "min_presenter_text_length": 60,
+    "require_quantity_or_reference": true,
+    "quantity_or_reference_pattern": "\\d|один|одну|одно|два|две|три|четыре|пять|шесть|семь|восемь|девять|десять",
+    "forbidden_vague_phrases": [
+      "повтори тему",
+      "повтори изученное",
+      "повтори материал",
+      "закрепи материал",
+      "закрепи тему",
+      "потренируйся",
+      "сделай что-нибудь по теме",
+      "сделай что-нибудь по теме урока"
+    ],
+    "single_task": {
+      "_comment": "Запрос пользователя 2026-10-10: «убери из домашних заданий по русскому языку № этапа. ДЗ должны быть простыми... Оставь 1 с поиском буквы в имени/слове». ДЗ по русскому языку — ОДНО задание, без нумерованных этапов. Полное правило и разрешённые варианты задания — .claude/rules/simple-homework-russian.md.",
+      "subjects": ["russkiy-yazyk"],
+      "since": "2026-10-10",
+      "forbidden_patterns": [
+        "(две|три|четыре)\\s+части",
+        "(перв|втор|трет|четвёрт|четверт)(ая|ое|ья|ье)\\s+часть",
+        "(перв|втор|трет|четвёрт|четверт)(ая|ое|ья|ье)\\s*[—–-]"
+      ],
+      "message": "ДЗ по русскому языку — ОДНО задание, без нумерации этапов («Три части», «Первая — …», «Вторая — …»). Запрос пользователя 2026-10-10, см. .claude/rules/simple-homework-russian.md."
+    }
+  },
+
+  "forbidden_presenter_phrases": {
+    "description": "Прямые запреты пользователя на то, что НЕ произносится вслух в уроке. Проверяются в ЛЮБОЙ сцене и на любом этапе (spoken_fields ниже), а не только в домашнем задании. Отличие от homework_requirements.forbidden_vague_phrases: там — борьба с расплывчатостью формулировки ТОЛЬКО в сцене homework; здесь — запрет на упоминание как таковое, в любом месте урока. pattern — регулярное выражение, применяется без учёта регистра (подстрока покрывает все падежные формы). Нарушение — ошибка (FAIL), код FORBIDDEN_PRESENTER_PHRASE.",
+    "spoken_fields": ["presenter_text", "transition", "teacher_reaction"],
+    "phrases": [
+      {
+        "id": "TUTORS",
+        "pattern": "тьютор",
+        "message": "Упоминание тьюторов запрещено в речи ведущей — запрос пользователя 2026-10-09, см. .claude/rules/no-tutor-mention-in-script.md. Предложение помощи сохраняется, но адресат только взрослый рядом с ребёнком: «попроси помощи у взрослого».",
+        "since": "2026-10-09"
+      }
+    ]
+  },
+
+  "max_exercises_by_grade": {
+    "1": 3,
+    "2": 3,
+    "3": 4,
+    "4": 4,
+    "_rationale_grade_2": "Явного отдельного правила для 2 класса не было ни в старых инструкциях проекта, ни в задании пользователя. Выбрано согласованное поведение: класс 2 наследует лимит класса 1 (не 3/4 класса), т.к. содержательно ближе к первому году обучения по варианту 7.2 (см. docs/methodology/OVZ_CONTENT_STANDARD.md — темп/нагрузка). Расширение до 4 заданий начинается только с 3 класса, как явно указано пользователем. Зафиксировано как DECISIONS.md D20 — пользователь может пересмотреть отдельным решением."
+  },
+
+  "vocabulary_required_subjects": ["russkiy-yazyk"],
+  "vocabulary_forbidden_for_other_subjects": true,
+  "vocabulary_suspended_grades": {
+    "russkiy-yazyk": [1],
+    "_rationale": "Запрос пользователя 2026-08-19: словарные слова УБРАТЬ и НЕ вводить в 1 классе (ни письменно, ни устно), пока пользователь явно не задаст это в отдельном промпте. Затрагивает уроки 1 класса, произведённые ДО этой правки (russkiy-yazyk-g1-l-0005/l-9015/l-9016/l-9017/l-0006, реальные уроки 14-18) — у них удалена сцена lesson_stage=vocabulary и очищено lesson.json.spelling_vocabulary. НЕ убирать эту запись самостоятельно — только по прямому запросу пользователя в промпте."
+  }
+}

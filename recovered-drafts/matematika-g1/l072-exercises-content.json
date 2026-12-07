@@ -1,0 +1,132 @@
+EXERCISES.JSON for matematika-g1-l-0072:
+{
+  "lesson_id": "matematika-g1-l-0072",
+  "description": "Задания листа 112 (реальный урок 112). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0072-E001",
+      "lesson_id": "matematika-g1-l-0072",
+      "objective_id": "obj-1-perestavit-slagaemye",
+      "skill_id": "apply-commutative-property-to-given-equation",
+      "pedagogical_role": "practice",
+      "exercise_type": "write-answer-structured",
+      "difficulty": "intro",
+      "cognitive_operation": "применение готового правила перестановки слагаемых к данным числам",
+      "duplication_signature": "commutative-rewrite-sum-basic",
+      "instruction": "Задание 1. Переставь слагаемые в каждом равенстве и запиши сумму.",
+      "answer_model": { "1": "7", "2": "8", "3": "6" },
+      "expected_error": "Складывает слагаемые по-новому вместо того, чтобы перенести уже известный результат.",
+      "hint": "Сумма уже известна из первого равенства — во втором просто запиши её же.",
+      "script_reference": "scene-03-zadanie1-popytka / scene-04-zadanie1-proverka",
+      "worksheet_location": "L0072-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Открытие правила из 111/Поурочные разработки, «Урок 74. Перестановка слагаемых» — сравнение пар примеров по диктовку."
+    },
+    {
+      "exercise_id": "L0072-E002",
+      "lesson_id": "matematika-g1-l-0072",
+      "objective_id": "obj-2-proverit-ravenstvo",
+      "skill_id": "verify-commutative-equality-by-counting",
+      "pedagogical_role": "practice",
+      "exercise_type": "true-false",
+      "difficulty": "core",
+      "cognitive_operation": "осознанная проверка равенства счётом (включая один неверный пример-ловушку)",
+      "duplication_signature": "commutative-verify-truefalse-trap",
+      "instruction": "Задание 2. Проверь равенства. Поставь в клетку +, если равенство верное, или −, если неверное.",
+      "answer_model": { "1": "+", "2": "+", "3": "−" },
+      "expected_error": "Ставит «плюс» всем трём равенствам по внешнему сходству записи, не считая.",
+      "hint": "Посчитай сумму слева и справа отдельно — иногда число незаметно меняют.",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0072-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Приём «ловушки» — намеренно неверное утверждение учит проверять, а не доверять виду записи (см. docs/methodology/OVZ_CONTENT_STANDARD.md)."
+    },
+    {
+      "exercise_id": "L0072-E003",
+      "lesson_id": "matematika-g1-l-0072",
+      "objective_id": "obj-3-naiti-pary-ravnyh-summ",
+      "skill_id": "match-equal-sums-after-swap",
+      "pedagogical_role": "assessment",
+      "exercise_type": "match",
+      "difficulty": "challenge",
+      "cognitive_operation": "перенос правила на новый материал: поиск пары примеров с одинаковой суммой среди несовпадающих по порядку рядов",
+      "duplication_signature": "commutative-match-pairs-shuffled",
+      "instruction": "Задание 3. Соедини линией примеры с одинаковой суммой.",
+      "answer_model": { "left_1_6+1": "right_3_1+6 (7)", "left_2_3+5": "right_1_5+3 (8)", "left_3_2+4": "right_2_4+2 (6)" },
+      "expected_error": "Соединяет примеры, стоящие друг напротив друга, не считая сумму каждого.",
+      "hint": "Посчитай сумму каждого примера отдельно, потом ищи пару с таким же числом.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0072-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Завершает лист самым самостоятельным заданием — проверка переноса правила, а не повтор задания 1."
+    }
+  ]
+}
+
+CONTENT.JSON for matematika-g1-l-0072:
+{
+  "lesson_id": "matematika-g1-l-0072",
+  "template_id": "worksheet-template",
+  "title": "Переставляем слагаемые",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 112. Номер листа = номер урока. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 112 --footer \"Ты настоящий исследователь!\"",
+  "exercises": [
+    {
+      "exercise_id": "L0072-E001",
+      "exercise_ref": "L0072-E001",
+      "type": "write-answer-structured",
+      "instruction": "Задание 1. Переставь слагаемые в каждом равенстве и запиши сумму.",
+      "difficulty": "intro",
+      "structure": [
+        "4 + 3 = 7, значит 3 + 4 = [[2]]",
+        "6 + 2 = 8, значит 2 + 6 = [[2]]",
+        "1 + 5 = 6, значит 5 + 1 = [[2]]"
+      ],
+      "answer_ref": "L0072-E001",
+      "correctional_note": "Сумма уже известна из левой части — ребёнок переносит готовый результат, не вычисляет заново. Первое знакомство со структурой «равенство → переставленное равенство»."
+    },
+    {
+      "exercise_id": "L0072-E002",
+      "exercise_ref": "L0072-E002",
+      "type": "true-false",
+      "instruction": "Задание 2. Проверь равенства. Поставь в клетку +, если равенство верное, или − , если неверное.",
+      "difficulty": "core",
+      "plus_minus": true,
+      "items": ["5 + 3 = 3 + 5", "7 + 2 = 2 + 7", "4 + 6 = 6 + 5"],
+      "answer_ref": "L0072-E002",
+      "correctional_note": "Третье равенство намеренно неверное: слагаемое незаметно изменено (6 вместо 4) — учит проверять счётом, а не доверять внешнему сходству."
+    },
+    {
+      "exercise_id": "L0072-E003",
+      "exercise_ref": "L0072-E003",
+      "type": "match",
+      "instruction": "Задание 3. Соедини линией примеры с одинаковой суммой.",
+      "difficulty": "challenge",
+      "left": ["6 + 1", "3 + 5", "2 + 4"],
+      "right": ["5 + 3", "4 + 2", "1 + 6"],
+      "answer_ref": "L0072-E003",
+      "correctional_note": "Правая колонка НЕ построчно совпадает с левой — требует настоящего поиска пары по сумме, не механического соединения по горизонтали."
+    }
+  ],
+  "assets_used": []
+}
+
+ANSWERS.MD for matematika-g1-l-0072:
+# Ответы — matematika-g1-l-0072 (лист 112)
+
+## Задание 1 (переставь слагаемые)
+1) 4 + 3 = 7, значит 3 + 4 = **7**
+2) 6 + 2 = 8, значит 2 + 6 = **8**
+3) 1 + 5 = 6, значит 5 + 1 = **6**
+
+## Задание 2 (проверь равенства)
+1) 5 + 3 = 3 + 5 → **+** (8 = 8)
+2) 7 + 2 = 2 + 7 → **+** (9 = 9)
+3) 4 + 6 = 6 + 5 → **−** (10 ≠ 11)
+
+## Задание 3 (соедини пары)
+6 + 1 (7) ↔ 1 + 6 (7)
+3 + 5 (8) ↔ 5 + 3 (8)
+2 + 4 (6) ↔ 4 + 2 (6)
+
+Перепроверено прямым пересчётом всех примеров.

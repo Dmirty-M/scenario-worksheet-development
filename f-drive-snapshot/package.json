@@ -1,0 +1,27 @@
+{
+  "name": "worksheets",
+  "version": "1.0.0",
+  "description": "Aschool Content Factory — производство сценариев видеоуроков и рабочих листов для начальной школы (УМК «Школа России», вариант 7.2).",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test scripts/tests/*.test.mjs",
+    "pdf": "node scripts/export-pdf.mjs",
+    "pdf:all": "node scripts/export-pdf.mjs --all",
+    "qa:pdf": "node scripts/qa-pdf.mjs",
+    "create:lessons": "node scripts/create-lessons.mjs",
+    "create:lessons:dry": "node scripts/create-lessons.mjs --dry-run",
+    "import:curriculum": "node scripts/import-curriculum.mjs --validate",
+    "status": "node scripts/status-report.mjs",
+    "status:rebuild": "node scripts/status-report.mjs --rebuild-index",
+    "check:timing": "node scripts/check-timing.mjs",
+    "check:duplicates": "node scripts/check-duplicates.mjs",
+    "check:structure": "node scripts/check-lesson-structure.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "project": "Aschool Worksheets Content Factory",
+  "education_basis": {
+    "level": "начальная школа",
+    "umk": "Школа России",
+    "adaptation_variant": "7.2",
+    "note": "Значения зафиксированы как рамка проекта пользователем. Конкретные классы/предметы/часы/темы НЕ входят в этот файл — они существуют только внутри registries/curriculum после import-curriculum и обязаны иметь provenance на sources/."
+  },
+  "paths": {
+    "sources_root": "sources",
+    "registries_root": "registries",
+    "schemas_root": "schemas",
+    "programs_root": "programs",
+    "templates_root": "templates",
+    "assets_root": "assets",
+    "scripts_root": "scripts",
+    "output_root": "output",
+    "qa_root": "qa",
+    "archive_root": "archive"
+  },
+  "id_conventions": {
+    "encoding": "латиница, lowercase, kebab-case для всех путей и технических ID",
+    "program_id": "school-russia-7-2",
+    "grade_id_pattern": "grade-<1-4>",
+    "subject_id_pattern": "<kebab-slug>, стабильный справочник в registries/curriculum/subjects.json (создается при импорте)",
+    "section_id_pattern": "<subject_id>-sec-<NNN>",
+    "lesson_id_pattern": "<subject_id>-g<grade>-l-<NNNN>",
+    "lesson_dir_pattern": "lesson-<NNN>-<rus-to-translit-slug>",
+    "note": "lesson_id — стабильный машинный ID, не зависит от русского названия. slug используется только в имени директории для человекочитаемости."
+  },
+  "pdf": {
+    "engine": "playwright-chromium",
+    "format": "A4",
+    "print_background": true,
+    "margins_default_mm": { "top": 12, "right": 12, "bottom": 12, "left": 12 }
+  },
+  "versioning": {
+    "git_used": false,
+    "mechanism": "lesson.json.version (semver-like MAJOR.MINOR) + changelog[] внутри lesson.json + archive/ для approved контрольных версий",
+    "backup_policy": "Не создавать backup при каждом сохранении. Архивировать только при переходе в APPROVED и при откате REJECTED материала."
+  }
+}

@@ -1,0 +1,145 @@
+EXERCISES.JSON for matematika-g1-l-0073:
+{
+  "lesson_id": "matematika-g1-l-0073",
+  "description": "Задания листа 113 (реальный урок 113). Заданий ровно 3 — лимит 1 класса.",
+  "exercises": [
+    {
+      "exercise_id": "L0073-E001",
+      "lesson_id": "matematika-g1-l-0073",
+      "objective_id": "obj-1-udobny-poryadok-so-skhemoy",
+      "skill_id": "reorder-addends-for-convenient-counting",
+      "pedagogical_role": "practice",
+      "exercise_type": "write-answer-structured",
+      "difficulty": "intro",
+      "cognitive_operation": "применение правила перестановки для выбора удобного порядка счёта (начать с большего числа), со вспомогательной структурой записи",
+      "duplication_signature": "convenient-order-rewrite-scaffolded",
+      "instruction": "Задание 1. Запиши каждый пример удобным порядком (большее число первым) и вычисли сумму.",
+      "answer_model": { "1": "7+3=10", "2": "6+2=8", "3": "8+1=9" },
+      "expected_error": "Переставляет числа механически (просто меняет порядок записи), не проверяя, какое число действительно больше.",
+      "hint": "Сначала определи, какое число больше, потом запиши его первым.",
+      "script_reference": "scene-03-zadanie1-popytka / scene-04-zadanie1-proverka",
+      "worksheet_location": "L0073-E001",
+      "status": "CONTENT_READY",
+      "source_note": "Приём из 111/Поурочные разработки, «Урок 75. Применение переместительного свойства сложения» — начинать счёт с большего слагаемого."
+    },
+    {
+      "exercise_id": "L0073-E002",
+      "lesson_id": "matematika-g1-l-0073",
+      "objective_id": "obj-2-proverit-utverzhdenie-o-poryadke",
+      "skill_id": "verify-statement-about-convenient-order",
+      "pedagogical_role": "practice",
+      "exercise_type": "true-false",
+      "difficulty": "core",
+      "cognitive_operation": "сравнение двух чисел и проверка утверждения о выборе удобного порядка (включая ловушку)",
+      "duplication_signature": "convenient-order-verify-truefalse-trap",
+      "instruction": "Задание 2. Проверь утверждения. Поставь в клетку +, если согласен, или −, если не согласен.",
+      "answer_model": { "1": "+", "2": "+", "3": "−" },
+      "expected_error": "Соглашается с утверждением по привычке (как в первых двух), не сравнивая числа заново в третьем.",
+      "hint": "В каждом утверждении сначала сравни два числа — какое из них действительно больше?",
+      "script_reference": "scene-07-zadanie2-popytka / scene-08-zadanie2-proverka",
+      "worksheet_location": "L0073-E002",
+      "status": "CONTENT_READY",
+      "source_note": "Третье утверждение намеренно неверное (2 не больше 5) — проверяет осознанное сравнение, а не механическое согласие."
+    },
+    {
+      "exercise_id": "L0073-E003",
+      "lesson_id": "matematika-g1-l-0073",
+      "objective_id": "obj-3-samostoyatelny-udobny-schet",
+      "skill_id": "reorder-addends-for-convenient-counting",
+      "pedagogical_role": "assessment",
+      "exercise_type": "write-answer-structured",
+      "difficulty": "challenge",
+      "cognitive_operation": "самостоятельный выбор удобного порядка счёта и вычисление без вспомогательной структуры записи",
+      "duplication_signature": "convenient-order-compute-unscaffolded",
+      "instruction": "Задание 3. Вычисли удобным способом и запиши только ответ.",
+      "answer_model": { "1": "10", "2": "7", "3": "8" },
+      "expected_error": "Считает в исходном порядке (меньшее число первым), не применяя приём удобного счёта.",
+      "hint": "Мысленно определи большее число и начни счёт с него.",
+      "script_reference": "scene-09-zadanie3-popytka / scene-10-zadanie3-proverka",
+      "worksheet_location": "L0073-E003",
+      "status": "CONTENT_READY",
+      "source_note": "Тот же skill_id, что и E001, но без вспомогательной структуры записи — проверка, что приём освоен самостоятельно.",
+      "justified_repetition": {
+        "repeats_exercise_id": "L0073-E001",
+        "reason": "Тот же exercise_type (write-answer-structured) и тот же skill_id (reorder-addends-for-convenient-counting), но принципиально другая когнитивная операция: E001 — применение приёма СО вспомогательной структурой записи («[[1]] + [[1]] = [[2]]», ребёнок явно видит шаг перестановки), E003 — самостоятельное применение приёма БЕЗ опоры (нужно только вычислить, решение о порядке счёта происходит в уме). Разные числа, разная сложность (intro→challenge).",
+        "approved_by": "exercise-content-designer"
+      }
+    }
+  ]
+}
+
+CONTENT.JSON for matematika-g1-l-0073:
+{
+  "lesson_id": "matematika-g1-l-0073",
+  "template_id": "worksheet-template",
+  "title": "Считаем удобным способом",
+  "student_instructions_header": "Слушай внимательно и выполняй задание вместе с ведущей.",
+  "production_note": "Лист 113. Номер листа = номер урока. Генерация: node scripts/generate-worksheet-html.mjs <lesson-dir> --display-lesson-number 113 --footer \"Считать удобно — это умение!\"",
+  "exercises": [
+    {
+      "exercise_id": "L0073-E001",
+      "exercise_ref": "L0073-E001",
+      "type": "write-answer-structured",
+      "instruction": "Задание 1. Запиши каждый пример удобным порядком (большее число первым) и вычисли сумму.",
+      "difficulty": "intro",
+      "structure": [
+        "3 + 7 = [[1]] + [[1]] = [[2]]",
+        "2 + 6 = [[1]] + [[1]] = [[2]]",
+        "1 + 8 = [[1]] + [[1]] = [[2]]"
+      ],
+      "answer_ref": "L0073-E001",
+      "correctional_note": "Структура подсказывает ШАГ перестановки ([[1]]+[[1]]) до итоговой суммы ([[2]]) — ребёнок видит оба действия отдельно, не только конечный ответ."
+    },
+    {
+      "exercise_id": "L0073-E002",
+      "exercise_ref": "L0073-E002",
+      "type": "true-false",
+      "instruction": "Задание 2. Проверь утверждения. Поставь в клетку +, если согласен, или − , если не согласен.",
+      "difficulty": "core",
+      "plus_minus": true,
+      "items": [
+        "Чтобы сложить 1 и 9, удобнее сначала взять большее число 9, а потом прибавить 1.",
+        "Чтобы сложить 3 и 4, удобнее сначала взять большее число 4, а потом прибавить 3.",
+        "Чтобы сложить 2 и 5, удобнее сначала взять большее число 2."
+      ],
+      "answer_ref": "L0073-E002",
+      "correctional_note": "Третье утверждение ложно: 2 не больше 5 — учит сравнивать числа заново в каждом случае, а не доверять похожей формулировке."
+    },
+    {
+      "exercise_id": "L0073-E003",
+      "exercise_ref": "L0073-E003",
+      "type": "write-answer-structured",
+      "instruction": "Задание 3. Вычисли удобным способом и запиши только ответ.",
+      "difficulty": "challenge",
+      "structure": [
+        "2 + 8 = [[2]]",
+        "1 + 6 = [[2]]",
+        "3 + 5 = [[2]]"
+      ],
+      "answer_ref": "L0073-E003",
+      "correctional_note": "Никакой вспомогательной структуры шага перестановки нет — ребёнок выбирает удобный порядок счёта только в уме."
+    }
+  ],
+  "assets_used": []
+}
+
+ANSWERS.MD for matematika-g1-l-0073:
+# Ответы — matematika-g1-l-0073 (лист 113)
+
+## Задание 1 (удобный порядок)
+1) 3 + 7 = 7 + 3 = **10**
+2) 2 + 6 = 6 + 2 = **8**
+3) 1 + 8 = 8 + 1 = **9**
+
+## Задание 2 (проверь утверждения)
+1) «Удобнее начать с 9» → **+** (9 больше 1)
+2) «Удобнее начать с 4» → **+** (4 больше 3)
+3) «Удобнее начать с 2» → **−** (2 МЕНЬШЕ 5, больше — пять)
+
+## Задание 3 (вычисли удобным способом)
+1) 2 + 8 = 8 + 2 = **10**
+2) 1 + 6 = 6 + 1 = **7**
+3) 3 + 5 = 5 + 3 = **8**
+
+Перепроверено прямым пересчётом всех примеров. Форма записи «большее + меньшее» в задании 1 —
+образец; если ребёнок получил верную сумму другим способом счёта, ответ засчитывается.

@@ -1,0 +1,18 @@
+{
+  "_note": "Реестр ЗАКРЕПЛЕНИЙ рисунков обводки (задания trace-and-color-picture) за уроками 1 класса. Правило — .claude/rules/propis-picture-request-on-reuse.md: рисунок, уже использованный в каком-либо уроке, НЕЛЬЗЯ брать повторно; вместо этого у пользователя запрашивается новый файл рисунка и его название для задания. Проверку выполняет scripts/generate-worksheet-html.mjs: если урок берёт picture, за ним здесь НЕ закреплённый, сборка листа останавливается с ошибкой и файл не записывается.",
+  "_snapshot_note": "Содержимое assigned — снимок фактического состояния на 2026-10-04, зафиксированный как есть. Повторы, существовавшие до введения правила, узаконены намеренно: уже выпущенные уроки должны перегенерироваться без ошибок (см. раздел «Что это правило НЕ требует» в правиле). Ломается только НОВОЕ переиспользование.",
+  "_how_to_add": "Когда пользователь присылает новый рисунок: (1) положить файл в assets/illustrations/propis/<key>.<ext>; (2) зарегистрировать в registries/assets/assets-index.json как asset_id=propis-<key>; (3) добавить ключ в PICTURE_IMAGE_AVAILABLE в templates/html/worksheet-template.html; (4) добавить сюда запись \"<key>\": [\"<lesson_id>\"]. Название рисунка, которое дал пользователь, идёт в instruction задания и в текст ведущей.",
+  "_scope": "Только grade-1. Для 2-4 класса правило отдельно не вводилось — проверка на них не распространяется.",
+  "assigned": {
+    "cat": ["russkiy-yazyk-g1-l-0005", "russkiy-yazyk-g1-l-0012"],
+    "cow": ["russkiy-yazyk-g1-l-0008", "russkiy-yazyk-g1-l-0014"],
+    "crocodile": ["russkiy-yazyk-g1-l-0009", "russkiy-yazyk-g1-l-9014"],
+    "dog": ["russkiy-yazyk-g1-l-9015", "russkiy-yazyk-g1-l-9012"],
+    "elephant-calf": ["russkiy-yazyk-g1-l-9022", "russkiy-yazyk-g1-l-0018"],
+    "giraffe": ["russkiy-yazyk-g1-l-0007", "russkiy-yazyk-g1-l-9013"],
+    "hedgehog": ["russkiy-yazyk-g1-l-9020", "russkiy-yazyk-g1-l-9011"],
+    "house": ["russkiy-yazyk-g1-l-9017", "russkiy-yazyk-g1-l-9009"],
+    "owl": ["russkiy-yazyk-g1-l-9016", "russkiy-yazyk-g1-l-0011", "russkiy-yazyk-g1-l-9036"],
+    "tree": ["russkiy-yazyk-g1-l-0006", "russkiy-yazyk-g1-l-0013"]
+  }
+}

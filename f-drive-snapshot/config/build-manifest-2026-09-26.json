@@ -1,0 +1,71 @@
+[
+  {
+    "_comment": "ОКРУЖАЮЩИЙ МИР, 2 КЛАСС — реальные уроки 14-18 (КТП 13-17). Запрос пользователя 2026-09-26.",
+    "dir": "programs/school-russia-7-2/grades/grade-2/okruzhajuschij-mir/lessons/lesson-013-zavisimost-zhizni-rasteniy-ot-sostoyaniya-nezhivoy-prirody-zhizn",
+    "real": 14, "ktp": 13, "sheet": 14, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-2/okruzhajuschij-mir/lessons/lesson-014-mir-zhivotnyh-ptitsy-osobennosti-vneshnego-vida-peredvizheniya-pitaniya",
+    "real": 15, "ktp": 14, "sheet": 15, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-2/okruzhajuschij-mir/lessons/lesson-015-zvezdnoe-nebo-zvezdy-i-sozvezdiya-solnechnaya-sistema-planety",
+    "real": 16, "ktp": 15, "sheet": 16, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-2/okruzhajuschij-mir/lessons/lesson-016-kak-chelovek-poznaet-okruzhayuschuyu-prirodu-osobennosti-raznyh-metodov",
+    "real": 17, "ktp": 16, "sheet": 17, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-2/okruzhajuschij-mir/lessons/lesson-017-zemlya-zhivaya-planeta-solnechnoy-sistemy",
+    "real": 18, "ktp": 17, "sheet": 18, "footer": "Ты сегодня отлично поработал!"
+  },
+
+  {
+    "_comment": "ОКРУЖАЮЩИЙ МИР, 3 КЛАСС — реальные уроки 16-20 (КТП 16-20, номера совпадают).",
+    "dir": "programs/school-russia-7-2/grades/grade-3/okruzhajuschij-mir/lessons/lesson-016-voda-kak-veschestvo-opredelenie-svoystv-vody-v-hode",
+    "real": 16, "ktp": 16, "sheet": 16, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-3/okruzhajuschij-mir/lessons/lesson-017-rasprostranenie-vody-v-prirode-vodoemy-reki-krugovorot-vody",
+    "real": 17, "ktp": 17, "sheet": 17, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-3/okruzhajuschij-mir/lessons/lesson-018-znachenie-vody-dlya-zhizni-zhivyh-organizmov-i-hozyaystvennoy",
+    "real": 18, "ktp": 18, "sheet": 18, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-3/okruzhajuschij-mir/lessons/lesson-019-pochva-ee-sostav-znachenie-dlya-zhivoy-prirody",
+    "real": 19, "ktp": 19, "sheet": 19, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-3/okruzhajuschij-mir/lessons/lesson-020-raznoobrazie-rasteniy-zavisimost-vneshnego-vida-ot-usloviy-i",
+    "real": 20, "ktp": 20, "sheet": 20, "footer": "Ты сегодня отлично поработал!"
+  },
+
+  {
+    "_comment": "ОКРУЖАЮЩИЙ МИР, 1 КЛАСС — реальные уроки 11-16. Каждая тема КТП проходится дважды: первое прохождение в реестровой папке, второе — в папке -2- с id 9xxx.",
+    "dir": "programs/school-russia-7-2/grades/grade-1/okruzhajuschij-mir/lessons/lesson-008-chto-takoe-okruzhayuschiy-mir-chto-priroda-daet-cheloveku",
+    "real": 11, "ktp": 8, "sheet": 11, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/okruzhajuschij-mir/lessons/lesson-008-ktp7-2-chto-takoe-okruzhayuschiy-mir-chto-priroda-daet-cheloveku",
+    "real": 12, "ktp": 8, "sheet": 12, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/okruzhajuschij-mir/lessons/lesson-009-obekty-zhivoy-prirody-sravnenie-obektov-nezhivoy-i-zhivoy",
+    "real": 13, "ktp": 9, "sheet": 13, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/okruzhajuschij-mir/lessons/lesson-009-ktp8-2-obekty-zhivoy-prirody-sravnenie-nezhivoy-i-zhivoy",
+    "real": 14, "ktp": 9, "sheet": 14, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/okruzhajuschij-mir/lessons/lesson-010-dikorastuschie-i-kulturnye-rasteniya-vokrug-nas-shodstvo-i",
+    "real": 15, "ktp": 10, "sheet": 15, "footer": "Ты сегодня отлично поработал!"
+  },
+  {
+    "dir": "programs/school-russia-7-2/grades/grade-1/okruzhajuschij-mir/lessons/lesson-010-ktp9-2-dikorastuschie-i-kulturnye-rasteniya-shodstvo-i-razlichiya",
+    "real": 16, "ktp": 10, "sheet": 16, "footer": "Ты сегодня отлично поработал!"
+  }
+]
